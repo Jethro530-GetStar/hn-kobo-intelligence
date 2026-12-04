@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-05 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-05 AM · Generated 2026-12-05 02:12 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: an.dywa.ng, cleanyour.tv, github.com, letsencrypt.org, news.ycombinator.com, science.org, tapesplit.org, words.filippo.io, youtube.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Did AI rediscover a cryptographic attack NSA had known since 2015?
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    301 points ·
+    200 comments ·
+    cbeuw
+  </div>
+
+  <div class="meta">
+    an.dywa.ng
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #33
+  </div>
+
+  <div class="links">
+    <a href="https://an.dywa.ng/ecc.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50762585">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Did AI rediscover a cryptographic attack NSA had known since 2015?<br>The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5.<br>I suspect the Recent Discovery is not new, but a rediscovery. There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves6. This weakness can no longer be kept secret due to LLMs having demonstrated the ability to reproduce it, which makes the risk of continued public use of 256-bit curves outweigh its surveillance benefits to the agencies.<br>Unfortunately, 256-bit curves, Curve25519 in particular, are/were the default in Chrome, Firefox, WireGuard, Signal, WhatsApp and everywhere for a long time. The implication of this theory is that Five Eyes could have the capability to perform targeted decryption on captured internet traffic7.<br>Dropping P-256 in 2015<br>It’s most interesting to look at what haven’t been affected by the Recent Discovery. The NSA advisory says:<br>Enabling PQC settings where available; otherwise configure to the strongest approved classical options. See the Appendix for CNSA 1.0-approved algorithms. 8<br>CNSA 1.0 was NSA’s list of algorithms approved for use on information up to TOP SECRET. Released in 2015, it’s ancient. Somehow the cryptographic bombshell didn’t hurt these algorithms, they are still fine in the interim, even if Chinese models find the same Recent Discovery in a few months.<br>Here are the asymmetric algorithms in CNSA 1.0:<br>| Algorithm | Minimum security level9 |<br>| Elliptic Curve DSA | 192 bits (P-384) |<br>| Elliptic Curve DH | 192 bits (P-384) |<br>| Modular exponentiation DH | 128 bits (3072-bit modulus) |<br>| RSA | 128 bits (3072-bit modulus) |<br>Elliptic curves got singled out as needing 192 bits of security while modular exponentiation DH (which also relies on the hardness of discrete logarithm) and RSA got a pass with 128 bits. The previous version of the approved list, Suite B, had P-256 which “mysteriously vanished”10 and RSA was added back by surprise. In 2017 NIST announced intentions11 to standardise the 128-bit security level Curve25519 for US government use in alignment with commercial/open-source adoption. This did not materialise.<br>If the NSA were informed of a surprise practical elliptic curve attack a few weeks ago, how could they be so sure this attack won’t be optimised (as new attacks tend to) to break 384-bit or bigger curves imminently? Why would Chrome drop P-256 certificates only3, instead of making CAs move to RSA if PQC is not possible, when it costs the same to switch from P-256 to P-384 vs RSA-3072? My bet is that the Recent Discovery is not a surprise to the NSA. It’s something they’ve known about for years, and they’re confident it will not scale to 384-bit curves.<br>Statement to vendors<br>Also in 2015, the NSA told its vendors who were still using RSA to not bother with moving to ECC and instead wait for PQC.<br>For those partners and vendors that have not yet made the transition to Suite B elliptic curve algorithms, we recommend not making a significant expenditure to do so at this point but instead to prepare for the upcoming quantum resistant algorithm transition.<br>[…]<br>Unfortunately, the growth of elliptic curve use has bumped up against the fact of continued progress in the research on quantum computing, which has made it clear that elliptic curve cryptography is not the long term solution many once hoped it would be.12<br>And they brought RSA (already considered legacy) back to make it kosher for vendors to not move to ECC:<br>Since that time NSA has come to appreciate that some of these legacy systems will be around for much longer than we had planned.13<br>This does not compute. While breaking ECC is estimated to require fewer qubits than RSA14, neither was remotely obtainable in 2015. If quantum computers were a real threat, why allow DH? Why add RSA back? Again, the only explanation is that there’s something about elliptic curves in particular NSA was worried about, and wanted to nudge vendors away from it.<br>Opposition to ECC &amp; PQC hybrids<br>During the IETF’s standardisation of application-level PQC protocols, there had been some drama around (already widely accepted) hybrid schemes which use both ECC and module lattice PQC. On the surface, this is a no-brainer: if the brand-new PQC algorithm fails (which happened to SIKE), we still have ECC to fall back on.<br>The NSA and GCHQ strongly resisted hybrid schemes, saying they will only buy software and hardware that supports solo-PQC, and possibly manipulated the standardisation process to push through a solo-PQC standard15. Their arguments against hybrids were they’re complicated to implement and less efficient16, which do not make sense given how simple and efficient ECC is compared to PQC, any cost is marginal but the upsides are massive. This has led to speculation that the real reason against hybrids was that they secretly know or anticipate module lattice PQC to be weak.<br>But now we know Anthropic’s galactic quantum attack on modular lattice PQC4 is the best a frontier LLM can do, and I believe as of November 2026 an LLM is capable of producing all maths results humans have ever discovered, so it’s unlikely that NSA knew something Anthropic couldn’t find.<br>This leaves the possibility that Anthropic/OpenAI had found a better attack on PQC than what they’ve published, but the NSA issued a gag order. This would be extremely foolish because there are no maths secrets anymore. It’ll only be a matter of months to a year before a Chinese model finds the same result and use it against the civilian sector of Five Eyes. LLMs have changed the calculus of secrecy so drastically, that I think we have to take NSA’s word on cryptanalysis results including the lack thereof.<br>There is another explanation for NSA’s opposition to hybrids: that they knew ECC is weak and there’s no point bothering with it anymore. I suppose they could’ve opposed only X25519 hybrid but allowed P-384, but maybe they were worried about leaking too much information.<br>- https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩<br>- https://words.filippo.io/nsa-advisory/ ↩<br>- https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ ↩2<br>- https://cirg.org/statements/1/ ↩ ↩2<br>- https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩<br>- Alfred Menezes who co-authored 10 suspect the same https://lnkd.in/p/efyAh_xy ↩<br>- Under BULLRUN Five Eyes had the capability to perform live decryption, but presumably this was only achievable back when everyone was using long-lived public keys with no forward secrecy. With ECDH you have to perform a full attack each session. 10 speculates a 284 attack on Curve25519 which can only be done on high-value targets. ↩<br>- https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF ↩<br>- Elliptic curves with 256-bit key size have 128-bit security level assuming the n1/3 attack in 10 doesn’t exist ↩<br>- https://eprint.iacr.org/2015/1018.pdf ↩ ↩2 ↩3 ↩4<br>- https://csrc.nist.rip/News/2017/Transition-Plans-for-Key-Establishment-Schemes ↩<br>- https://web.archive.org/web/20151123081120/https://www.nsa.gov/ia/programs/suiteb_cryptography/ ↩<br>- https://cryptome.org/2016/01/CNSA-Suite-and-Quantum-Computing-FAQ.pdf ↩<br>- https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/1706.06752.pdf ↩<br>- https://blog.cr.yp.to/20251004-weakened.html ↩<br>- https://blog.cr.yp.to/20240102-hybrid.html ↩</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    58 points ·
+    19 comments ·
+    deyvium
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #11
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/weavon/weavon">Original article</a> · <a href="https://news.ycombinator.com/item?id=50762625">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Fast Rust drop-in replacement for Pandoc 3.13.<br>15.3x to 49.7x the speed of Pandoc 3.13 on 1 MB inputs. One 9.26 MB stripped ARM64 binary.<br>Website · Playground · Benchmarks · Compatibility · Install · Integrations · Docs<br>Weavon converts Markdown, HTML, Word, LaTeX, and other document formats.<br>Run it as pandoc to use your existing scripts and filters in Pandoc 3.13<br>compatibility mode. Weavon matches 65,891 of 65,937 baseline test units<br>(99.93%). The known differences list the limits.<br>Weavon is an independent project under the MIT or Apache 2.0 licence.<br>- Write PDF with --pdf-engine=embedded. The Rust engine renders text,<br>math, and SVG without TeX. It embeds font subsets and writes PDF tags.<br>- Keep original Word and PowerPoint package parts in native same-format conversions. Unchanged documents can make a lossless round trip.<br>- Run sandboxed WebAssembly filters with --filter FILE.wasm. The engine<br>accepts Weavon reactor modules and WASI Preview 1 command modules.<br>- Use the PyO3 and Node-API bindings to parse, transform, and render document trees in Python and Node.js. Build the native modules from source.<br>- Connect tools through the Model Context Protocol with weavon mcp.<br>Use weavon lsp for editor diagnostics and weavon preview for live preview.<br>- Extract text or chunks with weavon extract. Use weavon redact to remove<br>selected sensitive data and weavon git-setup to configure Git text diffs.<br>- Build a book for PDF, EPUB, DOCX, and HTML from one project file.<br>Include tables from CSV, TSV, Excel, or JSON. Start a project with<br>weavon init --template book or choose paper, resume, slides, invoice, or report.<br>On macOS and Linux, one line installs the weavon program into<br>~/.local/bin.<br>curl -fsSL https://weavon.org/install.sh | sh<br>Add --as-pandoc to use Weavon as Pandoc right away. The installer then also<br>makes ~/.local/bin/pandoc a link to Weavon, so each pandoc command runs<br>Weavon in Pandoc 3.13 mode.<br>curl -fsSL https://weavon.org/install.sh | sh -s -- --as-pandoc<br>On Windows, run the installer in PowerShell with the first line. Use the<br>second line in its place to also add a pandoc command.<br>irm https://weavon.org/install.ps1 | iex<br>&amp; ([scriptblock]::Create((irm https://weavon.org/install.ps1))) -AsPandoc<br>The installers download the prebuilt program of the latest release from the release page and check its SHA-256 checksum before they install it. Prebuilt programs are available for macOS (arm64 and x86_64), Linux (x86_64 and arm64) and Windows (x86_64).<br>Homebrew installs from the Weavon tap on macOS and Linux, together with the shell completions for bash, zsh and fish.<br>brew install weavon/tap/weavon<br>Scoop installs from the Weavon bucket on Windows.<br>scoop bucket add weavon https://github.com/weavon/scoop-bucket<br>scoop install weavon/weavon<br>Cargo users can download the same release archive with cargo binstall, or<br>build the program from the Git repository with cargo install.<br>cargo binstall --git https://github.com/weavon/weavon weavon-cli<br>cargo install --locked --git https://github.com/weavon/weavon weavon-cli<br>In GitHub Actions, one step installs Weavon on Linux, macOS and Windows<br>runners. With as-pandoc: true, your existing Pandoc, Quarto and Make steps<br>use Weavon with no other change.<br>- uses: weavon/weavon@v0.2.0<br>with:<br>as-pandoc: true<br>The container image ghcr.io/weavon/weavon has no shell and no TeX, and it<br>still writes PDF with the built-in engine.<br>docker run --rm --user &quot;$(id -u):$(id -g)&quot; -v &quot;$PWD:/data&quot; ghcr.io/weavon/weavon notes.md -o notes.html<br>After a Homebrew, Scoop or Cargo install, or after you unpack a release archive, one command turns on drop-in mode.<br>weavon setup --as-pandoc<br>The command makes a pandoc link to weavon in the folder of the weavon<br>program. When that folder is not writable, it makes the link in<br>~/.local/bin instead (on Windows, in the folder that install.ps1 uses),<br>and --dir PATH picks another folder. An unrelated<br>pandoc program stays in place unless you add --force.<br>weavon setup --unlink removes the link, but only when the link points to<br>Weavon. Plain weavon setup prints the drop-in status and the commands for<br>drop-in mode and shell completions.<br>Build from source and install shell completions<br>A source build needs Rust 1.99 or later and a C compiler.<br>git clone https://github.com/weavon/weavon<br>cd weavon<br>cargo build --release -p weavon-cli<br>Weavon writes completion scripts for zsh, bash, fish and PowerShell.<br>weavon completions zsh &gt; &quot;${fpath[1]}/_weavon&quot;<br>weavon completions bash &gt; ~/.local/share/bash-completion/completions/weavon<br>weavon completions fish &gt; ~/.config/fish/completions/weavon.fish<br>weavon completions powershell &gt;&gt; $PROFILE<br>Weavon takes the same arguments as Pandoc, so the commands you already know work as they are.<br># Convert Markdown to HTML.<br>weavon notes.md -o notes.html<br># Write a PDF with no TeX installation.<br>weavon notes.md -o notes.pdf --pdf-engine=embedded<br># Write a starter weavon.yaml with the profiles web, pdf and llm.<br>weavon init<br># Convert a whole folder in parallel with the web profile.<br>weavon build docs/ --output-dir site/ --profile web<br># Compare two versions as Word tracked changes.<br>weavon diff contract-v1.docx contract-v2.docx -o redline.docx<br>weavon init does not overwrite an existing weavon.yaml unless you add<br>--force, and --dir PATH writes the file into another folder.<br>weavon build needs an output folder in --output-dir DIR, and the output<br>folder mirrors the input tree.<br>Start Weavon with the name pandoc and it runs in compat mode, which behaves<br>as Pandoc 3.13. The first line of pandoc --version is then pandoc 3.13,<br>and the second line names Weavon. Compat mode reads no configuration file and<br>makes no network request that Pandoc does not make. Under any other name, the<br>option --compat=pandoc-3.13 turns on the same mode.<br>We compare Weavon with Pandoc 3.13. The conformance row gives the v0.2.0 baseline result. The remaining rows describe the recorded test suites.<br>| Test | Result | Evidence |<br>|---|---|---|<br>| Conformance harness (Weavon test cases with Pandoc results) | 65,891 of 65,937 units pass (99.93%, 65,776 byte-identical). 46 units differ on purpose. | spec/baseline.json |<br>| Input formats | 50 of 52 pass, 2 partial, 0 fail | spec/capabilities.json |<br>| Output formats | 75 of 77 pass, 1 partial, 0 fail ( pdf has no oracle comparison) | spec/capabilities.json |<br>| Extensions | 90 of 90 pass | spec/capabilities.json |<br>| Options | 99 of 109 pass, 9 partial, 0 fail | spec/capabilities.json |<br>| Pandoc 3.13 test suite (run outside this repository) | 2,228 of 2,231 pass. The 3 failures are the shell completion tests, because Pandoc&#x27;s scripts are GPL text. | spec/pandoc-testsuite.json |<br>| Real documents (230 open-licence documents, 3 output formats) | 690 of 690 equal | spec/corpus.json |<br>| Server mode over HTTP and CGI (full matrix) | 67,813 of 67,828 units equal (99.98%). 15 units differ on purpose. 25 of 25 parity groups equal over both transports (50 of 50 checks). | tools/server/ |<br>| Lua 5.4 API names | 468 of 468 equal (100%) | PROGRESS.md |<br>A unit is equal when its output, its warnings and its exit code are equal to those of Pandoc. The section Differences from Pandoc lists each difference that a user can see.<br>Median wall time in milliseconds on Apple Silicon ARM64 with macOS, on a<br>quiet system. Text workloads use 1 MB inputs and docx-json uses a 106 KB<br>compressed DOCX corpus. The suffix -nohl means syntax highlighting is off.<br>N/A indicates that the comparison has no result.<br>| Workload | Weavon v0.2.0 | Weavon v0.1.0 | Carta 0.0.16 | ferrodoc 1.0.1 | Pandoc 3.13 | Speedup vs Pandoc |<br>|---|---|---|---|---|---|---|<br>| cm-json | 28.51 | 49.37 | 50.32 | 44.59 | 762.98 | 26.8x |<br>| html-json | 19.53 | 20.17 | 25.17 | N/A | 807.27 | 41.3x |<br>| json-json | 7.87 | 7.49 | 9.71 | 12.36 | 129.86 | 16.5x |<br>| json-html | 13.95 | 11.55 | 10.93 | 33.43 | 247.40 | 17.7x |<br>| json-html-nohl | 9.52 | 9.21 | 10.79 | 29.56 | 202.81 | 21.3x |<br>| json-latex | 14.41 | 13.96 | 13.21 | 16.60 | 220.34 | 15.3x |<br>| json-latex-nohl | 9.89 | 11.78 | 14.20 | 16.12 | 182.80 | 18.5x |<br>| md-html | 62.61 | 55.75 | 62.97 | N/A | 2300.01 | 36.7x |<br>| md-html-nohl | 44.82 | 47.09 | 63.91 | N/A | 2227.26 | 49.7x |<br>| latex-json | 26.06 | 24.47 | 41.28 | N/A | 574.36 | 22.0x |<br>| docx-json | 54.65 | 53.83 | 95.48 | N/A | 1805.26 | 33.0x |<br>The stripped ARM64 dist binary is 9,256,784 bytes (9.26 MB, 8.83 MiB).<br>It is 120,736 bytes smaller than the v0.1.0 binary in this comparison.<br>On macOS it links only to /usr/lib/libSystem.B.dylib.<br>See the full benchmark tables for<br>peak memory and binary sizes.<br>Weavon fits into the editors, build tools and pipelines you already use. Most<br>of them need no change at all, because Weavon answers to the name pandoc.<br>The integrations guide gives the full setup for each<br>one.<br>- VS Code. The extension in plugins/vscode converts the open document, exports a PDF with no TeX, shows lint findings<br>in the Problems panel, formats Markdown and writes a redline against an<br>older file.<br>- Neovim. The plugin in plugins/weavon.nvim loads with lazy.nvim. It adds :WeavonConvert, :WeavonPdf, :WeavonLint, :WeavonFmt and :WeavonDiff, and it shows lint findings<br>as native diagnostics.<br>- pre-commit. The hooks weavon-lint, weavon-fmt and weavon-fmt-write run the weavon program on your PATH, so pre-commit<br>installs no Python or Node environment for them.<br>- Python and pypandoc. Install with pip install weavon (prebuilt wheels<br>bundle libweavon_c for macOS, Linux, and Windows). Change one import line to from weavon import compat as pypandoc and the calls stay the same. The<br>package workflow ships the C library and loads it through ctypes. You can<br>also build the PyO3 extension in bindings/python.<br>- Vite, Rollup and Node.js. Install with npm install weavon on Node.js 22<br>or later. The weavon/vite plugin turns each Markdown<br>or HTML file that you import into an ES module with the HTML, the front<br>matter and the source text. The package in bindings/node bundles the WebAssembly module in<br>the process with no npm dependency and no subprocess, and it has TypeScript<br>types. Build the optional Node-API addon from bindings/node/native.<br>- WebAssembly. The weavon-wasm crate builds a browser module with an<br>ESM wrapper (crates/weavon-wasm/js/weavon.mjs). It converts, diffs,<br>chunks and checks documents in a sandbox. Build with the pdf feature<br>to read and write PDF in the browser.<br>- Quarto, R Markdown and Make. These tools run a program named pandoc.<br>Make finds the drop-in link on the PATH, and Quarto and R Markdown find it<br>through an environment variable that the integrations guide names.<br>The Python and Node.js packages both give a typed Pandoc AST and a walk<br>function, so you can write filters in the host language.<br>Weavon supports these features of Pandoc 3.13.<br>- Lua 5.4 filters, custom readers and custom writers (--lua-filter, -f FILE.lua, -t FILE.lua, pandoc lua), with LPeg 1.1.0.<br>- JSON filters (--filter).<br>- Citations (--citeproc) with CSL 1.0.2 styles. Weavon includes its own<br>default style and locales, so --citeproc works without --csl.<br>- PDF output through the 15 engines of --pdf-engine. Native mode adds a<br>built-in engine (--pdf-engine=embedded) that needs no TeX installation.<br>- Syntax highlighting for all 194 Pandoc 3.13 built-in languages, using 62<br>KDE language definitions (plus the shared Alerts helper) and 132 Rust<br>definitions written for Weavon embedded in clean-syntaxes.zlib, with 0<br>differences across 13,986 replay cases.<br>- A server mode that is compatible with pandoc-server. Start it with weavon server, or run the program as pandoc-server or pandoc-server.cgi.<br>Weavon has two modes. Compat mode is the drop-in Pandoc 3.13 that the section<br>above describes, and the native features of this section are off in it.<br>Native mode starts when you run the program as weavon. It accepts the same<br>command line and adds the workflows below.<br>Each native-only extension has the prefix x_, and Pandoc has no extension<br>with this prefix. ADR 34<br>gives the design.<br>- Zero-glue command line. Weavon finds weavon.yaml in the input folder<br>or in a parent folder, and named profiles select a target<br>(--profile NAME). --print-config prints each effective value and its<br>origin. Keys that run programs or write files apply only from a trusted<br>file (--trust-config). The x_include extension includes other files,<br>and it stays inside the project root and stops at cycles and at a size<br>budget. weavon build and --output-dir convert many files in parallel<br>(-j N), and the workers share file bytes and parsed bibliographies. weavon watch converts again when a file that the conversion reads<br>changes. With --sandbox, it watches only the input files and weavon.yaml. Standard input with no -f gets its format from its<br>content. An unknown option, format or extension gets a &quot;did you mean?&quot;<br>hint, and --diagnostics=human|json|sarif selects the diagnostic output<br>(SARIF 2.1.0).<br>- LLM and RAG ingestion. --main-content keeps only the main article of<br>an HTML page, --clean removes raw HTML, attributes and wrappers, and --base-url resolves relative links. -t llm-markdown applies these<br>settings in one step. weavon chunk writes JSON Lines chunks with heading<br>breadcrumbs and token estimates for retrieval-augmented generation (RAG). --emit-llms-txt writes llms.txt and llms-full.txt for a batch.<br>- Semantic diff and Word redlines. weavon diff OLD NEW compares two<br>documents block by block and word by word. It writes Word tracked changes<br>(native &lt;w:ins&gt; and &lt;w:del&gt; in DOCX), CriticMarkup, HTML with &lt;ins&gt; and &lt;del&gt;, Markdown or JSON.<br>- Obsidian and static site dialects. -f obsidian turns on x_callouts, x_alerts, x_embeds, x_block_refs and x_tags, and<br>callouts become canonical HTML5 and DOCX callouts. Five writers produce<br>static site Markdown. They are docusaurus-mdx (with x_mdx_safe), mkdocs-md, hugo-md, starlight-md and myst-md.<br>- Authoring and CI quality. x_crossref numbers figures, tables,<br>equations, listings and sections before --citeproc runs. x_diagrams draws Mermaid flowcharts and sequence diagrams, Graphviz DOT and D2 as SVG<br>in pure Rust, with no browser and no Graphviz program. --resolve-citations=lockfile resolves doi:, arxiv:, pmid: and isbn: keys from weavon-citations.lock.json with no network request. weavon lint checks 10 accessibility and DocOps rules in each input format<br>and writes SARIF 2.1.0. weavon fmt formats Markdown and refuses output<br>whose document tree differs from the input. weavon inspect prints the<br>format, the extensions and the tree, and weavon doctor checks the<br>environment. --preserve-yaml-types keeps 3.10 as 3.10. With SOURCE_DATE_EPOCH set, DOCX, EPUB, ODT and PPTX output is byte-identical<br>on each run.<br>- Embedded PDF engine. --pdf-engine=embedded writes PDF 1.7 directly<br>from the document tree, in pure Rust with no unsafe code. It needs no<br>TeX Live and runs no external program, so it works with --sandbox and<br>with an empty PATH. The PDF has bookmarks (/Outlines), links, tables,<br>code blocks, callouts and footnotes, and with SOURCE_DATE_EPOCH set, the<br>PDF bytes are the same on each run. The engine embeds JPEG and PNG images,<br>and it adds accessibility tags with alt text for figures. It embeds Unicode<br>font subsets. Use a font pack or supply a font file for glyphs outside the<br>bundled fonts. The engine supports a subset of raw LaTeX. Use an external<br>engine such as lualatex for constructs such as TikZ.<br>- Native server. weavon server and weavon-server add native routes on<br>the same address and port. GET /healthz gives the health state, and GET /metrics gives Prometheus counters. POST /v1/convert, /v1/diff, /v1/chunk and /v1/lint take the raw input bytes and give the raw output<br>bytes, with no JSON wrapper and no Base64. With to=pdf, the server writes<br>PDF in the process. A request deadline or a server stop cancels the<br>conversion job. --compat=pandoc-3.13 turns off the native routes, and pandoc-server always behaves as Pandoc 3.13. See docs/SERVER.md for routes, limits, and production build<br>profiles.<br>- Embedding. The weavon-c crate gives a C ABI (include/weavon.h) for<br>conversion, diff, chunks and lint, and conversion includes PDF through the<br>embedded engine. Each call runs in a sandbox with no files, no network and<br>no processes, and with input and output limits of 64 MiB. The weavon library has one Cargo feature for each group of formats (for example format-markdown), so an embedder can build only the formats that it<br>needs. PolicyHost limits the files, URL hosts and programs that a<br>conversion can use.<br>- SVG math. --math-svg converts TeX math to SVG during HTML<br>conversion, so the page needs no MathJax. The server takes math=svg.<br>- PDF input. The opt-in Cargo feature reader-pdf reads born-digital PDF<br>in native mode. A tagged PDF gives its blocks from the structure tree, and<br>an untagged page gives headings, paragraphs, lists and tables from the<br>layout. The reader does no OCR (optical character recognition). A page<br>with images and no text goes to a PdfPageFallback hook, or gives the<br>warning W_PDF_SCANNED_PAGE_NEEDS_OCR.<br>These commands show the native workflows.<br># Convert a folder in parallel with the &quot;web&quot; profile of weavon.yaml.<br>weavon build docs/ --output-dir site/ -j 8 --profile web<br># Convert again each time that the input or a file that it reads changes.<br>weavon watch notes.md -o notes.html<br># Turn a web page into clean Markdown, then into chunks for a vector store.<br>weavon page.html --main-content -t llm-markdown -o page.md<br>weavon chunk page.md --max-tokens 512 -o chunks.jsonl<br># Write a Word document with tracked changes between two versions.<br>weavon diff contract-v1.docx contract-v2.docx --author &quot;Legal&quot; -o redline.docx<br># Write a PDF with no TeX installation, and a PDF redline.<br>weavon paper.md --pdf-engine=embedded -o paper.pdf<br>weavon diff old.md new.md -o redline.pdf<br># Serve the native routes, then convert raw bytes to PDF over HTTP.<br>weavon server --port 3030<br>curl --data-binary @paper.md &quot;http://localhost:3030/v1/convert?to=pdf&quot; -o paper.pdf<br># Draw diagrams, number cross-references, and resolve citations offline.<br>weavon -f markdown+x_diagrams+x_crossref paper.md --citeproc \<br>--resolve-citations=lockfile -o paper.html<br># Check documents in CI and format Markdown in place.<br>weavon lint docs/*.md --diagnostics=sarif &gt; lint.sarif<br>weavon fmt --check docs/*.md<br>Some data files of Pandoc have a licence that does not permit their<br>distribution with Weavon, and some features are not complete yet. The table<br>gives each difference that a user can see, and<br>docs/ISSUES.md gives all known differences.<br>| Area | Difference | What to do |<br>|---|---|---|<br>| Default citation style | The built-in style and locales are Weavon&#x27;s own work. Some citations can differ from Pandoc&#x27;s default.csl. | Use --csl with the style that you need. |<br>| DOCX, ODT, FODT, and PPTX styles | Weavon writes its own default styles, because the reference documents of Pandoc are GPL. The output bytes differ. | Use --reference-doc with your reference document. |<br>| EPUB stylesheet | Weavon uses its own default stylesheet. | Use --css. |<br>| Translated labels | Weavon has its own labels (for example &quot;Abstract&quot;) for 107 language tags. Some labels differ from Pandoc. | Put translation files in DATADIR/translations/. |<br>| Syntax highlighting | Weavon highlights all 194 built-in Pandoc 3.13 languages using 62 KDE language definitions (plus the shared Alerts helper) and 132 Rust definitions written for Weavon, with 0 differences across 13,986 replay cases. | Use --syntax-definition FILE.xml to add custom languages. |<br>| --print-default-data-file | Templates and some built-in data are available. Pandoc translation files are not. | Get other files from the Pandoc distribution. |<br>| Shell completion | Weavon makes its own completion scripts. | None. |<br>| Limits | Weavon stops with an error at limits for nesting depth, input size, table size, and archive size. Pandoc can use all memory or run without end on such input. | None for normal documents. |<br>| Error messages | Weavon does not print the Haskell call stack lines of Pandoc. Some JSON and YAML error texts differ. | None. |<br>| Native Office round trips | Same-format conversion can preserve unchanged package parts. Edited content can require regeneration. Cross-format conversion can lose Office-specific features. | Check the output after a conversion that changes the document. |<br>| Embedded PDF and PDF input | The embedded engine supports a subset of LaTeX. The PDF reader needs an external optical character recognition (OCR) command for scanned pages. | Use lualatex for unsupported LaTeX or weavon extract --ocr CMD for scans. |<br>Weavon treats each input as untrusted. Its readers stop at limits instead of<br>stopping the program with a panic. The Rust code forbids unsafe code outside<br>two crates. The weavon-lua crate permits two audited calls to<br>the Lua C interface, and the unchanged C sources of Lua 5.4.8 and LPeg 1.1.0<br>are compiled into the program. The C ABI crate, weavon-c, permits audited<br>unsafe code only where it reads and writes C pointers.<br>--sandbox restricts file and network access, as in Pandoc. The HTML writer<br>is not a sanitizer, so raw HTML in the input goes to the output, as in<br>Pandoc. SECURITY.md tells you how to report a<br>vulnerability.<br>Weavon was built with heavy use of AI coding tools, so we do not describe it as a strict clean-room implementation.<br>In practice, the repository contains no Pandoc Haskell source code and no Pandoc<br>test files, and project rules forbid reading Pandoc&#x27;s Haskell source. Behavior<br>is developed against the Pandoc manual, documented interfaces, and Pandoc 3.13<br>run as a black-box test oracle. Pandoc runs only in the test tools, and the<br>weavon binary never calls it.<br>Several companion libraries that Pandoc uses have permissive licences, and<br>Weavon ports parts of them, including pandoc-types, doclayout,<br>doctemplates, commonmark-hs, citeproc, skylighting-core, tagsoup,<br>hslua, and Pandoc&#x27;s BSD-3-Clause default templates.<br>THIRD_PARTY_NOTICES.md lists each item and its<br>licence. GPL-licensed Pandoc assets, such as reference Office documents and<br>shell completion scripts, are excluded.<br>cargo build --release -p weavon-cli<br>scripts/gate.sh<br>docs/CONTRIBUTING.md gives the rules and the test<br>tools. docs/README.md is the index of the documentation<br>and the repository, and docs/ARCHITECTURE.md<br>describes the workspace crates.<br>Weavon is available under the MIT licence or the<br>Apache License 2.0, at your option. Third-party material<br>keeps its own licence, and<br>THIRD_PARTY_NOTICES.md lists each item.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    I wish we’d stop talking about how we’re going to cure cancer
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1284 points ·
+    830 comments ·
+    surprisetalk
+  </div>
+
+  <div class="meta">
+    science.org
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.science.org/content/blog-post/stop-it-just-stop-it">Original article</a> · <a href="https://news.ycombinator.com/item?id=50744748">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Ask HN: Who wants to be hired? (December 2026)
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    115 points ·
+    607 comments ·
+    whoishiring
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50716605">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Share your information if you are looking for work. Please use this format:</div>
+<div class="para">Location:<br>Remote:<br>Willing to relocate:<br>Technologies:<br>Résumé/CV:<br>Email:</div>
+<div class="para">Please only post if you are personally looking for work. Agencies, recruiters, job boards,<br>and so on, are off topic here.<br>Readers: please only email these addresses to discuss work opportunities.<br>Searchers: try https://www.wantstobehired.com.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Let&#x27;s Encrypt will be offering postquantum TLS certificates Feb 2027
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    FinnKuhn
+  </div>
+
+  <div class="meta">
+    letsencrypt.org
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://letsencrypt.org/2026/12/03/crypto-algorithms.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50764562">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In light of recent warnings regarding the security of various cryptographic algorithms, including this week’s NSA advisory, we would like to provide some information about our plans going forward.<br>Our engineers have been busy implementing support for post-quantum algorithms in TLS certificates. These will use the ML-DSA algorithm. Specifically, we have been building the software and infrastructure we need to issue Merkle Tree Certificates (MTCs).<br>Given recent information, we will be accelerating this work. We do not have a specific timeline to announce, but we are aiming to make MTCs generally available in early February 2027. Timing depends on both our own progress and coordination with other PKI ecosystem stakeholders including root programs and browsers.<br>We recommend that all ACME clients implement support for MTCs. This includes adding support for profiles, ensuring ML-DSA is a supported algorithm, and adding support for acquiring landmark relative certificates.<br>Let’s Encrypt’s ECDSA roots and intermediates use 384 bit keys.<br>For end-entity certificates, Let’s Encrypt currently supports two different ECDSA key sizes: 256 bits and 384 bits. Which one we issue depends on which key type the ACME client requests. We recommend that all ACME clients requesting ECDSA certificates default to requesting 384 bit certificates.<br>Let’s Encrypt’s RSA roots use 4096 bit keys and our RSA intermediates use 2048 bit keys. We may change our RSA intermediate certificates to larger key sizes, either 3072 or 4096 bits. We will announce any changes when plans are finalized.<br>For end-entity certificates, Let’s Encrypt currently supports three different RSA key sizes: 2048 bits, 3072 bits, and 4096 bits. Which one we issue depends on which key type the ACME client requests. We recommend that all ACME clients requesting RSA certificates default to requesting 3072 bit certificates.<br>Things are moving quickly in this space, we will do our best to ensure our community stays updated.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    What to Make of the NSA Advisory
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1144 points ·
+    331 comments ·
+    jvdheyden
+  </div>
+
+  <div class="meta">
+    words.filippo.io
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://words.filippo.io/nsa-advisory/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50734452">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">What to Make of the NSA Advisory<br>The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.”<br>Frustratingly, the implications are somewhat hard to interpret, especially without background on what the NSA’s standing recommendations are.<br>In this (hastily drafted, sorry) post I will try to help decipher them, because the message is pretty clear reading between the lines, and it is important and urgent. The audience is mostly other cryptography engineers or security practitioners. For everyone else: as usual, make sure you can update things.<br>The summary is:<br>- 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than we thought;<br>- RSA and P-384 might be fine as an interim solution, but attacks only get better and quantum computers are still coming, so they can only be a stopgap;<br>- ML-DSA and ML-KEM are doing fine and it’s what we need to move to ASAP, much quicker than we had planned.<br>Below, I will quote from the NSA press release, the ONCD, NSA, and CISA joint statement, and the NSA advisory.<br>NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).<br>Organizations must prioritize the transition to PQC before outdated systems can be exploited.<br>This is the top-level bit: move to PQC, now, much faster than you planned.<br>When the NSA says PQC, they mean ML-DSA and ML-KEM. Their CNSA 2.0 guidelines allow only ML-KEM and ML-DSA as general-purpose algorithms.<br>CNSA 2.0 specifically requires the largest parameters, ML-DSA-87 and ML-KEM-1024, but that’s because it uniformly targets the 256-bit security level. I notice that their top-level message is “PQC,” not “CNSA 2.0.” In fact, they relegate<br>When noting PQC throughout, CNSA 2.0 is the guidance specific for NSS.<br>to a footnote. I take this to suggest there is no new concern about either ML-DSA or ML-KEM.<br>(It is unfortunate that just yesterday we got a result about lattices, but that result is completely theoretical and should not have gotten as much attention as it did. If anything, it should give us confidence that the labs are looking at ML-DSA and ML-KEM, and this is the best they found.)<br>Adversaries are already collecting encrypted information to decrypt once the capabilities become available.<br>This is a good warning about harvest-now-decrypt-later. Your priority should be getting to PQ confidentiality, but PQ auth also went from a later thing to a now thing.<br>Again, you should already be on post-quantum key exchange (ML-KEM) everywhere, but if you aren’t, start there. Non-PQ connections (by and large secured by P-256 and X25519) might be retroactively compromised much sooner than anticipated.<br>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.<br>The news is specifically something disclosed by AI companies. This, to me, says this is a classical attack, because no quantum algorithm would “present a significant threat to cryptographic systems” without also a big progress in CRQC development, which is not mentioned anywhere.<br>Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).<br>This is the most telling bit. It’s a list of bad things you need to inventory across key exchange and authentication.<br>They are explicitly calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications). This implicates X25519/Curve25519/Ed25519 along with P-256.<br>They are not calling out RSA.<br>“DSA” and “deprecated Diffie-Hellman groups” mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems.<br>“Pairing-based cryptography” is preponderantly done over curves with ~256-bit prime subgroup order, so it’s another hint we lost 256-bit ECC specifically. (Don’t be confused by BLS12-381’s name, its group order is 255 bits.)<br>If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.<br>The NSA wants you to move to PQC in such a rush that it’s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it’s the most widely available solution.<br>(I think this is commendable policy, it lends credence to their previous anti-hybrid position being a simplicity expedient, and should probably lead to some retrospective about a lot of FUD from certain parties, but we don’t have time for that today.)<br>Verify the use of RSA 3K³ or P-384 as the base size for roots when updating infrastructure.<br>³ 2K may be required for legacy support in certain instances.<br>The NSA knows updating PKIs to ML-DSA will not always be possible in a couple of weeks. (We’re working on it, but it’s nowhere near as available as X25519MLKEM768.) So it’s telling us what the stopgaps are: P-384 and RSA.<br>You should not delay the rollout of PQC, and if you can go to ML-DSA you should go to ML-DSA, but if that’s not an option, go to RSA 3072 or P-384, or if that’s not an option go to RSA 2048.<br>Again, this is a “get off 256-bit elliptic curves” advisory.<br>Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.<br>This is from a different press release, one that I think is not meant for “us” but for the general public. They are saying there is no need to panic buy ammo (correct), and one could interpret immediate and widespread as “the attack is barely practical, so it will take some time and few organizations have the money to run it.” That is, the threat might be immediate but not widespread (because it requires a lot of resources at the moment) but might become widespread in the future (if the attack improves).<br>Ok, so now what?<br>Everywhere I have the authority/responsibility, I am discussing how to<br>- drop 256-bit ECC key exchange ASAP (concretely, by moving to ML-KEM hybrids);<br>- prepare to require ML-DSA or RSA 3072/P-384 for auth (which is hard, because auth is secure only once you don’t have any vulnerable anchors);<br>- accelerate a full transition to ML-DSA and ML-KEM everywhere, prioritizing it over everything else in cryptography land (although RCEs might still matter more than cryptography);<br>- plan contingencies in case attacks against ECC and/or RSA get better or materialize over the next weeks and months.<br>I regret not having enough time to do a full “what should you do” post, maybe in the coming days. In short: get your TLS connections to X25519MLKEM768, get your private PKI to ML-DSA (or RSA 3072/P-384 if you really can’t do it), get ready to rotate your WebPKI certificates and update your TLS/ACME stack, update OpenSSH to 10.6 and rotate to ssh-mldsa44-ed25519 keys.<br>In bocca al lupo.<br>For updates, you can follow me on Bluesky at @filippo.abyssdomain.expert or on Mastodon at @filippo@abyssdomain.expert.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Ask HN: Who is hiring? (December 2026)
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    230 points ·
+    258 comments ·
+    whoishiring
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50716606">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Please state the location and include REMOTE for remote work, REMOTE (US)<br>or similar if the country is restricted, and ONSITE when remote work is not an option.<br>Please only post if you personally are part of the hiring company—no<br>recruiting firms or job boards. One post per company. If it isn&#x27;t a household name,<br>explain what your company does.<br>Please only post if you are actively filling a position and are committed<br>to replying to applicants.<br>Commenters: please don&#x27;t reply to job posts to complain about<br>something. It&#x27;s off topic here.<br>Readers: please only email if you are personally interested in the job.<br>Searchers: try https://gethnjobs.com/, https://hnwork.app,<br>https://dheerajck.github.io/hnwhoishiring/, http://nchelluri.github.io/hnjobs/,<br>https://hnjobs.emilburzo.com.<br>Don&#x27;t miss this other fine thread: Who wants to be hired? https://news.ycombinator.com/item?id=50716605</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    127 points ·
+    60 comments ·
+    kls0e
+  </div>
+
+  <div class="meta">
+    cleanyour.tv
+  </div>
+
+  <div class="meta ranks">
+    Top #2
+  </div>
+
+  <div class="links">
+    <a href="https://cleanyour.tv">Original article</a> · <a href="https://news.ycombinator.com/item?id=50762368">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">CH 00 · For Android TV and Google TV<br>Your TV, minus<br>the ads.<br>No root. Nothing uninstalled. One command undoes it.<br>Pick your button<br>- GitHub stars<br>62,800+<br>- Forks<br>8,300+<br>- TV models testedfrom 145 brands<br>529<br>- Press articlesin 58 countries<br>595<br>CH 01 · Set up<br>Three steps. Your coding assistant does the typing.<br>- 01On the TV Switch on Wi-Fi debugging in Developer options.<br>- 02On your computer Paste the prompt into your coding assistant. It finds the TV on your Wi-Fi.<br>- 03Follow along Approve on the TV, pick a theme. One command undoes it all.<br>The prompt is PROMPT.md in the repo. Put your TV model on the line that asks for it.<br># The prompt<br>Paste this into Claude Code (or another coding assistant with shell access) on a computer that is<br>on the same Wi-Fi as the TV. Works on Android TV / Google TV sets (Xiaomi, TCL, Hisense, Sony,<br>OnePlus, Realme, Nvidia Shield and most others). It will not work on Samsung Tizen, LG webOS or<br>Fire TV. For Samsung, LG, Roku and other non-Android TVs, use https://cleanyour.tv/not-android instead:<br>it turns off the tracking with the remote. If you cloned this repo, mention that: the assistant can reuse `tools/` and `launcher/`<br>instead of writing them from scratch, and only needs to edit `launcher/.../values/config.xml`.<br>Before you start, on the TV: Settings → Device Preferences → About → press OK on &quot;Build&quot; 7 times,<br>then go back → Developer options → turn on USB debugging (and Network/ADB debugging if your TV<br>shows it). Keep the TV on. Some boxes cut power to their USB port while USB debugging is on, so a<br>USB speaker or drive plugged into it goes dead until you switch debugging off again. A USB Ethernet<br>adapter on that port can drop the same way, so plan to do the whole session in one sitting.<br>---<br>I want to debloat my Android TV and replace its launcher with a clean Apple TV style home screen.<br>My TV model is: &lt;MODEL NAME HERE&gt;. Work on the real device, step by step, and verify everything you<br>do with screenshots pulled from the TV. Ask me before anything that depends on my preferences.<br>Where these steps name a file under `tools/`, `docs/` or `examples/` that is not in your working<br>folder, you are running without this repo: clone it first with<br>`git clone https://github.com/Gathin23/cleanyourtv` and work from there, so `tools/disable.sh` and the<br>rest keep their safety checks, rather than stopping or writing your own.<br>Connect<br>- Find the TV on my network (hostname, ARP table, or ask me for the IP) and connect over ADB on port 5555.<br>If the TV is in another home, I&#x27;ll give you its Tailscale address instead (docs/REMOTE.md): use that,<br>don&#x27;t scan my local network.<br>- If the stock adb binary fails with &quot;No route to host&quot; on macOS even though the port is open, that is<br>macOS Local Network privacy blocking adb. Don&#x27;t debug it: use the Python `adb-shell` package in a venv<br>as the ADB client instead. If its file push hangs on larger files, transfer files as base64 chunks<br>through the shell and verify the md5.<br>- If your own commands can&#x27;t reach the TV at all while it answers from an ordinary terminal (a sandbox that<br>blocks the local network), ask me to run `tools/relay.py &lt;tv ip&gt;` in a terminal and leave it running, then<br>use `TV_HOST=127.0.0.1 TV_PORT=15555` (`tools/relay.md`).<br>- If port 5555 stays closed, the TV may only offer Wireless debugging (Google TV sets often do): look for<br>`_adb-tls-connect._tcp` with `dns-sd -B` or `adb mdns services`, ask me for the code and port under<br>Developer options &gt; Wireless debugging &gt; Pair device with pairing code, then `adb pair`, `adb connect`<br>and `adb tcpip 5555`. Android switches Wireless debugging off whenever Wi-Fi drops.<br>Some firmware runs network ADB on another fixed port instead (a projector used 5877): if 5555 refuses and<br>nothing advertises Wireless debugging, scan the TV&#x27;s own TCP ports and try each open one with `TV_PORT`.<br>- If the TV turns out not to be Android TV / Google TV (no ADB port at all, or it identifies as Tizen,<br>webOS, Roku OS, VIDAA or SmartCast), stop and tell me to use https://cleanyour.tv/not-android, which<br>turns off the tracking with the remote. Nothing in this repo applies to it.<br>- Tell me when the &quot;Allow USB debugging?&quot; prompt will appear on the TV so I can accept it.<br>- If `adb install` hangs on Android 14 it is waiting for an on-screen confirmation; push the APK and run<br>`pm install -r` over the shell instead.<br>Back up first<br>- Save the full package list, disabled-package list, getprop output and all settings to a backup folder<br>before changing anything, and write a restore script that re-enables everything you disable.<br>- Ask me what is plugged into the TV&#x27;s USB ports, and ask separately whether the TV&#x27;s network comes<br>through a USB Ethernet adapter: &quot;nothing plugged in&quot; can be true while the network itself is on that<br>port. Some devices cut their power while USB debugging is on, so warn me, and remind me to switch<br>debugging off once you&#x27;re done. On a set that reaches the network over USB Ethernet, check before you<br>change anything: `dumpsys usb | grep host_connected` (`host_connected=false` is no proof the adapter<br>is gone: some sets read false with it still up as `eth0`, so go by the next check) and<br>`dumpsys connectivity | grep -o &#x27;Transports: [A-Z]*&#x27;` (`WIFI` on a TV I call wired means the box<br>fell back, and ADB is running over Wi-Fi). Finish the whole job in one sitting, not two: there the<br>port only returns with USB debugging off, and that closes port 5555 as well. Prefer Wireless<br>debugging if the TV has it.<br>- When you finish, close network ADB instead of leaving it open: switch Wireless debugging and<br>Network/ADB debugging off on the TV (whichever it has), and USB debugging too unless I ask to keep<br>it, and revoke the USB debugging authorisations. Wireless debugging has a port of its own and can<br>stay open when USB debugging goes off: note that port from `adb mdns services`<br>(`_adb-tls-connect._tcp`) before switching it off, and check it with<br>`tools/adb-closed.py &lt;tv ip&gt; &lt;port&gt;` straight after, before the reboot, because it takes a new port<br>each time it starts. Then reboot, check with `tools/adb-closed.py &lt;tv ip&gt;` that port 5555 refuses<br>the connection, and confirm Wireless debugging is still off. If 5555 still answers while USB<br>debugging stays on, that toggle is what keeps it open on this TV: switch it off too and check<br>again. Only the tool saying the port is closed counts, not how the toggles look or a connection<br>that dropped. If the TV&#x27;s network came over a USB Ethernet adapter, unplug and replug the adapter<br>once debugging is off - the port comes back with it - and have me confirm the TV is on Ethernet<br>again, not Wi-Fi. Don&#x27;t trust `nc` on macOS: Local Network privacy can block it too, and its &quot;No<br>route to host&quot; proves nothing; only &quot;Connection refused&quot; does. Port 5555 is plaintext, and on<br>firmware with `ro.adb.secure=0` (or with it unset, on a debug build or Android 4.4) any device on<br>the LAN can get a shell.<br>Debloat<br>- List installed packages and sort them into: manufacturer telemetry/analytics, manufacturer content<br>and ad services (PatchWall, recommendation rows, content providers), background services I probably<br>don&#x27;t need (share/cast duplicates, cleaners), preloaded apps, and streaming apps.<br>- Disable the first categories with `pm disable-user --user 0`, never uninstall system packages.<br>- Never disable what the TV needs to work: the TV app and input services that play HDMI and the<br>tuner, the input/source menu, remote control and Bluetooth pairing services, the on-screen<br>keyboard, Google Play Store and Play Services. Manufacturer package names often don&#x27;t say what a<br>package does: check its activities and services with `dumpsys package` first, and ask me if it&#x27;s<br>still unclear.<br>- Never disable Android&#x27;s own core packages, or the TV may not boot again: the permission controller,<br>the package installer, ext services and ext shared, module metadata (each as `com.android.*` or<br>`com.google.android.*`, and ext services and ext shared also as the bare `android.ext.services` and<br>`android.ext.shared`), `com.google.android.overlay.modules*`, `com.android.providers.*` (calendar,<br>contacts, user dictionary and blocked numbers aside), `com.android.systemui`, `com.android.shell`,<br>`com.android.phone`, `com.android.settings`, `com.android.tv.settings` and `android`, nor the TV<br>middleware (`com.cltv.mal`, `com.mediatek.tis`, `com.mediatek.tv.service`, `com.mediatek.tv.agent`:<br>a Haier set restarted in a loop with `com.cltv.mal` off,<br>[#1578](https://github.com/Gathin23/cleanyourtv/issues/1578)). An original Mi TV Stick never booted again after a list took the first six<br>([#884](https://github.com/Gathin23/cleanyourtv/issues/884)); `tools/disable.sh` refuses such a list.<br>- Before touching streaming apps, voice assistant, Chromecast, Miracast or the update service, ask me<br>which ones I use with a checklist question and disable only what I don&#x27;t tick.<br>- Run `pm` commands one per shell call, chained commands may silently stop after the first.<br>- If `pm disable-user` is refused for every package, stop and tell me: some firmware (Fire OS 5 on a<br>Fire TV Box, for one) refuses `pm disable-user` with a `SecurityException`, `pm uninstall --user 0`<br>with `DELETE_FAILED_INTERNAL_ERROR`, and `pm hide` reports success while changing nothing. Check<br>with `pm list packages -d` instead of the exit code, and don&#x27;t burn the session retrying - there is<br>nothing to debloat on such a set, so we fall back to its own privacy toggles and DNS blocking<br>(`docs/TROUBLESHOOTING.md`).<br>- Don&#x27;t launch a package whose name says factory, production, AT or fac menu (`com.cvte.tv.hkcfac`,<br>`com.cvte.tv.fac.menu`, `com.at.factory.*`, `mediatek.factorymenu.ui` and the like) to see what it does, even read-only:<br>on Haier/CVTE boards opening one flips a factory-mode flag that kills the Input key and CEC, and<br>makes the next boot disable Play services, Netflix and Chromecast - which the shell then cannot<br>re-enable. `dumpsys package &lt;name&gt;` tells you what a package is without starting it, and<br>`docs/TROUBLESHOOTING.md` has the way out if one has been opened.<br>- Disable in small batches and screenshot between them: a batch can take something load-bearing with<br>it and you cannot tell which.<br>- After the last batch, wait about 15 seconds before rebooting - Android writes package state to<br>disk about ten seconds after a change (`WRITE_SETTINGS_DELAY`, `docs/TROUBLESHOOTING.md`), so a<br>reboot sent straight after the batch boots with the old state and what came back reads as<br>firmware re-enabling packages it never re-enabled. `adb shell sync` first is fine too. Then reboot<br>once and compare `pm list packages -d` with what you disabled: some<br>firmware re-enables packages at every boot from its own list (TCL Android 9 does this for its user<br>center). Note those in the list header instead of disabling them again after each boot. If<br>setupwraith or the stock launcher came back and Home is black, check `logcat | grep<br>RecoveryActivity` and re-enable the stock launcher before anything else<br>(`docs/devices/acer-r4g.md`).<br>- Offer me ad-blocking DNS as an optional extra: on Android 9 and newer, Private DNS set to an<br>ad-blocking resolver (`settings put global private_dns_specifier dns.adguard-dns.com`, then<br>`settings put global private_dns_mode hostname`). Tell me it doesn&#x27;t block YouTube ads, check an app<br>still plays afterwards, and note the undo (`private_dns_mode opportunistic`) in the README.<br>Ask me first whether my router already filters or routes traffic by domain through its own DNS<br>(Pi-hole, AdGuard Home, a VPN with domain lists, a fake-IP proxy): Private DNS goes around it, so those<br>rules stop applying to the TV, and blocking on the router is the better choice there.<br>Launcher<br>- Check that the TV accepts APKs before building anything. Some China-market sets answer every<br>sideload with `INSTALL_FAILED_VERIFICATION_FAILURE` — `adb install`, `pm install`, a hand-started<br>installer and even the manufacturer&#x27;s own APKs all fail — and others refuse any package that<br>declares `android.intent.category.HOME` unless it carries the manufacturer&#x27;s signature. If you<br>hit either, do the debloat half, say plainly that the launcher half is impossible here, and stop<br>retrying installs. The matching `examples/` header says which case your TV is.<br>- Check the TV&#x27;s SDK level before promising the launcher, too: `tools/tv.py &#x27;getprop<br>ro.build.version.sdk&#x27;` against `grep minSdk launcher/app/build.gradle` (26 = Android 8.0). A set<br>below it answers `INSTALL_FAILED_OLDER_SDK`; lowering `minSdk` is a source change you would then<br>maintain yourself, and an APK rebuilt elsewhere is nothing this repo can verify. On those sets offer<br>the debloat half and say the launcher cannot be installed. With no launcher to hand over to, the<br>stock one stays: `cmd package` does not exist before Android 7, so `tools/disable.sh` asks `dumpsys<br>activity` for Home there and warns when neither answers - that warning means nothing was checked,<br>and a set with no recovery has no way back (#795).<br>- Don&#x27;t install a third-party launcher that charges for basics like wallpapers. Build a small native<br>Android TV launcher instead (Java, AndroidX RecyclerView, minSdk matching the TV, debug build is fine),<br>install it over ADB, set it as the default home and disable the stock launcher. If several apps claim<br>the HOME intent, list them with `cmd package query-activities -a android.intent.action.MAIN -c<br>android.intent.category.HOME` and set the default with `cmd package set-home-activity`. Those two<br>commands can both name your launcher while Home still opens something else: on some Google TV builds<br>`set-home-activity` prints `Success` and changes nothing, and setupwraith&#x27;s `.RecoveryActivity`<br>keeps the key. Confirm with `dumpsys activity activities | grep mFocusedApp` before telling me the<br>takeover worked.<br>- Before disabling the stock launcher, check which other apps claim HOME: on Google TV the setup wizard<br>(`com.google.android.tungsten.setupwraith`) takes over even after the stock launcher is disabled, and<br>the matching `examples/` header says what to do. Before disabling setupwraith, run<br>`dumpsys wifi | grep -o &#x27;cname=[^ ]*&#x27;`: a Wi-Fi network saved during first setup belongs to it, and<br>Android deletes that network the moment it is disabled, which takes the TV off Wi-Fi and ADB. If it<br>does, ask me to forget the network and re-join it in Settings first.<br>- On a CVTE board (any `com.cvte.*` package), leave its stock launcher (`com.cvte.tv.launcher.*`) enabled<br>unless the `examples/` folder for that exact board disables it: make your launcher Home with<br>`set-home-activity`, reboot once, and confirm Home and ADB come back before anything else. Don&#x27;t enable a<br>remote-key helper in the same pass. A JVC LT-43N7115 (`TP.SK706S.PC822`, Android 11) hung on its boot<br>animation with ADB gone after both were done before one reboot (#741).<br>- On Google TV the stock launcher also answers the remote&#x27;s app buttons (Netflix, YouTube and the like),<br>Input and Settings/dashboard buttons, so after disabling it ask me to press each one, and remap any that<br>do nothing with the launcher&#x27;s key services: `input_key_keycodes` and `app_keys` with<br>INPUT_KEY_SERVICE=1, `settings_key_keycodes` with HOME_KEY_SERVICE=1 (`config.xml` or the theme).<br>Enabling either helper can cost more than the buttons it maps: on a TCL G09 build (Google TV 12) ask me<br>to hold volume up before and after, because a bound key-filtering service there drops the key repeats -<br>a ramping volume becomes one step per press, one helper or both, all or nothing - so say which one I am<br>giving up instead of enabling it quietly (`docs/devices/tcl-55p71b-g09-key-repeat.md` has the bisect and<br>the three ways out). On other sets this was not measured; if holding a button stops repeating once a<br>helper is on, it is the same trade and not a broken remote.<br>A button the TV logs as `KEY_UNKNOWN` or `KEY_PROGRAM` cannot be matched by keycode, since every<br>unmapped button shares it: read the scancode with `getevent -lt` and use `settings_key_scancodes`,<br>which only `config.xml` carries (a theme can set keycodes, not scancodes).<br>- After the first reboot with the new Home, check what the TV opens at power-on<br>(`logcat -b events -d | grep wm_set_resumed_activity`). If the firmware puts the Live TV app on screen by<br>itself, ask me which I want to land on, Home or Live TV: Home is `power_on_home` with HOME_KEY_SERVICE=1,<br>Live TV is `boot_to_live_tv` (`config.xml` or the theme). Never set both.<br>- On Android 11 and newer the launcher must declare `&lt;queries&gt;` for `android.intent.category.LEANBACK_LAUNCHER`,<br>or package visibility silently hides every app and the grid comes up empty; target a recent SDK, some<br>Google TV 14 sets refuse older targets at install.<br>- If you write the launcher yourself, make its theme explicitly opaque (`windowIsTranslucent`,<br>`windowIsFloating` and `windowSwipeToDismiss` false): on some firmware `Theme.DeviceDefault` comes out<br>translucent, the TV app keeps running under Home, and after an HDMI input the picture stays on screen.<br>- Ask how many dock slots I want (4, 5, 6 or 7), which apps, and their order; keep four if I have no<br>preference. The reference launcher already supports this: use `columns` and `dock_apps` in<br>`launcher/app/src/main/res/values/config.xml` or a theme&#x27;s `config.json`, without adding a new layout.<br>- Design, Apple TV 4K style: pitch black background; a dock row at the bottom of the screen inside a<br>slightly lighter rounded band holding the apps I pick; the rest of the apps in a grid with the same<br>number of columns below that scrolls up when I press Down; one translucent &quot;glass&quot; highlight<br>that springs from tile to tile instead of per-tile borders; the focused tile scales up slightly and<br>shows its name underneath; above the dock, the focused dock app&#x27;s name in large light type with an<br>ambient glow in a colour sampled from its banner; frosted pill buttons top right for Inputs, Wi-Fi<br>(showing the network name) and Settings; a greeting, a large thin clock and the date top left in a<br>downloaded open-licence typeface such as Outfit. Inputs opens a compact glass dropdown under the pill<br>listing the HDMI ports, AV and Live TV, switching via the TV input framework.<br>- Make D-pad navigation deterministic: Up/Down move exactly one row, Up from the dock goes to the top<br>bar, the ends of the top bar don&#x27;t fall through to tiles. Remember the last focused tile.<br>- Keep it light: the TV has about 1 GB of RAM. No blur, no video, no network polling.<br>Verify<br>- After each change, inject remote key presses over ADB, take a screenshot from the TV and look at it:<br>`tools/tv.py --screenshot shots/01-after.png DPAD_RIGHT` presses the key, then captures on the TV and<br>pulls the PNG (leave the keys off to capture what is already on screen).<br>Fix what you see before moving on.<br>- Live TV, HDMI and some streaming apps (Netflix) give empty screenshots (0 bytes); that is the TV, not a<br>broken debloat, and `--screenshot` exits 1 with that message. Check<br>`dumpsys activity activities | grep -i ResumedActivity` instead (some builds print no `topResumedActivity`<br>line but do print `mResumedActivity`; see `docs/TROUBLESHOOTING.md`).<br>- If screenshots keep showing an app you already left, byte for byte, `screencap` is returning its last<br>frame: confirm `mCurrentFocus` in `dumpsys window`, force-stop that app and capture again.<br>- If the screen looks enlarged and clipped after an install or a reboot, check the display overrides<br>before editing the launcher grid: `wm size` and `wm density` show a physical value next to an<br>override, and an override left over from an old resolution experiment, or a density that comes back<br>wrong on some MediaTek Sony firmware, is not a launcher bug. An empty<br>`settings get secure display_density_forced` is a normal default, not damage - read all three<br>values first and put them back if you undo (`docs/TROUBLESHOOTING.md`).<br>- If a remote button relies on an accessibility helper, check that the service is enabled and bound<br>for the current user, then ask me to press the real button; an injected key is not proof (see<br>`docs/TROUBLESHOOTING.md`).<br>- When done, give me a restore script, a build-and-install script, and a README that explains how to<br>re-enable any app and how to change the dock order or the wallpaper.<br>---<br>Expect to answer three or four checklist questions (which apps you use, the dock size and app order,<br>whether to keep the voice assistant, Chromecast and firmware updates). Everything is reversible.<br>$ adb connect 192.168.1.42<br>› Found a Google TV on your network<br>› Switching off ad and bloat packages<br>› Setting the clean launcher as home<br>✓ Done. Nothing was uninstalled.<br>To undo, ask it to restore your TV.<br>CH 03 · On air<br>Cleaned TVs, sent in by you.<br>150,000+ people downloaded CleanYourTV in its first two weeks. These are a few who posted their TV.<br>CH 04 · Is it safe?<br>Yes, and you can undo it.<br>Nothing uninstalled<br>Apps are switched off, not deleted.<br>One command undoes it<br>Your TV goes back exactly as it was.<br>More in the questions people ask, or read how it started.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: My little VHS digitization project that turned into a family archive
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    3 points ·
+    2 comments ·
+    installer
+  </div>
+
+  <div class="meta">
+    tapesplit.org
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://tapesplit.org">Original article</a> · <a href="https://news.ycombinator.com/item?id=50763534">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I&#x27;m Phillip, the kid in most of these clips. My family&#x27;s nineteen camcorder tapes cover 1997 to 2007: Madison, then Eugene, and trips to Hawaiʻi, Alaska, Davos and Moscow. Much of it is narrated in Russian, some of it straight to my grandparents in Moscow. On my first day of school, my dad asks me, in Russian, if I&#x27;m a little scared. I tell him no.<br>For a decade those tapes sat in the attic. Last year I started a project to digitize all of them, and what came back was 36 clips: thirty-one hours of footage with no labels and no dates. I didn&#x27;t want to sit through all of it, and I didn&#x27;t know where to start.<br>So I started writing a script to split each tape into scenes. It kept growing. It learned to read the date a camcorder burns into the corner of the picture, to tell voices apart, to follow faces, to work out who&#x27;s family, to put signs on a map and to keep Russian and English straight. By the end it was less a splitter than an archivist: something I can ask what&#x27;s on any tape, when it happened, where we were and who was talking.<br>I called it tapesplit. Here&#x27;s what it does with a box of tapes.<br>What one tape looks like now<br>Here&#x27;s Tape 16. It came back from the digitizer as tape-18.mp4: two hours and four minutes, no label. tapesplit found 43 moments on it, from a trip to Hawaiʻi, a weekend on the Oregon coast and a spring at home, and skipped the blank tape in between.<br>Move across the filmstrip to skim the tape. Click any moment to see everything it found.<br>Move across the filmstrip to skim the tape. Click any moment for everything tapesplit found.<br>How it figures things out<br>The short version: it watches every tape four times. First on my Mac, for scene cuts, transcripts, voices, text in the frame and faces. Then, if I let it, a video model in the cloud watches each tape in chunks. Then it reconciles all of that into claims that keep their evidence. Last, it asks me only about what it isn&#x27;t sure of.<br>The long version is easier to show than tell, so here&#x27;s one morning from Tape 18, my first day of first grade, taken apart.<br>One morning, taken apart.<br>Tape 18 came back from the digitizer as tape-20.mp4: two hours and no label. An hour in is a Wednesday in September 2005, my first day of first grade. Here&#x27;s how tapesplit worked out when it was, where, who&#x27;s talking, what they&#x27;re saying and who&#x27;s family. Most of the talking is in Russian, so the English comes first here, with the Russian as it was said in small type.<br>the camcorder and the teacher agree<br>Each tape gets a window from its own stamps and spoken dates. A date outside it is flagged instead of trusted.<br>The teacher&#x27;s name is changed on this page, and nothing near home gets an exact pin.<br>Video without sound. Russian as transcribed; translations added for this page.<br>tapesplit follows a face through the shot. Each track is matched against faces from other tapes and grouped into a person; naming the group takes one click.<br>At home I&#x27;m Филя; on tape I&#x27;m also Филипп, Filip and Philip. tapesplit merges the spellings across both alphabets into one person, Phillip. “Grandma” and “Grandpa” are only spoken to here, so they&#x27;re kept as mentions, not confirmed people.<br>- It listens for family words.Mom, mommy, dad, grandma… in English and in Russian, where a word’s ending changes with the sentence, so “to Dad” still counts as Dad.<br>- It finds who they&#x27;re about.It looks eight seconds either side for a name it already knows, like Phillip. With no name, a moment about one person points to them.<br>- It counts what agrees.One line makes a 0.72 guess, and each line that agrees adds a little, up to 0.84. A summary that says it outright starts at 0.86.<br>- Then it asks.Every guess becomes a question in the review queue, next to the lines that raised it. Which side of the family a grandparent is on is left to you.<br>Nineteen tapes, one timeline<br>Tapes get reused, rewound and recorded over, and their numbers say nothing about when: Tape 3 is from 2005, Tape 15 from 2001, and Tape 6 covers four years. So tapesplit dates every moment on its own, then lays the whole archive out in order. Above the tapes go the places: where we lived, and the trips it found from the places in each moment, back to Dad’s tapes from before I was born.<br>Everywhere the camera went<br>It reads place names off signs and out of conversations, checks them against the moments around them, and looks up what it can. The red pins are moments in this post; click one. Nothing near home gets an exact pin.<br>How it finds a landmark<br>A pin starts as words: a sign in the frame, a line on the soundtrack, or the video model naming what it sees. tapesplit checks those against each other, looks the name up within the trip or place around it, and asks a second model whether the match fits the moment. Four real ones:<br>Where it still slips<br>The lookup&#x27;s score mostly measures how well known a match is, not how well it fits, so the context and the verifier do the real checking. On this page nothing near home gets an exact pin; that rule lives in the site&#x27;s build, not in tapesplit.<br>Some of what it found<br>A few of my favorite moments. Click one to see when it happened and how tapesplit knows, where it was, who&#x27;s in it, and which guesses are still waiting for me. Move across a picture to skim it.<br>Real frames from my family&#x27;s tapes, with tapesplit&#x27;s output. Names other than mine are changed.<br>The app<br>All of this lives in a small app on my Mac that feels like a photo library for tapes. Every moment links back to the second of tape it came from. Click a screenshot to see it full size.<br>Every moment, back to the second it came from.<br>Open a moment and it plays from the right spot. Underneath, tapesplit shows how it knows: the date stamp it read, where each place came from, and who&#x27;s in it.<br>- Dates read off the camcorder&#x27;s date stamp.<br>- Places from signs, landmarks and what was said.<br>- Details that still need a person are flagged.<br>The Journal. Days from your tapes, written down.<br>tapesplit drafts short entries about the days on your tapes. Every paragraph cites the clips it came from, and quotes are verbatim, Russian included, with a translation alongside.<br>Review. The guesses that are left.<br>Strong guesses are accepted for you, under rules for each kind of fact. The rest wait here with their evidence and the moments they touch. Your corrections are kept apart and replayed after every rebuild.<br>What it still gets wrong<br>It&#x27;s an alpha, and it&#x27;s wrong in instructive ways. It once looked up “zoo” and landed in Guangzhou, China, and it put “Redwood Forest” in Melbourne, Australia. After a rebuild renumbered its places, a correction meant for Madison, Wisconsin landed on a cable car in Davos. It hears “Eugene” as «Фьюджин». And when the transcriber got stuck on “Phillip, look at Dad” «Филя, посмотри на папу» and wrote it 474 times in twelve minutes, 68 of those repeats went into the case that Dad is my dad.<br>So it&#x27;s built to be checked. Every guess keeps its evidence, strong guesses are accepted only under rules for each kind of fact, and everything else waits in a review queue: 356 items for this archive.<br>Guesses look like guesses.<br>Inferred facts read &quot;appears to be…&quot; and link to the transcript line, frame or face track they came from.<br>Auto-accept has rules.<br>Each kind of fact has its own confidence floor. A relationship needs both people resolved and evidence that agrees.<br>Your fixes stick.<br>Corrections live in their own file and are replayed after every rebuild. Re-run the pipeline as often as you like.<br>It measures itself.<br>A blind verifier samples claims and checks them against the clips. Precision decides when new logic ships.<br>Your tapes stay home.<br>Every stage has a local path. Cloud stages are opt-in, estimated first, and capped at a dollar amount you set.<br>Plain files underneath.<br>A project is a folder of JSONL files, a SQLite search index and thumbnails. Nothing is locked inside the app.<br>The rest of the work<br>Most of what makes it useful is unglamorous.<br>Blank tape, skipped.<br>8.3 of the 31.4 hours were static, black frames or a blue screen. tapesplit finds them from the picture itself and leaves them out.<br>Recorded TV, set aside.<br>Tape 1 is an NBA game and a TV movie taped off NBC. tapesplit marks 53 stretches like these as unrelated and keeps them out of the archive.<br>Search in plain words.<br>“First day of school” finds mine on Tape 18 and the copy of it on Tape 3. It searches summaries, transcripts, captions and text read off the screen.<br>Faces, kept together.<br>Tracks become people across tapes and years. You name a person once.<br>Asks only when it&#x27;s unsure.<br>Strong guesses clear per-type rules and are accepted for you. The rest, 356 here, wait with their evidence.<br>The Journal writes the day down.<br>tapesplit drafted this entry for September 7, 2005 in Russian, the language on the tape. Every paragraph cites the clips it came from.<br>Cloud is optional, and capped.<br>Every cloud batch is priced before it runs and skipped if it would go over your cap. With --profile local, nothing leaves your Mac.<br>Under the hood<br>One command runs the whole thing. It makes four passes over every tape, checks what my Mac can do at each stage, skips with a reason when it can&#x27;t, and picks up where it stopped if I run it again.<br>Watch<br>On your Mac<br>- Scene cuts from ffmpeg, with blank tape and static thrown out.<br>- Every word transcribed by whisper.cpp, in any language.<br>- Voices separated with pyannote.<br>- Text in the frame read by Apple Vision, including date stamps.<br>- Faces followed through each shot.<br>Understand<br>Cloud, optional<br>- Gemini watches each tape in chunks and proposes moments with timestamps.<br>- Priced before it runs and capped by --max-cloud-usd.<br>- Optional. Without it, local signals still build a timeline.<br>Reconcile<br>On your Mac<br>- Every signal becomes a claim that keeps its evidence.<br>- Moments are dated from stamps, speech and the moments around them.<br>- Names are reconciled. Mom, Katya and Катя become one person.<br>- A blind verifier re-checks a sample against the clips.<br>Review<br>You, a few minutes<br>- Strong guesses are accepted under per-type safety rules.<br>- The rest wait in a queue with the evidence.<br>- Your fixes stick and replay after every rebuild.<br>$ tapesplit auto ~/Tapes<br>That&#x27;s the whole pipeline: 21 stages, resumable and cost-capped. tapesplit doctor shows which stages your Mac can run.<br>ingest → exif → non-content → scenes → transcribe → diarize → gemini → core-build → visuals → ocr → captions → visual-embed → visual-similarity → faces → face-tracks → face-cluster → reground → finalize → apply-suggestions → semantic-embed → verify<br>Try it on your tapes<br>tapesplit is free for personal use. It runs on a Mac (Linux works too, minus the Apple Vision stages), and the cloud is optional: having Gemini watch all thirty-one hours cost me about eight dollars.<br>Requirements<br>- A Mac with Apple silicon (best tested), or Linux without the Apple Vision stages<br>- Python 3.11 or newer, ffmpeg and whisper.cpp<br>- Node 20 or newer for the review app<br>- setup.sh installs whichever of these are missing<br>- Tapes as video files: MP4, MOV, MKV, AVI, DV, MPEG, VOB or M2TS<br>Install<br># install on macOS or Linux; it ends by<br># showing what this machine can run<br>git clone https://github.com/bindeman/tapesplit<br>cd tapesplit<br>./scripts/setup.sh<br># tapes in, archive out<br>.venv/bin/tapesplit auto ~/Tapes<br># browse and review<br>.venv/bin/tapesplit ui ~/Tapes.tapesplit<br>On your Mac<br>- Scene and blank-tape detection with ffmpeg<br>- Transcription with whisper.cpp, in the language that was spoken<br>- Speaker diarization with pyannote, or SpeechBrain without a token<br>- On-screen text and date stamps with Apple Vision<br>- Face tracks and clustering by tapesplit, on ONNX Runtime<br>- Search with SQLite full-text and multilingual vectors<br>- The review app, served only to your own machine<br>Optional services<br>Every key is optional. Put them in .env; tapesplit doctor reports which ones it found without printing them.<br>| Service | What it adds | Without it |<br>|---|---|---|<br>| Google CloudVertex AI · Gemini | Watches the video itself: titles, summaries, people, places and dates. Sign in with gcloud auth application-default login. | Low-confidence moments from local signals |<br>| Hugging FaceHF_TOKEN | pyannote speaker diarization | SpeechBrain fallback |<br>| Azure OpenAIAZURE_OPENAI_* | Diarized transcription with speaker names, the blind verifier and Journal drafting | Those stages skip with a reason |<br>| Google MapsGOOGLE_MAPS_API_KEY | Sharper geocoding, with a daily budget cap | OpenStreetMap Nominatim |<br>| TwelveLabsTWELVELABS_API_KEY | An optional hosted video index | Local hybrid search |<br>Cost<br>Gemini analysis of all 31 hours of the sample archive came to about $8 on Vertex AI. Each run is estimated first and skipped if it would go over --max-cloud-usd (default $10), and GEMINI_PROJECT_BUDGET_USD caps the total.<br>Privacy<br>With --profile local, nothing leaves your Mac. Cloud stages are opt-in: Gemini reads low-resolution proxies from a bucket in your own Google Cloud project, and the Azure stages send individual frames and audio snippets.<br>Questions<br>Do my videos leave my computer?<br>Only if you turn on a cloud stage. Gemini analysis uploads low-resolution proxies to a Cloud Storage bucket in your own Google Cloud project, and the Azure stages send individual frames and audio snippets. With --profile local, nothing leaves your machine.<br>How does it know when something was filmed?<br>It reads the camcorder&#x27;s burned-in date stamp off the frame, listens for dates said on tape, and uses the dated moments around a moment on the same tape. When those disagree, the date stays a guess for you to review.<br>How does it know where something was filmed?<br>From signs and landmarks in the frame, places named on tape, and the trip a moment belongs to. Named places are geocoded; generic ones like &quot;beach&quot; borrow context from nearby moments and are marked as approximate.<br>Does it handle more than one language?<br>Yes. The sample archive mixes Russian and English. Transcripts keep the original language, search works across both, and Journal quotes stay verbatim with a translation.<br>Can I use tapesplit commercially?<br>Not without permission. tapesplit is free for personal, family, educational and research use under the PolyForm Noncommercial License 1.0.0. For anything commercial, get in touch through phillipbindeman.com.<br>Is it finished?<br>It&#x27;s an alpha. The pipeline runs end to end on a real 31-hour archive, and the review queue exists because it still makes mistakes, like borrowing a place from the wrong trip. Issues and pull requests are welcome.<br>If you have a box of tapes somewhere, I&#x27;d love to hear what tapesplit finds in yours.<br>Phillip</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Canada&#x27;s Data Centre Boom is here – what do the people get?
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    recroad
+  </div>
+
+  <div class="meta">
+    youtube.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=hbUrfgw2DLA">Original article</a> · <a href="https://news.ycombinator.com/item?id=50764561">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
