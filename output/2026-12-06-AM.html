@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-06 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-06 AM · Generated 2026-12-06 02:16 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: anthropic.com, github.com, huggingface.co, news.ycombinator.com, scene.p10node.org, superlogical.com, wired.com, zotero-wrapped.pages.dev</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Joint statement from Anthropic and OpenAI on recent advances in cryptography
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    130 points ·
+    102 comments ·
+    aghuang
+  </div>
+
+  <div class="meta">
+    anthropic.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · New #35
+  </div>
+
+  <div class="links">
+    <a href="https://www.anthropic.com/news/joint-statement-cryptography">Original article</a> · <a href="https://news.ycombinator.com/item?id=50775641">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.<br>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.<br>We strongly support the government’s call to speed up the move to post-quantum cryptography— the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.<br>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.<br>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Show HN: Post-quantum secure boot for the ESP32 and Pico 2
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    52 points ·
+    16 comments ·
+    dpeckett
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #12
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/microtun/microtun-boot">Original article</a> · <a href="https://news.ycombinator.com/item?id=50772972">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A secure boot bootloader written in Rust, using MCUboot&#x27;s on-flash formats (image header, TLVs, trailer) with a post-quantum signature. On every boot it authenticates the application before starting it, carries out any pending upgrade, and never boots an image that fails verification.<br>- Signatures: FN-DSA-512 over SHA-256 only, using microtun-signer&#x27;s<br>experimental fn-dsa-512-exp profile (pre-standard FIPS 206 draft). Images<br>are built by imgtool and signed by the board tools through<br>microtun-signer. Encrypted and compressed images are rejected.<br>- Upgrade strategies: swap-using-scratch (test/permanent, revert, power-fail resume), overwrite-only, direct-XIP with or without revert.<br>- Policy: downgrade prevention, minimum version, hardware security counter<br>(anti-rollback; temporarily disabled on ESP32-C5), imgtool --vid/--cid.<br>- Boards: ESP32-C3, ESP32-C5, ESP32-C6, RP2350 Pico 2 / Pico 2 W and QEMU (tests only); see the board index.<br>microtun boot is an experimental prototype and an independent project, not affiliated with MCUboot. Read SECURITY.md and THREAT-MODEL.md before using it in a product.<br>- Run an application on a released bootloader: follow a blinky example.<br>- Build and flash your own bootloader: follow the board index.<br>- Try it without hardware: use the QEMU board.<br>You need Rust 1.95+, imgtool and the<br>microtun-signer CLI (0.16+) on<br>your PATH. Each board README lists its Rust target and any extra tools.<br>python3 -m pip install imgtool<br>cargo test            # host-side tests; no hardware needed<br>All signing goes through microtun-signer, using development keys on your<br>machine by default or a signer service for release keys. See<br>SIGNING.md.<br>Build embedded images from inside a board or example directory, which selects<br>the right target. cargo run --release there builds, signs and flashes;<br>NO_FLASH=1 stops after signing:<br>cd boards/esp32-c3-mini-1/firmware<br>NO_FLASH=1 cargo run --release<br>Never use cargo build --workspace for embedded images: it mixes incompatible<br>targets.<br>| Path | Contents |<br>|---|---|<br>| microtun-boot-core | Platform-independent boot logic and the application-side updater |<br>| microtun-boot-esp, microtun-boot-rp, microtun-boot-qemu | Platform crates for bootloaders and applications, each with its host tool in its own tools/ subdirectory |<br>| microtun-boot-build | build.rs helpers and shared signing code |<br>| chips/ | Per-chip constants |<br>| boards/ | Bootloader, test firmware and flash layout per board |<br>| examples/ | Standalone application examples |<br>| testing/ | Hardware-in-the-loop and QEMU tests |<br>microtun-boot-hil flashes complete boot<br>chains and checks the boot output. The full regression suite runs under QEMU;<br>physical boards run a smoke suite and need an expendable board.<br>Contributions are welcome. Before a contribution can be merged, the contributor<br>must complete the applicable Contributor License Agreement (CLA). Contributions<br>made on behalf of an employer or other organization may also require an entity<br>CLA or equivalent authorization. See CONTRIBUTING.md, the<br>Individual CLA, and the Entity CLA<br>for details.<br>microtun boot is dual-licensed:<br>- Noncommercial license: the PolyForm Noncommercial License 1.0.0, including its provisions for qualifying noncommercial organizations. This is a source-available license, not an open-source license.<br>- Commercial license: a separate written agreement, available on request. Commercial rights come only from that agreement, not from the PolyForm Noncommercial License and not merely from making a request.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Ask HN: How do I reach a human being at Microsoft to fix a problem?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    33 points ·
+    25 comments ·
+    helaoban
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #43
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50773852">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I have been locked out of my Microsoft 365 tenant admin account for more than 72 hours now. I misconfigured an MFA setting and locked myself out.<br>It is impossible to talk to a human at Microsoft. When you call the technical support number, the robot refers you to some MS support site and then hangs up. No incantation (and I have tried many) gets you a different outcome. It&#x27;s the digital equivalent to calling 911 with a gunshot wound and the AI operator tells you to visit WebMD and then hangs up!<br>It seems that the only way to get help is to file a ticket inside the M365 admin portal, the very thing I am locked out of.<br>So I filed a ticket in a different tenant admin account that I am lucky enough to have, and I was finally contacted by a MS support technician in India about 12 hours later. His only job seemed to be to spend 30 minutes acknowledging that my ticket was legitimate, and then turned me over to the &quot;Data Protection Team&quot;. More than 24 hours after that I was contacted by somebody from said Team, who spent another 30 mins authenticating me and trying to restore my access, but it turned out reasons he himself did not understand that he was unable to do so and that this would be turned over to some other department. Another 24 hours have passed and I have yet to be contacted since.<br>Does anybody have a way to reach a human at Microsoft directly to fix this problem?<br>To the many Microsoft engineers/employees who frequent this forum: why are you guys doing this to your customers?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Rex is now available to everyone
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1088 points ·
+    378 comments ·
+    kylebarron
+  </div>
+
+  <div class="meta">
+    superlogical.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.superlogical.com/updates/rex-available-to-everyone">Original article</a> · <a href="https://news.ycombinator.com/item?id=50749139">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Today we&#x27;re opening Rex up to everyone and removing the waitlist. No invite or account needed. You can download it now.<br>We call Rex a “magical” terminal because it combines a terminal frontend with a powerful multiplexer backend. It&#x27;s the first milestone on our journey to build a multiplexer for all work.<br>Two months in beta<br>We started public testing on 5 October. Since then we&#x27;ve sent invitations to just under 140,000 people who signed up for early access. Before that, about 50 people had been using Rex every day in private for months. We knew a bigger audience would find new edge cases, and it did. Your bug reports and feature requests led to hundreds of improvements. Thank you to everyone who tried Rex early and took the time to tell us what was broken or missing. Rex is much better because of you.<br>Rex is now a daily driver for tens of thousands of people. It&#x27;s stable, and it&#x27;s time to let everyone in.<br>What is available<br>Rex for macOS. Our flagship native app runs its own Rex server and can also connect to any other Rex server. It can replace your current terminal or multiplexer setup straight away.<br>Rex for iPhone, iPhone Duo and iPad. Connect to any Rex server from your phone or tablet to check on a long-running job or answer an agent that&#x27;s waiting on you.<br>Rex Server for Linux, Windows and FreeBSD. Run Rex on the machines where your work happens, like a dev box, a build server or a homelab, and connect to them from the Mac app over SSH or Tailscale.<br>A beautiful, native terminal<br>Rex for macOS, like all our clients, is built to feel native to its platform. Splits, tabs and transitions animate smoothly. It&#x27;s built for speed, so every keystroke lands instantly, however much output is streaming. A command palette puts every action a few keystrokes away, and deep integrations with macOS tie it into the rest of your Mac. Make it yours with custom keybindings and 41 built-in themes.<br>And when you&#x27;re juggling a dozen processes at once, Activity Mode groups them into working, waiting on you and done, with rich notifications, so a blocked agent never goes unnoticed.<br>Make any machine feel like localhost<br>We&#x27;ve been particularly focused on making any machine connected to Rex feel local. Your sessions run on a Rex server, so they keep going when you disconnect, and any device picks them up right where they are. After a server update, a crash or a reboot, your editor, REPL or agent comes back exactly where it left off.<br>Our custom protocol is built for multiplexing from the ground up, to keep latency low. Connect over SSH, Unix sockets or Tailscale. You can copy text or images on one machine and paste on any other.<br>Built to be driven by agents and scripts<br>Rex is a terminal your agents and scripts can drive. The Rex CLI allows low level access to all sorts of terminal interaction, such as starting a command in a new pane on any host, waiting for it to finish, reading its screen and scrollback, typing into it and streaming every event as it happens.<br>$ rex run --label tests --split=below -- make test<br>$ rex wait tests; echo $?<br>$ rex capture -b tests | grep -- &#x27;--- FAIL&#x27;<br>Chain these into your own workflows from a shell script, or from Lua with rex do.<br>Programs can also tell Rex when they&#x27;re working, waiting on you or done, through open protocols.<br>That means proper APIs instead of screen scraping.<br>What it costs<br>Nothing. Rex is free and always will be. You don&#x27;t need an account. You can self-host it.<br>Your work stays yours. Rex has no telemetry, no analytics and no tracking of any kind. We can&#x27;t see your sessions, your commands or your output, and we don&#x27;t collect anything about how you use the app.<br>What is next<br>Rex for Windows is still in alpha. It comes with its own client and server, and it&#x27;s a native app built for Windows, not a port of the Mac version. It&#x27;s moving quickly towards beta, and we expect a public release early in 2027.<br>In the new year we&#x27;ll also focus on building out a native Linux client, with the same fit and finish you&#x27;d expect from us.<br>We&#x27;ll share more about our roadmap in the new year. It&#x27;s going to be a big year for Rex and Superlogical.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Zotero Wrapped
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    mooreds
+  </div>
+
+  <div class="meta">
+    zotero-wrapped.pages.dev
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://zotero-wrapped.pages.dev/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50776175">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Made by Cat Hicks + Claude · @grimalkina.bsky.social<br>Thank you to the developers of Zotero! Get involved<br>Zotero Wrapped<br>Your year in research, pulled from your own Zotero library. Topics, obsessions, collections, aspirational PDFs you never opened.<br>zotero.sqlite here<br>Where is my zotero.sqlite?<br>- In Zotero, open Settings → Advanced → Files and Folders and click Show Data Directory.<br>- Quit Zotero, then copy zotero.sqlite somewhere handy (a copy keeps the original safe).<br>- Drop the copy here. Big libraries can take a minute; the full-text index makes the file large.<br>Group libraries live in the same file. By default you get your personal library plus every synced group, counting only the group items you added yourself; you can change both after it loads. The trash is left out. Times are shown in your browser&#x27;s time zone.<br>Made by Cat Hicks + Claude · @grimalkina.bsky.social<br>Thank you to the global community that develops Zotero, a free, open source research tool from the nonprofit Digital Scholar. It helps so many of us do research, including me when I wrote my book. Zotero Wrapped is a fan project, not an official Zotero product. Get involved with Zotero.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    342 points ·
+    148 comments ·
+    throw0101d
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #28
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">Original article</a> · <a href="https://news.ycombinator.com/item?id=50772977">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">https://www.undeadly.org/cgi?action=article;sid=202612051219...<br>https://web.archive.org/web/20261205154533/https://www.undea...</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Scene.p10node – A handbook of camera angles, shots and film technique
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    82 points ·
+    7 comments ·
+    pierreneter
+  </div>
+
+  <div class="meta">
+    scene.p10node.org
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #13
+  </div>
+
+  <div class="links">
+    <a href="https://scene.p10node.org/en">Original article</a> · <a href="https://news.ycombinator.com/item?id=50734761">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Qwen4-35B-A3B
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1003 points ·
+    246 comments ·
+    Philpax
+  </div>
+
+  <div class="meta">
+    huggingface.co
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Original article</a> · <a href="https://news.ycombinator.com/item?id=50755448">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format.<br>These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc.<br>For users seeking managed, scalable inference without infrastructure maintenance, the official Qwen API service is provided by Qwen Cloud.<br>In particular, Qwen4-35B-A3B is served under the model name qwen4-35b-a3b, with more production features, e.g., official built-in tools. For more information, please refer to the Qwen4-35B-A3B Overview.<br>Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.<br>Meanwhile, we&#x27;ve been pushing hard to unlock the full potential of this next-generation architecture, culminating in Qwen4-Max, the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board.<br>Building on the same architecture and training techniques, the Qwen4 open model series is now on its way, making the latest advances in Qwen&#x27;s frontier AI available to an ever-wider community.<br>Qwen4 features the following enhancement:<br>- Efficient model architecture design: Built on a hybrid of linear attention and sparse attention, the Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios — with faster inference and a drastically reduced cache footprint, enabling a native 1,000,000-token context window. Combined with n-gram embeddings, the architecture improves model quality without extra compute or accelerator memory overhead.<br>- Significantly enhanced long-horizon agentic capabilities: Real-world productivity spans virtually every industry and profession. Throughout Qwen4&#x27;s development, we went deep into the workflows of knowledge work, continually expanding the model&#x27;s knowledge and capability boundaries, and achieved substantial progress in scenarios that demand sustained, long-term task delivery, with the goal of becoming a truly capable work assistant. Qwen4 also delivers stronger performance in coding for visual and creative deliverables, such as frontend development, 3D modeling, and game development with professional software &amp; tools.<br>- Improved token efficiency: Qwen4 substantially lowers the overall cost of task completion. Tasks require fewer interaction rounds, and within each round, thinking is markedly more concise across all effort levels, with the levels now clearly better separated. Paired with the architectural gains in inference efficiency, tasks complete faster and at lower cost.<br>- Type: Causal Language Model with Vision Encoder<br>- Training Stage: Pre-training &amp; Post-training<br>- Language Model<br>- Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP<br>- Hidden Dimension: 2048<br>- Token Embedding: 248320 (Padded)<br>- N-gram Embedding: 10,000,000 (bigrams/trigrams at layer 2)<br>- Number of Layers: 40<br>- Hidden Layout: 10 × (3 × (Gated DeltaNet → MoE) → 1 × (Qwen Sparse Attention → MoE))<br>- Gated DeltaNet:<br>- Number of Linear Attention Heads: 32 for V and 16 for QK<br>- Head Dimension: 128<br>- Qwen Sparse Attention:<br>- Number of Attention Heads: 16 for Q and 2 for KV<br>- Head Dimension: 256<br>- Rotary Position Embedding Dimension: 64<br>- Indexer Structure: MQA with 4 Query Heads and 1 Shared Key Head<br>- Indexer Head Dimension: 128<br>- Budget: 512 blocks or 2048 tokens<br>- Mixture Of Experts<br>- Number of Experts: 256<br>- Number of Activated Experts: 8 Routed + 1 Shared<br>- Expert Intermediate Dimension: 512<br>- Gated Residual:<br>- Number of Branches: 4<br>- Bottleneck Rank: 256<br>- LM Output: 248320 (Padded)<br>- MTP: 1 layer, trained with multi-steps<br>- Context Length: 1,048,576 natively.<br>1. Terminal Bench 4.1, FrontierCode-AA 2.0, AA-Briefcase v1.1 and AutomationBench-AA: Scores are cited from Artificial Analysis.<br>2. APEX-Agents v1.1: Scores are cited from the Mercor leaderboard.<br>3. Work360: Our built-in benchmark for evaluating models&#x27; capabilities across industrial and professional workflows.<br>4. ChartoGraphy: The scores of our models were obtained with min_pixels set to 4096×32×32.<br>For streamlined integration, we recommend using Qwen4-35B-A3B via APIs.<br>Inference efficiency and throughput vary significantly across frameworks. We recommend using the latest framework versions to ensure optimal performance and compatibility. For production workloads or high-throughput scenarios, dedicated serving engines such as SGLang, vLLM, and TokenSpeed are strongly recommended.<br>Qwen4-35B-A3B can be deployed with popular inference frameworks for production-level serving, e.g.:<br>For local deployment, model repositories in compatible formats can be found in the model tree on the right. The Qwen4 architecture is supported by general-purpose inference engines such as llama.cpp, ollama, unsloth, mlx-vlm, and LiteRT-LM as well as by specialized inference engines for Qwen4.<br>Along with the model weights, we release a reference implementation of the Qwen4 Tokenizer/Processor. It ships with the original BPE vocabulary and provides methods for formatting messages into token sequences and parsing messages from generated token sequences. The implementation additionally depends on tiktoken, and trust_remote_code=True is required when creating the tokenizer instance. We recommend using this implementation.<br>For ecosystems that rely on Jinja chat templates, we include one in tokenizer-compat/ for backward compatibility only. Please note that although it produces the same formatted text, the resulting token IDs can be different, since the reference implementation distinguishes control tokens from regular tokens at the ID level.<br>See README-tokenizer.md for details.<br>We recommend using the following sets of sampling parameters for generation:<br>- Thinking Mode: temperature=1.0, top_p=0.95, top_k=20, min_p=0.0, presence_penalty=0.0, repetition_penalty=1.0<br>- Non-thinking Mode: temperature=0.7, top_p=0.80, top_k=20, min_p=0.0, presence_penalty=1.5, repetition_penalty=1.0<br>Please note that the support for sampling parameters varies according to inference frameworks.<br>Qwen4 supports controlling thinking behavior via reasoning_effort and preserve_thinking. By default, Qwen4 operates in thinking mode reasoning_effort=&quot;high&quot; and preserve_thinking enabled.<br>The supported reasoning effort levels are:<br>- xhigh: for complex tasks where quality matters most<br>- high: for common tasks (default)<br>- low: for fast responses with minimal thinking<br>- off: disables thinking entirely<br>The enable_thinking switch can still be used and enable_thinking=False is equivalent to reasoning_effort=&quot;off&quot;. Please also note that the model may judge a task simple enough to answer directly without thinking, even at non-off reasoning effort levels.<br>In multi-turn agentic tasks, lower reasoning effort does not always reduce overall task completion time. Although it may produce faster per-turn responses, it can also lead to insufficient analysis, more failures, and repeated retries, which may increase total latency and token consumption.<br>The Chat Completions API is available in most inference frameworks, as well as on Qwen Cloud. You can call the API directly from your application, or connect it to agentic tools such as Qoder CLI and Qwen Code.<br>Below we show an example of calling the API directly. For connecting agentic applications, please refer to the respective guides for each tool.<br>Before starting, make sure it is installed and the API key and the API base URL is configured, e.g.:<br>pip install -U openai<br># Set the following accordingly<br>export OPENAI_BASE_URL=&quot;http://localhost:8000/v1&quot;<br>export OPENAI_API_KEY=&quot;EMPTY&quot;<br>from openai import OpenAI<br># Configured by environment variables<br>client = OpenAI()<br># Text-only Input<br>messages = [<br>{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Write a Python function to merge two sorted linked lists.&quot;},<br>]<br># Image Input<br># messages = [<br>#     {<br>#         &quot;role&quot;: &quot;user&quot;,<br>#         &quot;content&quot;: [<br>#             {<br>#                 &quot;type&quot;: &quot;image_url&quot;,<br>#                 &quot;image_url&quot;: {<br>#                     &quot;url&quot;: &quot;https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg&quot;<br>#                 }<br>#             },<br>#             {<br>#                 &quot;type&quot;: &quot;text&quot;,<br>#                 &quot;text&quot;: &quot;The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\nChoices:\n(A) $\\frac{2}{9}$\n(B) $\\sqrt{5}$\n(C) $0.8 \\cdot \\pi$\n(D) 2.5\n(E) $1+\\sqrt{2}$&quot;<br>#             }<br>#         ]<br>#     }<br># ]<br># Video Input<br># messages = [<br>#     {<br>#         &quot;role&quot;: &quot;user&quot;,<br>#         &quot;content&quot;: [<br>#             {<br>#                 &quot;type&quot;: &quot;video_url&quot;,<br>#                 &quot;video_url&quot;: {<br>#                     &quot;url&quot;: &quot;https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4&quot;<br>#                 }<br>#             },<br>#             {<br>#                 &quot;type&quot;: &quot;text&quot;,<br>#                 &quot;text&quot;: &quot;How many porcelain jars were discovered in the niches located in the primary chamber of the tomb?&quot;<br>#             }<br>#         ]<br>#     }<br># ]<br>completion = client.chat.completions.create(<br>model=&quot;Qwen/Qwen4-35B-A3B&quot;,<br>messages=messages,<br>extra_body={<br>&quot;chat_template_kwargs&quot;: {<br>&quot;preserve_thinking&quot;: True,  # on by default<br>&quot;reasoning_effort&quot;: &quot;high&quot;,  # optional; supported levels: &quot;xhigh&quot;, &quot;high&quot;, &quot;low&quot;, &quot;off&quot; (default: high)<br>},<br>},<br>stream=True,<br>stream_options={&quot;include_usage&quot;: True},<br>)<br>reasoning_content = &quot;&quot;<br>answer_content = &quot;&quot;<br>is_answering = False<br>print(&quot;\n&quot; + &quot;=&quot; * 20 + &quot;Reasoning&quot; + &quot;=&quot; * 20 + &quot;\n&quot;)<br>for chunk in completion:<br>if not chunk.choices:<br>print(&quot;\nUsage:&quot;)<br>print(chunk.usage)<br>continue<br>delta = chunk.choices[0].delta<br>if hasattr(delta, &quot;reasoning_content&quot;) and delta.reasoning_content is not None:<br>if not is_answering:<br>print(delta.reasoning_content, end=&quot;&quot;, flush=True)<br>reasoning_content += delta.reasoning_content<br>elif hasattr(delta, &quot;reasoning&quot;) and delta.reasoning is not None:<br>if not is_answering:<br>print(delta.reasoning, end=&quot;&quot;, flush=True)<br>reasoning_content += delta.reasoning<br>if hasattr(delta, &quot;content&quot;) and delta.content:<br>if not is_answering:<br>print(&quot;\n&quot; + &quot;=&quot; * 20 + &quot;Answer&quot; + &quot;=&quot; * 20 + &quot;\n&quot;)<br>is_answering = True<br>print(delta.content, end=&quot;&quot;, flush=True)<br>answer_content += delta.content<br>messages.append({<br>&quot;role&quot;: &quot;assistant&quot;,<br>&quot;content&quot;: answer_content,<br>&quot;reasoning_content&quot;: reasoning_content,<br>})<br>To achieve optimal performance, we recommend the following settings:<br>- Sampling Parameters: We suggest using the following sets of sampling parameters:<br>- Thinking Mode: temperature=1.0, top_p=0.95, top_k=20, min_p=0.0, presence_penalty=0.0, repetition_penalty=1.0<br>- Non-thinking Mode: temperature=0.7, top_p=0.80, top_k=20, min_p=0.0, presence_penalty=1.5, repetition_penalty=1.0<br>For supported frameworks, you can adjust the presence_penalty parameter between 0 and 2 to reduce endless repetition. However, using a higher value may occasionally result in language mixing and a slight decrease in model performance.<br>- Adequate Output Length: To optimize performance on agentic tasks, we recommend allocating sufficient output length to allow the model to generate detailed and comprehensive responses. For frameworks that support separate token limits for internal reasoning and final outputs, we suggest the following configuration within the 1M context length:<br>- Reasoning Content: Set the maximum output length to 262,144 tokens.<br>- Final Response: Set the maximum output length to 131,072 tokens.<br>These settings provide the necessary capacity for complex reasoning while ensuring ample space for high-quality final deliverables.<br>- Long Video Understanding: To optimize inference efficiency for plain text and images, the size parameter in the released video_preprocessor_config.json is conservatively configured. It is recommended to set the longest_edge parameter in the video_preprocessor_config file to 469,762,048 (corresponding to 224k video tokens) to enable higher frame-rate sampling for hour-scale videos and thereby achieve superior performance. For example,<br>{&quot;longest_edge&quot;: 469762048, &quot;shortest_edge&quot;: 4096}<br>Alternatively, override the default values via engine startup parameters. For implementation details, refer to: vLLM / SGLang.<br>- Video Frame Sampling: When vLLM is launched with --media-io-kwargs &#x27;{&quot;video&quot;: {&quot;num_frames&quot;: -1}}&#x27;, video frame sampling can be configured via extra_body (e.g., by setting fps). This feature is currently supported only in vLLM. By default, fps=2 and do_sample_frames=True.<br># With `do_sample_frames=True`, you can customize the `fps` value to set your desired video sampling rate.<br>chat_response = client.chat.completions.create(<br>model=&quot;Qwen/Qwen4-35B-A3B&quot;,<br>messages=messages,<br>extra_body={<br>&quot;mm_processor_kwargs&quot;: {&quot;fps&quot;: 2, &quot;do_sample_frames&quot;: True},<br>},<br>)<br>If you find our work helpful, feel free to give us a cite.<br>@techreport{qwen2026design,<br>title       = {On the Design of {Qwen3.8-Next} Architecture: Evaluation, Efficiency, and Training Stability},<br>author      = {{Qwen Team}},<br>institution = {Alibaba Group},<br>month       = {August},<br>year        = {2026}<br>}<br>@misc{qwen4-35ba3b,<br>title  = {{Qwen4-35B-A3B}},<br>author = {{Qwen Team}},<br>month  = {December},<br>year   = {2026},<br>url    = {https://huggingface.co/Qwen/Qwen4-35B-A3B}<br>}<br>- Downloads last month<br>63,617<br>Spaces using Qwen/Qwen4-35B-A3B 15<br>Collection including Qwen/Qwen4-35B-A3B<br>- google/physical-engineerings-last-exam · Overall Score leaderboard<br>- Harness: Codex 0.162.1 (reasoning effort high, reasoning passed back between turns), 6-hour limit per task. Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (akashml). View evaluation results source<br>- Harness: Harbor terminus-2 with a 150-turn cap, no image input and no MCP client (not the leaderboard protocol). Mean of 3 runs on the 29 dev tasks. Community run by Hugging Face on HF Jobs sandboxes; model served via Inference Providers (akashml). View evaluation results source<br>- datacurve/deep-swe · Deep Swe View evaluation results leaderboard<br>- Idavidrein/gpqa · Diamond View evaluation results    leaderboard  86.9 *<br>- harborframework/terminal-bench · Terminalbench 4 1 View evaluation results source leaderboard</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    What if Bitcoin got cracked and nothing replaced it? It just went away.
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    9 points ·
+    12 comments ·
+    AbstractH24
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50773466">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I’m struggling to identify how the world would be worse.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Vagueposting Is Fueling Encryption Panic
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    N19PEDL2
+  </div>
+
+  <div class="meta">
+    wired.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50776154">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up here.<br>Even as chaotic vulnerability disclosures crop up more and more, this week’s whiplash of cryptography news felt particularly baffling.<br>Confusion and fear (that turned out to be completely unnecessary) over Anthropic’s haphazard post-quantum encryption research rollout at the beginning of the week fused with rumors days later about separate findings related to AI-assisted research that could threaten current encryption. It’s all important stuff, and some of the findings have immediate practical implications, including a shift in guidance from the United States and other governments toward adopting post-quantum encryption schemes ASAP rather than over the next few years. But the scale of public awareness—and understandable panic—about the highly technical revelations was thanks in large part to prominent technologists offering brazen public speculation combined with rampant, deeply unhelpful vagueposting.<br>AI-assisted analysis is helping to unearth more vulnerabilities that need patching in software as well as more avenues to potentially break components of long-standing classical encryption schemes. But with all of this converging as an unrelenting torrent of new information, it’s clear that ad hoc industry consortiums and hastily assembled expert groups are struggling to disseminate information in a productive way.<br>The bewildering chain of non-events began just after Thanksgiving with the Cryptography Incident Review Group, a consortium created in response to what we now know to be Anthropic’s theoretical, highly impractical attack against lattice-based systems used in post-quantum cryptography. Rather than just post about the findings when they were made public, the CIRG made a website with an ominous “forthcoming statement” page that freaked everyone out for days before any statement arrived.<br>Meanwhile, in response to a post last weekend about “rumors that one of the frontier AI labs cracked 2048-bit RSA,” a widely used cryptographic standard, Elon Musk posted on his social network X, “I’ve heard this from a few people.” Though it’s always possible that more research is forthcoming, nothing released this week has specifically supported this rumor.<br>Then on Wednesday night, Cloudflare CEO Matthew Prince posted a series of warnings about findings that, a perplexed and jumpy world would later learn, had apparently nothing to do with Anthropic’s post-quantum research. “Assume anything that uses RSA or Elliptic Curve cryptography” is impacted by these new mystery findings, Prince posted on X. The price of Bitcoin, which like other cryptocurrencies relies on encryption, tanked.<br>A few hours later, Prince clarified, “The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We&#x27;re not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.”<br>Scott Aaronson, a theoretical computer scientist at the University of Texas at Austin, wrote on his blog that he posted early rumors about Anthropic’s research last weekend with the intention of promoting transparency. In updates throughout this week, though, he reflected on what had played out.<br>“One lesson that I think we’ve clearly learned, from this along with previous disclosures of AI math breakthroughs, is that it’s best either just to publicly disclose all details of a breakthrough right away (assuming that, as in this case, there’s no imminent risk to any deployed cryptography), or else to work with a tiny number of outside experts (say, at most three) who are sworn to absolute secrecy,” Aaronson wrote. “What doesn’t work is to let the breakthrough become an open secret in a whole research community for weeks, spread via rumor mill and/or tiny drips of public information (like talk schedules and ‘teaser’ statements), while still expecting all the experts to refrain from sharing what they know with the public.”<br>In some cases, though, experts sworn to secrecy are perhaps doing a disservice by saying nothing when they know that a particular finding is not broadly impactful in the short or medium term.<br>And when it comes to accelerating the post-quantum encryption transition, organizations have different interests in stoking fears or attempting to calm them.<br>“There are a lot of layers to this,” says Eddy Zervigon, CEO of the post-quantum cryptography firm Quantum XChange. “There’s been a lot of value destruction in cryptocurrency because of potential threats to encryption and a lot of value creation with the folks who are supposedly going to fix this problem. Look at the stock performance this week of some of the big infrastructure providers. But there are the economic incentives and then there’s the reality of what needs to happen for this transition on the ground.”<br>When it comes to potential threats to classical encryption and urgency to protect against them by transitioning to post-quantum cryptography, governments and Big Tech seem to have coalesced behind a shared purpose after a few days of opacity. Google and Mozilla announced on Thursday that their Chrome and Firefox browsers will stop accepting web certificates signed with a widely used signature algorithm that has increasingly been rumored to have a break. And the US National Institute of Standards and Technology outlined clearly on Thursday that organizations should “aggressively accelerate their planned transition to post-quantum cryptography.”<br>NIST added, too, that “it is both prudent and urgent that NIST and the cryptography community re-evaluate projections about how long quantum-vulnerable encryption algorithms and standards will continue to be adequate to protect our information-based society.”<br>Hopefully this work can be done in a straightforward way that focuses on solutions rather than hype, drama, and cryptic tweets.<br>“We have to make it more ‘keep calm and carry on,’” says Davi Ottenheimer, creator of the [PQ]probe tools, which track post-quantum cryptography preparedness. “It&#x27;s all high stakes and really important, but what&#x27;s missing is the practitioner angle where it&#x27;s just a lot of work and takes months to do these transitions, and all you can do is put in the time and get it done.”<br>In Other News<br>- Remote shoulder surfing. Researchers from the security firm ESET published findings this week about Android malware they call TZRat that can gain deep privileges on a victim device to send a real-time screen stream to attackers without any notification or warning to the device user.<br>- Do not pay. The United Kingdom announced this week that it plans to ban public sector and national critical infrastructure ransomware payments, which would include many common ransomware targets, including hospitals, schools, local governments, power plants, and transportation centers. In the longstanding “to pay or not to pay” debate, the FBI has always opposed payments, but last month it released insights into how FBI agents wield crisis negotiation skills to interact with ransomware actors.<br>- Locked out. Google rushed to fix a bug in its Google Authenticator app for iOS 27 this week after an update introduced the flaw that caused the app to crash as soon as it launched. This kept users from accessing their multi-factor authentication codes, thus potentially locking them out of other accounts. The company said on Monday that it had paused the rollout of the update and corrected it within a few hours.<br>Spotted something we should include next week? Let us know at [email protected]. And stay safe out there.</div>
+</div>
+
+</div>
+
+</body>
+</html>
