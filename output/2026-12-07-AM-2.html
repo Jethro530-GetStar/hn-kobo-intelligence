@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-07 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-07 AM · Generated 2026-12-07 10:45 CST</div><div class="issue-sub">Stories 10 · Full 4</div><div class="issue-sub">Sources: anthropic.com, forcechains.jkool.dev, github.com, hy.tencent.ai, math.ias.edu, news.ycombinator.com, raemond.com, reuters.com, tornikeo.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Your Attention Costs $100k
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1238 points ·
+    490 comments ·
+    tornikeo
+  </div>
+
+  <div class="meta">
+    tornikeo.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #53
+  </div>
+
+  <div class="links">
+    <a href="https://tornikeo.com/your-attention-costs-100k/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50772169">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">If you use X, chances are you’ve seen each of these posts at the top of your feed at some point.<br>It looks like someone built a great demo and went viral on their own. In reality, they paid Doomers AI $100,000 (actually $200,000 now) to organize it. All four of these are listed on Doomers AI’s homepage as their client launches.<br>What it costs<br>When TypeSafe AI announced an $870M raise in October 2026, a Hacker News commenter (cootsnuck) pointed out that Doomers AI ran the Jev launch and linked to their agency pricing guide, noting that TypeSafe paid at least $100K for the “organic” buzz.<br>I dug into this, and it seems very real. You can just buy your way to the top of everyone else’s feed. There is no magic sauce. The magic sauce is cold, hard cash.<br>If you open that same pricing guide on doomers.ai today, the starting price has doubled. It now says: “Doomers AI launches start at $200,000 and are scoped to the announcement.”<br>Their B2B creator rates guide lists the going rates. Technical creators on X charge $40 to $50 per thousand views: $250 to $5,000 per post for 10K to 50K followers, $500 to $5,000+ for 50K to 250K, and $2,000 to $10,000+ above 250K.<br>On the TypeSafe AI launch page, Doomers AI says they seeded the post to 80 to 100 accounts in the first hour. At a few hundred to a few thousand dollars a post, plus the agency fee and a produced video, you reach $100K or $200K fast.<br>How the launch works<br>Tech buyers pay for X Premium to hide ads, and small accounts get almost no reach on their own (I saw this firsthand when crossposting from fresh accounts brought in almost zero clicks). Agencies like Doomers AI get around both by paying accounts your buyers already follow.<br>From their launch page and playbook, here is what happens:<br>- Pick a claim people will react to. Two weeks before launch, they boil the product down to one checkable claim: a benchmark, a speed multiplier, or a founder credential (like “co-invented ChatGPT”).<br>- Book a creator list. They pick accounts by median views and audience fit instead of follower count. The client can strike anyone from the list before anyone is briefed.<br>- Brief different angles. Each creator writes their own post from a separate angle so it doesn’t look copy-pasted and get muted. Doomers AI’s FAQ says every paid post carries X’s Paid Partnership label.<br>- Compress launch day into one hour. The founder posts first from their personal account, usually with a 2+ minute demo video. Fifteen minutes later, Wave 1 of paid creators drops quote-tweets and replies. At 30 minutes, the founder stays in the replies, since author-engaged threads get pushed harder by X’s ranker. A second wave lands six hours later, plus a follow-up post the next day.<br>X’s ranker decides how far to push a post mostly from how fast engagement arrives in the first 30 to 60 minutes. Spread 80 posts across a week and nothing happens. Drop them in one morning and the algorithm pushes the original tweet to the top of millions of feeds.<br>Next time your posts go nowhere even though the work deserved attention, know that the game is rigged and don’t feel too bad about yourself. It’s all about money, just as it has always been.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Making open-source models reliable research assistants for mathematicians
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    801 points ·
+    292 comments ·
+    iamjs
+  </div>
+
+  <div class="meta">
+    hy.tencent.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #4
+  </div>
+
+  <div class="links">
+    <a href="https://hy.tencent.ai/research/hymath?langVersion=en">Original article</a> · <a href="https://news.ycombinator.com/item?id=50784883">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Show HN: German Enigma Machine Walkthrough
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    79 points ·
+    8 comments ·
+    stingrae
+  </div>
+
+  <div class="meta">
+    raemond.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #7
+  </div>
+
+  <div class="links">
+    <a href="https://raemond.com/enigma/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50788058">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Between 1932 and the end of the Second World War, German armed forces sent most of their secret radio traffic through a wooden box about the size of a typewriter. An operator typed a letter, a little lamp lit up with a different letter, and an assistant wrote it down. Press the same key again and a different lamp lit up. Do that a few hundred times and you have a message that, as far as its users were concerned, nobody else could read.<br>On the machine page you can set up a working Enigma and send coded messages to your friends. This page takes that machine apart, piece by piece, from a single battery and bulb up to the full set of rotors, pawls and cables. By the end, every part of it should make sense.<br>Lamps and switches<br>At its heart the Enigma is just an electrical circuit. Each of the 26 keys is a switch, and each of the 26 lamps is a small bulb. Press a key and current flows from a battery, through the switch, along a wire, and into one of the bulbs.<br>If each key were wired directly to the lamp with the same letter, we wouldn&#x27;t have much of a cipher. But nothing forces the wires to go straight. Here is a smaller machine with only six letters, whose wires have been scrambled on their way from the keys on the right to the lamps on the left. Click a key, or press A–F on your keyboard:<br>Current follows the highlighted path, and the lamp at the end of it lights up. Typing a word through this box gives you a substitution cipher: every letter is consistently swapped for another one.<br>Substitution ciphers are very old and very weak. Since A always turns into the same letter, the most common letter in the ciphertext is almost certainly the most common letter of the language, usually E in German or English. With enough text, a patient person with a pencil can untangle the whole alphabet from letter frequencies alone.<br>Moving the wires<br>The fix is to keep changing the scramble. Picture the wiring box as a drum that can rotate. Each wire is fixed inside the drum, but the contacts the drum touches on either side are fixed to the machine. When the drum turns by one position, every wire now connects a different pair of contacts:<br>In this version the drum advances by one step before each key closes its circuit, and you can see the stripes slide past. Every wire shifts up one contact with each step, and the one at the top comes round to the bottom, because the drum is round: this diagram shows its surface laid flat. Follow the highlighted wire to see where each key&#x27;s current goes.<br>Try pressing the same key a few times. The output changes on every press, because the substitution itself changes after every letter. This is a polyalphabetic cipher, and the drum is called a rotor.<br>The rotor<br>Here&#x27;s a real Enigma rotor. This is rotor I, one of five the army issued. You can drag the view around, and use the sliders to turn the rotor and to see inside the bakelite body:<br>The right side of the rotor carries 26 spring-loaded brass pins, and the left side carries 26 flat brass plates. Inside, 26 wires connect each pin to some plate, in a fixed and secret order. When the rotor sits between two other parts, the pins on one side and the plates on the other press against their neighbours and carry current across.<br>As you turn the rotor, the pin sitting at the entry contact changes, and so does the plate where the current leaves. Between positions the pins don&#x27;t touch anything at all. A spring-loaded detent makes sure the rotor always settles squarely at one of the 26 positions.<br>The rotor also has a few mechanical parts. The serrated thumbwheel lets the operator turn it by hand. The alphabet ring shows the current letter through a little window in the lid, marked here by the red pointer. On the far right there&#x27;s a ratchet with 26 teeth, and on the far left a notch ring with a single notch cut into its rim. We&#x27;ll get to those last two soon.<br>The reflector<br>A single rotor turning by one step each time isn&#x27;t very strong. After 26 letters it is back where it started. The Enigma&#x27;s designers chained several rotors together, and then added a twist: at the far end they placed a fixed reflector (in German, Umkehrwalze) that connects the 26 contacts in 13 pairs. Current enters the reflector, gets sent back through the rotors by a different route, and finally reaches a lamp. Here it is with a single rotor and our six letters:<br>Current flows in from the key, through the rotor, bounces off the reflector and comes back to a lamp. In the real machine each key is a changeover switch. At rest it connects its letter&#x27;s wire to that letter&#x27;s lamp. When pressed, it disconnects the lamp and connects the battery instead. So the same 26 wires carry current both into the machine and back out of it.<br>The reflector has two important consequences. Try it: if pressing A lights D, then at the same rotor position pressing D lights A. The path is simply traced in reverse. Encryption and decryption are therefore the same operation. To read a message, the receiver set up their Enigma exactly like the sender&#x27;s and typed in the ciphertext. That made the machine very convenient to use in the field.<br>The second consequence is less obvious. Since the reflector never connects a contact to itself, current can never come back along the wire it went in on. No letter is ever encrypted as itself. That sounds harmless, but it leaks information: if you guess that a message contains the word WETTERBERICHT (&quot;weather report&quot;), you can immediately rule out every alignment where any letter would sit on top of itself. Codebreakers at Bletchley Park relied on exactly this.<br>Three rotors<br>Now let&#x27;s assemble the full signal path of the Enigma I. Three rotors sit side by side between a fixed entry wheel on the right and the reflector on the left. This is the real wiring of rotors I, II and III and reflector B:<br>The letters above the rotors are the ones showing in the machine&#x27;s windows. As you type, the rightmost rotor advances on every key press. When it moves past a particular letter (V for rotor III), it also carries the middle rotor along by one, just like an odometer. Each letter passes through eight rotor wirings plus the reflector, and the whole tangle changes with every key press.<br>Use the arrows to set the rotors to A A U, then type a few letters and watch the middle rotor tick over as the right one goes from V to W.<br>The stepping mechanism<br>I&#x27;ve been saying the rotors &quot;step&quot;, but nothing in the machine counts letters. The rotors are pushed around by three little levers called pawls, which are linked to the keys. Pressing any key lifts all three pawls at once. Whether a pawl actually catches anything depends on the notches. Here&#x27;s the mechanism seen from the front, with the case removed. To make the parts easy to tell apart, I&#x27;ve left out the thumbwheels, painted each rotor&#x27;s notch ring brass and marked its single notch in blue. The grey sawtooth wheels are the ratchets. All the ratchets are identical; only the notches decide whether a pawl catches.<br>Drag the key travel slider slowly to see each phase of a key press. First the pawls swing in toward the rotors, then they rise.<br>The rightmost pawl has nothing to stop it. It always falls onto the ratchet of the right rotor and pushes it around by one tooth, which is exactly 1/26 of a turn.<br>The other two pawls each sit across a gap between two rotors. Each one is wide enough to reach the ratchet of the rotor on its left and the notch ring of the rotor on its right. Most of the time the pawl rides on the smooth rim of that notch ring. The rim holds it too far out to catch any ratchet teeth, so it rises without effect. Those pawls are drawn in grey, with a red dot where the brass rim stops them: you can see the tip swing in, land on the rim, and slide up past the ratchet teeth without touching them.<br>But when the notch of the right-hand rotor sits exactly under the pawl, the pawl drops into it and engages. It is now deep enough to catch the ratchet of the rotor on its left, and that rotor moves too. This is how the middle rotor turns over once the right rotor reaches its notch letter.<br>There is a subtlety here. When the left pawl drops into the middle rotor&#x27;s notch, it pushes the left rotor&#x27;s ratchet, but it also pushes on the wall of the notch it is sitting in. So the middle rotor moves as well. Press Set to A D U and then press the key a few times:<br>ADU → ADV → AEW → BFX<br>The middle rotor stepped on two consecutive key presses. That is the famous double step. It isn&#x27;t a feature anyone designed. It falls straight out of the geometry of the pawls. It also means the machine is not quite an odometer: the middle rotor skips a position, and the three rotors cycle through 26 × 25 × 26 = 16,900 positions before repeating, not 26³ = 17,576.<br>The ring setting<br>The alphabet ring isn&#x27;t permanently fixed to the rotor&#x27;s wiring. It can be slid around the core and clipped in any of 26 positions. This is the ring setting (Ringstellung). On the real rotor, a small dot on the core marks the contact for A, so you can see where the ring sits relative to the wiring. In this rotor the dot is white:<br>Keep the window showing the same letter and change the ring setting. The letter in the window stays put, but the wiring core rotates under it, and current coming in at A now leaves through a different contact.<br>The notch is attached to the ring, not to the core. That means the ring setting also changes when a rotor carries its neighbour, relative to the wiring inside. Knowing the window letters alone was not enough to reproduce the encryption. You also needed the ring settings, which were part of the secret daily key.<br>The plugboard<br>The last piece is on the front of the machine. The plugboard (Steckerbrett) sits between the keyboard and the entry wheel, and swaps pairs of letters with short double-ended cables. Click one socket and then another to connect them, and click a plugged socket to remove its cable. Then type something:<br>Current from the key first passes through the plugboard on the way in. If the letter is cabled, it comes out as its partner. After the rotors and reflector, it passes through the plugboard again on the way out. Because each cable swaps both directions, the machine stays its own inverse, and still no letter can encrypt to itself.<br>The plugboard doesn&#x27;t move, so on its own it would be just another substitution cipher. But wrapped around the rotors it changes every letter entering and leaving the scrambler. Its contribution to the number of possible settings is huge. With the standard ten cables there are<br>26! / (6! · 10! · 210) = 150,738,274,937,250<br>ways to plug the board, which is more than all the other settings combined.<br>Counting the keys<br>An Enigma operator had to set up these things before sending a message, usually from a printed monthly key sheet:<br>- which three of the five rotors to use, and in which order: 5 × 4 × 3 = 60 choices,<br>- the ring setting of each rotor,<br>- the plugboard cables: 150,738,274,937,250 choices,<br>- the starting position of each rotor: 26³ = 17,576 choices.<br>Multiplied together, ignoring ring settings, that&#x27;s 158,962,555,217,826,360,000 or about 1.6 × 1020 configurations. The ring settings add more, although they partly overlap with the starting positions.<br>Checking them one by one was impossible with the technology of the time. The Enigma was broken anyway, first by Marian Rejewski, Jerzy Różycki and Henryk Zygalski in Poland in the 1930s, and later on an industrial scale at Bletchley Park, using Alan Turing&#x27;s and Gordon Welchman&#x27;s bombes. They didn&#x27;t search the whole space. They used the machine&#x27;s structure against itself. The reflector&#x27;s &quot;never itself&quot; property, the fact that the plugboard only swaps pairs, guessable phrases in stereotyped messages, and operator mistakes like repeated message keys each let them throw out huge chunks of the space at once.<br>Your turn<br>That&#x27;s the whole machine. Head back to the machine to set one up, using everything on this page: choose and order the rotors, set their rings, plug in the cables, and turn them to a starting position. Then type a message, and send the code to a friend. As long as they set up their machine the same way, the lamps will spell out what you wrote. There&#x27;s also a message from Bletchley Park waiting there to be decoded.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Were Nov outages insider companies updating cryptography?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    12 points ·
+    3 comments ·
+    chaseadam17
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50782906">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">How likely is it that the Nov outages were insider companies getting tipped off by the gov to update their security before the lab cryptography news leaked?<br>Sept 29, 2026: White House AI summit.<br>Oct 6: OpenAI releases hundreds of math results, without disclosing any cryptographic discoveries.<br>Nov 12–17: Cluster of major infrastructure outages at banks, transport, and other critical companies and mention of system updates.<br>Nov 24–25: Scott Aaronson discusses reports of undisclosed AI cryptographic discoveries.<br>Dec 2: White House, NSA and CISA confirm privately disclosed cryptographic weaknesses.<br>I&#x27;m also curious to what extent the discoveries could be related to known NSA backdoors. Would help explain the vague and messy disclosure process so far.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Show HN: Substack Mirror – CI workflow that syncs your Substack and your blog
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    donchuru
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/marketplace/actions/substack-mirror">Original article</a> · <a href="https://news.ycombinator.com/item?id=50790380">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">substack-mirror copies the content of your blog post to your Substack newsletter, and keeps the copy up to date every time you push a change.<br>It runs as a GitHub Action in your blog&#x27;s repo, and takes about 10 minutes to set up.<br>When you push a new post, a draft shows up on Substack with the same title, text, images and footnotes. Nothing gets sent until you look it over and click Publish yourself, and that&#x27;s when your subscribers get the email.<br>If you edit a post and push again, the Substack copy gets updated too, whether it&#x27;s still a draft or already published. Nobody gets emailed about updates, and the publish date stays the same.<br>It never deletes anything, so taking a post off your blog won&#x27;t touch the Substack copy. Also, make your edits on your blog rather than in Substack, because anything you change in Substack gets overwritten the next time you push that post.<br>It already knows how Hugo, Jekyll, Astro and Eleventy blogs are set up. Anything else works too, as long as your posts are Markdown files with front matter. You&#x27;ll just have to tell it where things are.<br>Substack doesn&#x27;t have an API for publishing, so substack-mirror logs in with your browser&#x27;s session cookie and sends the same requests that Substack&#x27;s own editor sends. That means a few things:<br>- It might break without warning if Substack changes how their editor works. If that happens, the run fails with an error and GitHub emails you. It won&#x27;t leave a post half-published.<br>- Your cookie gives full access to your Substack account. Anyone who has it can do anything you can do on Substack, so keep it in a GitHub secret and don&#x27;t commit it or paste it anywhere else. If you sign out of Substack in that browser, the cookie stops working.<br>- Substack hasn&#x27;t approved this. Automating their internal endpoints is a gray area under their terms, and it&#x27;s your account that&#x27;s at risk, so use your own judgment.<br>- It never emails your subscribers. A post only reaches anyone&#x27;s inbox when you click Publish in Substack. When it updates a post that&#x27;s already published, it sends the same request as the editor&#x27;s Update button, with email turned off.<br>This project isn&#x27;t affiliated with Substack.<br>You&#x27;ll need a blog with its posts as Markdown files in a GitHub repo, and a Substack publication you can post to.<br>- Log in to substack.com in your browser.<br>- Open the developer tools with Ctrl+Shift+I on Windows and Linux, or ⌥+⌘+I on a Mac. In Safari, you&#x27;ll have to turn on Settings → Advanced → &quot;Show features for web developers&quot; first.<br>- Find the cookies for substack.com:<br>- Chrome, Edge, Brave: Application tab → Storage → Cookies → https://substack.com<br>- Firefox: Storage tab → Cookies → https://substack.com<br>- Safari: Storage tab → Cookies → substack.com<br>- Click the substack.sid row and copy its full value from the panel below the table. It should start with s%3A. Don&#x27;t copy it straight from the table, because long values get cut off there.<br>That&#x27;s the only cookie you need.<br>In your blog&#x27;s repo on GitHub, go to Settings → Secrets and variables → Actions → New repository secret. Call it SUBSTACK_COOKIE and paste in the value.<br>If you have the GitHub CLI, you can do this from your blog&#x27;s folder instead. It&#x27;ll prompt you for the value, so the cookie doesn&#x27;t end up in your shell history:<br>gh secret set SUBSTACK_COOKIE<br>Create .github/workflows/substack-mirror.yml in your blog&#x27;s repo, paste this in, and put in your own two URLs:<br>name: Substack mirror<br>on:<br>push:<br>branches: [main] # your default branch<br>workflow_dispatch:<br>inputs:<br>slug:<br>description: &quot;Post to mirror now (leave empty to just check your setup)&quot;<br>required: false<br>schedule:<br>- cron: &quot;0 14 * * 1&quot; # Mondays: fails, and GitHub emails you, if your Substack cookie has expired<br># One run at a time, so two quick pushes can&#x27;t both create a draft for the same post.<br>concurrency:<br>group: substack-mirror<br>cancel-in-progress: false<br>permissions:<br>contents: read<br>jobs:<br>mirror:<br>runs-on: ubuntu-latest<br>steps:<br>- uses: actions/checkout@v5<br>- uses: donchuru/substack-mirror@v1<br>with:<br>cookie: ${{ secrets.SUBSTACK_COOKIE }}<br>substack-url: https://you.substack.com # ← your Substack<br>blog-url: https://example.com # ← your blog<br>slug: ${{ inputs.slug }}<br>substack-url is your newsletter&#x27;s address, the one in your address bar when you&#x27;re on your newsletter&#x27;s home page. That&#x27;s something like https://you.substack.com, or your custom domain if you have one. It&#x27;s not your profile page (substack.com/@you). You have to set this because a lot of accounts have more than one publication. Substack makes a personal one for you when you sign up, and it&#x27;s often not the one you actually write in.<br>blog-url is your blog&#x27;s address. It&#x27;s used for the links back to your posts.<br>If your default branch is called master, change branches: [main] to match. Then commit the file and push it.<br>On GitHub, go to Actions → Substack mirror → Run workflow, leave the slug blank, and click Run workflow. Once it&#x27;s done, the log should say something like this:<br>Signed in to Substack as Ada; posts will go to https://you.substack.com<br>Hugo blog: 42 posts in content/posts; links look like https://example.com/posts/{slug}/<br>If it picked the wrong generator or folder, or the links don&#x27;t look like your post URLs, take a look at Configuration.<br>Push a new post. In about a minute you&#x27;ll see a draft in your Substack dashboard, and the run&#x27;s summary page links straight to it. Look it over, then publish it from Substack like you normally would. Your subscribers get the email when you click Publish.<br>After that, every edit you push to the post will update it on Substack.<br>If you want to mirror a post that&#x27;s already on your blog without editing it, click Run workflow again and type in its slug. That&#x27;s the last part of the post&#x27;s URL, which is usually its file or folder name.<br>Everything is set through the action&#x27;s inputs, in the with: block of the workflow.<br>| Input | Required | What it does |<br>|---|---|---|<br>| cookie | yes | Your substack.sid cookie, from a secret. |<br>| substack-url | yes | The publication to post to. |<br>| blog-url | yes | Your blog&#x27;s address, used for links back to your posts. |<br>| preset | no | hugo, jekyll, astro or eleventy. If you leave it out, it&#x27;s worked out from your repo. |<br>| posts-dir | no | The folder your Markdown posts are in. Defaults to the preset&#x27;s. |<br>| static-dir | no | The folder that image paths starting with / point into. Defaults to the preset&#x27;s. |<br>| permalink | no | Your post URL pattern, using {slug}, {year}, {month} and {day}. Defaults to the preset&#x27;s. |<br>| since | no | Only mirror posts dated on or after this date ( YYYY-MM-DD). |<br>| footer | no | By default ( true), each post ends with &quot;Originally published at example.com&quot; and a link to the original. Set it to false to leave that out. |<br>| dry-run | no | Set it to true to see in the log what would happen, without changing anything on Substack. |<br>| slug | no | Mirror just this one post. The example workflow fills it in from the Run workflow form. |<br>substack-mirror figures out which generator you&#x27;re using by looking for one of these files in your repo. Then it assumes the same folders and URLs as that generator&#x27;s official blog starter:<br>| Preset | Recognized by | Posts folder | Static folder | Post URLs |<br>|---|---|---|---|---|<br>| hugo | hugo.toml (.yaml, .json) or archetypes/ | content/posts | static | /posts/{slug}/ |<br>| jekyll | _config.yml | _posts | the repository root | /{year}/{month}/{day}/{slug}.html |<br>| astro | astro.config.* | src/content/blog | public | /blog/{slug}/ |<br>| eleventy | eleventy.config.* or .eleventy.js | content/blog | public | /blog/{slug}/ |<br>If your site is set up differently, just set whichever input doesn&#x27;t match. For example, for a Hugo site with /:year/:slug/ permalinks:<br>permalink: /{year}/{slug}/<br>An easy way to check your URL pattern is to open the first draft it creates and click the &quot;Originally published at&quot; link at the bottom. If it opens your post, you&#x27;re good. A dry run prints the same link.<br>If you use some other generator, you&#x27;ll need to set posts-dir, static-dir and permalink yourself.<br>A post is either a .md or .markdown file in your posts folder, or a folder with an index.md in it (a &quot;page bundle&quot;). Any images the post uses get uploaded along with it, and changing any file inside a bundle counts as changing the post.<br>Only posts that changed in a push get mirrored. That includes old posts, so if you edit something from your archive, it&#x27;ll show up on Substack as a new draft. Set since if you don&#x27;t want that.<br>A post gets skipped if it has draft: true or published: false, has substack: false, has no title, or is dated in the future or before since. The log tells you why each one was skipped.<br>| Field | Used for |<br>|---|---|<br>| title | The Substack title. Required. |<br>| description | The Substack subtitle. |<br>| date, pubDate or publishDate | Skipping future posts, since, and {year}/{month}/{day} in links. Jekyll posts also get it from the file name. |<br>| slug | The post&#x27;s address. Defaults to the file or folder name, without Jekyll&#x27;s date prefix. |<br>| draft: true or published: false | Skips the post. |<br>| substack: false | Skips the post, so it only lives on your blog. |<br>The Substack post gets the same slug as your blog post, and that&#x27;s how substack-mirror finds it again next time. So if you change a post&#x27;s slug, the next push makes a brand new draft instead of updating the old one.<br>Most Markdown comes through fine: headings, paragraphs, bold, italic, strikethrough, links, inline code, code blocks, block quotes, bulleted and numbered lists, footnotes, horizontal rules and line breaks.<br>Images work too. Local images get uploaded to Substack, and image URLs are left as they are. If an image has &quot;title&quot; text, that becomes its caption.<br>Links starting with / get pointed at your blog. #section links also go to that section of the post on your blog, since Substack doesn&#x27;t have anchors to jump to.<br>A few things don&#x27;t carry over, and the run log will warn you about any post that uses them:<br>- Tables show up as plain text, because Substack doesn&#x27;t support them. You can use a screenshot of the table instead.<br>- Shortcodes and template tags ({{&lt; &gt;}}, {% %}) show up as plain text. MDX files (.mdx) are skipped completely.<br>- Raw HTML like &lt;iframe&gt;, &lt;details&gt; or embed codes gets dropped.<br>- An image in the middle of a sentence shows up as just its alt text, so put images on their own line.<br>You can also run substack-mirror from the command line. You&#x27;ll need Python 3.10 or newer.<br>pipx install git+https://github.com/donchuru/substack-mirror<br>In your blog&#x27;s folder, copy .env.example to .env and fill it in. Make sure .env is in your .gitignore, since it has your cookie in it. Then run it from that folder:<br>substack-mirror check-auth                                 # test your cookie and settings<br>substack-mirror sync --slug my-first-post --dry-run        # show what would happen<br>substack-mirror sync --slug my-first-post                  # mirror one post<br>substack-mirror sync --from HEAD~1                         # mirror the posts changed in the last commit<br>Every setting works as a flag (--blog-url) or an environment variable (SUBSTACK_MIRROR_BLOG_URL). Run substack-mirror sync --help to see them all. The one exception is the cookie. It can only come from the environment or .env, never from a flag, so it stays out of your shell history.<br>You can do a dry run without a cookie. It works offline and shows you how each post will convert. With a cookie, it&#x27;ll also tell you whether each post would create a new draft or update an existing one.<br>If you&#x27;re not using GitHub Actions, install it with pip, pass the same settings as environment variables, and run substack-mirror sync --from &lt;previous commit&gt; --to &lt;this commit&gt;. On GitLab CI, for example, that&#x27;d be --from &quot;$CI_COMMIT_BEFORE_SHA&quot; --to &quot;$CI_COMMIT_SHA&quot;.<br>Your cookie will expire at some point. Substack sessions usually last a long time, but they end if you sign out of Substack in that browser or if Substack resets them. The workflow checks your cookie every Monday, so when it stops working, that run fails and GitHub emails you. To fix it, just redo steps 1 and 2 of the quick start.<br>GitHub pauses scheduled workflows in public repos after 60 days without any activity. They&#x27;ll email you when that happens, and you can turn the workflow back on from the Actions tab.<br>@v1 always points to the latest 1.x release, so you get fixes automatically.<br>| Problem | Fix |<br>|---|---|<br>| &quot;Substack rejected the cookie&quot; | Your cookie expired, or it didn&#x27;t get copied in full. Grab a fresh substack.sid value and update the secret. |<br>| &quot;Set substack-url…&quot; or &quot;no publication at…&quot; | The error message lists the publications on your account. Set substack-url to one of them. |<br>| &quot;Couldn&#x27;t tell which blog generator…&quot; or &quot;The posts folder … doesn&#x27;t exist&quot; | Set preset or posts-dir. |<br>| The &quot;Originally published at&quot; link goes to a 404 | Set permalink so it matches your site&#x27;s post URLs. |<br>| An image is missing | Make sure the image is on its own line. Also check that the file is actually in the repo, at a path relative to the post&#x27;s file (or inside static-dir if the path starts with /). |<br>| Nothing happened after a push | Only posts that changed get mirrored, and the run log says why each post was skipped. Also double-check the branch name under on: push. |<br>| A post showed up twice | Either its slug changed or two runs overlapped. Make sure you kept the concurrency block from the example workflow. |<br>| Some other error from Substack | Substack might have changed something on their end. Please open an issue and include the run log. Errors never include your cookie, so the log is safe to share. |<br>Why not just use Substack&#x27;s import feature? It&#x27;s a one-time manual import, so it won&#x27;t update your posts when you edit them.<br>Why not use Substack&#x27;s official API? Their developer API only lets you read public profile data. There&#x27;s no way to publish with it.<br>Is this bad for SEO? Substack doesn&#x27;t let you set a post&#x27;s canonical URL to another site, so search engines will see two copies. The link back to your blog helps them find the original. It&#x27;s also worth making sure your blog&#x27;s pages declare their canonical URL, though most themes already do that.<br>Will it copy over my old posts? Not by itself. If you want an old post on Substack, run the workflow manually with its slug and it&#x27;ll show up as a draft. Just know that publishing it will email your subscribers and date the post today.<br>Can it publish new posts automatically, so I don&#x27;t have to click anything? No, and that&#x27;s on purpose. You can&#x27;t unsend an email, so someone should look at every post before it goes out.<br>What about paid posts, sections or tags? New drafts are free posts for everyone, not in any section, with no tags. If you want something different, change it in Substack before you publish. Later updates only touch the title, subtitle and text, so whatever you set there stays put.<br>Every time you push, substack-mirror asks git which files changed and figures out which posts they belong to. Then, for each post, it:<br>- reads the front matter<br>- rewrites the Markdown so it works on Substack (making links absolute, fixing local image paths and handling line breaks)<br>- converts it to Substack&#x27;s document format using python-substack, uploading images as it goes<br>- looks for a Substack post or draft with the same slug<br>- creates a new draft if there isn&#x27;t one. If there is, it saves the new version, and if the post is already published, it does what the editor&#x27;s Update button does (with email turned off).<br>Issues and pull requests are welcome. To get set up:<br>git clone https://github.com/donchuru/substack-mirror &amp;&amp; cd substack-mirror<br>python3 -m venv .venv &amp;&amp; .venv/bin/pip install -e &quot;.[test]&quot;<br>.venv/bin/pytest<br>All the code that talks to Substack lives in src/substack_mirror/substack.py, so if Substack changes something, that&#x27;s probably where the fix goes.<br>MIT. Built on python-substack.<br>Substack Mirror is not certified by GitHub. It is provided by a third-party and is governed by separate terms of service, privacy policy, and support documentation.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Joint statement from Anthropic and OpenAI on recent advances in cryptography
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1222 points ·
+    816 comments ·
+    aghuang
+  </div>
+
+  <div class="meta">
+    anthropic.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #41
+  </div>
+
+  <div class="links">
+    <a href="https://www.anthropic.com/news/joint-statement-cryptography">Original article</a> · <a href="https://news.ycombinator.com/item?id=50775641">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.<br>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.<br>We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.<br>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.<br>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Plastic disk force chain simulator
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    43 points ·
+    14 comments ·
+    qtk8
+  </div>
+
+  <div class="meta">
+    forcechains.jkool.dev
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #28
+  </div>
+
+  <div class="links">
+    <a href="https://forcechains.jkool.dev/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50765469">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.<br>You can add disks or increase pressure and see how the force redistibutes itself through the pile.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Anonymous Lean proof of resolution of singularities
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    31 points ·
+    8 comments ·
+    fireflysentinel
+  </div>
+
+  <div class="meta">
+    math.ias.edu
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · New #22
+  </div>
+
+  <div class="links">
+    <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50790089">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Ask HN: Any Prompt Injection?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    4 points ·
+    2 comments ·
+    NeOchenHorosho
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50787779">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">As we step into the era of AI agents, it seems like prompt injection should have become a main concern. But I feel like for the last half of the year I&#x27;ve noticed fewer headlines about prompt injection and much more about LLM curated cyber attacks and agent breaches.<br>Why is there no widespread discourse on prompt injection? What are your thoughts?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    gwu78
+  </div>
+
+  <div class="meta">
+    reuters.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50790346">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
