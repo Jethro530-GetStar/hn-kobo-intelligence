@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-10 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-10 AM · Generated 2026-12-10 08:15 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: blog.google, commonplace-technologies.github.io, nearauth.ai, news.ycombinator.com, nytimes.com, olo-desktop.com, openai.com, pablomurad.com, soghoian.net</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Ask HN: What are the best resources/examples for writing well?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    239 points ·
+    173 comments ·
+    mobiuscog
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #15 · Best #34
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50820868">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<br>Search is no longer useful, assuming it hasn&#x27;t been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.<br>For anyone that doesn&#x27;t want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books / courses / sites / etc. that you would recommend ?<br>Short of going into education, and with the knowledge that &#x27;reading a lot&#x27; and &#x27;writing often&#x27; all help improve, where should we look to learn the &#x27;old ways&#x27; ?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    The internet needs new locks. Don&#x27;t let NSA pick them
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    643 points ·
+    217 comments ·
+    charlieok
+  </div>
+
+  <div class="meta">
+    soghoian.net
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #10
+  </div>
+
+  <div class="links">
+    <a href="https://soghoian.net/blog/internet-needs-new-locks/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50826306">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">AI has just exposed cracks in the encryption that protects the internet, and companies and governments everywhere now have to replace it. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won&#x27;t be the last time. Choosing the strongest options now can make future emergency replacements far less frequent. But the most influential advice on what to choose comes from NSA, an agency with a long history of staying quiet about weaknesses it knows about, and of planting its own. Its warnings come as hints, its current picks are often not the safest available, and it is now moving to keep the research behind them out of public view. Companies should look past NSA&#x27;s list to the options independent cryptographers trust most.<br>Updated to include new details reported by The New York Times.<br>What NSA said, and what it didn&#x27;t<br>On December 2, 2026, the NSA advised an immediate transition to post-quantum cryptography, after AI companies briefed the U.S. government on weaknesses in deployed cryptography. On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet. No US government agency has named which algorithms are vulnerable, only which ones are still safe. Press reports have started to fill in some of the gaps. According to The New York Times, Anthropic researchers believe that it would cost hundreds of millions to billions of dollars to carry out the attack.<br>NSA&#x27;s list of approved algorithms only includes elliptic curves that are 384 bits or more, which cryptographers now widely read as a sign that 256-bit curves are broken or much weaker than we thought. Mozilla says it understands there has been a substantial advance in codebreaking of at least one widely deployed public-key system, and names the most common 256-bit curve as weaker. Google announced that Chrome will stop trusting website encryption certificates that use that curve on March 15, 2027.<br>The signs were there as far back as 2015. Researchers said then that NSA might have a faster way to work out the secret keys behind 256-bit elliptic-curve encryption, but without a smoking gun, few took the possibility seriously. Alfred Menezes, a veteran elliptic-curve cryptographer, now speculates that the signs fit an attack that would make the elliptic curves protecting most of today&#x27;s web traffic and messaging trillions of times easier to break than they were designed to be.<br>Locking down the research will push it onto foreign AI<br>The recent elliptic-curve findings won&#x27;t be a one-off. They are an early sample of what AI-assisted research can do, and every new generation of models is more capable than the one before. NSA&#x27;s response has been to lock the research down. At its request, Google, OpenAI and Anthropic have paused AI-driven cryptography work, and the labs say they are withholding their methods and discovery timelines. NSA is also reportedly weighing rules that would require security clearances for cryptography research that uses frontier AI, give the agency a first look at significant codebreaking findings, and limit what commercial AI users can probe. Anthropic has since barred its customers, even vetted security professionals, from using its models to develop new or improved codebreaking methods.<br>That may slow the frontier labs, but it won&#x27;t stop the outside experts who relied on their tools. Cryptographers around the world are not going to shelve their research because NSA persuaded a handful of American companies to strip codebreaking features out of their products. AI has become a standard research tool, in cryptography as in every other field, and the best scientists will not go back to working without it. They will move to freely downloadable open-weight models, many of them Chinese, which tend to trail the frontier by months, not years. No US agency can stop researchers around the world from aiming those models at the same problems.<br>That shift will harm national security in ways that Washington policymakers likely haven&#x27;t considered. AI companies routinely use what people type into their chatbots and online services to train their next models. Mathematicians have already raised concerns that ideas they worked through in conversations with an AI company&#x27;s chatbot may have helped that company claim a major discovery of its own. Pushing the world&#x27;s cryptographers, Americans included, onto those platforms would hand Chinese AI firms a steady supply of some of the most valuable expertise there is, which they could then use to make their models better at this kind of work. Researchers can limit that risk by downloading open-weight models and running them on their own computers, or by using American cloud companies that host the same Chinese models, so their work never reaches the firms that built them. But many will take the easier route of using the Chinese AI companies&#x27; services. For a policy meant to protect national security, that would be a self-inflicted wound.<br>Allied governments also won&#x27;t wait on Washington. Encryption protects their markets, power grids and armed forces just as much as America&#x27;s. If the frontier labs shut out everyone without an NSA-granted clearance, including foreign agencies and independent researchers, those countries will presumably embrace open-weight models instead, whether Chinese, European or otherwise.<br>Choosing encryption is a bet on the future<br>Many methods of encryption rest on two basic choices: which algorithm to use, and how large a key to use with it. Most algorithms come in a few key sizes. Choosing a larger key size makes the algorithm harder to attack, but it costs more in computation, bandwidth and battery, and sometimes requires more expensive hardware. On a busy web server or a cheap smart card, those costs add up.<br>Few of these choices are made by the engineers building a product. They are made upstream: by standards organizations such as NIST and the IETF, which decide which algorithms and key sizes are allowed; by the designers of widely used protocols; and by the developers of encryption software libraries used by other developers to add pre-built encryption functionality to their software and hardware. These gatekeepers try to deliver a reasonable amount of security. They estimate how much work the best known attack would take, then add a safety margin for the even better attacks researchers are likely to find in the future. The goal is to require so much work that no computer that could ever be built would finish the job. For well-chosen encryption, a billion computers each making a billion guesses a second would need hundreds of times the age of the universe.<br>It is a lot like designing a bridge. Engineers choose materials for the loads they expect, plus a safety margin. If the loads turn out heavier than anyone predicted, or the steel turns out weaker, the margin can vanish.<br>Encryption fails in the same two ways. A new kind of computer can be built. For more than 30 years, it has been known that a large enough quantum computer would break most of today&#x27;s public-key encryption; the only open question is when one will be built. Or cryptographers can find a shortcut: an attack far better than the best one previously known, which quietly shrinks the safety margin of every system built on that algorithm. The second kind of failure appears to be what happened here.<br>AI means encryption needs a bigger crumple zone<br>AI-driven codebreaking may undermine the traditional way of choosing encryption. The gatekeepers have aimed for adequate security: enough margin to absorb the steady, predictable progress of codebreaking research, as each generation of attacks shaves a little more off an algorithm&#x27;s strength. That worked when big mathematical breakthroughs arrived once a decade. If they start arriving every year or even every month, nobody can say which algorithm falls next.<br>So the margin has to grow. Cars have crumple zones, deliberately engineered to absorb the force of a crash so the passengers survive. Encryption needs a far bigger one, for two reasons. It is insurance against breakthroughs no one can see coming. And replacing the cryptography the whole economy runs on is slow, costly and difficult. Building in the biggest margin possible now is far cheaper than scrambling to replace algorithms one at a time as each new AI model finds another weakness.<br>Both reasons lead to the same conclusion: choose the most robust algorithms available, not merely adequate ones. That costs some speed today, with bigger keys and slower connection setup, but it buys protection that lasts longer and spares the global economy repeated, expensive migrations.<br>History suggests the industry is slow to respond even when the cracks start to show. When cryptographers have suspected that NSA found a weakness, the entire technology ecosystem, from standards bodies and library maintainers to the companies shipping products, has usually kept using the suspect algorithms rather than moving to larger keys or abandoning them, because switching is expensive and there was never a smoking gun. That may be what happened with 256-bit curves after 2015.<br>After Snowden, the industry chose safer, bulk encryption<br>Before Edward Snowden blew the whistle, internet companies simply weren&#x27;t encrypting very much. Encryption was mostly reserved for logins and credit card numbers, partly because companies believed encrypting billions of connections would cost too much computing power. Google didn&#x27;t even encrypt the traffic flowing between its own data centers, because it considered the fiber cables connecting its data centers to be safe. An NSA slide later published by The Washington Post pointed to the spot where Google&#x27;s encryption stopped, with a hand-drawn smiley face and the note that web encryption was &quot;added and removed here!&quot;<br>In 2013, the Snowden disclosures showed NSA collecting data in bulk at enormous scale, including by tapping exactly those private fiber links. Google said afterward that encrypting that traffic became a top priority, and much of the industry set out to encrypt everything. That required algorithms that deliver strong security at scale, which is why elliptic-curve cryptography, with its compact 256-bit keys, became so popular: it matches the security of older RSA encryption with much smaller keys and far less work. That made it practical to create a fresh key for every connection, so that a server key stolen later can&#x27;t unlock traffic recorded earlier.<br>Snowden also changed what kind of encryption security experts wanted. Out went complex, committee-designed technology: sprawling systems with many moving parts for an attacker to probe, and lots of configurable settings, some good, some bad and some very dangerous. Cryptographers call the dangerous ones footguns: features that make it easy to shoot yourself in the foot.<br>In came opinionated encryption that ships in its most secure state and protects developers from their own mistakes. For example, many ciphers require the software to attach a fresh, never-repeated number to every message, a bit like the serial number on a check. If a programmer slips up and reuses one even once, an attacker can forge messages. Some newer designs are built so that a repeat does little harm. A new generation of widely used tools, for VPNs, web browsing, messaging and file encryption, now takes this opinionated approach, with few or no settings to get wrong.<br>NSA drops hints, and the market doesn&#x27;t listen<br>In 2005, NSA told government agencies and their defense contractors to adopt a new family of encryption, built on elliptic curves. Ten years later, in August 2015, it abruptly reversed course: companies that hadn&#x27;t switched yet were told not to spend significant money doing so. Two cryptographers, Neal Koblitz and Alfred Menezes, wrote a whole paper, &quot;A Riddle Wrapped in an Enigma&quot;, reading between the lines of NSA&#x27;s announcement and cataloging the theories about what NSA knew. At the same time, NSA raised its minimum key sizes, retiring the 256-bit curves the rest of the industry was busy adopting.<br>That was a warning, but one so oblique that almost nobody acted on it. Most companies and government agencies kept building on 256-bit curves for the next decade. They were included in many popular standards, including the one that secures web browsing, and because they offered high performance, they were usually the curves that got adopted. If the December advisory means what it appears to mean, they adopted what NSA was subtly signaling was weak.<br>Part of the problem is the format. NSA issues its guidance as &quot;use this,&quot; not &quot;don&#x27;t use that.&quot; NSA&#x27;s standards list what is approved. It is left as an exercise for the reader to work out which widely used algorithms are missing from the list, including ones NIST still approves. That is no way to give the public clear advice. But part of the problem is also the audience. A warning buried in an approved list only reaches people who are looking for one.<br>The format is likely deliberate, and a symptom of NSA&#x27;s conflicting missions: it is charged both with protecting American communications and with breaking into everyone else&#x27;s. NSA&#x27;s defensive cybersecurity job is to protect classified systems, which are run by agencies and defense contractors subject to its rules. An approved list is all those organizations need. Everyone else in the world, the targets of NSA&#x27;s offensive mission included, gets no clear warning that would push them to upgrade.<br>NSA has sabotaged an encryption standard before<br>NSA has done worse than send quiet signals. It has actively undermined the security of a public standard, and that weakened standard spread widely through products used by American businesses and government agencies. We still don&#x27;t know whom NSA meant to target. The case is the confusingly named Dual_EC_DRBG, an NSA-designed random number generator that NIST approved as a standard in 2006.<br>Microsoft researchers flagged the possible backdoor in 2007, but didn&#x27;t have a smoking gun proving it. Then, in 2013, a New York Times/ProPublica report quoted leaked NSA memos indicating that the agency had engineered the weakness and pushed the standard through.<br>NSA got NIST to publish a standard with a backdoor. Even before that, it had struck a $10 million deal with RSA to make Dual_EC the default in its widely used encryption library, which other companies built into their own products. (Yes, that RSA: the company whose name is still on the security industry&#x27;s biggest annual conference.) RSA denied knowingly weakening its products, though not the payment itself.<br>Then there&#x27;s Juniper, a big maker of corporate firewalls and VPNs. In 2008 it added Dual_EC to its products, reportedly because the Pentagon, NSA&#x27;s parent agency and a major customer, insisted on it. Juniper later told a researcher only that it had added Dual_EC to meet a &quot;customer requirement,&quot; and in 2020 admitted to Congress that it had never looked into why. Juniper didn&#x27;t use the value published in the NIST standard, the one suspected of hiding NSA&#x27;s backdoor; it swapped in a value of its own. Juniper has never explained where that value came from. In 2012, according to the academic analysis, hackers working for the Chinese government, investigators reportedly concluded, broke into Juniper&#x27;s corporate systems and swapped a value of their own into the software Juniper distributed to customers, letting those hackers decrypt VPN traffic going over the internet. In effect, the US government helpfully got the backdoor installed, and China changed the locks.<br>Nor is there any sign that NSA has stopped. After Snowden, a panel appointed by President Obama recommended that the government never subvert or weaken commercial technology or encryption standards, but the White House never publicly adopted that advice. Instead, according to former officials who spoke to Reuters, NSA wrote new internal rules for seeking backdoors, and a former senior NSA official said the effort continues because that kind of access is seen as too valuable to give up.<br>When reporters working from Snowden&#x27;s leaked files exposed NSA&#x27;s manipulation of NIST to push a sabotaged standard, NIST&#x27;s standing among cryptographers took a heavy blow, and NIST brought in outside experts to review how it writes encryption standards. NSA, by contrast, has never publicly explained what it did, or owned up to the serious damage it caused to American cybersecurity along the way. When Congress investigated in 2018, NSA said it had written a &quot;lessons learned&quot; report about Dual_EC and the Juniper incident. It never turned the report over, and later said it couldn&#x27;t find it.<br>A backdoor doesn&#x27;t care who it was built for. This is why many cryptographers have long treated NSA as a skilled adversary rather than a neutral adviser: when it touches public standards, it has acted as a saboteur, deliberately breaking the protections everyone else relies on. Whether NSA is quietly sitting on flaws it already knows about or on flaws it planted itself, no one should rely on its recommendations alone.<br>NSA&#x27;s quantum-resistant encryption pick is fast, but not the safest bet<br>For the new, quantum-resistant way of setting up encrypted connections, NSA recommends an algorithm called ML-KEM, designed by a mostly European team of academic and industry cryptographers and standardized by NIST in 2024. On paper, that guidance covers only systems that store classified data. In practice it carries far more weight. Amid the scramble over AI-discovered flaws, NSA is one of the few bodies known to have been briefed on what the AI companies actually found, so its list looks like the only informed one, and vendors will adopt it. That would be a mistake. NSA now controls what the world gets to know about the AI companies&#x27; discoveries, and presumably about whatever its own codebreakers have found over the decades. Holding the most information does not make it a trustworthy guide, and an agency that has sat on what it knows before has not earned the right to be followed without question in a moment of panic.<br>Some cryptographers don&#x27;t like NSA&#x27;s choice. ML-KEM is fast and compact because its math follows a neat, repeating pattern, and codebreakers hunt for patterns. In late November, Anthropic researchers published new quantum attacks aimed at this kind of patterned math. They don&#x27;t work against ML-KEM as deployed, but as a saying inside NSA goes, attacks always get better; they never get worse.<br>The more conservative alternative, FrodoKEM, developed mainly at Microsoft Research with academic collaborators, avoids that pattern. Germany&#x27;s and France&#x27;s national cybersecurity agencies both recommend it for data that has to stay secret for a long time, and Germany&#x27;s agency started the effort that made it an international standard in 2026, alongside ML-KEM. The main costs are size and speed: its keys are about 14 times larger, and it is somewhat slower, which adds some overhead to every secure connection. Those costs are worth paying as insurance against a second forced migration. In many settings, the extra size and time go unnoticed: encrypting backups and stored files, linking offices over a VPN, or protecting secrets that must stay safe for decades all involve setting up relatively few connections.<br>The bigger obstacle today is support. No major web browser supports FrodoKEM, and only a handful of encryption libraries include it. That is a reason to start pushing for it now. Governments buying technology in bulk, and the companies that set the defaults in browsers and libraries, can make it routine well before the next forced migration.<br>Signatures: NSA skips the safest option<br>Digital signatures prove that software updates, firmware and websites are genuine. NSA&#x27;s main post-quantum pick, ML-DSA, designed by largely the same European-led team as ML-KEM, is built on the same structured math as ML-KEM and shares its risk.<br>The safest option, SLH-DSA, designed by an international team of cryptographers, is built only from hash functions, the most thoroughly studied tools in cryptography. If the hash function holds, so does the signature. Its signatures are bigger and slower, but for signing software updates that hardly matters. NIST approved both in 2024, but NSA, which decides which of NIST&#x27;s options the government&#x27;s most sensitive systems must use, left SLH-DSA off its list.<br>For software and firmware, NSA instead allows two older hash-based schemes, LMS and XMSS. Both are textbook footguns: the signer must never reuse an internal counter. A restored backup, a cloned server or a badly timed crash can do exactly that, and an attacker can then forge signatures. Cryptographers have warned about this for years. SLH-DSA exists so that nobody has to manage it.<br>Europe can set its own course<br>Europe is in the middle of a broad push to depend less on American technology, from cloud computing, communications and payments to AI. Encryption belongs on that list. European officials and commentators often talk as if the continent has already lost the AI race for good, but in cryptography, Europe has a great story to tell. Much of the encryption the world runs on was invented by European experts. AES, the cipher that protects most of the world&#x27;s stored and transmitted data, came from two Belgian cryptographers, and the hash function SHA-3 from a Belgian-Italian team; both won open NIST competitions. In the post-quantum contest the pattern held: ML-KEM, ML-DSA and SLH-DSA all came from teams based largely at European universities and companies, and two other NIST picks, Falcon and HQC, came from mostly French teams.<br>When an algorithm comes out of a university or research lab and is picked apart in public, the designers&#x27; nationality matters far less than who decides which ones to trust. ML-KEM, for example, was designed mostly by Europeans, but that doesn&#x27;t make it the safest choice. Algorithms built inside an intelligence agency are a different matter: there, who designed them, and why, can matter a great deal, as Dual_EC showed. What counts is that Europe also has capable defensive cybersecurity agencies that test and certify encryption, and they are already making their own calls. Germany&#x27;s BSI, France&#x27;s ANSSI and the Netherlands&#x27; NLNCSA have backed FrodoKEM as the conservative choice, and BSI started the effort to make it an international standard. Rather than decoding NSA&#x27;s hints or adopting its picks wholesale in the rush that followed the recent AI discoveries, European governments and companies can publish their own list, with a bigger margin than NSA&#x27;s, and much of the world is likely to follow.<br>Build the crumple zone now<br>AI will keep finding cracks, so what replaces today&#x27;s encryption matters, and that choice is harder than it should be. There is still no clear official account of what is actually broken, because NSA is keeping what it knows to itself. Its record of sabotage, and its habit of signaling through hints and lists rather than plain warnings, leave even experts guessing whether its advice is meant to protect them and what it is leaving unsaid. With no clearer answers coming, the safest course is to build in the biggest crumple zone we can, choosing the strongest, openly vetted options now rather than uncritically following NSA&#x27;s list. That means fewer emergencies later, and less dependence on an agency whose guidance can&#x27;t be taken at face value.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Show HN: NearAuth – Your phone being next to your laptop is the second factor
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    19 points ·
+    17 comments ·
+    blue2factor
+  </div>
+
+  <div class="meta">
+    nearauth.ai
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #14
+  </div>
+
+  <div class="links">
+    <a href="https://nearauth.ai/continuous-authentication">Original article</a> · <a href="https://news.ycombinator.com/item?id=50829555">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Continuous authentication that nobody notices.<br>Sign-in proves who walked in. Continuous authentication keeps checking that they&#x27;re still there. NearAuth.ai does it with something every employee already carries: their own phone, next to their own computer, checked by our server all day. There&#x27;s nothing to type, nothing to approve, and nothing to profile.<br>What is continuous authentication?<br>Most sign-in, MFA included, is a single check at the door. Once it passes, the session is trusted until it times out, often for hours or days. Continuous authentication keeps checking during the session, so trust ends when the reason for it ends.<br>The gap it closes<br>A computer left unlocked at a desk, a laptop opened by someone else at home, a session kept alive long after its owner left. One check at sign-in can&#x27;t see any of these.<br>Why it matters now<br>Attackers increasingly skip the front door: they talk their way past the sign-in, or use a session that&#x27;s already open. What happens after sign-in is where much of today&#x27;s risk is.<br>Ways to do continuous authentication<br>|  | Short timeouts and re-prompts | Behavioral biometrics | NearAuth.ai presence |<br>|---|---|---|---|<br>| How it checks | Asks the person to sign in or approve again | Profiles how the person types and moves the mouse | Checks that their own phone is next to their own computer |<br>| Prompts during the day | Many | None, until it&#x27;s unsure | None at the desk |<br>| Notices when the person walks away | Only at the next timeout | Only once someone else starts typing | Yes, when the phone leaves |<br>| Collects personal behavior data | No | Yes, typing and mouse patterns | No |<br>| False alarms | Few, but constant interruptions | Can drift with injury, stress or a new keyboard | Bluetooth must be on; phone left at home means using fallback methods |<br>Behavioral biometrics can catch a different person at a keyboard that&#x27;s already unlocked, which presence alone can&#x27;t. We chose presence because it needs no profile of anyone, and we add a few targeted checks, below, for the cases presence doesn&#x27;t cover.<br>How NearAuth.ai does it<br>Pair once<br>Each employee installs the NearAuth.ai app on their phone and computer and pairs them. Each device&#x27;s key is kept in its secure hardware, and every request it makes is signed.<br>Checked all day<br>Over an encrypted Bluetooth link, the two devices keep proving to our server that they&#x27;re together. Google, Microsoft and your other apps let the person in with no prompt.<br>Walk away, access ends<br>When the phone leaves, NearAuth.ai stops vouching for that computer. Come back with the phone and access returns, again with no prompt.<br>Checks that go beyond proximity<br>- Locked screen or sleep. A computer that&#x27;s locked or asleep isn&#x27;t treated as in use.<br>- Someone else on the screen. On Windows, NearAuth.ai notices another user&#x27;s account or a Remote Desktop session, and your company decides whether to log it, ask for phone approval or block.<br>- Unusual sign-in locations. If a computer&#x27;s location jumps somewhere impossible, such as Boston and then Berlin ten minutes later, or comes through Tor, the owner approves on their phone before it keeps working. Your office and VPN networks are never flagged.<br>- A record you can trust. Every check is logged with the computer and the second it happened, so you can answer who was signed in, and when.<br>Works with Google Workspace, Microsoft 365 and Entra ID, and SAML and OpenID Connect apps, on iPhone, Android, Mac and Windows. See how it compares with MFA, or how it checks that a remote hire is really at the laptop.<br>Honest limits<br>NearAuth.ai needs its app on each employee&#x27;s phone and computer, with Bluetooth on. Presence shows that the employee&#x27;s phone is beside their computer, not who is typing; that&#x27;s why we add the checks above. And if someone is talked into signing in at their own desk with their own phone, no second factor can tell that apart from them doing it on purpose.<br>Privacy by design<br>No passwords, keystrokes, screenshots, GPS tracking or biometric data. Locations come from the computer&#x27;s IP address only. Fingerprint and face checks stay on the phone. See exactly what we collect and our security page.<br>Frequently asked questions<br>What is continuous authentication?<br>Continuous authentication keeps checking that the right person is at the device for the whole session, not only at sign-in. Traditional sign-in, MFA included, checks once and then trusts the session until it times out, even if the person has walked away.<br>How is continuous authentication different from MFA?<br>MFA adds a second check at sign-in, usually a code or a push approval. Continuous authentication is about what happens after sign-in. NearAuth.ai does both without prompts: the employee&#x27;s own phone being next to their own computer is the second factor, and it keeps being checked all day.<br>Is continuous authentication the same as behavioral biometrics?<br>No. Behavioral biometrics is one way to do it, by profiling how a person types or moves the mouse. NearAuth.ai doesn&#x27;t do that. It checks that the employee&#x27;s registered phone is physically next to their computer, which needs no profile of the person and records no keystrokes.<br>Does continuous authentication track employees?<br>NearAuth.ai learns whether an employee&#x27;s phone is near their computer, and the computer&#x27;s public IP address. It never collects keystrokes, screenshots, GPS location, passwords or biometric data, and Face ID or fingerprint checks stay on the phone.<br>What happens when someone walks away from their computer?<br>When the phone leaves, presence ends and NearAuth.ai stops vouching for that computer, so sign-ins that rely on it fail until the person comes back. When they return with their phone, access comes back without a prompt.<br>What if a computer signs in from an unusual place?<br>NearAuth.ai watches each computer&#x27;s public IP address. If it jumps somewhere impossible, such as Boston and then Berlin ten minutes later, or comes through Tor, the company can require the owner to approve on their phone before that computer keeps working. The company&#x27;s own office and VPN networks are never flagged.<br>Does it work with Google Workspace and Microsoft 365?<br>Yes. NearAuth.ai works with Google Workspace, Microsoft 365 and Entra ID, and SAML and OpenID Connect apps, with apps for iPhone, Android, Mac and Windows. People keep their Google or Microsoft account.<br>How much does it cost?<br>The Essential plan is free for up to 12 users, with no credit card. Advanced is $6 and Enterprise $9 per user per month.<br>Try it<br>Free for up to 12 people, no credit card. Most teams have their first five people running in about 15 minutes. For a larger team, book a 15-minute demo.<br>Christopher McLain, founder • chris@nearauth.ai • 607-238-3533</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Tell HN: Ten years ago I asked HN for help
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1521 points ·
+    260 comments ·
+    throwAwayXYZ69
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50805617">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">2016: https://news.ycombinator.com/item?id=13134183<br>2018: https://news.ycombinator.com/item?id=17745688<br>10 years ago today, I posted on here because I didn&#x27;t know what else to do. I graduated with a software engineering degree 3 months earlier and was back living with my parents. At first I mostly<br>applied to jobs in fields where I wanted to work, and within a couple of months I was applying to anything that would take me. I had a few offers early on, maintenance jobs in Java and PHP paying around 30k€ a year, barely enough to pay rent and eat. I turned them down and was starting to regret it as the as the rejections piled up.<br>I asked HN what to do, and most people said roughly the same thing: take any job, and see a doctor. I took the first part seriously. It took +250 applications, but in 2018 I came back to say things had gotten better: a job, my own tiny place, I&#x27;d lost weight and was exercising.<br>Getting a job and putting my life back on track helped a lot, but it didn&#x27;t cure the depression. Last year I finally followed the 2nd advice and sought medical help. I was diagnosed with ADHD and mild depression, and I&#x27;m being treated for both. I should have done it sooner. I read so much about ADHD overdiagnosis that I convinced myself getting assessed would just be looking for an excuse.<br>It&#x27;s easy to be nice to someone whose story has already worked out. In 2016 mine hadn&#x27;t, and people still took the time to write thoughtful replies, some with practical advice and some just offering to listen. A few offered to talk privately, and I took some of them up on it. I think about those conversations more than I expected to.<br>Today I&#x27;m a staff engineer, and a lot of my time goes into hiring and mentoring junior developers. The junior hiring problem was already there in 2016. Someone in my 2018 thread pointed out that a lot of companies didn&#x27;t have the bandwidth to train new grads and would rather hire someone with four years of experience. AI has given companies another reason to avoid hiring juniors, but the reluctance itself isn&#x27;t new.<br>I don&#x27;t buy that junior developers are no longer needed. The juniors I work with get things done with AI tools faster than I ever could at that stage. They can also go the wrong way faster, and catching that is increasingly what mentoring looks like: helping people use the tools without outsourcing the learning that makes them good engineers. If you&#x27;re hiring and have the room, AI is a reason to get more juniors, not an excuse to stop.<br>I ended my 2018 post with &quot;be kind when you can&quot;, and I still stand by that. I know this is survivorship bias talking, and not everyone&#x27;s story turns out like mine. I don&#x27;t have a formula. I just know that talking to people made a difference for me.<br>If you&#x27;re somewhere tonight feeling stuck and worried about what comes next, reach out to someone. It doesn&#x27;t have to be a big speech or even a coherent explanation of how you feel. I did it ten years ago, and people answered. Some of them stayed with me for 10 years.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    VHS-Era Law May Protect Internet Privacy, Supreme Court Rules
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    chrononaut
+  </div>
+
+  <div class="meta">
+    nytimes.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50831378">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Nano Banana 3
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1285 points ·
+    585 comments ·
+    ollin
+  </div>
+
+  <div class="meta">
+    blog.google
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #37
+  </div>
+
+  <div class="links">
+    <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50810966">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Nano Banana 3 brings precise creative control to your images<br>Last updated on December 9, 2026<br>Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the past year, introducing more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits.<br>Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds.<br>Here are all the new capabilities that are available within the model. Try Nano Banana 3 today in the Gemini app, Google AI Studio / the Gemini API, Gemini for business, Google Flow, and more. Availability and specific features will vary by product.<br>What’s new in Nano Banana 3?<br>Nano Banana 3 has a better understanding of what&#x27;s in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces. That means you can change one piece at a time, instead of starting over every time you want something different.<br>- Isolate anything with a tap or prompt: Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description. This lets users target and edit a single object while keeping the rest of the scene completely untouched.<br>Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others.<br>Color and font control: Recolor an object with a specific hex code, or restyle text by naming a font.<br>Make any background transparent: Create stickers, icons, and assets on transparent backgrounds, or pull subjects out of existing images.<br>- Live editable text and scene-aware effects: Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects, giving you layered, customizable files instead of flat images.<br>- Fully editable text: Rewrite, restyle, or reposition copy directly inside the vector file.<br>- Adaptive scene effects: Shadows shift dynamically, labels conform to curved surfaces, and reflections react to background elements like water.<br>What’s improved in Nano Banana 3?<br>We also worked on the things you rely on most, wherever you use Nano Banana 3.<br>- Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same.<br>- Subject consistency: Keep characters and products recognizable from scene to scene.<br>- Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals.<br>- Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K.<br>- Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system.<br>- Real-world knowledge: Grounded in the Gemini model’s real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts.<br>- Aspect ratios: Adapt images to different aspect ratios.<br>Building with and for creatives<br>Nano Banana 3 was built to push the boundaries of design and creative development, amplifying human craft and serving as a tool for creators. We’ve listened to what creatives, builders, and designers need to help shape this model, and we’re excited to bring these capabilities directly into the products where they already live and work. We’re starting with integrations rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine, so users can explore even more freely within their existing workflows.<br>With spatial intelligence, native layering, and precise brand control, the model opens up new creative avenues across disciplines — from architecture and fashion to game design, typography, and beyond.<br>We’re collaborating closely with leading creatives across some of these domains, like ZHA and Temi Coker, to build with Nano Banana 3 in real-world creative workflows. We look forward to sharing more of what they create in the coming months.<br>What partners are saying<br>We’re already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. Here’s what early partners are saying:<br>Providing clear ways to verify content<br>As image models become more capable, we believe it’s critical to give people the tools they need to verify whether an image was created or edited with AI. Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials, making it possible to see a visual’s origin and edit history. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector.<br>Try Nano Banana 3<br>Starting today, Nano Banana 3 is rolling out globally:<br>- For everyone 1 : Try it in the Gemini app, Google Search, and Gemini Notebook. If you’re a Google AI Pro, Ultra, or AI Pro for Education subscriber, try it in the Google Pics app and inside Google Docs, Slides, and Drive.<br>- For creatives and designers: Try it in Google Flow with access to additional tools for Google AI Pro and Ultra subscribers, or try it in the creative tools you already use like Adobe, Comfy, Figma Weave, and many more.<br>- For builders: Try it in Google Antigravity, build with the Gemini API paid tier, and try it in Google AI Studio with a paid API key or if you’re a Google AI Pro or Ultra subscriber.<br>- For enterprises: Try it in Gemini for business via the API and rolling out to the agent, in the Google Pics app and inside Google Docs, Slides, and Drive for select Google Workspace Business and Enterprise subscriptions, and in Google Ads.<br>Nano Banana 3 turns image generation into a true editing workflow. We look forward to seeing how users push the boundaries of what’s possible.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Olo – A whole desktop for Linux, in the spirit of BeOS
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    148 points ·
+    93 comments ·
+    akka47
+  </div>
+
+  <div class="meta">
+    olo-desktop.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #53
+  </div>
+
+  <div class="links">
+    <a href="https://olo-desktop.com/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50829167">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Yellow tabs, a Deskbar, and a menu bar in every window.<br>Olo keeps what BeOS got right and adds what work in 2026 needs: a place for coding agents and the machines they run on, seven tiling layouts, five looks, and upgrades in place that keep every window open.<br>Everything you can see,<br>an agent can read.<br>Every Olo window is also a tree of named things, each with its place on the screen. Agents read it and act on it by name, through a documented command, on a screen of their own: never by guessing at pixels, and never with your pointer.<br>1000 ÷ 120 = 8.3. The sum on DeskCalc is the budget every frame in Olo is measured against: 8.3 milliseconds at 120 Hz. Point at a line of the tree, or at a key, to light one in the other.Tap “What It Reads” to see the boxes the tree names. Then turn on Agent view in the Deskbar to read this page the same way.<br>$ olo-screen tree agent<br>window 1 &quot;DeskCalc&quot; (olo.deskcalc) focused<br>Window &quot;DeskCalc&quot; at 53,66 266x238<br>Button &quot;7&quot; at 69,134 42x34<br>Button &quot;8&quot; at 117,134 42x34<br>Button &quot;9&quot; at 165,134 42x34<br>Button &quot;(&quot; at 213,134 42x34<br>Button &quot;)&quot; at 261,134 42x34<br>Button &quot;4&quot; at 69,174 42x34<br>Button &quot;5&quot; at 117,174 42x34<br>Button &quot;6&quot; at 165,174 42x34<br>Button &quot;×&quot; at 213,174 42x34<br>Button &quot;÷&quot; at 261,174 42x34<br>Button &quot;1&quot; at 69,214 42x34<br>Button &quot;2&quot; at 117,214 42x34<br>Button &quot;3&quot; at 165,214 42x34<br>Button &quot;+&quot; at 213,214 42x34<br>Button &quot;−&quot; at 261,214 42x34<br>Button &quot;0&quot; at 69,254 42x34<br>Button &quot;.&quot; at 117,254 42x34<br>Button &quot;⌫&quot; at 165,254 42x34<br>Button &quot;=&quot; at 213,254 42x34<br>Button &quot;C&quot; at 261,254 42x34<br>TextInput &quot;Expression&quot; value=&quot;1000/120&quot; at 75,82 222x36 focused<br>$ olo-screen click agent --role Button --name &quot;=&quot;<br>$ olo-screen tree agent --role TextInput<br>TextInput &quot;Expression&quot; value=&quot;8.33333333333333&quot; at 75,82 222x36<br>Read as structure<br>The tree reads Olo&#x27;s widgets, a web page&#x27;s text and fields, and GTK and Qt windows alike. Every action answers with what is on the screen after it, so an agent always acts on what is there now.<br>Never in your way<br>An agent works on a screen of its own, so nothing it does moves your pointer or takes your keyboard. Every action is kept in the screen&#x27;s history, to scrub back through or export as a video.<br>On a far host too<br>An agent on a remote machine can have a screen there, drawn in software where there&#x27;s no GPU, with no root. It costs no processor time at rest, and stops when the agent&#x27;s tab ends.<br>A place for coding agents, and the machines they work on.<br>Claude Code, Codex, Antigravity and Pi are part of the desktop here: persistent agent trees with verified resume, fork safety, scoped Passwords Vaults, remote Token Pool management and headless Agent Screens — on Olo Desktop and any Linux Wayland desktop (AppImage).<br>Olo Agent Armada<br>Persistent multi-user agent trees on local or remote Linux hosts over post-quantum CNSA 2.0 QUIC, with first-class support for Claude Code, Codex, Antigravity and Pi. Resumes verify the live conversation ID before sending a prompt, and /fork stays read-only until you click Adopt Tree.<br>Runs natively on Olo Desktop or standalone on any Linux Wayland desktop (AppImage).<br>$ oa tree up website --stagger-ms 2000<br>$ oa watch website --role lead<br>$ oa pool status<br>$ oa screen start qa-desktop --assign qa<br>More about Olo Agent Armada, which you can use without Olo.<br>Agent Screens<br>A whole desktop of the agent&#x27;s own at 120 Hz, with its own session bus and Chrome profile. Watch it live with no copying, scrub back through its recorder, export an MP4, or take control with ⌘K and hand it back.<br>$ olo-screen start<br>$ olo-screen run agent olo-styled-edit<br>$ olo-screen click agent --name Save<br>Token Pool<br>Your Claude and ChatGPT subscriptions in one pool for Claude Code and Codex: the quota that runs out first is spent first, and every model&#x27;s limits are followed. Each host gets a pool of its own that keeps serving with your desktop off.<br>Pin its quota bars, or a heatmap of every account, in Deskbar.<br>Terminal<br>Shells that outlive reloads and upgrades, tab groups by repository with their worktrees, each tab&#x27;s pull request and checks, and Keep It Going and Auto Approve for the agents in them, each yours to turn on.<br>Scoped Vaults &amp; op://<br>Import credentials from Olo Passwords or 1Password into a Lead Vault, grant time-bounded field-scoped shares to subagents, and watch them flow automatically into each subagent&#x27;s headless Agent Screens without leaking to transcripts.<br>Integrations<br>Google, Fastmail, CalDAV, GitHub and Telegram accounts in one place. Adding a Google account has Claude Code make its Cloud app for you, on an Agent Screen you can follow.<br>At rest, Olo does nothing at all.<br>No polling, and no frame when nothing changed. Every change to what runs each frame, each event or at rest is measured on release builds before and after, and the numbers go in its commit. A few, from the log:<br>- 4 to 100 Calendar at rest, frames in ten seconds. Now none, 0.0% of a core and 0 wakeups a second, in its month, week and agenda. Stepping through months: 0.71 ms a frame, of the 8.3 it has. a5e17ca28<br>- 1.9%0.1% An Agent Screen with nothing to do, its share of a core. Its wakes went from 90 a second to 8; from a click to its first new frame, 37 to 42 ms. 281482885<br>- 2000 A chart drawn again the same, frames in ten seconds. The same picture is never a frame: 8.60% of a processor became 0.90%. 6069d2d5f<br>- 24444 MiB A window filling a 5K display, its GPU memory once it has rested thirty seconds and isn&#x27;t the one you&#x27;re in. It comes back in 1.4 to 3.1 ms when you return. 965bdefd3<br>- 3.9%~0 The command palette at rest, its share of a core, following all 36,873 folders of a home: a folder made or removed costs only what changed. 7c02d4d12<br>Each is judged in absolute terms: a frame&#x27;s work against its budget, the processor at rest and while animating, and the wait from a key to its pixel. Never against another toolkit.<br>Twenty-four apps of its own,<br>all on one kit.<br>Native through and through: Bluetooth phone profiles, SSH, Telegram&#x27;s protocol, CalDAV, PDFs, OCR, video and archives are read and spoken in Rust, in process, so the whole desktop looks and behaves as one.<br>- Runs persistent agent trees (olo-armadad and oa) on local or remote Linux hosts over CNSA 2.0 QUIC, authenticating with in-memory op:// SSH keys.<br>Includes Auto Approve, Keep It Going, Full Permissions, structured approval alerts, daemon-owned jobs with counted resource slots, scoped Lead/Subagent Passwords Vaults, unified Providers + Token Pool switching with safe seamless auto-resume, and remote Agent Screens. Available on Olo Desktop, standalone Linux Wayland (Olo-Agent-Armada-x86_64.AppImage).<br>- Its shells live in olo-termd, apart from the window, so an upgrade or a reload never ends one.<br>Worktrees are made in process with libgit2, and a pull request&#x27;s checks show as a badge on its tab. A coding agent titles its own tab. The shell is brush, with olo-complete&#x27;s suggestions.<br>- Each agent&#x27;s screen is a whole Olo desktop of its own. It reads windows and web pages as trees and acts by name, never with your pointer. Take control with ⌘K; recordings keep only the frames that changed. Passwords are shared with a screen one item at a time.<br>- One window, in three tabs: Accounts, Activity and Service. An account joins from the computer&#x27;s own sign-in, or from one made in your browser for the pool alone. Each remote host keeps a pool of its own, managed straight from Olo Agent Armada&#x27;s Providers tab on Olo Desktop and Linux Wayland.<br>- Folders open spatially, as BeOS&#x27;s did, each keeping its own view, or in one window. Quick Look reads pictures, PDFs, video, documents, spreadsheets and archives (zip, tar, 7z, RAR, ISO and more) in process. DiskBackup&#x27;s Older Versions of a file are in its menu.<br>- Styles are kept in the file&#x27;s attributes, as BeOS&#x27;s StyledEdit kept them, so the text itself stays plain. Code is highlighted; Page View and a ruler show the printed page. It opens and saves .docx, .odt, .rtf, HTML and Markdown.<br>- Pictures to crop, rotate, flip and resize; their text is read on the computer. PDFs to search and to present full screen, and .pptx decks.<br>Video from 0.25× to 2×, and audio.<br>- Its keys are in the tree an agent reads, as every Olo window&#x27;s are: an agent presses = by name. Here it works out Olo&#x27;s frame budget: 1000 ÷ 120, in milliseconds.<br>- Events are kept as lossless iCalendar, so what another calendar wrote comes back as it was. Drag to move or resize; answer invitations; set reminders. Deskbar&#x27;s widgets show what&#x27;s next.<br>- Lists of your own beside Today, Upcoming, All and Done, as a list or a board. Quick entry understands plain words; tasks take reminders and attachments. And Deskbar widgets.<br>- The vault is yours, on the computer, sealed with XChaCha20-Poly1305; sync with 1Password accounts is optional, and reviewed. Scan a QR code to set up a one-time code. An SSH agent for the session, and items shared with an agent&#x27;s screen one at a time.<br>- Bluetooth&#x27;s own profiles, spoken natively: MAP, PBAP, ANCS and HFP. One-time codes that arrive by text or email go straight to the tab that&#x27;s waiting for them.<br>- It speaks Telegram&#x27;s protocol (MTProto) itself, in pure Rust. Unknown Senders kept apart, and an outbox that survives restarts. Voice notes in Ogg Opus; Lottie and WebM stickers.<br>- Forecasts from tomorrow.io, hour by hour. Ask the assistant when to go for a run, and its answer is marked on the charts. And Deskbar widgets.<br>- Recordings are MP4s, encoded on the GPU, or on the processor where there&#x27;s none. What you take goes to the clipboard, or to a folder you choose.<br>- Overview, CPU, memory and zram, disks, network, displays and inputs, and kernel tunables beside them. The Supervisor keeps the desktop smooth: it lowers builds and indexers, and says when a process spins or leaks. Inspect any process: its threads, files, memory and limits.<br>- It looks at the whole computer: drivers, disks, backups and services. What you don&#x27;t care about, Ignore, and it stays ignored.<br>- It speaks to the DNF5 daemon itself: no dnf command runs underneath.<br>Security advisories with their CVEs; Copr and RPM Fusion repositories. Undo takes back a whole transaction.<br>- It reads the journal&#x27;s files itself, and follows them as they grow. Syntax highlighting picks out what matters in a line; Show in Context brings back the lines around one.<br>- A map of each disk, its partitions to scale. Everything through UDisks2. Write an image to a stick, and benchmark a disk.<br>- Click a ring to go into a folder, the middle to come back. Drag what you don&#x27;t need into the Collector, then move it to the Trash, which can be undone.<br>- Only what changed, in FastCDC chunks, compressed with zstd and sealed with XChaCha20-Poly1305. Your home folder by default, leaving out what can be downloaded or built again. Fast and full validation, and speed limits.<br>- Against Cloudflare&#x27;s speed test servers, four connections each way. Beside its numbers, the kernel&#x27;s own (TCP_INFO, BBRv3) and the server&#x27;s diagnostics.<br>- Kache keeps what Rust builds made, so what was built once isn&#x27;t built again. Its slots and tests, its settings as sliders, and a Deskbar widget.<br>24 itemsPoint at an app to read what it does; open it for more, and a picture.Tap an app to read what it does.<br>And Preferences, twenty-nine panels the palette opens to any single setting, and Notifications, with an inbox and snooze. Google Chrome and Slack come set up to run as Wayland programs; GTK, Qt and Electron programs follow Olo&#x27;s colours.<br>Five classic looks,<br>twenty‑three colour schemes.<br>Each look brings its own window frames, icons and wallpaper; each scheme recolours them, in light, dark and night. Pixel-exact at 1×, 1.25×, 1.5×, 1.75× and 2×: Olo never resamples a picture.<br>Classic. After BeOS: glossy, bright and friendly.<br>This page has Olo&#x27;s three modes too, in the Deskbar: light, dark, and night, which warms the whole screen as Olo&#x27;s night light does.<br>Try it beside GNOME. Going back costs nothing.<br>On a stock Fedora 44 or 45 Workstation, download the Installer from the latest release and run it. It asks for your password once; you choose Olo or GNOME each time you log in.<br>curl -LO \<br>https://github.com/benmyles/olo/releases/latest/download/olo-installer-x86_64<br>chmod +x olo-installer-x86_64 &amp;&amp; ./olo-installer-x86_64<br>- Agree, then Begin. The Installer is one full-screen program, after BeOS&#x27;s own. It installs what Olo needs from Fedora, downloads Olo and checks it, and puts it in your home folder.<br>- Log out, choose Olo. If you like, it also installs Olo&#x27;s own login screen and boot splash. GNOME stays installed and untouched.<br>- Upgrade from the tray. Deskbar checks for releases and offers each one; its Upgrade installs it and reloads in place.<br>Or run Olo Agent Armada standalone on any Linux Wayland desktop<br>No Olo Desktop required. Download the standalone Linux Wayland AppImage, plus the Linux host daemon (olo-armadad) and oa CLI:<br>- Linux Wayland x86_64 AppImage (Olo-Agent-Armada-x86_64.AppImage)<br>- Linux Host Daemon (olo-armadad) &amp; oa CLI (arm64 hosts: daemon, oa)<br>Build it from source instead<br>On Fedora 44 or 45, Workstation or an atomic desktop such as Silverblue, on x86_64 or aarch64. tools/setup.sh installs what&#x27;s missing, builds Olo into ~/.local/bin and adds it to the login screen; run it again any time.<br>$ git clone https://github.com/benmyles/olo<br>$ cd olo &amp;&amp; tools/setup.sh<br>Olo is beta software<br>It is developed and tested on a few computers, a Lenovo ThinkPad P1 Gen 9 above all, on Fedora 44 and 45. On hardware it hasn&#x27;t met yet, expect rough edges: a special key that does nothing, a touchpad that needs tuning, a display mode not offered yet.<br>Make your computer one it knows<br>The olo-hardware skill has your coding agent read what your computer has, compare it with what Olo supports, agree with you what to do, then build, test and measure it, as the ThinkPad&#x27;s support was made.<br>$ claude --model claude-opus-5-5 --effort xhigh   # then: /olo-hardware</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: A modeling kernel for architecture based on paper surfaces, built solo
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    13 points ·
+    0 comments ·
+    johnbacus
+  </div>
+
+  <div class="meta">
+    commonplace-technologies.github.io
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #27
+  </div>
+
+  <div class="links">
+    <a href="https://commonplace-technologies.github.io/kernel/testbed/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50822260">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hi HN,<br>My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I&#x27;m releasing it open source under Apache 2.0.<br>There is a base kernel, an interoperability add-on for STEP import and export, and an MCP server to give LLMs direct access to the kernel.<br>I&#x27;ve been working on 3D modeling tools for architects for over 25 years, including some modelers you&#x27;ve probably heard of. I&#x27;ve learned that, in the end, the user interface can only be as good, as intuitive, and as predictable as it needs to be if it sits on a solid geometric foundation: a geometry kernel.<br>Geometry kernels have historically been hard problems to solve, and as a result there are very few of them in practical use today. ACIS, Parasolid, and the (amazing) OpenCASCADE are all very capable and mature, but were all designed with machined parts in mind. Machined parts abound with blends and fillets, and the vast majority of problem cases in existing kernels come from that kind of geometry.<br>Buildings, on the other hand, have very few blends and fillets. Instead, buildings are mostly made from materials that arrive on the construction site in sheet form: plywood, glass, sheet metal for facades, and concrete formwork. So I focused on &#x27;paper surface&#x27; geometry instead. Surfaces you model in this kernel can be unfolded and saved as flat patterns that can be cut and reassembled.<br>This kernel models flat, ruled, and developable surfaces best. It works with exact surfaces, not approximated triangle meshes. It has a flexible tolerance system, and it is honest about its limits.<br>I am using AI extensively to manage the codebase, but all the design decisions (documented in the codebase) are mine. I have been working with architecture-scale modeling for a long time, so I am a bit opinionated about this. I couldn&#x27;t handle the testing surface alone without AI managing it for me.<br>I&#x27;m looking for collaborators, critics, or people who can share problematic models (or modeling cases) that I can use to improve the kernel as it develops. I&#x27;m releasing this because I want to see other people build amazing new kinds of geometry modelers for architecture, design, or whatever they imagine!<br>Try it in your browser: https://commonplace-technologies.github.io/kernel/testbed/<br>Repo: https://github.com/commonplace-technologies/kernel<br>Docs: https://commonplace-technologies.github.io/kernel/<br>Known limitations: https://github.com/commonplace-technologies/kernel/blob/main...</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    A cozy Emacs for the end of the year
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    millspore
+  </div>
+
+  <div class="meta">
+    pablomurad.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://pablomurad.com/cozy-emacs-end-of-year/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50831370">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A-COZY-EMACS-FOR(7)pablomurad.comA-COZY-EMACS-FOR(7)<br>This year Emacs got a whole series on this blog, from installing it to Lisp, Magit and linked notes,¹ so the last Emacs post of 2026 is the fun one: a calendar that knows Brazilian holidays and the phase of the moon, a secret friend draw that nobody can cheat, a table for the presents, a way to look back at the year in Org, and the toys that have been hiding inside Emacs for decades.<br>Everything below was run in a real Emacs 29.3 with Org 9.6 before going into this post, and the screenshots come from those runs. The current release is Emacs 31.1, from August, but nothing here is new, so it should behave the same there. The Org files use made-up names and a made-up year of work, so nobody&#x27;s real secret friend gets spoiled.<br>A calendar that knows where it is #<br>M-x calendar opens three months at the bottom of the frame, and it knows more than it looks:<br>- h: show the holidays on the day under the cursor<br>- x: mark every holiday on screen (u unmarks)<br>- a: list the holidays of the three months on screen<br>- S: sunrise and sunset for the day under the cursor<br>- M: the phases of the moon for those three months<br>- .: jump back to today<br>Out of the box, though, it assumes the United States. The holidays are American, the time zone guesses from the system and sunrise asks for a latitude. A few lines in the config fix all of that. These are for São Lourenço, in Minas Gerais, but any city works with its own latitude and longitude:<br>;; Where I am. Brazil has had no daylight saving time since 2019.<br>(setq calendar-latitude -22.12<br>calendar-longitude -45.05<br>calendar-location-name &quot;São Lourenço, MG&quot;<br>calendar-time-zone -180<br>calendar-standard-time-zone-name &quot;BRT&quot;<br>calendar-daylight-time-zone-name &quot;BRT&quot;<br>calendar-daylight-savings-starts nil<br>calendar-daylight-savings-ends nil<br>calendar-mark-holidays-flag t)<br>;; Brazilian holidays. The movable ones hang off Easter.<br>(setq holiday-other-holidays<br>&#x27;((holiday-fixed 1 1 &quot;Confraternização Universal&quot;)<br>(holiday-easter-etc -47 &quot;Carnaval&quot;)<br>(holiday-easter-etc -2 &quot;Sexta-feira Santa&quot;)<br>(holiday-fixed 4 21 &quot;Tiradentes&quot;)<br>(holiday-fixed 5 1 &quot;Dia do Trabalho&quot;)<br>(holiday-easter-etc 60 &quot;Corpus Christi&quot;)<br>(holiday-fixed 9 7 &quot;Independência do Brasil&quot;)<br>(holiday-fixed 10 12 &quot;Nossa Senhora Aparecida&quot;)<br>(holiday-fixed 11 2 &quot;Finados&quot;)<br>(holiday-fixed 11 15 &quot;Proclamação da República&quot;)<br>(holiday-fixed 11 20 &quot;Dia da Consciência Negra&quot;)<br>(holiday-fixed 12 24 &quot;Véspera de Natal&quot;)<br>(holiday-fixed 12 25 &quot;Natal&quot;)<br>(holiday-fixed 12 31 &quot;Réveillon&quot;)))<br>;; Only these, plus equinoxes and solstices. Goodbye, Groundhog Day.<br>(setq calendar-holidays<br>(append holiday-other-holidays holiday-solar-holidays))<br>holiday-easter-etc takes the number of days before or after Easter Sunday, so Carnaval Tuesday is -47, Good Friday is -2 and Corpus Christi is +60. Emacs computes Easter by itself every year, which means 2027 already shows Carnaval on February 9 without anyone typing that date. Strictly speaking, Carnaval and Corpus Christi are optional days (pontos facultativos), not national holidays by law, but a good part of the country stops anyway, so they&#x27;re in the list. November 20 is a real one: Dia da Consciência Negra became a national holiday in 2024.<br>Look at the solstice in the list. Because the latitude is negative, Emacs calls the December one &quot;Summer Solstice&quot; and the June one &quot;Winter Solstice&quot;, the way it is down here.<br>The moon is in there too. M on December 2026 puts the full moon on the 23rd at 10:26pm in Brasília time. The US Naval Observatory has it at 01:28 UTC on the 24th, which is 10:28pm here, so the editor is two minutes off with a formula that fits in a Lisp file. It&#x27;s also the last supermoon of the year, and it lands on the night before Christmas Eve.<br>And since the calendar knows the sun, it can answer a question nobody asked: how long is the day in each month? This goes in the scratch buffer, and C-x C-e after the last parenthesis writes the answer right below it:<br>(dotimes (m 12)<br>(let ((day (solar-sunrise-sunset (list (1+ m) 21 2027))))<br>(insert (format &quot;%s %s\n&quot; (calendar-month-name (1+ m) t) (nth 2 day)))))<br>Here is what it printed for 2027, converted to decimal hours for a chart:<br>Amigo secreto, drawn by Emacs #<br>For readers outside Brazil: amigo secreto is our Secret Santa, with one difference: nobody just hands over a present. On the day of the party, each person stands up and describes the person they drew, a clue at a time, until the room guesses who it is. Then the one who received the gift does the same for the person they drew, and so on until everybody has been revealed.<br>There&#x27;s always one at home and one at work, and it&#x27;s always fun. And then there&#x27;s inimigo secreto, the &quot;secret enemy&quot;, which follows the same rules with the opposite goal: the present has to be useless, ugly or embarrassing, and the worse it is, the better the party.<br>The draw itself is where things go wrong. Somebody writes names on slips of paper, someone draws their own name, everybody puts the slips back and starts again, and the organizer ends up knowing half the pairs. Emacs can do it better in about twenty lines.<br>The idea is a round table. Sit everyone around it in a random order, and each person gives a present to the one on their left. Nobody can draw themselves, because nobody sits to their own left. And because it&#x27;s one table, the people form a single circle, so the reveal never gets stuck: every person who receives is the next one to speak, until it gets back to whoever started.<br>(require &#x27;cl-lib)<br>(defun secret--circle (names)<br>&quot;Seat NAMES around a table in random order.<br>Each person gives a present to the one on their left.&quot;<br>(let* ((v (vconcat names))<br>(n (length v)))<br>(dotimes (i (1- n))<br>(cl-rotatef (aref v i) (aref v (+ i (random (- n i))))))<br>(cl-loop for i below n<br>collect (cons (aref v i) (aref v (% (1+ i) n))))))<br>(defun secret-draw (names &amp;optional forbidden avoid)<br>&quot;Draw a secret friend for everyone in NAMES.<br>FORBIDDEN is a list of (A . B) pairs that can&#x27;t draw each other.<br>AVOID is an earlier draw that this one must not repeat.&quot;<br>(cl-loop repeat 1000<br>for circle = (secret--circle names)<br>unless (cl-some<br>(lambda (pair)<br>(or (member pair avoid)<br>(member pair forbidden)<br>(member (cons (cdr pair) (car pair)) forbidden)))<br>circle)<br>return circle<br>finally (error &quot;No valid draw, too many rules&quot;)))<br>(defun secret-deliver (draw folder label)<br>&quot;Write one file per person in FOLDER saying who they drew.&quot;<br>(make-directory folder t)<br>(dolist (pair draw)<br>(with-temp-file (expand-file-name (concat (car pair) &quot;.txt&quot;) folder)<br>(insert (format &quot;%s, your %s is %s.\n&quot; (car pair) label (cdr pair)))))<br>(mapcar (lambda (pair) (list (car pair) (concat (car pair) &quot;.txt&quot;))) draw))<br>Three small pieces, each with one job:<br>- secret--circle shuffles the names (the classic Fisher-Yates shuffle, swapping each position with a random one ahead of it) and then pairs each person with the next, the last one with the first.<br>- secret-draw keeps drawing until the rules are respected, up to a thousand tries. The rules are a list of pairs that can&#x27;t happen, like couples who already buy each other presents, checked in both directions. The third argument, avoid, is an earlier draw, and that&#x27;s what makes inimigo secreto work: nobody gets the same person as friend and as enemy.<br>- secret-deliver writes one file per person and never prints who drew whom. The organizer sends each file to its owner without opening it.<br>Before trusting it with a family, I ran it twenty thousand times with seven people and two couples. Nobody drew themselves, no couple drew each other, nobody got the same person twice, and every draw was a single circle.<br>Then comes the Org file. The players go in a table, the forbidden pairs in another, and a code block reads both:<br>#+title: Amigo secreto 2026<br>* Who&#x27;s playing<br>#+name: family<br>| Ana | Bia | Caio | Duda | Edu | Fê | Gui |<br>Couples don&#x27;t draw each other:<br>#+name: couples<br>| Ana  | Caio |<br>| Duda | Edu  |<br>* The draw<br>#+begin_src emacs-lisp :var people=family[0] pairs=couples<br>(let* ((rules (mapcar (lambda (p) (cons (car p) (cadr p))) pairs))<br>(friend (secret-draw people rules))<br>(enemy (secret-draw people rules friend)))<br>(secret-deliver friend &quot;~/amigo-secreto/amigo&quot; &quot;amigo secreto&quot;)<br>(secret-deliver enemy &quot;~/amigo-secreto/inimigo&quot; &quot;inimigo secreto&quot;)<br>&quot;Done. Nobody saw a thing.&quot;)<br>#+end_src<br>:var people=family[0] hands the first row of the family table to the code as a list, and pairs=couples hands over the whole couples table. With the cursor inside the block, C-c C-c runs the draw. Org asks for confirmation before running code, which is a good habit to keep.<br>The result is two folders, amigo and inimigo, each with one small file per person. Inimigo secreto needs at least three players, since with two there&#x27;s only one possible circle, and with too many forbidden pairs the function gives up and says so instead of looping forever. For a draw nobody can peek at, even by accident, name the files with .gpg at the end: Emacs encrypts any file with that extension when it saves it, asking for a passphrase or a key.<br>If the functions live in the config, the same file works every December. Change the names, press C-c C-c and send the files.<br>The presents, in a table #<br>The other half of the season is shopping, and an Org table can keep track of it and do the sums. The budget, what was actually paid and how many presents are done:<br>#+title: Presents 2026<br>| Who             | Present           | Budget | Paid | Done |<br>|-----------------+-------------------+--------+------+------|<br>| Ana             | Scarf             |    120 |   98 | x    |<br>| Caio            | Coffee grinder    |    200 |      |      |<br>| Gui             | 1000-piece puzzle |     90 |   85 | x    |<br>| Amigo secreto   | A good book       |     80 |   74 | x    |<br>| Inimigo secreto | Singing fish      |     30 |   29 | x    |<br>|-----------------+-------------------+--------+------+------|<br>| Total           |                   |        |      |      |<br>#+TBLFM: @&gt;$3=vsum(@I..@II)::@&gt;$4=vsum(@I..@II)::@&gt;$5=&#x27;(format &quot;%d/%d&quot; (length (delete &quot;&quot; (list @I$5..@II$5))) (length (list @I$1..@II$1)))<br>Paste it into an Org buffer, press TAB inside the table to line it up again and C-c C-c on the #+TBLFM line to calculate. @&gt; is the last row, @I..@II is everything between the first and the second horizontal line, and vsum adds up a column, treating empty cells as zero. The last formula is a bit of Lisp that counts the cells with something in them, so the Done column says how many presents are ready out of the total.<br>When a price changes, C-c C-c again and the totals follow. There&#x27;s more about tables and formulas in the Org guide from earlier this year.²<br>Closing 2026 in Org #<br>Organizing the presents is the easy part. The other thing December asks for is a look back, and an Org setup that tracks time and tasks already knows a lot about the year. Two blocks are enough to get it out.<br>The first is a clock table for the whole year. It goes anywhere in an Org file, and C-c C-c on the #+BEGIN line fills it in from every file in the agenda:<br>#+BEGIN: clocktable :scope agenda :block thisyear :maxlevel 2 :fileskip0 t<br>#+END:<br>:block thisyear limits it to the current year, :maxlevel 2 shows projects and the tasks under them, and :fileskip0 hides files where nothing was clocked. Adding :step month splits the report into one table per month, which is the &quot;where did March go&quot; view. By default Org writes long durations in days, so 98 hours becomes &quot;4d 2:26&quot;. One line in the config keeps everything in hours:<br>(setq org-duration-format &#x27;h:mm)<br>The second is the list of everything finished this year. Org can search for tasks by their closing date, and this small command builds the search for the current year, so it never needs editing:<br>(defun my/year-done ()<br>&quot;List every task I closed this year.&quot;<br>(interactive)<br>(org-tags-view nil (format &quot;TODO=\&quot;DONE\&quot;+CLOSED&gt;=\&quot;&lt;%s-01-01&gt;\&quot;&quot;<br>(format-time-string &quot;%Y&quot;))))<br>It only finds tasks that have a CLOSED: date, which Org writes when org-log-done is set to time. If that was on all year, M-x my/year-done shows the whole list.<br>Numbers only tell part of it, so the last piece is a capture template with a few questions, saved in a file of its own:<br>(setq org-capture-templates<br>&#x27;((&quot;r&quot; &quot;Year review&quot; entry (file &quot;~/org/review.org&quot;)<br>&quot;* %&lt;%Y&gt; in review\n** What worked\n%?\n** What I&#x27;m letting go\n** Three good moments\n** What I want from %(format-time-string \&quot;%Y\&quot; (time-add nil (* 365 24 3600)))\n&quot;<br>:empty-lines 1)))<br>M-x org-capture and then r opens a new entry titled with the current year, with the cursor under the first question. %&lt;%Y&gt; is the year, %? is where the cursor lands, and the bit with time-add works out next year&#x27;s number on its own. The questions are a starting point: any heading in that string becomes a question in the review.<br>For the new year, a goal that&#x27;s really a habit can be one in Org too. org-habit comes with Org and only needs turning on:<br>(add-to-list &#x27;org-modules &#x27;org-habit)* TODO Write for 15 minutes<br>SCHEDULED: &lt;2027-01-01 Fri .+1d&gt;<br>:PROPERTIES:<br>:STYLE: habit<br>:END:<br>The .+1d repeats it one day after the last time it was done, and the agenda draws a small consistency graph next to the task, with colors for the days it was done and the days it slipped.<br>The toys in the box #<br>Emacs has been shipping games and toys for longer than many of its users have been alive, and they&#x27;re all still there. A few of the ones in Emacs 29, each started with M-x:<br>- dunnet: a text adventure that starts at a dead end on a dirt road, with a shovel<br>- doctor: a psychotherapist in the style of ELIZA, who answers questions with questions<br>- tetris, snake, pong, gomoku, 5x5 and bubbles: the arcade corner<br>- solitaire and hanoi: peg solitaire and the Towers of Hanoi, solved by Emacs itself<br>- life: Conway&#x27;s Game of Life running in a buffer<br>- zone: what Emacs does when it gets bored; call it and watch the buffer melt<br>- mpuz and blackbox: a multiplication puzzle and a game of hidden atoms<br>- butterfly: the command from the old xkcd strip about real programmers, now with its own animation<br>Told about fourteen presents and no budget, the doctor asked &quot;Why do you say that?&quot;, which is about as useful as most advice in December.<br>Two seasonal ones aren&#x27;t built in but are a package away on MELPA. snow opens a buffer where it snows (M-x snow), and fireplace lights a fire in another one (M-x fireplace). For anyone in the southern hemisphere, it&#x27;s the closest thing to a white Christmas the weather will allow.<br>To close, a card. animate.el comes with Emacs and makes letters fly in from random places until they form the text:<br>(animate-sequence &#x27;(&quot;Boas festas!&quot; &quot;Happy holidays from Emacs&quot; &quot;See you in 2027&quot;) 3)<br>M-x animate-birthday-present does the same with a birthday message, for the rest of the year.<br>Thank you for reading the Emacs posts this year. Boas festas, and see you in 2027.<br>Notes<br>- The whole series starts with Emacs for the curious, and the Lisp used in this post is explained in Emacs beyond the basics, part II. ↩<br>- Org mode from zero covers tables, formulas, capture and clocking from the beginning. ↩<br>See also<br>pablomurad.com2026-12-09A-COZY-EMACS-FOR(7)</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    How much water and electricity does AI use?
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    135 points ·
+    170 comments ·
+    tedsanders
+  </div>
+
+  <div class="meta">
+    openai.com
+  </div>
+
+  <div class="meta ranks">
+    Top #3 · Best #56
+  </div>
+
+  <div class="links">
+    <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50828791">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question.<br>Early on, some estimates suggested that generating a single 100-word email used the equivalent of a bottle of water(opens in a new window), or that creating a five-second AI video used as much electricity as running a microwave(opens in a new window) for more than an hour. More recently, AI companies have published much smaller numbers, like five drops of water(opens in a new window) for a typical prompt.<br>So which is it? And why are the numbers so far apart?<br>The short answer is that different studies measure different things. Some only look at direct use—the water and electricity it takes to run and cool a data center—while others also include indirect use—like the water power plants consume to generate the electricity. And every study uses different assumptions, different locations, and different energy sources.<br>That’s why we wanted to put together our best estimate of how much water and electricity it actually took to answer a query in ChatGPT and Codex in July 2026, based on real requests and records from the data centers that handled them. We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.<br>You can read the full technical report(opens in a new window) here, and we’re sharing the highlights below:<br>It may sound obvious, but the amount of water and power it takes to answer a ChatGPT or Codex query depends on the query. If you’re overhauling code, you’re going to use far more resources than if you’re asking ChatGPT for recipe advice.<br>That’s why we’re reporting three numbers for each measure: the median, or typical query (half used less, half used more); the average; and the 90th percentile, which includes some of the biggest queries.<br>A query counts as one request and everything it takes to answer it (i.e., multiple steps, web searches, images, audio) plus the cooling and spare equipment needed to serve it. And because each median is separate rather than different pieces of the same query, they shouldn&#x27;t be added together.<br>Electricity:<br>- Median: 0.33 watt-hours, about as much as a TV uses in 15 seconds.<br>- Average: 2.9 watt-hours, a little over two minutes of TV.<br>- 90th percentile: 2.7 watt-hours, about two minutes of TV.<br>Water consumed at the data center:<br>- Median: 0.002 milliliters, a drop about the size of a sesame seed.<br>- Average: 0.97 milliliters, about a fifth of a teaspoon.<br>- 90th percentile: 1.0 milliliter, also about a fifth of a teaspoon.<br>Water consumed to generate electricity (U.S. sites only):<br>- Median: 0.91 milliliters, about a fifth of a teaspoon.<br>- Average: 11 milliliters, a little over two teaspoons.<br>- 90th percentile: 11 milliliters, a little over two teaspoons.<br>Emissions (U.S. sites only):<br>- Median: 0.15 grams of CO₂ equivalent, about what a gas-powered car emits driving two feet.<br>- Average: 1.5 grams, about 20 feet of driving.<br>- 90th percentile: 1.5 grams, about 20 feet of driving.<br>The median and average electricity numbers are far apart because a small share of long, demanding jobs, like asking Codex to select a leading drug candidate based on lab data, use a lot more power than the typical query. This brings the average up, in some cases even above the 90th percentile.<br>Water use varies even more, in part because the data centers in our study use different cooling systems. Some use closed-loop cooling, recirculating the same water with very little ongoing water consumption. Others cool through evaporation, which consumes water but can use less electricity. Our figures reflect that mix.<br>Watt-hours, milliliters, and grams of CO₂ can be hard to picture, especially when you’re talking about more than one query. So we tried to make things a little more familiar:<br>These comparisons are by volume and don’t include water used to generate electricity.<br>- A half-liter bottle of water: about 250,000 median queries, or 500 at the 90th percentile.<br>- A shower (about 60 liters): 30 million median queries, or 60,000 at the 90th percentile.<br>- A day of water use at home for the average American (about 310 liters): 155 million median queries, or 310,000 at the 90th percentile.<br>- Running a microwave for one minute: 51 median queries, or about 6 average ones.<br>- Brewing a pot of coffee: 364 median queries, or about 40 average ones.<br>- Drying a load of laundry in an electric dryer: 9,700 median queries, or about 1,100 average ones.<br>The average U.S. driver travels about 22 miles a day. That drive produces about as much CO₂e as generating the electricity for 58,000 median queries, or about 5,800 average ones.<br>A hypothetical one billion queries, with the same mix as our study, would use less than 3% of the electricity that TVs in U.S. homes use on an average day.<br>This study offers our clearest look yet at the resources used by AI, but it doesn’t answer everything.<br>- It’s a sample. Our data covers just over a quarter of our inference capacity. The data centers we studied match the rest of our fleet on the measures we checked, but there may be differences elsewhere.<br>- Grid water and emissions are U.S.-only. We didn’t have comparable grid data elsewhere.<br>- Emissions reflect the local grid, not clean-energy purchases. For Google sites, counting the renewable energy our providers buy lowers emissions by 89%.<br>- It’s a snapshot. These are figures from a single month, and models, chips, and usage all change.<br>- It’s incomplete. The headline numbers don’t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.<br>- It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data.<br>These numbers aren’t fixed: we’re getting more efficient all the time.<br>From March to July, average electricity per query fell 27% and average water at the data center fell 49%, even though the average query used more tokens. Most of that came from improvements to our software. Of course total use can still grow as more people use our products and ask more of them.<br>It also matters how we build. For every data center we design, our approach to water reflects local conditions, including closed-loop or low-water cooling where it makes sense.<br>Those choices involve tradeoffs—cooling without water can take more electricity, which consumes water somewhere else—which is part of why we measure both direct and indirect use. On energy, we pay for the grid upgrades and electrical service our projects need, and work with utilities to support reliable power without passing the costs on to local ratepayers.<br>If you live near a data center, or one that’s being built, you probably have a different question: how much water and power will that one use? Under our National Community Compact(opens in a new window), every future data center we own and operate will have a custom water plan, and we’ll report the actual amount of water we use publicly.<br>At some data center campuses, the goal will be to replenish more water than they consume. In Milam County, Texas, for example, OpenAI and SB Energy are aiming to become water positive within the first five years of operations by supporting local water conservation and restoration. At Project Lighthouse in Port Washington, Wisconsin, Oracle and Vantage are trying to do the same.<br>People are right to wonder what it takes to run AI. By measuring what we use and emit, we’ll be able to make better decisions and give users, communities, and policymakers the information they need to do the same.</div>
+</div>
+
+</div>
+
+</body>
+</html>
