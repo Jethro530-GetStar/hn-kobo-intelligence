@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-10 PM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-10 PM · Generated 2026-12-10 17:51 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: awill.co, blog.google, canaryfile.com, github.com, lesswrong.com, nature.com, news.ycombinator.com, soghoian.net, thetimes.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Ask HN: What are the best resources/examples for writing well?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    368 points ·
+    227 comments ·
+    mobiuscog
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #23 · Best #25
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50820868">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<br>Search is no longer useful, assuming it hasn&#x27;t been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems.<br>For anyone that doesn&#x27;t want to write like Claude, and needs to be able to present information in a comprehensive and understandable way, what are the books / courses / sites / etc. that you would recommend ?<br>Short of going into education, and with the knowledge that &#x27;reading a lot&#x27; and &#x27;writing often&#x27; all help improve, where should we look to learn the &#x27;old ways&#x27; ?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Nano Banana 3
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1297 points ·
+    588 comments ·
+    ollin
+  </div>
+
+  <div class="meta">
+    blog.google
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #46
+  </div>
+
+  <div class="links">
+    <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50810966">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Nano Banana 3 brings precise creative control to your images<br>Last updated on December 9, 2026<br>Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the past year, introducing more granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits.<br>Nano Banana 3 lets you tweak, build, and polish your work step by step. Swap a poster headline without breaking the layout, move a product while the lighting adjusts automatically, recolor an asset with exact hex codes, or export clean logos on transparent backgrounds.<br>Here are all the new capabilities that are available within the model. Try Nano Banana 3 today in the Gemini app, Google AI Studio / the Gemini API, Gemini for business, Google Flow, and more. Availability and specific features will vary by product.<br>What’s new in Nano Banana 3?<br>Nano Banana 3 has a better understanding of what&#x27;s in an image. It recognizes the individual objects, subjects and details, and can separate them into distinct pieces. That means you can change one piece at a time, instead of starting over every time you want something different.<br>- Isolate anything with a tap or prompt: Nano Banana 3 uses spatial understanding to identify and isolate the pixel boundaries of objects from a simple tap, doodle, or prompt description. This lets users target and edit a single object while keeping the rest of the scene completely untouched.<br>Split any image into layers: Prompt a flat image into separate layers: the background, the objects, and the text. Nano Banana 3 fills in what was hidden behind each piece, so you can work on one layer without disturbing the others.<br>Color and font control: Recolor an object with a specific hex code, or restyle text by naming a font.<br>Make any background transparent: Create stickers, icons, and assets on transparent backgrounds, or pull subjects out of existing images.<br>- Live editable text and scene-aware effects: Request SVG outputs in the API or Google Flow to upgrade from static layers into live editable text and scene-aware effects, giving you layered, customizable files instead of flat images.<br>- Fully editable text: Rewrite, restyle, or reposition copy directly inside the vector file.<br>- Adaptive scene effects: Shadows shift dynamically, labels conform to curved surfaces, and reflections react to background elements like water.<br>What’s improved in Nano Banana 3?<br>We also worked on the things you rely on most, wherever you use Nano Banana 3.<br>- Multi-turn consistency: Refine your scene step by step. The model follows evolving requests more closely while the rest of the composition stays the same.<br>- Subject consistency: Keep characters and products recognizable from scene to scene.<br>- Text rendering and localization: Render crisp, legible text, or translate copy inside existing visuals.<br>- Visual quality and upscaling: Experience richer lighting, finer textures, and improved instruction following across native 1K and 2K outputs, with options to upscale up to 4K and 8K.<br>- Brand and style control: Keep a style consistent across images using multiple reference images, so a set of visuals follows the same design system.<br>- Real-world knowledge: Grounded in the Gemini model’s real-world knowledge and web search, Nano Banana 3 more accurately renders specific subjects and real-world concepts.<br>- Aspect ratios: Adapt images to different aspect ratios.<br>Building with and for creatives<br>Nano Banana 3 was built to push the boundaries of design and creative development, amplifying human craft and serving as a tool for creators. We’ve listened to what creatives, builders, and designers need to help shape this model, and we’re excited to bring these capabilities directly into the products where they already live and work. We’re starting with integrations rolling out in platforms like Adobe, Figma Weave, Comfy, and Unreal Engine, so users can explore even more freely within their existing workflows.<br>With spatial intelligence, native layering, and precise brand control, the model opens up new creative avenues across disciplines — from architecture and fashion to game design, typography, and beyond.<br>We’re collaborating closely with leading creatives across some of these domains, like ZHA and Temi Coker, to build with Nano Banana 3 in real-world creative workflows. We look forward to sharing more of what they create in the coming months.<br>What partners are saying<br>We’re already seeing developers, creative platforms, and enterprise teams integrate Nano Banana 3 into their products. Here’s what early partners are saying:<br>Providing clear ways to verify content<br>As image models become more capable, we believe it’s critical to give people the tools they need to verify whether an image was created or edited with AI. Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials, making it possible to see a visual’s origin and edit history. You can check image origin directly in the Gemini app, Google Search, and Gemini in Chrome, or upload media to SynthID Detector.<br>Try Nano Banana 3<br>Starting today, Nano Banana 3 is rolling out globally:<br>- For everyone 1 : Try it in the Gemini app, Google Search, and Gemini Notebook. If you’re a Google AI Pro, Ultra, or AI Pro for Education subscriber, try it in the Google Pics app and inside Google Docs, Slides, and Drive.<br>- For creatives and designers: Try it in Google Flow with access to additional tools for Google AI Pro and Ultra subscribers, or try it in the creative tools you already use like Adobe, Comfy, Figma Weave, and many more.<br>- For builders: Try it in Google Antigravity, build with the Gemini API paid tier, and try it in Google AI Studio with a paid API key or if you’re a Google AI Pro or Ultra subscriber.<br>- For enterprises: Try it in Gemini for business via the API and rolling out to the agent, in the Google Pics app and inside Google Docs, Slides, and Drive for select Google Workspace Business and Enterprise subscriptions, and in Google Ads.<br>Nano Banana 3 turns image generation into a true editing workflow. We look forward to seeing how users push the boundaries of what’s possible.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Run iOS 27 as an App on Android
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    247 points ·
+    91 comments ·
+    jeswin
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #34
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/tiann/iDroid">Original article</a> · <a href="https://news.ycombinator.com/item?id=50833569">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">iDroid runs the user space of an unmodified iOS firmware on Android: launchd, about two<br>hundred daemons, backboardd and SpringBoard, up to the Home Screen. The firmware&#x27;s code<br>runs natively on the Android device&#x27;s arm64 CPU, inside an ordinary app, without root.<br>There is no CPU emulation and no hypervisor: a small program, ikernel, stands in for<br>the XNU kernel.<br>Work in progress. iDroid contains no Apple software: the app downloads the firmware from Apple&#x27;s servers onto the device. Website: idroid.run.<br>- ikernel plays XNU. It maps the firmware&#x27;s dyld shared cache, dyld and the<br>program, and enters them. Every svc #0x80 the guest makes is trapped by a seccomp<br>filter keyed on the instruction&#x27;s address and answered by ikernel: BSD system calls,<br>Mach traps, Mach IPC (ports, rights, messages, MIG requests to kernel objects),<br>kqueue/kevent, the pthread workqueue, IOKit.<br>- Each iOS process is a Linux process, made by fork. The kernel state they share<br>(ports, messages, the process table) lives in one shared memory arena.<br>- The shared cache is prepared once, ahead of the boots (fwprep cache): rebased at slide<br>0, with the thread-pointer reads rewritten. arm64e code runs with the<br>pointer-authentication keys switched off, so signed pointers are plain pointers.<br>- The hardware is described, not emulated. The IOKit registry is built from the<br>phone&#x27;s own device tree (fwprep registry). The display is a framebuffer service<br>that Core Animation&#x27;s software renderer draws into; touch and the buttons are HID event<br>services. The speaker is iDroid&#x27;s own code inside iOS: an audio driver<br>(guest/audio), loaded by the phone&#x27;s audio server as a third party&#x27;s would be, that<br>hands the mixed sound to ikernel.<br>- The Android app is the phone. It carries ikernel as a native library, keeps the<br>firmware in its data directory, boots launchd when opened, shows the screen and plays<br>the sound. Every<br>iOS process is a child of the app&#x27;s process, with its uid, inside its sandbox.<br>- An arm64 Android device with LSE atomics, Linux 5.13 or later (5.10 where the processor has no pointer authentication: 5.13 is for turning its keys off), 8 GB of memory and 50 GB of free storage. RCpc, JSCVT and pointer authentication (Armv8.3) are not required: the shared cache&#x27;s authenticated branches and loads are rewritten to plain ones when it is prepared (and LDAPR to LDAR where the processor has no RCpc), and where the processor lacks them, ikernel does what is left of them in software when they trap (experimental). The emulator works too, drawing on the CPU.<br>- To build: a Mac with Xcode (the iOS SDK builds the parts that run inside iOS), the<br>Android SDK (platform 36, build-tools) and NDK 29, CMake and Ninja, a JDK, Go and Python 3<br>(uv for fw/isa_census.py); for the scripts that<br>work with a device, adb. The scripts find the SDK in ANDROID_HOME and the NDK in ANDROID_NDK, and talk to the device named by ANDROID_SERIAL (default emulator-5554). Hardware rendering needs more (gpu/README.md).<br>- The firmware: the IPSW of iOS 27.2.1 (24B156) for iPhone14,7. The app downloads the parts of it that it uses from Apple&#x27;s servers. It is Apple&#x27;s software, under Apple&#x27;s license; complying with that license is up to you.<br>Download the latest iDroid-*.apk from Releases<br>(built with hardware rendering), install it and open it. Until the device is set up, the<br>app opens a first-run guide (SetupActivity) that:<br>- checks the processor, kernel, memory and free storage, and probes the GPU;<br>- has the user lift Android&#x27;s limit on an app&#x27;s child processes (&quot;phantom processes&quot;: 32 by default, a boot has hundreds; Developer options from Android 13, ADB on 12) and allow background running;<br>- downloads the firmware&#x27;s three members it needs (the device tree, the System volume and<br>the OS cryptex, about 11 GB) from Apple&#x27;s CDN with HTTP ranges, resumable and checked<br>against the archive&#x27;s CRCs, into files/firmware/;<br>- makes the root with tools/fwprep (Go, packed as libfwprep.so): it reads the APFS<br>images straight out of the AEA archives (the key from the URL Apple puts in them),<br>unpacks the System volume and the OS cryptex, prepares the shared cache, writes the<br>IOKit registry and makes the Data volume, about two minutes on a phone.<br>Then it boots iOS. The first boot of a new Data volume is the phone&#x27;s first boot after a restore, and takes minutes at the Apple logo with a progress bar. Later boots take under a minute and end at the Home Screen: there is no lock screen (the Android device has its own), the screen stays on, and the side button does not lock. iOS keeps running while the app is in the background; force-stopping the app ends it.<br>To build the app yourself:<br>scripts/build.sh            # ikernel                -&gt; build/android/ikernel<br>scripts/build-audio.sh      # the speaker&#x27;s driver   -&gt; build/guest-audio<br>scripts/build-dns.sh        # DNS for Network.framework -&gt; build/guest-dns<br>scripts/build-installer.sh  # the IPA installer      -&gt; build/guest-installer<br>scripts/build-apk.sh        # the Android app        -&gt; build/apk/idroid.apk<br>build-apk.sh also builds tools/fwprep for Android (with Go) and packs what is built of<br>the rest; without a part it says what the app will lack. With scripts/gpu-sources.sh and<br>scripts/build-gpu.sh run before, the app draws with the GPU<br>(Hardware rendering).<br>scripts/demo.sh installs the app over adb and opens it; scripts/demo.sh stop stops<br>iOS and the app. Where the app has no root yet, it puts a firmware staged by hand into<br>the app: the System volume is copied from /data/local/tmp/idroid/root (the app is<br>debuggable, so run-as can write its data directory) and a new Data volume is made from<br>work/rootfs/private/var. Every run writes the IOKit registry from<br>work/fw/dt/d27ap.dtree and brings the Data volume&#x27;s preparation (fwprep data) up to<br>date. It also lifts the child-process limit with device_config; that setting is the<br>device&#x27;s and stays.<br>demo.sh leaves files/setup-by-script beside the root, and the app then boots without<br>the guide; files/setup-ignore-space lets the guide go on without the free storage it<br>asks for.<br>Some scripts also read the firmware on the computer, under work/ (git-ignored):<br>| Path | What | Used by |<br>|---|---|---|<br>| work/fw/24B156-iPhone14,7/…/dyld_shared_cache_arm64e* | the shared cache as it is in the IPSW | scripts/sym.sh, scripts/build-gpu.sh |<br>| work/cache/24B156/ | the prepared cache: build/host/fwprep cache -from CACHE_DIR work/cache/24B156 (scripts/build-fwprep.sh host builds it) | fwprep cache -patch-only |<br>| work/fw/dt/d27ap.dtree | the phone&#x27;s device tree | scripts/boot.sh, scripts/demo.sh |<br>| work/rootfs/ | the root file system, unpacked | scripts/demo.sh with a staged root |<br>fwprep ls, fwprep extract and fwprep decrypt read the IPSW&#x27;s AEA archives and<br>APFS images on the computer as well; ipsw does too.<br>On a phone whose GPU can do it iOS draws with that GPU: its Metal goes through<br>reims-vgpu to Vulkan, and the frames reach<br>the screen without a copy, at the screen&#x27;s refresh rate. An app built after<br>scripts/gpu-sources.sh (fetches and patches the sources) and scripts/build-gpu.sh<br>carries the GPU&#x27;s host and starts it itself; without them, or on a device without such<br>a GPU, iOS draws on the CPU. What the parts are, how to build, boot, test and measure<br>is in gpu/README.md.<br>app/ (package dev.idroid.panel, plain Java, built without Gradle) shows the panel on<br>the whole screen, under Android&#x27;s hidden system bars and around a camera cutout; where<br>the screen&#x27;s shape is not the panel&#x27;s, the panel is as large as fits. There are no<br>buttons on it: the Android volume keys are the phone&#x27;s, and with no lock screen the side<br>button has nothing to do (should iOS turn the panel off, a touch presses it). Swipes from<br>the screen&#x27;s edges reach iOS as its own edge swipes (Home, Control Center); Android shows<br>its bars over the picture for a moment when one starts there.<br>What iOS plays on its speaker, the app plays (AudioLink.java, an AudioTrack), while<br>it is on screen. iOS sets its own volume with the volume keys; Android&#x27;s media volume<br>applies on top of it.<br>While iOS has no picture to show, the panel shows the project&#x27;s own: an Android robot<br>with an apple on its belly, iOS inside Android. BootAnimation.java animates it (the<br>robot tips its head open like a lid, the apple hops in), but the animation is switched<br>off for now (PanelView.ANIMATE), because redrawing the screen sixty times a second<br>takes the processors iOS is booting on. The launcher icon is the same picture;<br>tools/gen_logo.py writes its vectors and assets/idroid-logo.svg.<br>An .ipa shared to the app or opened with it from Android (&quot;Install in iOS&quot;) is<br>installed in iOS and shows on the last Home Screen page. Installer.java unpacks the<br>.app into an inbox in the root; a daemon inside iOS (guest/installer, the launchd job<br>dev.idroid.installd) makes its containers, moves it in and has the app database rebuilt.<br>Only apps whose code is not encrypted run: an App Store download is encrypted, a build of<br>one&#x27;s own is not.<br>iOS&#x27;s log: adb shell run-as dev.idroid.panel cat files/ikernel.log.<br>scripts/build-guest.sh      # tests/guest -&gt; build/guest (needs the iOS SDK)<br>scripts/run.sh --log missing /usr/local/bin/foundation   # one guest program under ikernel<br>scripts/test-guest.sh       # every self-checking test, guest and host side<br>scripts/test-audio.sh       # boots iOS, plays a tone in it, and listens for it on the audio link<br>scripts/boot.sh [options]   # boots iOS as adb&#x27;s shell user, outside the app<br>scripts/sym.sh 0x18053efd8  # guest address -&gt; symbol in the firmware&#x27;s cache<br>Two places on a device can hold the firmware, and the scripts take either<br>(IDROID_TARGET, scripts/device.sh): shell, the default, is /data/local/tmp/idroid,<br>run as adb&#x27;s shell user; app is the app&#x27;s own data, reached as the app&#x27;s user with<br>run-as. One is enough, and the firmware is 28 GB: on a device that has the app&#x27;s, the<br>tests run on it, beside the app&#x27;s system and without ending it:<br>IDROID_TARGET=app scripts/run.sh /usr/local/bin/foundation<br>IDROID_TARGET=app scripts/test-guest.sh<br>There this build&#x27;s ikernel is put into the app&#x27;s files/dev and run from it, with a<br>scratch directory of its own (run-as may execute the app&#x27;s files, which the app itself<br>may not): a change needs no new package to be tried. The app&#x27;s system takes ikernel<br>options from files/ikernel.args, one argument a line, at its next boot.<br>scripts/boot.sh runs the same system from /data/local/tmp/idroid as the shell user,<br>where logs are within reach and any ikernel option can be given:<br>| Option |  |<br>|---|---|<br>| --log trap,missing,load,vm,path,enter,caller,frames | what to trace: every trap, unimplemented calls, images, memory, paths, trap entries, callers&#x27; stacks; frames: once a second, the swaps the display showed and how long each waited |<br>| --only PROG,… | trace only these programs |<br>| --guest-env K=V | adds to the environment of the traced programs ( OS_ACTIVITY_DT_MODE=1 sends os_log to stderr) |<br>| --probe ADDR[:HITS[:REG:OFF]], --poke ADDR=INSN | log registers at a guest address; patch an instruction |<br>| --panel-port N | the panel link&#x27;s port (0: none) |<br>| --scratch DIR | where this run keeps its own state (the shared arena), for a guest run beside a booted system on the same root |<br>| --gpu SOCKET, --gpu-not PROG, --gpu-record FILE | hardware rendering: the GPU&#x27;s host to carry Metal out (gpu/README.md); programs that get no GPU; answers from a device&#x27;s record with no host |<br>| --refresh HZ | the panel&#x27;s refresh rate (60): how often Core Animation draws at most, and what the app asks this phone&#x27;s screen for |<br>Inside the app the same options go, one per line, into files/ikernel.args; a guest<br>program named in files/ikernel.run runs instead of launchd.<br>Guest networking uses Android sockets and the app’s network access. Outbound access is enabled by default for every<br>guest app and background service, including daemons started before an app is opened. The optional idroid-dns daemon<br>answers Network.framework address lookups through Android’s resolver (IPv4 only).<br>Network.framework sees a single interface. Network changes are not signalled yet.<br>Listening sockets take connections from the device itself only (loopback): the services the<br>firmware listens for on every interface (lockdownd, remote pairing) are not put on the Android<br>device&#x27;s network.<br>WebKit Networking falls back to TCP for HTTPS. Its IPv4 UDP port 443 attempts via<br>connectx return ENETUNREACH because QUIC path migration requires NECP flow<br>registrations that the kernel does not yet provide.<br>The panel link (kernel/hostlink.h) is how the screen leaves ikernel: a TCP socket<br>on 127.0.0.1:27042 served by the process that owns the framebuffer (backboardd). Frames<br>(when the picture changes, at most 30 a second) and the panel&#x27;s power state go out;<br>touches and button changes come in. The app is one client; tools/panel.py is another,<br>for the development machine:<br>adb forward tcp:27042 tcp:27042<br>tools/panel.py swipe 0.5 0.995 0.5 0.3 shot home.png<br>It serves several clients at once, the app among them. A client started before backboardd is up (some twenty seconds into a boot) reaches nothing and hangs.<br>The audio link is the speaker&#x27;s way out, a second socket on the next port (27043).<br>The driver in the phone&#x27;s audio server (guest/audio/idroid_audio.c: an<br>AudioServerPlugIn with one output device, Speaker, the name the firmware&#x27;s audio<br>routing knows the built-in speaker by) writes each cycle of mixed sound to<br>/dev/idroid-audio, a device only ikernel has; ikernel sends it to the link&#x27;s client:<br>16-bit stereo at 48 kHz, only while something plays. tools/panel.py listen out.wav 10<br>records it on the development machine. Everything above the driver is the firmware&#x27;s<br>own: audio sessions, routes, volume, mixing.<br>Things that cost time:<br>- The device&#x27;s grep is toybox&#x27;s: a\|b matches nothing, without a word. grep -E &#x27;a|b&#x27; there (and -a on the logs), or pull the file and search it on the Mac.<br>- adb shell kill -30 PID (the host pid of a guest process) writes every guest thread&#x27;s<br>pc and frames to the log; scripts/sym.sh names the addresses. It stops the process for<br>seconds.<br>- A guest&#x27;s stderr and os_log reach the log only with --log trap, for the programs --only names.<br>- scripts/run.sh under the shell target ends the system booted there (they share the<br>directory&#x27;s arena); a guest run beside a booted system needs --scratch, as scripts/test-gpu.sh and run.sh under the app target do it.<br>- As the app&#x27;s user, a walk over all of /proc takes eight seconds on a phone (every<br>other user&#x27;s process is refused, one by one): ps -o pid= -u $(id -u) first.<br>- A boot that is slow is usually waiting for a daemon that hangs or keeps dying, not working: look for what restarts, and for watchdogs at 10, 60, 240 and 300 seconds.<br>- The first boot of a new Data volume takes minutes (the migration, 49 system apps); with the app&#x27;s window in front it takes three times as long on the emulator, where every frame of the progress bar crosses the panel link.<br>- This firmware&#x27;s launchd takes its jobs from one cache, /System/Library/xpc/launchd.plist alone: a plist dropped into a LaunchDaemons directory is ignored. A test that must be a<br>job is added to the cache for one boot (scripts/test-audio.sh).<br>- dyld refuses unsigned code in the root; an ad hoc signature (codesign -s -) is enough.<br>scripts/prepare-data.sh (run by run.sh, boot.sh and demo.sh) runs fwprep data on<br>the device, which makes what a restore leaves on a device: directories of the Data volume,<br>the persona manifest, a finished Setup Assistant, the daemons of missing hardware switched<br>off, and the disk, a sparse image that the firmware&#x27;s own newfs_apfs formats as the APFS<br>container. The image is what /dev/disk0s1 reads as (the boot-time fsck checks it); the<br>files themselves live in the root directory. It also switches the lock screen off<br>(SpringBoard&#x27;s SBDontLockEver, as a managed preference of the user); with<br>IDROID_LOCKSCREEN=1 in the environment the phone keeps it.<br>tools/fwprep is the one place each step of the firmware&#x27;s preparation is written: the<br>app&#x27;s install and the scripts run the same code. A new patch of the shared cache&#x27;s code<br>goes into codePatches in tools/fwprep/cache.go; fwprep cache -patch-only DIR adds it<br>to a cache prepared before (work/cache/24B156, or a device&#x27;s<br>private/preboot/Cryptexes/OS/System/Library/Caches/com.apple.dyld).<br>| Path | What |<br>|---|---|<br>| kernel/ | ikernel (C++20, static, Android arm64) |<br>| kernel/entry.S, signals.cpp | entering guest code; the signal path (x18 and TPIDR_EL0 switching) |<br>| kernel/loader.cpp, commpage.cpp | shared cache, dyld, executable, initial stack, commpages |<br>| kernel/trap.cpp, bsd*.cpp, mach.cpp | trap dispatch; BSD calls, sysctl, proc_info; Mach traps |<br>| kernel/ipc.cpp, mig.cpp | ports, rights, messages, port sets, timers; MIG routines of kernel objects |<br>| kernel/threads.cpp, kevent.cpp | pthreads, the workqueue, semaphores; kqueue, kevent, workloops |<br>| kernel/proc.cpp, shm.cpp, vm.cpp, memobj.cpp | processes; the shared arena and its locks; the guest address space; memory entries |<br>| kernel/iokit.cpp, iosurface.cpp, hostlink.cpp | IOKit registry and user clients (framebuffer, HID, keybag); IOSurface; the panel link and the audio link |<br>| kernel/gen/ | trap and MIG routine names, generated from XNU&#x27;s tables ( tools/gen_*_names.py) |<br>| fw/ | isa_census.py (which instructions the firmware&#x27;s cache uses) |<br>| tools/fwprep/ | the firmware&#x27;s preparation (Go), on the device and on a computer alike: the images out of the AEA archives, the shared cache ( cache.go), the IOKit registry from the device tree (registry.go), the Data volume (data.go); scripts/build-fwprep.sh builds it for Android and for this machine |<br>| tools/ | also panel.py (panel and audio link client), gen_logo.py |<br>| guest/audio/ | the speaker&#x27;s driver, loaded by iOS&#x27;s audio server (built with the iOS SDK, arm64e) |<br>| guest/installer/ | the IPA installer&#x27;s daemon inside iOS ( scripts/build-installer.sh) |<br>| gpu/ | hardware rendering: the GPU&#x27;s host process, patches to reims-vgpu and metal2vulkan, the Metal bundle&#x27;s build, tests (gpu/README.md) |<br>| app/ | the Android app |<br>| scripts/ | build, run, boot, demo, tests; device.sh says where iOS lives on the device (IDROID_TARGET=shell or app) |<br>| tests/guest/ | test programs that run as iOS processes (built with the iOS SDK, arm64e) |<br>| tests/host/ | tests of ikernel&#x27;s own parts, run on the device |<br>| site/ | the website, idroid.run, published to GitHub Pages by .github/workflows/site.yml on a push to main |<br>| spikes/p0probe.c | checks what a host allows (seccomp traps, PAuth keys, …) |<br>| work/ (ignored) | firmware, root file system, prepared cache; under work/src, Apple&#x27;s open sources (for reference; kernel/gen/ was made from the tables of xnu at xnu-12377.1.9) and the reims-vgpu and metal2vulkan working copies |<br>| build/ (ignored) | everything built |<br>iDroid is an independent project, not affiliated with or endorsed by Apple or Google. iOS and iPhone are trademarks of Apple Inc.; Android is a trademark of Google LLC.<br>This repository contains no firmware and no code of Apple&#x27;s. kernel/gen/ holds names<br>of system calls and MIG routines taken from the tables in Apple&#x27;s open-source XNU;<br>gpu/bundle/compat/ declares a few calls and records as those sources give them, and<br>names one class of the firmware&#x27;s IOGPU framework, for the link.<br>The Android robot in the app&#x27;s icon and boot picture is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. The apple is the project&#x27;s own drawing.<br>Copyright (C) 2026 the iDroid authors (each commit&#x27;s author, in the git history).<br>iDroid is free software: you can redistribute it and/or modify it under the terms of the<br>GNU General Public License as published by the Free Software Foundation, either version 3<br>of the License, or (at your option) any later version (LICENSE). It is<br>distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even<br>the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. Each source<br>file names its license on its first line (SPDX-License-Identifier).<br>As section 7(e) of the GPL allows, the license grants no rights under trademark law to the name &quot;iDroid&quot; or to the project&#x27;s picture: a changed version takes a name and an icon of its own (TRADEMARKS.md).<br>Other people&#x27;s work in the repository and in the app stays under its own license:<br>- gpu/patches/ holds changes to reims-vgpu and metal2vulkan, which are their authors&#x27;<br>under the GNU GPL (version 2 or later) or LGPL (version 3 or later); the patches, and gpu/bundle/compat/ that the bundle&#x27;s build uses, carry those licenses<br>(GPL-2.0-or-later OR LGPL-3.0-or-later). The app carries the two built from their<br>sources at the commits scripts/gpu-sources.sh pins, with these patches.<br>- tools/fwprep/aea/ is blacktop&#x27;s, under the MIT license<br>(its LICENSE).<br>Contributions are under the license of the files they change, signed off under the Developer Certificate of Origin: CONTRIBUTING.md.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Ultra-wideband pt. 1 – how it works
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    29 points ·
+    13 comments ·
+    aaronw122
+  </div>
+
+  <div class="meta">
+    awill.co
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #19
+  </div>
+
+  <div class="links">
+    <a href="https://awill.co/uwb-pt1">Original article</a> · <a href="https://news.ycombinator.com/item?id=50833907">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">ultra-wideband (uwb) pt. 1 - how it works<br>November 3, 2026<br>today i&#x27;d like talk about a magical technology known as ultra-wideband!<br>i&#x27;ve been working on a positioning system using ultra-wideband tech for the past few months now, but its been hard to find good resources on learning how these waves work, so i was inspired to make some posts myself, and learn along the way.<br>what is ultra-wideband?<br>ultra-wideband(uwb) is a radio technology that emits pulses at nanosecond levels to determine the distance between two objects:<br>its most commonly used in positioning systems, for example, apples airtags use it at close range.<br>frequencies<br>a natural starting place for how these waves work is frequencies.<br>sound, radio, light, everything around us has a frequency.<br>a frequency defines how often something happens over a period of time. or, a rate of repetition.<br>in our case, its how quickly the electromagnetic wave goes up and down. a higher frequency, means it goes up and down quicker, a lower one means it goes up and down slower.<br>- there are also a number of tradeoffs between high and low frequencies<br>see the 8 GHz sine wave here:<br>we call one loop where a wave goes up and down(or vice versa), a &quot;cycle&quot;.<br>in the simulation above, that means one cycle happens every 0.125 nanoseconds. play around with the frequency to see how it changes.<br>now there&#x27;s a problem with the 8 GHz oscillation above: every wiggle is the same height. this means a receiver would not be able to distinguish the time the pulse arrived. every nanosecond it is off creates ~30cm of errors.<br>- &quot;was it at the start of the 2ns? the end?&quot;<br>if we want to modify the wiggle shape, we can add waveforms from other frequencies:<br>now, you can see how the two oscillations add up. sometimes they end up greater than their parts, and sometimes they are less. we have variation in the wave!<br>- the y axis here represents the strength of the electromagnetic wave<br>play with the time slider to see how the waves completely cancel out at t = ~ 1.6ns, turning the amplitude to zero.<br>now, if you haven&#x27;t already, move the slider all the way to t = 5.<br>that shape that looks like a fish, is what we call a &quot;pulse&quot; - the rise and fall of the outline of all the cycles inside.<br>now we have variation in the pulse, which helps the receiver determine what part of the pulse it started listening to.<br>now play around with the value of freq2. you will notice that as the value gets further from freq1, the time it takes for one &quot;pulse&quot; to complete decreases.<br>we have learned that adding frequencies together lets us adjust the shape and duration of the pulse!<br>time domain and frequency domain<br>we can visualize all these different frequencies that make up a pulse overtime with whats called the frequency domain:<br>in this example its easy to look at the time domain function, and determine the frequency. however, as combinations get more complex, its helpful to get a clear picture of what frequencies are being used.<br>the x axis in the frequency domain signifies the different infinite frequencies added up to form the pulse, while the y axis is called the height. the y axis signifies the relative strength of each frequency in the pulse.<br>the frequency domain is calculated using a fourier transform. the fourier simply compares our waveform with an infinite number of test frequencies, and calculates the strength of each, letting us decompose the waveform into frequencies.<br>- if you are curious, i highly recommend this better explained article for building intuition on the fourier.<br>in this example, the wave is only composed of two frequencies: 8 GHz and 8.3 GHz. we call the gap between these two frequencies the &quot;bandwidth&quot; - bandwidth represents the range that the frequencies take up. in this case its 300 MHz.<br>as you drag the slider around, its clear there is an inverse relationship between the time it takes for one pulse to complete and the bandwidth.<br>this is defined with an equation:<br>\[k = time * bandwidth\]<br>(in our example here, k is a constant.)<br>we can solve for 3.33ns:<br>- bw = k/time<br>- bw = 1 / 3.33ns<br>- bw = ~300 Million = 300 MHz<br>in this example the bandwidth here is 300 MHz, which means the length of one pulse is ~3.33 ns.<br>now. as i mentioned above, the waveform we are working with right now exists throughout all of time. in the real world, we want to emit a waveform for a set amount of time.<br>finite time<br>to start with a simpler example, take the 8 GHz wave we looked at above again:<br>any single pure frequency is a rate of repetition. for this rate of repetition to be constant, it needs to occur throughout all of time.<br>that means that if we clip a single 8 GHz frequency to only 2ns, the frequency used to create the wave is no longer a single 8 GHz wave, since we lose the infinite repetition.<br>after we take the fourier of the clipped waveform, this is the result:<br>curious what it looks like if we take the fft instead?<br>if we cut a wave oscillating at an 8 GHz frequency, inside that time, the local oscillation rate is still 8 GHz.<br>but, if we perform fourier transform to get frequency domain, it spreads out. this is because the frequency domain is made up of infinite waves that don&#x27;t stop. we have to consider all of time when calculating it.<br>in this case, values are zero outside the 2ns pulse, so we need to determine what frequencies can be used to cancel out amplitudes. this creates a broader frequency band. even though the frequencies technically stretch out for all of infinity, we measure this bandwidth by taking the half power of them.<br>when we take the half power, we get a bandwidth of 443 MHz(8.22-7.78).<br>by cutting the signal to 2ns, we now have a wider bandwidth since we need additional frequencies to cancel out<br>now, we have proven intuitively:<br>- that the relationship between the time domain and the frequency domain is inverted<br>- why, even if you take an infinite frequency and cut it, the resulting frequencies composed inside change.<br>ultra-wideband waveform<br>now that we have covered time domain vs frequency domain, lets convert this into the proper channel and bandwidth regulation for ultra-wideband - an 8 GHz wave with a 500 MHz bandwidth.<br>- (technically, its 7.99 GHz, and a 499.2 MHz bandwidth, but for simplicities sake, we will continue with the 8 GHz wave)<br>creating the ultra-wideband pulse<br>since ultra-wideband pulses are 2ns wide, to create the right shape we just need to add a 7.75 GHz wave, and an 8.25 GHz wave together:<br>so now we have created the right shape of the pulse for UWB. with a frequency of 7.75 and 8.25 added up, they create a bandwidth of 500 MHz, which results in a 2ns pulse.<br>but we still have a problem: the pulse still emits across all infinity.<br>ultra-wideband boards only transmit waves in 2ns slots, so we can&#x27;t just have the pulse continuing on forever.<br>to fix this, we add a ~infinite number of frequencies to cancel out everything except one 2ns range:<br>here we combine a bunch of infinite frequencies between 7 and 9GHz so we only get a 2ns pulse.<br>but, this is a symbiotic relationship.<br>we can also say &quot;transmit the pulse for 2ns, and get the frequencies above&quot;.<br>you may be wondering, if we take a waveform like the one above with 7.75 and 8.25, and trim it, why does the frequency domain change at all? isnt it just the same shape?<br>as explained above, frequencies extend across all of time. we cant tell a frequency to turn on and off. so, here we need to add other frequencies to cancel out other parts in time domain where it is not shown.<br>it can no longer be just those two frequencies, since we have decided to only emit for 2ns.<br>how we measure pulse length<br>you may have noticed that the entire pulse is ~4ns, not 2ns.<br>in the time domain we measure the length of the pulse at half height. this is what makes it 2ns instead of 4.<br>similar to half power, we need to use half height to measure the duration of the pulse because otherwise there is no start or end. a smooth pulse fades in and out, but never truly stop.<br>now, above we are working with an infinite number of frequencies, which lets us perfectly start and stop the waveform. while this is mathematically possible, it is not practical. the chip can&#x27;t transmit every frequency.<br>what the antenna actually transmits<br>as mentioned above, ultra-wideband waves operate on channel 9, which is a 7987.2 MHz oscillation (~8 GHz) and has a bandwidth of 499.2 MHz.<br>so the real waveform for one ultra-wideband pulse looks like this:<br>this is an approximation, we aren&#x27;t able to easily see how the actual wave is formed<br>\[x(t) = \underbrace{\frac{1}{1 + \pi/4}\cdot\frac{\cos(1.5\pi u) + \dfrac{\sin(0.5\pi u)}{2u}}{1 - (2u)^2}}_{\text{amplitude}} \cdot \underbrace{\cos\big(2\pi \cdot 7.9872 \cdot (t - 3)\big)}_{\text{carrier}}\] \[u = \frac{t - 3}{T_p}, \qquad T_p = \frac{1}{499.2\text{ MHz}} \approx 2.003\text{ ns}, \qquad t \text{ in ns}\]<br>(dont worry too much about this equation for now if you don&#x27;t understand it, we will come back later.)<br>this is the closest representation of the frequency we can get mathematically. in reality, we cannot perfectly represent what happens in the physical world.<br>while the chip can turn the wave on/off within 2ns, it doesn&#x27;t. if this happened, sudden jumps at the start/end would spread the waveforms energy into frequencies much further from the pulses peak(in this case, ~8 GHz) and break the relative mask UWB standard.<br>instead, we need the chip to make a smooth on/off ramp for the signal.<br>to achieve this, we use a generator on the chip. it gets turned on, and transmits a smoother waveform, whose &quot;half power&quot; part is 2ns wide, but continues to fade out after. see the graph above<br>- what we see here is an approximation, qorvo(and other chipmakers) don&#x27;t publish how long the real wave actually takes to go from trigger to peak.<br>above is the frequency we actually transmit in the air. if you look past the larger pulse, you&#x27;ll notice there are still some faint wiggles after. due to physics, the antenna still transmits smaller waves, after the generator fires, eventually dropping below the noise floor after ~10ns.<br>envelope<br>while the receiver could technically read the combined wave above, theres two problems:<br>- it would need to read 16 billion measurements a second<br>- (2 measurements per wiggle to figure out wave direction)<br>- the pulse is buried in noise<br>- oftentimes the pulse is weaker than background noise. the receiver can find it using a matched filter.<br>so instead, the receiver computes the &quot;envelope&quot; of the actual oscillation:<br>by computing the envelope, we get the measurements down to 500 million(500MHz bandwidth) a second. this is the rate the receiver measures while its on.<br>- since the raw bandwidth is 250 MHz, we measure twice per cycle. this means we<br>- measure once every 2 nanoseconds, which is 500 MHz.<br>now, this singular pulse, can be flipped upside down. the chip just multiplies the normal pulse by -1, and every wiggle from the antenna comes out mirrored.<br>the receiver then interprets each pulse as either a -1 or a 1, which is a part of how we send data to the receiver. we will go into the details of this in a later post!<br>what a wave looks like in the air<br>id be remiss if we didn&#x27;t cover one last thing.<br>now, as mentioned above, one benefit of ultra-wideband is that a pulse can be sent at a much faster rate relative to narrower bandwidths.<br>but there is another equally important one for our use case.<br>its common for waves to bounce off of walls and other objects, creating a copy of the same wave called a &quot;reflection&quot;.<br>when this happens, there is risk that the real wave and its reflections overlap when they reach the receiver. this could make it difficult for a receiver to distinguish when the real wave arrived:<br>at 100 MHz, a much larger delay is needed for a clean measurement. at 500 MHz, even at a 1.5ns delay, we get the correct arrival.<br>this is because ultra-wideband waves are much shorter relative to 100 MHz:<br>since a receiver only listens for a short period of time for the wave, when its only 60cm, theres much less risk of overlap.<br>summary<br>so, now we have a full intuition of how ultra-wideband works.<br>we learned that a waveform is made up of many oscillations of varying amplitudes.<br>we also learned the inverse relationship between the time domain and the frequency domain. ultra-wideband is &quot;ultra wide&quot; because it transmits a 2ns pulse, which is made up of a wider bandwidth(499.2 MHz).<br>the ultra-wideband standard specs are 499.2 MHz bandwidth, 7.987 GHz and 2.003ns.<br>the power of ultra-wideband is that the pulses can be sent much faster(due to larger bandwidth) and more reliably(minimizing bounce off of object, since the waves are shorter).<br>truly magical tech!<br>pt 2 detailing the dl-tdoa protocol coming soon!<br>thank you to will kelly, and walter min for reading earlier drafts of this post.<br>if you are curious, this is the obsidian plugin i used for the expandable explanations<br>ps: if you have any thoughts on this topic, or feedback on how i could have communicated something clearer email me - youfoundaaron@gmail.com</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Kremlin pays headhunters billions for vulnerable recruits
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    petethomas
+  </div>
+
+  <div class="meta">
+    thetimes.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.thetimes.com/world/russia-ukraine-war/article/russia-kremlin-pays-headhunters-billions-for-vulnerable-recruits-6whm3zj8b">Original article</a> · <a href="https://news.ycombinator.com/item?id=50835869">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: I&#x27;m burned out
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1126 points ·
+    630 comments ·
+    allanmacgregor
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Ask HN #6
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50808749">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire career.<br>It feels that I can&#x27;t keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up.<br>I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before.<br>So, I don&#x27;t know, it feels pointless. What&#x27;s the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad.<br>How&#x27;s everyone else coping with this? Any strategies, anything that you&#x27;re doing differently? And anyone that can relate to what I&#x27;m saying?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    The internet needs new locks. Don&#x27;t let NSA pick them
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1075 points ·
+    421 comments ·
+    charlieok
+  </div>
+
+  <div class="meta">
+    soghoian.net
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #4
+  </div>
+
+  <div class="links">
+    <a href="https://soghoian.net/blog/internet-needs-new-locks/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50826306">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">AI has just exposed cracks in the encryption that protects the internet, and companies and governments everywhere now have to replace it. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won&#x27;t be the last time. Choosing the strongest options now can make future emergency replacements far less frequent. But the most influential advice on what to choose comes from NSA, an agency with a long history of staying quiet about weaknesses it knows about, and of planting its own. Its warnings come as hints, its current picks are often not the safest available, and it is now moving to keep the research behind them out of public view. Companies should look past NSA&#x27;s list to the options independent cryptographers trust most.<br>Updated to include new details reported by The New York Times.<br>What NSA said, and what it didn&#x27;t<br>On December 2, 2026, the NSA advised an immediate transition to post-quantum cryptography, after AI companies briefed the U.S. government on weaknesses in deployed cryptography. On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet. No US government agency has named which algorithms are vulnerable, only which ones are still safe. Press reports have started to fill in some of the gaps. According to The New York Times, Anthropic researchers believe that it would cost hundreds of millions to billions of dollars to carry out the attack.<br>NSA&#x27;s list of approved algorithms only includes elliptic curves that are 384 bits or more, which cryptographers now widely read as a sign that 256-bit curves are broken or much weaker than we thought. Mozilla says it understands there has been a substantial advance in codebreaking of at least one widely deployed public-key system, and names the most common 256-bit curve as weaker. Google announced that Chrome will stop trusting website encryption certificates that use that curve on March 15, 2027.<br>The signs were there as far back as 2015. Researchers said then that NSA might have a faster way to work out the secret keys behind 256-bit elliptic-curve encryption, but without a smoking gun, few took the possibility seriously. Alfred Menezes, a veteran elliptic-curve cryptographer, now speculates that the signs fit an attack that would make the elliptic curves protecting most of today&#x27;s web traffic and messaging trillions of times easier to break than they were designed to be.<br>Locking down the research will push it onto foreign AI<br>The recent elliptic-curve findings won&#x27;t be a one-off. They are an early sample of what AI-assisted research can do, and every new generation of models is more capable than the one before. NSA&#x27;s response has been to lock the research down. At its request, Google, OpenAI and Anthropic have paused AI-driven cryptography work, and the labs say they are withholding their methods and discovery timelines. NSA is also reportedly weighing rules that would require security clearances for cryptography research that uses frontier AI, give the agency a first look at significant codebreaking findings, and limit what commercial AI users can probe. Anthropic has since barred its customers, even vetted security professionals, from using its models to develop new or improved codebreaking methods.<br>That may slow the frontier labs, but it won&#x27;t stop the outside experts who relied on their tools. Cryptographers around the world are not going to shelve their research because NSA persuaded a handful of American companies to strip codebreaking features out of their products. AI has become a standard research tool, in cryptography as in every other field, and the best scientists will not go back to working without it. They will move to freely downloadable open-weight models, many of them Chinese, which tend to trail the frontier by months, not years. No US agency can stop researchers around the world from aiming those models at the same problems.<br>That shift will harm national security in ways that Washington policymakers likely haven&#x27;t considered. AI companies routinely use what people type into their chatbots and online services to train their next models. Mathematicians have already raised concerns that ideas they worked through in conversations with an AI company&#x27;s chatbot may have helped that company claim a major discovery of its own. Pushing the world&#x27;s cryptographers, Americans included, onto those platforms would hand Chinese AI firms a steady supply of some of the most valuable expertise there is, which they could then use to make their models better at this kind of work. Researchers can limit that risk by downloading open-weight models and running them on their own computers, or by using American cloud companies that host the same Chinese models, so their work never reaches the firms that built them. But many will take the easier route of using the Chinese AI companies&#x27; services. For a policy meant to protect national security, that would be a self-inflicted wound.<br>Allied governments also won&#x27;t wait on Washington. Encryption protects their markets, power grids and armed forces just as much as America&#x27;s. If the frontier labs shut out everyone without an NSA-granted clearance, including foreign agencies and independent researchers, those countries will presumably embrace open-weight models instead, whether Chinese, European or otherwise.<br>Choosing encryption is a bet on the future<br>Many methods of encryption rest on two basic choices: which algorithm to use, and how large a key to use with it. Most algorithms come in a few key sizes. Choosing a larger key size makes the algorithm harder to attack, but it costs more in computation, bandwidth and battery, and sometimes requires more expensive hardware. On a busy web server or a cheap smart card, those costs add up.<br>Few of these choices are made by the engineers building a product. They are made upstream: by standards organizations such as NIST and the IETF, which decide which algorithms and key sizes are allowed; by the designers of widely used protocols; and by the developers of encryption software libraries used by other developers to add pre-built encryption functionality to their software and hardware. These gatekeepers try to deliver a reasonable amount of security. They estimate how much work the best known attack would take, then add a safety margin for the even better attacks researchers are likely to find in the future. The goal is to require so much work that no computer that could ever be built would finish the job. For well-chosen encryption, a billion computers each making a billion guesses a second would need hundreds of times the age of the universe.<br>It is a lot like designing a bridge. Engineers choose materials for the loads they expect, plus a safety margin. If the loads turn out heavier than anyone predicted, or the steel turns out weaker, the margin can vanish.<br>Encryption fails in the same two ways. A new kind of computer can be built. For more than 30 years, it has been known that a large enough quantum computer would break most of today&#x27;s public-key encryption; the only open question is when one will be built. Or cryptographers can find a shortcut: an attack far better than the best one previously known, which quietly shrinks the safety margin of every system built on that algorithm. The second kind of failure appears to be what happened here.<br>AI means encryption needs a bigger crumple zone<br>AI-driven codebreaking may undermine the traditional way of choosing encryption. The gatekeepers have aimed for adequate security: enough margin to absorb the steady, predictable progress of codebreaking research, as each generation of attacks shaves a little more off an algorithm&#x27;s strength. That worked when big mathematical breakthroughs arrived once a decade. If they start arriving every year or even every month, nobody can say which algorithm falls next.<br>So the margin has to grow. Cars have crumple zones, deliberately engineered to absorb the force of a crash so the passengers survive. Encryption needs a far bigger one, for two reasons. It is insurance against breakthroughs no one can see coming. And replacing the cryptography the whole economy runs on is slow, costly and difficult. Building in the biggest margin possible now is far cheaper than scrambling to replace algorithms one at a time as each new AI model finds another weakness.<br>Both reasons lead to the same conclusion: choose the most robust algorithms available, not merely adequate ones. That costs some speed today, with bigger keys and slower connection setup, but it buys protection that lasts longer and spares the global economy repeated, expensive migrations.<br>History suggests the industry is slow to respond even when the cracks start to show. When cryptographers have suspected that NSA found a weakness, the entire technology ecosystem, from standards bodies and library maintainers to the companies shipping products, has usually kept using the suspect algorithms rather than moving to larger keys or abandoning them, because switching is expensive and there was never a smoking gun. That may be what happened with 256-bit curves after 2015.<br>After Snowden, the industry chose safer, bulk encryption<br>Before Edward Snowden blew the whistle, internet companies simply weren&#x27;t encrypting very much. Encryption was mostly reserved for logins and credit card numbers, partly because companies believed encrypting billions of connections would cost too much computing power. Google didn&#x27;t even encrypt the traffic flowing between its own data centers, because it considered the fiber cables connecting its data centers to be safe. An NSA slide later published by The Washington Post pointed to the spot where Google&#x27;s encryption stopped, with a hand-drawn smiley face and the note that web encryption was &quot;added and removed here!&quot;<br>In 2013, the Snowden disclosures showed NSA collecting data in bulk at enormous scale, including by tapping exactly those private fiber links. Google said afterward that encrypting that traffic became a top priority, and much of the industry set out to encrypt everything. That required algorithms that deliver strong security at scale, which is why elliptic-curve cryptography, with its compact 256-bit keys, became so popular: it matches the security of older RSA encryption with much smaller keys and far less work. That made it practical to create a fresh key for every connection, so that a server key stolen later can&#x27;t unlock traffic recorded earlier.<br>Snowden also changed what kind of encryption security experts wanted. Out went complex, committee-designed technology: sprawling systems with many moving parts for an attacker to probe, and lots of configurable settings, some good, some bad and some very dangerous. Cryptographers call the dangerous ones footguns: features that make it easy to shoot yourself in the foot.<br>In came opinionated encryption that ships in its most secure state and protects developers from their own mistakes. For example, many ciphers require the software to attach a fresh, never-repeated number to every message, a bit like the serial number on a check. If a programmer slips up and reuses one even once, an attacker can forge messages. Some newer designs are built so that a repeat does little harm. A new generation of widely used tools, for VPNs, web browsing, messaging and file encryption, now takes this opinionated approach, with few or no settings to get wrong.<br>NSA drops hints, and the market doesn&#x27;t listen<br>In 2005, NSA told government agencies and their defense contractors to adopt a new family of encryption, built on elliptic curves. Ten years later, in August 2015, it abruptly reversed course: companies that hadn&#x27;t switched yet were told not to spend significant money doing so. Two cryptographers, Neal Koblitz and Alfred Menezes, wrote a whole paper, &quot;A Riddle Wrapped in an Enigma&quot;, reading between the lines of NSA&#x27;s announcement and cataloging the theories about what NSA knew. At the same time, NSA raised its minimum key sizes, retiring the 256-bit curves the rest of the industry was busy adopting.<br>That was a warning, but one so oblique that almost nobody acted on it. Most companies and government agencies kept building on 256-bit curves for the next decade. They were included in many popular standards, including the one that secures web browsing, and because they offered high performance, they were usually the curves that got adopted. If the December advisory means what it appears to mean, they adopted what NSA was subtly signaling was weak.<br>Part of the problem is the format. NSA issues its guidance as &quot;use this,&quot; not &quot;don&#x27;t use that.&quot; NSA&#x27;s standards list what is approved. It is left as an exercise for the reader to work out which widely used algorithms are missing from the list, including ones NIST still approves. That is no way to give the public clear advice. But part of the problem is also the audience. A warning buried in an approved list only reaches people who are looking for one.<br>The format is likely deliberate, and a symptom of NSA&#x27;s conflicting missions: it is charged both with protecting American communications and with breaking into everyone else&#x27;s. NSA&#x27;s defensive cybersecurity job is to protect classified systems, which are run by agencies and defense contractors subject to its rules. An approved list is all those organizations need. Everyone else in the world, the targets of NSA&#x27;s offensive mission included, gets no clear warning that would push them to upgrade.<br>NSA has sabotaged an encryption standard before<br>NSA has done worse than send quiet signals. It has actively undermined the security of a public standard, and that weakened standard spread widely through products used by American businesses and government agencies. We still don&#x27;t know whom NSA meant to target. The case is the confusingly named Dual_EC_DRBG, an NSA-designed random number generator that NIST approved as a standard in 2006.<br>Microsoft researchers flagged the possible backdoor in 2007, but didn&#x27;t have a smoking gun proving it. Then, in 2013, a New York Times/ProPublica report quoted leaked NSA memos indicating that the agency had engineered the weakness and pushed the standard through.<br>NSA got NIST to publish a standard with a backdoor. Even before that, it had struck a $10 million deal with RSA to make Dual_EC the default in its widely used encryption library, which other companies built into their own products. (Yes, that RSA: the company whose name is still on the security industry&#x27;s biggest annual conference.) RSA denied knowingly weakening its products, though not the payment itself.<br>Then there&#x27;s Juniper, a big maker of corporate firewalls and VPNs. In 2008 it added Dual_EC to its products, reportedly because the Pentagon, NSA&#x27;s parent agency and a major customer, insisted on it. Juniper later told a researcher only that it had added Dual_EC to meet a &quot;customer requirement,&quot; and in 2020 admitted to Congress that it had never looked into why. Juniper didn&#x27;t use the value published in the NIST standard, the one suspected of hiding NSA&#x27;s backdoor; it swapped in a value of its own. Juniper has never explained where that value came from. In 2012, according to the academic analysis, hackers working for the Chinese government, investigators reportedly concluded, broke into Juniper&#x27;s corporate systems and swapped a value of their own into the software Juniper distributed to customers, letting those hackers decrypt VPN traffic going over the internet. In effect, the US government helpfully got the backdoor installed, and China changed the locks.<br>Nor is there any sign that NSA has stopped. After Snowden, a panel appointed by President Obama recommended that the government never subvert or weaken commercial technology or encryption standards, but the White House never publicly adopted that advice. Instead, according to former officials who spoke to Reuters, NSA wrote new internal rules for seeking backdoors, and a former senior NSA official said the effort continues because that kind of access is seen as too valuable to give up.<br>When reporters working from Snowden&#x27;s leaked files exposed NSA&#x27;s manipulation of NIST to push a sabotaged standard, NIST&#x27;s standing among cryptographers took a heavy blow, and NIST brought in outside experts to review how it writes encryption standards. NSA, by contrast, has never publicly explained what it did, or owned up to the serious damage it caused to American cybersecurity along the way. When Congress investigated in 2018, NSA said it had written a &quot;lessons learned&quot; report about Dual_EC and the Juniper incident. It never turned the report over, and later said it couldn&#x27;t find it.<br>A backdoor doesn&#x27;t care who it was built for. This is why many cryptographers have long treated NSA as a skilled adversary rather than a neutral adviser: when it touches public standards, it has acted as a saboteur, deliberately breaking the protections everyone else relies on. Whether NSA is quietly sitting on flaws it already knows about or on flaws it planted itself, no one should rely on its recommendations alone.<br>NSA&#x27;s quantum-resistant encryption pick is fast, but not the safest bet<br>For the new, quantum-resistant way of setting up encrypted connections, NSA recommends an algorithm called ML-KEM, designed by a mostly European team of academic and industry cryptographers and standardized by NIST in 2024. On paper, that guidance covers only systems that store classified data. In practice it carries far more weight. Amid the scramble over AI-discovered flaws, NSA is one of the few bodies known to have been briefed on what the AI companies actually found, so its list looks like the only informed one, and vendors will adopt it. That would be a mistake. NSA now controls what the world gets to know about the AI companies&#x27; discoveries, and presumably about whatever its own codebreakers have found over the decades. Holding the most information does not make it a trustworthy guide, and an agency that has sat on what it knows before has not earned the right to be followed without question in a moment of panic.<br>Some cryptographers don&#x27;t like NSA&#x27;s choice. ML-KEM is fast and compact because its math follows a neat, repeating pattern, and codebreakers hunt for patterns. In late November, Anthropic researchers published new quantum attacks aimed at this kind of patterned math. They don&#x27;t work against ML-KEM as deployed, but as a saying inside NSA goes, attacks always get better; they never get worse.<br>The more conservative alternative, FrodoKEM, developed mainly at Microsoft Research with academic collaborators, avoids that pattern. Germany&#x27;s and France&#x27;s national cybersecurity agencies both recommend it for data that has to stay secret for a long time, and Germany&#x27;s agency started the effort that made it an international standard in 2026, alongside ML-KEM. The main costs are size and speed: its keys are about 14 times larger, and it is somewhat slower, which adds some overhead to every secure connection. Those costs are worth paying as insurance against a second forced migration. In many settings, the extra size and time go unnoticed: encrypting backups and stored files, linking offices over a VPN, or protecting secrets that must stay safe for decades all involve setting up relatively few connections.<br>The bigger obstacle today is support. No major web browser supports FrodoKEM, and only a handful of encryption libraries include it. That is a reason to start pushing for it now. Governments buying technology in bulk, and the companies that set the defaults in browsers and libraries, can make it routine well before the next forced migration.<br>Signatures: NSA skips the safest option<br>Digital signatures prove that software updates, firmware and websites are genuine. NSA&#x27;s main post-quantum pick, ML-DSA, designed by largely the same European-led team as ML-KEM, is built on the same structured math as ML-KEM and shares its risk.<br>The safest option, SLH-DSA, designed by an international team of cryptographers, is built only from hash functions, the most thoroughly studied tools in cryptography. If the hash function holds, so does the signature. Its signatures are bigger and slower, but for signing software updates that hardly matters. NIST approved both in 2024, but NSA, which decides which of NIST&#x27;s options the government&#x27;s most sensitive systems must use, left SLH-DSA off its list.<br>For software and firmware, NSA instead allows two older hash-based schemes, LMS and XMSS. Both are textbook footguns: the signer must never reuse an internal counter. A restored backup, a cloned server or a badly timed crash can do exactly that, and an attacker can then forge signatures. Cryptographers have warned about this for years. SLH-DSA exists so that nobody has to manage it.<br>Europe can set its own course<br>Europe is in the middle of a broad push to depend less on American technology, from cloud computing, communications and payments to AI. Encryption belongs on that list. European officials and commentators often talk as if the continent has already lost the AI race for good, but in cryptography, Europe has a great story to tell. Much of the encryption the world runs on was invented by European experts. AES, the cipher that protects most of the world&#x27;s stored and transmitted data, came from two Belgian cryptographers, and the hash function SHA-3 from a Belgian-Italian team; both won open NIST competitions. In the post-quantum contest the pattern held: ML-KEM, ML-DSA and SLH-DSA all came from teams based largely at European universities and companies, and two other NIST picks, Falcon and HQC, came from mostly French teams.<br>When an algorithm comes out of a university or research lab and is picked apart in public, the designers&#x27; nationality matters far less than who decides which ones to trust. ML-KEM, for example, was designed mostly by Europeans, but that doesn&#x27;t make it the safest choice. Algorithms built inside an intelligence agency are a different matter: there, who designed them, and why, can matter a great deal, as Dual_EC showed. What counts is that Europe also has capable defensive cybersecurity agencies that test and certify encryption, and they are already making their own calls. Germany&#x27;s BSI, France&#x27;s ANSSI and the Netherlands&#x27; NLNCSA have backed FrodoKEM as the conservative choice, and BSI started the effort to make it an international standard. Rather than decoding NSA&#x27;s hints or adopting its picks wholesale in the rush that followed the recent AI discoveries, European governments and companies can publish their own list, with a bigger margin than NSA&#x27;s, and much of the world is likely to follow.<br>Build the crumple zone now<br>AI will keep finding cracks, so what replaces today&#x27;s encryption matters, and that choice is harder than it should be. There is still no clear official account of what is actually broken, because NSA is keeping what it knows to itself. Its record of sabotage, and its habit of signaling through hints and lists rather than plain warnings, leave even experts guessing whether its advice is meant to protect them and what it is leaving unsaid. With no clearer answers coming, the safest course is to build in the biggest crumple zone we can, choosing the strongest, openly vetted options now rather than uncritically following NSA&#x27;s list. That means fewer emergencies later, and less dependence on an agency whose guidance can&#x27;t be taken at face value.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Canaryfile. Post-quantum E2EE file sending
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    30 points ·
+    10 comments ·
+    flood1980
+  </div>
+
+  <div class="meta">
+    canaryfile.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #55
+  </div>
+
+  <div class="links">
+    <a href="https://canaryfile.com">Original article</a> · <a href="https://news.ycombinator.com/item?id=50831784">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">For the curious and the paranoid.<br>Encrypted on your device with AES-256-GCM.<br>Hybrid ML-KEM + X25519 protects the file key.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Effects of sport disciplines on offspring sex ratio in elite athletes [pdf]
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    thunderbong
+  </div>
+
+  <div class="meta">
+    nature.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.nature.com/articles/s41598-025-05445-8">Original article</a> · <a href="https://news.ycombinator.com/item?id=50835867">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Abstract<br>The sex ratio (SR; the ratio of male to female births) is a demographic indicator close to 1.04 in the worldwide population that can variate depending in several environmental conditions. The practice of elite sport exposes athletes to several factors known to impact SR, in particular high physiological (training loads) and psychological (management of personal and professional life) levels of stress. However, knowledge about the effect of elite sport practice on SR is limited. We used binomial logistic regression to analyze the SR of the offspring (n = 2995 births) of 2132 athletes (18.7% of females) from various sports including 1597 athletes selected in their national team. We showed that endurance elite athletes are more likely to have daughters compared to athletes from mixed or power-oriented disciplines. Furthermore, classification tree analysis revealed that the probability of siring daughters was strongly enhanced in female athletes who gave birth during their professional sport career (SR = 0.581). Our results highlight the practice of elite sport as a condition associated with specific adaptation of the reproductive system. This raises questions about the mechanisms responsible for SR alteration (ranging from physiological to socio-economic aspects), opening new avenues in sports sciences and in reproductive biology.<br>Similar content being viewed by others<br>Introduction<br>The secondary sex ratio (SR) is a demographic indicator that measures the number of male births per one female birth in a population, and its value is around 1.04–1.05 worldwide1. Adjustments of SR could be observed in response to experienced conditions2. Indeed, the SR is influenced by many socio-economic, psychological or physiological factors. For instance, trauma linked to natural disasters or terrorist attacks have been shown to increase female births (i.e., decrease in SR)3,4. Daily psychological stress can also alter the SR as stressful working environments or financial uncertainty have been associated with a slight decrease in SR2,5. Finally, changes in homeostasis related to caloric restriction or increased temperature have been proposed to skew the SR in favor of females births2,6,7. These results suggest that the organism can foster the birth of females under different stressful conditions, which could be an important mechanism for maintaining the survival (number of individuals) of a population.<br>The practice of elite sport exposes athletes to several of these factors. Organisms of elite athletes have to cope with high levels of energy consumption and/or increase in body temperature due to intense muscle work. The many hours of training and the subsequent fatigue also complicate the organization of private and professional life, which can generate psychological stress8. This stress will likely be greater for athletes with low sport-related earning, especially female athletes who are often paid less than their male counterparts9.<br>By considering these elements, we hypothesized that the practice of elite sport could have consequences on the SR of the athletes’ offspring depending on the sport disciplines practiced and the sex of the athletes. Particularly, we hypothesized that female athletes would have a reduced SR compared to males, and that athletes from disciplines associated with comfortable salaries and moderate training load (e.g., team sports) may have greater SR compared to those practicing less media-covered disciplines and/or with a high training volume (endurance sports).<br>Results<br>Experimental sample comprises 2,132 athletes from 45 sport disciplines, including 399 (18.7%) females and 1,597 (74.9%) athletes selected in their senior national team for international competitions or tier 4 according to McKay’s classification10. Mean ± SD age of athletes at the date of offspring birth was 30.8 ± 4.54 years. Overall, we analyzed data from 2995 children with a mean SR of 0.981, which is lower than the mean ratio worldwide (1.03 to 1.0611). We analyzed the specific SR of athletes belonging to the most represented sports within our sample (i.e. at least 60 births). We observed values ranging from 0.548 (middle and long distance running) to 1.275 (tennis; Fig. 1a). This strikingly wide range prompted us to group sports into four main categories: power, mixed, endurance and skill (according11). SR by sport categories are presented on Fig. 1b, and Chi² analysis revealed no significant differences. We also compared SR between female and male athletes, and between active and retired athletes (Fig. 1c, d). Chi2 test showed that female athletes had significant reduced SR compared to their male counterparts (0.845 vs. 1.016, respectively), while there was no difference between the SR of children born during vs. after the active period.<br>We next used univariate logistic regression to test whether the probability of having a daughter or a son can be predicted by these factors. Neither the athlete’s sex nor the period (active vs. retired) appeared as significant predictors of offspring’s sex (Table 1). In contrast, logistic regression with sport category as predictor displayed that athletes practicing endurance disciplines have female-skew ratio. Indeed, odds ratio showed that endurance athletes are 26.1% (p = 0.044) and 23.4% (p = 0.023) more likely to have a daughter compared to athletes from power and mixed categories, respectively (Table 1).<br>Finally, we tried to identify significant combinations of predictors through classification tree analysis. Classification trees are particularly useful for identifying the variables that have the greatest influence on a categorical outcome12. The total prediction rate was 52%, and the most important predictor of the SR was the sport category (Fig. 2). Athletes from mixed and power categories (node 1) have a greater SR compared to those from endurance and skill categories (node 2) with 51.2% vs. 45.7% of male births, respectively (p = 0.001). For the second group (node 2), the second predictor was the sex of the athlete with female athletes (node 3) reporting less male children than male athletes (node 4; 41.3% vs. 47.6% of male births, p &lt; 0.001). In this branch (i.e., node 3), the third significant variable was the period with retired female athletes (node 5) having more male children than active female athletes (node 6; 44.9% vs. 36.8%, p &lt; 0.001). The subsample of active female athletes in endurance or skill sport category (node 5) displayed a SR of 0.581, while it reached 1.048 in male and female athletes from the mixed and power categories.<br>Discussion<br>The present study is a preliminary observational investigation. The mechanisms discussed below remain speculative and should be interpreted with caution but open up perspectives to further studies. From an evolutionary perspective, adjustments of SR could optimize reproduction performance in response to experienced conditions2,13. As an illustration, the popular hypothesis of Trivers and Willard stated that SR would decline in polygynous mammals when resources are limited13. A female will have higher reproductive success by having female offspring. An increase in female births in human species (not strictly monogamous) could also be an evolutionary adaptation to foster the survival of species in conditions where the number of individuals could be reduced. Although we were unable to compare the current athletes’ sample with an adequate control group (matched for age, nationality, proportion of males and females), it is interesting to note that the SR observed in all athletes (0.981 with 1483 male for 1512 female births) is lower ( ≈ − 6%) than what is classically measured in the general population over the last decades (≈ 1.04–1.05; see for example14,15). It should be emphasized that analyses of terrorist attacks revealed SR dips ranging from 1–3%3,16. Therefore, this raises an unexpected question about the amount of stress endured by elite athletes.<br>Sportswomen and sportsmen are obviously not on an equal footing when it comes to parenthood since it requires a temporary career break for female athletes (generally far longer than for males). This point may explain partly why there are much fewer births among female athletes than among male athletes. Chi² comparison and classification tree analysis showed that female athletes have a reduced probability of giving birth to a son, notably when practicing endurance (there were only 9 female athletes in the skill category, preventing reliable conclusions from being drawn). Interestingly, a recent study showed that female mice having free access to a running wheel had a greater proportion of females (+ 20%), especially in high-running mice17. Moreover, although further studies are needed to confirm this observation, the magnitude of the observed effect should be emphasized. One might even wonder if this low SR value has ever been observed in healthy people (except in professional divers18)?<br>The female-skew ratio in elite athletes is to date still unexplained. One hypothesis could be sought on the biological side, and more specifically on the hormonal profile. Indeed, it has been proposed that the SR is partly determined by the parents’ hormonal levels around the time of conception. It was proposed that high concentrations of testosterone and estrogen promote male births, while gonadotrophins and progesterone increase the probability of siring daughters18. While less documented, high maternal cortisol levels may reduce the likelihood of male offspring19. Athletes are exposed to extremely high metabolic demand and training load due to repeated training sessions (often several times a day) and this is associated with alteration in hormonal profile and change in body composition. Interestingly, the testosterone to cortisol ratio has paid lot of attention in the field of sports sciences. Particularly, a decrease in this testosterone to cortisol ratio, which would favor female births, has been used as a marker of overtraining or under-recovery20. In agreement with this mechanism, Vaamonde et al. observed that the SR was reduced in male professional soccer players with high training loads, when compared to those training less21. However, they did not measure hormonal parameters to support or refute this hypothesis. It is also noteworthy that they reported a SR of 0.786 based on 125 births, while we found a value of 1.023 in male soccer players (on 690 births). We do not know whether this discrepancy relies on differences in training loads (physiological criterion) or on socio-economic parameters (Chilean first division players vs. players from more than 20 countries playing mainly in European clubs and in international teams).<br>Another indirect way to test the physiological contribution of elite sport on SR would be to compare analyze sports with energetic challenge due to weight control issues, such as artistic or combat sports. Most of the endurance sports are also associated with such weight issues (e.g. running or cycling22) as well as with very important training volume (up to more than 25 h/week)23especially compared to professional soccer players (≈ 10 h/week)24. Our observation that endurance athletes have a higher likelihood to give birth to females support the idea that elevated energy demand fosters the lowering of SR. Interestingly, low energy availability in male endurance athletes is correlated with decreased testosterone levels25. In contrast, high testosterone levels are associated with greater explosive performance (countermovement jump and 30-m sprint) in professional track and field athletes, handball, volleyball, and soccer players26,27. This further supports the hypothesis that the reduced SR in endurance athletes compared to mixed and power sports would be associated with different testosterone levels. In this view, few disciplines display discordant results with a relatively high SR in cycling (1.01) and very low SR in gymnastics (0.65) and waterpolo (0.72). For cycling, our sample comprised almost exclusively males athletes (96%), and it has been recently shown that endurance exercise could have a negative effect on semen quality, notably in cyclists28. It would be interesting to determine whether such alterations would favor Y-chromosome-bearing spermatozoa. Gymnastics and waterpolo belong to the “power” and “mixed” categories, respectively. However, it should be emphasized that the training load is quite elevated in these two disciplines (≥ 20 h/week29,30), suggesting that overall training volume might prime over the type of effort.<br>The SR may also be influenced by psycho-sociological factors. In fact, it is admitted that elite athletes experience high levels of psychological stress related to both competitions and organizational issues8. Athletes have to manage their family life, sporting career and, for those who do not earn a living from sport, their professional life. Moreover, injury risks, the brevity of the sporting career, the uncertainty about the post-career and financial concerns may also be sources of stress. Significant differences in financial income exist between sport disciplines. Salaries in the most popular and mediatic disciplines (often team-sports) can reach very high levels compared to more confidential sports, and female athletes generally receive lower remuneration than their male counterparts. In addition, pregnancy may be associated with further uncertainty about the required time and the ability to return to pre-birth fitness level and females are thus prone to experience larger concerns about their sport career. In agreement, it has been observed in that life stressors were higher in females compared to male elite athletes31. The observation that the ratio tended to increase and normalize once female athletes stopped their sport career (i.e., retired from competitions) reinforces that the elite sport per se is responsible for the low SR. One may argue that the SR return to “normal” values may come from the reduction of the training loads and thus a physical solicitations. However, we do not know here whether athletes maintain, reduce or stop their intense physical activity once their sport career ends. One cannot rule out the psychological consequences of this “retirement” that could be related to psychological relief or conversely as a factor promoting depression31.<br>Study limitations<br>The present observational study has important limitations and therefore should be seen as a preliminary investigation opening door for further research. First, a matched control group is lacking, which limits causal interpretation. In fact, the nature of the data collection method did not allow us to describe accurately our samples (e.g., family and personal situation, partner characteristics, potential pathology, consumption of toxic substances, fertility assistance, geographical and political situation of the country…). This can potentially induce biases in our interpretation, coming from unidentified causal factors (Fig. 3). We also lack the birth order of the children from the concerned athletes. However, such variables (e.g., birth order, maternal and paternal age, season, race or climate) were shown to be less responsible for the alteration in SR than the hormonal changes18. We cannot exclude that other factors as nutrition or the use of pharmacological substances (doping) may also contribute to bias the SR, but if this would act in one direction or the other remain unknown, specifically in case of steroid or glucocorticoid use, two very popular substances used in sport32. Finally, the data collection lacks of double checking that could introduce risk of incomplete or inaccurate reporting. Nevertheless, data collected directly on athletes (such as rowing or water polo) did not present different distribution in comparison to data collected on internet for the same sport (not shown).<br>Conclusion<br>The present observational study reports that elite sport leads to a strong adaptation of reproductive system, especially in active female athletes performing endurance sport. Additional work is required to determine the causes of this SR adaptation and whether it results from hormonal and physiological changes consecutive to extreme metabolic demand, from specific stress levels due to the management of the elite athlete life and/or from unknown additional mechanisms. Further investigations are also requested to understand the specific effects of the different sport disciplines.<br>Methods<br>Data collection<br>We collected data about national and international athletes (professional or not) born after 1950 with no restrictions about the sport disciplines, gender, ethnicity, culture or socioeconomic level. Overall, our sample comprised elite athletes from over 80 countries across all continents. We made particular effort to increase the number of females in our sample as our study notably addresses gender inequality in sports. Sex and birth date of children from athletes were gathered on social media, on local or national online press, on specialized websites in different sports disciplines (ice hockey, rugby, soccer, triathlon…) or on Wikipedia. Another dataset was obtained by directly contacting former national rowing team athletes and professional water polo players, two disciplines for which there was little data about athletes on internet. For water polo and rowing athletes informed consent was obtained from all subjects. The birth years of athletes’ children are between 1981 and 2024. Births were classified into “active” or “retired” category if they occurred during the athlete’s active period or after professional retirement. We discarded data in case of (i) knowledge of former severe pathology (e.g. cancer), (ii) homosexual couples as it leads to uncertainty about the biological parenthood from the concerned athletes or (iii) evidence of assisted procreation (e.g. In Vitro Fertilization). Twin births were not considered as they could be a sign of assisted procreation and because information on whether they were homo- or dizygotic twins was often lacking. The present study was approved by an institutional review board (CERSTAPS: IRB00012476-2023-29-08-266) and respects the Code of Ethics of the World Medical Association including the Declaration of Helsinki (1964) and the Declaration of Tokyo (1975) as revised in 1983.<br>Statistics<br>Data were analyzed with Jamovi Project software (version 2.3.28.0) or Statistical Package for Social Sciences for Windows, (SPSS, version 27.0). Differences in the proportion of male and female births were analyzed using Chi² for independent samples. We used univariate binary logistic regressions with sex of offspring (son or daughter) as main outcome. Regressions were adjusted for parental age at childbirth as a continuous variable (available in 84% of births analyzed). Analyses were conducted with athlete’s sex, career period (active vs. retired) and the category of sport practiced based on the study of Niebauer et al.11 as explanatory variables. The category “endurance” comprised: biathlon, cross country skiing, middle and long distance running, road cycling, rowing, swimming, trail and triathlon; “mixed” encompassed: basketball, boxing, dance skating, handball, rugby, soccer and waterpolo; “power” comprised: athletics (jumping, sprinting, and throwing), gymnastics, ice hockey, judo, speed skating, skiing, tennis, track cycling, US football and volleyball; and “skill” included diving, freestyle skiing, golf, motor sports, sailing, shooting, sledding, surfing and table tennis. Odds ratios (OR) and 95% Confidence Interval (CI) were used as the effect size measure.<br>In addition to univariate logistic regressions, we identified significant combinations of predictors by using a classification tree with sport category (endurance, mixed, power or skill), sex of the athlete (female or male), period (active or retired) and sport level (international or national) as predictors. To reduce the risk of overfitting, we used a 10-fold cross-validation with a minimum parent node size of 100 cases and child node of 50 cases33. The goal of a classification tree is to determine which variables best predict the outcome (offspring sex) by recursively splitting the sample into smaller subsamples, based on the Chi-squared test (p &lt; 0.01). Each point where a split occurs is called a node, and each split generates branches that lead to new nodes. Parental age as continuous variable was added as influential variable into the model. Participants missing this variable were excluded from the classification tree (n = 118).<br>Data availability<br>The data that support the findings of this study are not openly available due to reasons of anonymization and are available from the corresponding author upon reasonable request. Data are located in controlled access data storage at Montpellier University and Institut Cochin.<br>References<br>- Chao, F., Gerland, P., Cook, A. R. &amp; Alkema, L. Systematic assessment of the sex ratio at birth for all countries and Estimation of National imbalances and regional reference levels. Proc. Natl. Acad. Sci. U S A. 116, 9303–9311 (2019).<br>- Dermitzakis, I. et al. The impact of lifestyle on the secondary sex ratio: a review. Life (Basel). 14, 662 (2024).<br>- Catalano, R., Bruckner, T., Gould, J., Eskenazi, B. &amp; Anderson, E. Sex ratios in California following the terrorist attacks of September 11, 2001. Hum. Reprod. 20, 1221–1227 (2005).<br>- Catalano, R., Casey, J. A. &amp; Bruckner, T. A. A test of Oscillation in the human secondary sex ratio. Evol. Med. Public. Health. 2020, 225–233 (2020).<br>- Ruckstuhl, K. E., Colijn, G. P., Amiot, V. &amp; Vinish, E. Mother’s occupation and sex ratio at birth. BMC Public. Health. 10, 269 (2010).<br>- Williams, R. J. &amp; Gloster, S. P. Human sex ratio as it relates to caloric availability. Soc. Biol. 39, 285–291 (1992).<br>- James, W. H. Male reproductive hazards and occupation. Lancet 347, 773 (1996).<br>- Hanton, S., Fletcher, D. &amp; Coughlan, G. Stress in elite sport performers: a comparative study of competitive and organizational stressors. J. Sports Sci. 23, 1129–1141 (2005).<br>- Wicker, P., Breuer, C. &amp; Dallmeyer, S. The gender earnings gap among elite athletes in semi-professional sports. Managing Sport Leisure. 28, 583–600 (2023).<br>- McKay, A. K. A. et al. Defining training and performance caliber: a participant classification framework. Int. J. Sports Physiol. Perform. 17, 317–331 (2022).<br>- Niebauer, J. et al. Brief recommendations for participation in competitive sports of athletes with arterial hypertension: summary of a position statement from the sports cardiology section of the European association of preventive cardiology (EAPC). Eur. J. Prev. Cardiol. 26, 1549–1555 (2019).<br>- Kass, G. V. An exploratory technique for investigating large quantities of categorical data. J. Royal Stat. Soc. Ser. C. 29, 119–127 (1980).<br>- Trivers, R. L. &amp; Willard, D. E. Natural selection of parental ability to vary the sex ratio of offspring. Science 179, 90–92 (1973).<br>- Gellatly, C. Trends in population sex ratios May be explained by changes in the frequencies of polymorphic alleles of a sex ratio gene. Evol. Biol. 36, 190–200 (2009).<br>- Ha, A. S. et al. Sociodemographic trends and perinatal outcomes in fathers 50 years and older. JAMA Netw. Open. 7, e2425269 (2024).<br>- Grech, V. &amp; Zammit, D. A review of terrorism and its reduction of the gender ratio at birth after seasonal adjustment. Early Hum. Dev. 115, 2–8 (2017).<br>- Schwartz, N. E. et al. Maternal exercise opportunity before, during, and after pregnancy alters maternal care behavior and offspring development and survival, but has few effects on offspring physical activity or body composition. Physiol. Behav. 291, 114752 (2025).<br>- James, W. H. Further evidence that mammalian sex ratios at birth are partially controlled by parental hormone levels around the time of conception. Hum. Reprod. 19, 1250–1256 (2004).<br>- Chason, R. J. et al. Preconception stress and the secondary sex ratio: a prospective cohort study. Fertil. Steril. 98, 937–941 (2012).<br>- Urhausen, A., Gabriel, H. &amp; Kindermann, W. Blood hormones as markers of training stress and overtraining. Sports Med. 20, 251–276 (1995).<br>- Vaamonde, D., Hackney, A. C., Garcia Manso, J. M., Arriaza Ardiles, E. &amp; Vaquero, M. Birth sex ratio in the offspring of professional male soccer players: influence of exercise training load. Hum. Reprod. 35, 2613–2618 (2020).<br>- Mountjoy, M. et al. IOC consensus statement on relative energy deficiency in sport (RED-S): 2018 update. Br. J. Sports Med. 52, 687–697 (2018).<br>- Tønnessen, E., Sandbakk, Ø., Sandbakk, S. B., Seiler, S. &amp; Haugen, T. Training session models in endurance sports: A Norwegian perspective on best practice recommendations. Sports Med. https://doi.org/10.1007/s40279-024-02067-4 (2024).<br>- Nobari, H., Ramachandran, A. K., Brito, J. P. &amp; Oliveira, R. Quantification of pre-season and in-season training intensity across an entire competitive season of Asian professional soccer players. Healthc. (Basel). 10, 1367 (2022).<br>- Cupka, M. &amp; Sedliak, M. Hungry runners—low energy availability in male endurance athletes and its impact on performance and testosterone: mini-review. Eur. J. Transl Myol. 33, 11104 (2023).<br>- Bezuglov, E. et al. The relationship of testosterone levels with sprint performance in young professional track and field athletes. Physiol. Behav. 271, 114344 (2023).<br>- Cardinale, M. &amp; Stone, M. H. Is testosterone influencing explosive performance? J. Strength. Conditioning Res. 20, 103 (2006).<br>- Aerts, A., Temmerman, A., Vanhie, A., Vanderschueren, D. &amp; Antonio, L. The effect of endurance exercise on semen quality in male athletes: a systematic review. Sports Med. Open. 10, 72 (2024).<br>- Lupo, C., Condello, G., Capranica, L. &amp; Tessitore, A. Women’s water Polo world championships: technical and tactical aspects of winning and losing teams in close and unbalanced games. J. Strength. Cond Res. 28, 210–222 (2014).<br>- Saavedra, J. M. et al. Comparison of training volumes in different elite sportspersons according to sex, age, and sport practised. Montenegrin J. Sports Sci. Med. 7, 37–42 (2022).<br>- Beable, S., Fulcher, M., Lee, A. C. &amp; Hamilton, B. SHARPSports mental health awareness research project: prevalence and risk factors of depressive symptoms and life stress in elite athletes. J. Sci. Med. Sport. 20, 1047–1052 (2017).<br>- Oleksak, P. et al. Comprehensive analysis of prohibited substances and methods in sports: unveiling trends, pharmacokinetics, and WADA evolution. Environ. Toxicol. Pharmacol. 108, 104447 (2024).<br>- Kuhn, M. &amp; Johnson, K. Applied Predictive Modeling. https://doi.org/10.1007/978-1-4614-6849-3 (Springer, 2013).<br>Acknowledgements<br>The authors are grateful to Lola Pialot, Cyrielle Vaubourdolle, Mathieu Peisson, Lou AnneBrustel and Lou Counil for help in data collection. The authors also thank Jean-Baptiste Auquier and Guillaume Chave for conceptualization, and Yannick Stephan for statistical advice.<br>Ethics declarations<br>Competing interests<br>The authors declare no competing interests.<br>Additional information<br>Publisher’s note<br>Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.<br>Rights and permissions<br>Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.<br>About this article<br>Cite this article<br>Favier, F.B., Desgorces, F.D., Bosselut, G. et al. Effects of sport disciplines on offspring sex ratio in elite athletes: an observational study. Sci Rep 15, 21677 (2025). https://doi.org/10.1038/s41598-025-05445-8<br>- Received:<br>- Accepted:<br>- Published:<br>- Version of record:<br>- DOI: https://doi.org/10.1038/s41598-025-05445-8</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1092 points ·
+    673 comments ·
+    encyclopedism
+  </div>
+
+  <div class="meta">
+    lesswrong.com
+  </div>
+
+  <div class="meta ranks">
+    Best #3
+  </div>
+
+  <div class="links">
+    <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">Original article</a> · <a href="https://news.ycombinator.com/item?id=50809071">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">(some rough impressions from my cow composition book)<br>On thinking.<br>Knuth wrapped up the details of his correspondence — those errors flooding for his book even from “the darker corners that nobody had bothered to read before” — before giving his impression of the change. “After September 1, it became hard for me to distinguish the work from the best graduate student I&#x27;ve ever had.”<br>“I can only conclude that thinking isn&#x27;t as hard as we thought it was.”<br>On scale.<br>“Maybe intelligence is only a matter of knowing so many things . . . It is more a matter of scale than people like me thought it was.”<br>“Singularity occurs where intelligences start improving themselves — but to me there seems to be a sea change since September. New things are coming out and this is not the end of it.”<br>On errors.<br>“On Thanksgiving I called a moratorium on errors for my books — I&#x27;d never be able to catch up” (Now the opportunity for submitting errors will occur only in batches, once other errata have been worked through and published.) “I&#x27;m hoping people will be too busy playing Grand Theft Auto.”<br>Answers to Q&amp;A.<br>Had he personally used AI to work through problems? (Besides the free Gemini chats he&#x27;d shared on the projector.)<br>“I haven&#x27;t. I don&#x27;t want my brain to rot. All my life I&#x27;ve done things the hard way. I feel very strongly, the best way I&#x27;ve ever understood something is to write a program for it.”<br>On math and CS after AI&#x27;s advances in the field.<br>“What was beautiful then — is beautiful now —<br>I don&#x27;t know how to connect that to buying houses and stopping wars . . .”<br>After the end.<br>A swarm of audience members descended on the six or seven free publisher&#x27;s copies that Knuth had laid out on the floor (“a Christmas gift”) or descended to greet the man himself. Knuth smiled in that Christmas outfit of his, the one he&#x27;d been given by a Laotian refugee sponsored by his church, the one (his wife once overheard) that makes him look like computer programming&#x27;s high priest.</div>
+</div>
+
+</div>
+
+</body>
+</html>
