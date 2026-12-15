@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-15 PM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-15 PM · Generated 2026-12-15 23:33 CST</div><div class="issue-sub">Stories 10 · Full 7</div><div class="issue-sub">Sources: api-docs.deepseek.com, blog.404oops.com, focused-edu.vercel.app, github.com, jonathannen.com, news.ycombinator.com, openai.com, tadhglewis.dev, zdnet.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    DeepSeek-v4.1-Flash-1214
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2275 points ·
+    966 comments ·
+    dares2573
+  </div>
+
+  <div class="meta">
+    api-docs.deepseek.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #8
+  </div>
+
+  <div class="links">
+    <a href="https://api-docs.deepseek.com/zh-cn/updates/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50889013">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">更新日志<br>时间: 2026-12-14<br>DeepSeek-V4.1-Flash-1214 更新<br>DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。<br>相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：<br>- Terminal Bench 4.1: 61.1<br>- Terminal Bench Science 0.1: 46.5<br>- SWE-sweep: 13.1<br>- OSWorld V2.1: 83.3*<br>- THU-ResearchMath: 65.7<br>说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。<br>在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。<br>自动电脑操作（Computer Use）<br>DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。<br>项目构建与自我改进能力增强<br>以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。<br>时间: 2026-11-13<br>发布全家桶应用 API<br>在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。<br>deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力：<br>- 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。<br>- 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。<br>- 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。<br>- 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。<br>- 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。<br>此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。<br>我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。<br>使用方法请参阅 构建 Chatbot，价格见 模型 &amp; 价格。<br>时间: 2026-10-17<br>开放自研搜索 API<br>DeepSeek 网页端与 API 端的搜索能力均由自研 DeepSeek 搜索引擎提供底层支持，稳定处理每天来自全球各地的数亿次搜索请求。DeepSeek 搜索是 AI 原生的通用搜索引擎，索引了全球千亿级网页，支持多语言搜索，实时返回高相关、高权威、高时效的优质结果。针对 SEO 作弊、GEO 操纵和低质 AIGC，我们通过严格的识别机制进行过滤，确保向用户与 LLM 呈现权威可信的信息。使用方式请参考网页搜索与抓取指南。<br>DeepSeek-V4.1-Flash-1017 更新<br>DeepSeek V4.1 Flash 已升级至 DeepSeek-V4.1-Flash-1017，官方网页端与 APP 模型也已同步更新至新版本。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。<br>相比上一版本的 DeepSeek V4.1，新模型在各基准测试中取得了显著提升：<br>- HLE (w/o tools): 42.6 (44.0*)<br>- Terminal-Bench 4.0: 42.3<br>- DeepSWE v1.1: 77.0<br>- ProgramBench: 29.1<br>- NL2Repo-Bench: 68.2<br>- Automation-Bench v1.0.6: 60.5<br>- Agents&#x27; Last Exam: 35.4<br>- Apex Bench v1.1: 72.1<br>- Chartography (w/tools): 83.0<br>- BabyVision (w/tools): 92.5<br>- ZeroBench-main (w/tools): 51.0<br>* 表示仅在 HLE 评测集的纯文本子集上进行了测试；Terminal-Bench 4.0 使用 Claude Code 框架测试，DeepSWE 使用 Mini-SWE-V2 框架测试；ZeroBench-main 使用 Pass@5 评测。<br>在提升性能的同时，我们还缩短了模型的任务运行时间与输出长度，让用户能够以更低成本、更快速度完成任务，在多个 Harness 下达到新的性能-费用帕累托最优。我们特别针对 DeepSeek Harness、腾讯 CodeBuddy、WorkBuddy 等平台框架进行了优化。请升级至 DeepSeek Harness 0.2.1-rc.1 及以上版本，以获得适配新版模型的最佳体验。<br>时间: 2026-09-10<br>DeepSeek-V4.1-Flash 发布<br>今天，我们正式发布 DeepSeek-V4.1-Flash 模型。这是我们全新模型结构系列中的最小尺寸的模型，具备原生多模态视觉理解能力。新模型结构的设计初衷是：能力上限更高、推理速度更快、吞吐更大、可扩展到更大参数模型。<br>- GPQA Diamond: 90.9<br>- HLE: 36.8 (39.1*)<br>- Codeforces (Rating): 3471<br>- MathArena Apex: 65.6<br>- Terminal-Bench 2.1: 90.6<br>- Terminal-Bench 3.0: 30.0<br>- Terminal-Bench 4.0: 31.2<br>- DeepSWE v1.1: 74.2<br>- ProgramBench: 20.3<br>- NL2Repo-Bench: 65.4<br>- CyberGym: 88.1<br>- SEC-Bench Pro: 62.8<br>- ExploitGym: 15.3<br>- HLE (w/tools): 63.9<br>- Automation-Bench: 54.8<br>- Agents&#x27; Last Exam: 31.8<br>- Chartography (w/tools): 78.9<br>- BabyVision (w/tools): 89.6<br>- ZeroBench-main (w/tools): 49.0<br>* 表示仅在 HLE 评测集的纯文本子集上进行了测试。<br>DeepSeek V4.1 Flash 已同步上线 DeepSeek API，原生支持多模态，将模型名称更改为 deepseek-flash 即可调用最新的 V4.1 Flash 模型。旧版本模型 V4 Flash 与 V4 Flash Vision Exp 现已下线，出于兼容考虑，模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 将被暂时路由到 V4.1 Flash。<br>为响应广大用户的需求，我们决定在 2026 年 9 月 14 日之后继续提供 DeepSeek V4 Pro 的 API 调用服务，计费方式保持不变；如有变动，我们将另行通知。感谢您的理解与支持！<br>API 定价调整<br>随着 DeepSeek-V4.1-Flash 上线，API 价格同步下调。详细价格请参考模型与价格。<br>详细更新内容请参阅文档。<br>时间: 2026-08-21<br>DeepSeek-V4-Flash-Vision-Exp 发布<br>今天，全新的多模态视觉理解模型 DeepSeek-V4-Flash-Vision-Exp 上线 DeepSeek API 平台，这是一个实验性质的模型，用户可以通过设置 model=&#x27;deepseek-v4-flash-vision-exp&#x27; 访问该模型。<br>- Terminal Bench 2.1: 83.9<br>- NL2Repo: 57.7<br>- DeepSWE: 59.3<br>- DSBench-Hard: 63.6<br>- AutomationBench (Public): 25.7<br>- ApexBench (Pass@1): 36.5<br>- Agents&#x27; Last Exam: 27.3<br>- Chartography: 64.3<br>- ZeroBench (Pass@5): 35.0<br>* 对于公开基准测试集中的 Code Agent 文本任务，DeepSeek 系列模型使用 DeepSeek Harness 极简模式作为框架进行测试，并使用 max 档位，topp=0.95，temperature=1.0；在 ApexBench 与 Agents&#x27; Last Exam 测评中，文本模型 DeepSeek-V4-Flash 会忽略其中的多模态元素<br>在纯文本能力（Agent、推理、世界知识等）方面，DeepSeek-V4-Flash-Vision-Exp 与 DeepSeek-V4-Flash 正式版持平。<br>在需要视觉理解的 Agent Benchmark 上，DeepSeek-V4-Flash-Vision-Exp 相比 DeepSeek-V4-Flash 实现了大幅跃升，多模态 Agent 能力已接近 Opus-4.8。<br>详细调用方法请参阅文档。<br>时间: 2026-08-13<br>DeepSeek-V4-Pro 更新<br>DeepSeek-V4-Pro 正式版已同步在 APP、网页端和 API 更新上线。API 调用方式不变，模型名设置为 deepseek-v4-pro，即可使用最新版本。<br>正式版 DeepSeek V4 Pro 极大增强了 Agent 能力，在生产环境中的性能表现提升尤为显著。<br>- HLE (wo / w tools): 42.7/60.0<br>- Terminal Bench 2.1: 87.9<br>- NL2Repo: 61.5<br>- Cybergym: 83.3<br>- DeepSWE: 62.7<br>- Toolathlon-Verified: 74.1<br>- Agents&#x27; Last Exam: 25.7<br>- AutomationBench (Public): 31.8<br>- DSBench-FullStack: 71.1<br>- DSBench-Hard: 67.2<br>原生支持 Responses API<br>DeepSeek API 现已原生支持 OpenAI Responses API 格式，并针对性适配 Codex。用户可以参考官方文档，通过一键配置脚本完成 Codex 的配置。<br>更灵活的思考强度控制<br>V4-Pro 和 V4-Flash 思考模式现支持 low / high / max 三档思考强度，用户在实际使用中可以根据任务复杂度灵活选择：简单任务使用 low，日常 Agent 任务使用 high，更复杂的任务场景使用 max。设置方法请参考官方 API 文档：思考模式。<br>API 定价调整<br>随着 DeepSeek V4 全系列模型正式版上线，我们将对 API 价格进行更新调整。为了更加合理地调配资源，我们将采用峰谷定价，闲时价格为高峰时段价格的一半，鼓励用户根据实际使用情况调整任务时间。新价格将于北京时间 2026 年 8 月 17 日 0 时开始生效。<br>详细更新内容请参阅文档<br>时间: 2026-07-31<br>DeepSeek-V4-Flash 更新<br>DeepSeek-V4-Flash 正式版 API 上线公测，API 调用方式不变，模型名设置为 deepseek-v4-flash 即可使用最新版本。<br>- Terminal Bench 2.1: 82.7<br>- NL2Repo: 54.2<br>- Cybergym: 76.7<br>- DeepSWE: 54.4<br>- Toolathlon verified: 70.3<br>- Agent Last Exam: 25.2<br>- Automation Bench (Public): 25.1<br>- DSBench-FullStack: 68.7<br>- DSBench-Hard: 59.6<br>注1：对于公开基准测试集中的 Code Agent 任务，正式版 DeepSeek-V4-Flash 使用 DeepSeek Harness 极简模式（即将发布）作为框架进行测试，并使用 max 档位，topp=0.95，temperature=1.0<br>注2：DSBench-FullStack 是内部使用的全栈开发测试集，DSBench-Hard 是内部使用的 Coding Agent 难题测试集<br>DeepSeek-V4-Flash-0731 的模型结构、尺寸和 DeepSeek-V4-Flash-Preview 保持一致，仅重新进行了后训练。<br>注意：本次仅升级了 DeepSeek-V4-Flash 的 API 接口，DeepSeek-V4-Pro API 及 APP/WEB 端模型未做更改。<br>DeepSeek-V4-Pro 正式版将会尽快发布。<br>时间: 2026-04-24<br>DeepSeek-V4<br>DeepSeek API 已支持 V4-Pro 与 V4-Flash，支持 OpenAI ChatCompletions 接口与 Anthropic 接口。访问新模型时，base_url 不变, model 参数需要改为 deepseek-v4-pro 或 deepseek-v4-flash。<br>旧有的 API 接口的两个模型名 deepseek-chat 与 deepseek-reasoner 将于三个月后（2026-07-24）停止使用。当前阶段内，这两个模型名分别指向 deepseek-v4-flash 的非思考模式与思考模式。<br>详细更新内容请参阅文档<br>时间: 2025-12-01<br>DeepSeek-V3.2<br>deepseek-chat 和 deepseek-reasoner 都已升级为 DeepSeek-V3.2.<br>- deepseek-chat 对应 DeepSeek-V3.2 的非思考模式<br>- deepseek-reasoner 对应 DeepSeek-V3.2 的思考模式<br>DeepSeek-V3.2-Speciale<br>我们非正式部署了 DeepSeek-V3.2-Speciale 的 API 服务，API 用户可以通过设置 base_url=&quot;https://api.deepseek.com/v3.2_speciale_expires_on_20251215&quot; 访问该模型。该模型 API 价格不变，只支持思考模式下的对话功能，不支持工具调用等功能，最大输出长度默认为 128K，支持时间截止至北京时间 2025-12-15 23:59。<br>详细更新内容请参阅文档<br>时间: 2025-09-29<br>DeepSeek-V3.2-Exp<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.2-Exp。<br>- deepseek-chat 对应 DeepSeek-V3.2-Exp 的非思考模式<br>- deepseek-reasoner 对应 DeepSeek-V3.2-Exp 的思考模式<br>详细更新内容请参阅文档<br>时间: 2025-09-22<br>DeepSeek-V3.1-Terminus<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.1-Terminus。deepseek-chat 对应 DeepSeek-V3.1-Terminus 的非思考模式，deepseek-reasoner 对应 DeepSeek-V3.1-Terminus 的思考模式。<br>此次更新在保持模型原有能力的基础上，针对用户反馈的问题进行了改进，包括：<br>- 语言一致性：缓解了中英文混杂、偶发异常字符等情况；<br>- Agent能力：进一步优化了 Code Agent 与 Search Agent 的表现。<br>时间: 2025-08-21<br>DeepSeek-V3.1<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.1。deepseek-chat 对应 DeepSeek-V3.1 的非思考模式，deepseek-reasoner 对应 DeepSeek-V3.1 的思考模式。<br>- DeepSeek-V3.1 包含以下主要变化：<br>- 混合推理架构：一个模型同时支持思考模式与非思考模式<br>- 更高的思考效率：相比 DeepSeek-R1-0528，DeepSeek-V3.1-Think 能在更短时间内给出答案<br>- 更强的 Agent 能力：通过 Post-Training 优化，新模型在工具使用与智能体任务中的表现有较大提升<br>- SWE-bench Verified: 66.0<br>- SWE-bench Multilingual: 54.5<br>- Terminal-bench: 31.3<br>时间: 2025-05-28<br>deepseek-reasoner<br>deepseek-reasoner 模型升级为 DeepSeek-R1-0528：<br>- 推理能力增强<br>- 基准测试提升显著（Pass@1）<br>- AIME 2025: 70.0→ 87.5 (+17.5)<br>- GPQA: 71.5 → 81.0 (+9.5)<br>- LCB_v6: 63.5 → 73.3 (+9.8)<br>- Aider: 57.0 → 71.6 (+14.6)<br>- 注：复杂推理问题相比老版本R1会使用更多tokens<br>- Web前端开发能力优化<br>- 生成的网页与游戏更加美观<br>- 幻觉降低<br>- 极大程度抑制了老版本R1所存在的幻觉问题<br>- Json Output与Function Calling 支持<br>- Function call性能<br>- Tau-bench score: 53.5 (Airline)/63.9 (Retail)<br>时间: 2025-03-24<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V3-0324：<br>- 推理能力增强<br>- 基准测试提升显著<br>- MMLU-Pro: 75.9 → 81.2 (+5.3)<br>- GPQA: 59.1 → 68.4 (+9.3)<br>- AIME: 39.6 → 59.4 (+19.8)<br>- LiveCodeBench: 39.2 → 49.2 (+10.0)<br>- Web前端开发能力优化<br>- 代码生成准确率提升<br>- 生成的网页与游戏前端更加美观<br>- 中文写作能力升级<br>- 风格与内容优化<br>- 实现与R1写作风格对齐<br>- 中长篇写作内容质量提升<br>- 功能增强<br>- 多轮交互式改写能力提升<br>- 翻译质量与书信写作优化<br>- 中文搜索能力优化<br>- 报告分析类请求优化，输出内容详实<br>- Function Calling 能力改进<br>- Function Calling 准确率提升，修复 V3 之前的问题<br>时间: 2025-01-20<br>deepseek-reasoner<br>- deepseek-reasoner 是我们的新模型 DeepSeek-R1. 可以通过指定 model=deepseek-reasoner 调用。<br>- 详细更新，请参考: DeepSeek-R1 正式发布<br>- 调用指南，请参考: 推理模型<br>时间: 2024-12-26<br>deepseek-chat<br>- deepseek-chat 模型升级为 DeepSeek-V3，接口不变，可以通过指定 model=deepseek-chat 调用。<br>- 详细更新，请参考：DeepSeek-V3 正式发布<br>时间：2024-12-10<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2.5-1210，模型各项能力提升，相关基准测试：<br>- 数学能力：在 MATH-500 基准测试中的表现从 74.8% 提升至 82.8%<br>- 代码能力：在 LiveCodebench (08.01 - 12.01) 基准测试中的准确率从 29.2% 提升至 34.38%<br>- 中文写作与推理能力：在内部测试集中表现也有相应提升<br>与此同时，全新版本的模型对文件上传和网页总结功能的用户体验进行了优化。<br>时间：2024-09-05<br>deepseek-coder &amp; deepseek-chat 升级为 DeepSeek V2.5 模型<br>DeepSeek V2 Chat 和 DeepSeek Coder V2 两个模型已经合并升级，升级后的新模型为 DeepSeek V2.5。<br>为向前兼容，API 用户通过 deepseek-coder 或 deepseek-chat 均可以访问新的模型。<br>新模型在通用能力、代码能力上，都显著超过了旧版本的两个模型。<br>新模型更好的对齐了人类的偏好，在写作任务、指令跟随等多方面进行了优化：<br>- ArenaHard winrate从 68.3% 提升至 76.3%<br>- AlpacaEval 2.0 LC winrate从 46.61% 提升至 50.52%<br>- MT-Bench 分数从 8.84 提升至 9.02<br>- AlignBench 分数从 7.88 提升至 8.04<br>新模型在原Coder模型的基础上进一步提升了代码生成能力，对常见编程应用场景进行了优化，并在标准测试集上取得了以下成绩：<br>- HumanEval: 89%<br>- LiveCodeBench (1-9月): 41%<br>时间：2024-08-02<br>API 上线硬盘缓存技术<br>DeepSeek API 创新采用硬盘缓存，价格再降一个数量级<br>更新详情请跳转文档 API 上线硬盘缓存 2024/08/02<br>时间：2024-07-25<br>API 接口更新<br>- 更新接口 /chat/completions<br>- JSON 输出<br>- Function 调用<br>- 对话前缀续写（Beta）<br>- 8K 最长输出（Beta）<br>- 新增接口 /completions<br>- FIM 补全（Beta）<br>更新详情请跳转文档 API 升级新功能 2024/07/25<br>时间：2024-07-24<br>deepseek-coder<br>deepseek-coder 模型升级为 DeepSeek-Coder-V2-0724。<br>时间：2024-06-28<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2-0628，模型推理能力提升，相关基准测试：<br>- 代码，HumanEval Pass@1 79.88% -&gt; 84.76%<br>- 数学，MATH ACC@1 55.02% -&gt; 71.02%<br>- 推理，BBH 78.56% -&gt; 83.40%<br>在 Arena-Hard 测评中，与 GPT-4-0314 的对战胜率从 41.6% 提升到了 68.3%。<br>模型角色扮演能力显著增强，可以在对话中按要求扮演不同角色。<br>时间：2024-06-14<br>deepseek-coder<br>deepseek-coder 模型升级为 DeepSeek-Coder-V2-0614，代码能力显著提升，在代码生成、代码理解、代码修复和代码补全上达到了 GPT-4-Turbo-0409 的水平，并拥有卓越的数学和推理能力，其通用能力与 DeepSeek-V2-0517 持平。<br>时间：2024-05-17<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2-0517，模型在指令跟随方面的性能得到了显著提升，IFEval Benchmark Prompt-Level 准确率从 63.9% 跃升至 77.6%。此外，我们对API端的“system”区域指令跟随能力进行了优化，显著增强了沉浸式翻译、RAG 等任务的用户体验。<br>模型对于 JSON 格式输出的准确性得到了提升。在内部测试集中，JSON 解析率从 78% 提高到了85%。通过引入恰当的正则表达式，JSON 解析率进一步提高至 97%。</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    There&#x27;s a difference between a programmer and vibecoder
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    33 points ·
+    21 comments ·
+    speckx
+  </div>
+
+  <div class="meta">
+    blog.404oops.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · New #43
+  </div>
+
+  <div class="links">
+    <a href="https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50905789">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In modern programming, AI is inevitable. It’s helped advance so much of our skills, but people often overlook the basics of what makes a programmer skilled.<br>In programming, AI is a shortcut. A damn good one. Shortcuts, like any other, overlook crucial stuff and the sheer lack of attention to detail is what makes vibecoding so blatantly horrid.<br>When you’ve been programming for a while (and no, “top of my class” isn’t the flex I’m leaning on here), you learn to embrace AI as both a learning tool and an acceleration tool.<br>I’ve been programming and tinkering all my life. From C64 BASIC LARP because I was watching the 8-Bit Guy (and his Retrobrite Experiments as well!) to Python, dabbling in a bit of C++, C#, and many others like TypeScript. I began to hit brick walls in confidence, skills, etc, and AI hit at the right time.<br>For once, I felt like I could make anything again! But, that also came with the prior knowledge. It started off as tab completion with GitHub’s experimental Copilot models, then it was GitHub Copilot itself correcting some code, then it scaffolding the code itself, then moved on to Claude, and after many, many iterations, I landed on Gemini 4 Neon.<br>Now you might see this and say “but you’re just vibeslopping apps”. I’d disagree, because it’s not vibecoding. Karpathy coined the term, and it’s essentially not even programming.<br>It’s wishful thinking from someone who wants something, gets something, and instead of looking at anything, they just iterate with prompts upon what they see.<br>Then comes software engineering, understanding the core with years of community communications, programming, opinions formed, design language stuff, and all of that culminating together will have you prompting stuff that’s genuinely directed at a problem, and will yield better results.<br>The difference between a vibecoder and a skilled engineer behind the prompt field is simple: a vibecoder would say “Scan for edge cases and errors to fix, make no mistakes” because someone on X told him so, while the guy they copied from would say “Here’s a fun one: The netcode in here looks a bit sketchy. Can you fuzz it and take a look at it to see if I’m imagining things?”<br>The things I noticed AI doing at work are quite laughable. I saw someone open a PR where the API call and response types were edited a bit to match. Seems fine, right? Until you look at the 600-line unit test for a 5-line change.<br>The difference between a programmer and vibecoder is that a vibecoder doesn’t look at any of those things. A vibecoder doesn’t care. They just want shit done.<br>There’s a massive difference between a burnt-out dev saying, “I just spent two hours profiling this and found the fault, I’m too fried to rewrite the buffer logic so I’ll tell Claude what to aim for and to check for any diminishing returns” versus a vibecoder typing, “make it faster, fix all bugs, do not break anything”. One is offloading labor after doing the engineering, and the other is just hoping for a miracle.<br>Don’t blame the models, though.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Ask HN: How to interview a new Software Developer candidate in the AI age?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    16 points ·
+    15 comments ·
+    yonisto
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #47
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50903238">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">For the first time in two years, I&#x27;m about to interview candidates for a new position at our company. The position is in software development. While I&#x27;ve done this many times before and was pretty good at it, I&#x27;m not sure what to do in the age of AI.<br>Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work.<br>I strongly believe that the test should reflect the actual day to day work. That&#x27;s why I&#x27;ve never given candidates LeetCode challenges. I&#x27;ve always found them stupid in my line of work.<br>Now I&#x27;m not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn&#x27;t exactly &quot;fair&quot;).<br>What are you doing?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Dedalus Machines – Putting the E back in EC2
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    2 comments ·
+    windsor
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · New #33
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50905886">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.<br>No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can&#x27;t even write a file outside /tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There&#x27;s gotta be an easier way...<br>So I went back to EC2. A real computer, finally. But it&#x27;s a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for more money. Boooo... Then Fargate. WTF is a Fargate?? Then EKS. Do I really need fucking Kubernetes for a weekend project?? Then Elastic Beanstalk. Am I in Jack and the Beanstalk now? Fee-fi-fo-fum.<br>Scaling down is a research project. The disk is either instance storage, which is fixed and dies with the box, or an EBS volume, which comes with ALLLL the pain of yet another AWS service and its weird rules. It grows, but only once every six hours, and then I still have to resize the filesystem by hand. I learned that one the hard way when my production database needed to auto-resize twice in under six hours and couldn&#x27;t. The managing team told me to kick rocks, and production was bricked for hours over something that should have been a cloud primitive from the get-go.<br>And the disk never shrinks. To shrink your disk, you have to make a NEW smaller volume, copy every byte over and swap the disks. I pay for every GB I provisioned, not every GB I use. Well, until two weeks ago, when AWS launched Adaptive Volumes that bill for what&#x27;s actually stored. But only if my OS sends TRIM. And only on big volumes, because under 250 GB they cost more. And the free baseline IOPS are gone, so now I pay for those separately. And the full savings need a detach and reattach, which for a boot disk means stopping the instance. And they can&#x27;t be Multi-AZ, which launched the same day. WTF!?<br>So I gave up and kept my one little EC2 box. I could turn it off at night, but now I need to wait for it to boot every morning. I just checked before writing this to remind myself: it&#x27;s not usable until TWO FUCKING MINUTES after I make the API call.<br>Dozens of seconds for each new box is not gonna cut it for my quadrillion agents. So I left my EC2 box on, but every month that dastardly AWS bill makes me wanna cry.<br>What I actually wanted was a computer that acts like Lambda when nothing is running on it and like EC2 when something is.<br>When I&#x27;m not using it, it should cost nothing. When I&#x27;m using it, especially for non-sissy workloads, it should be a real Linux box with root access. And properly virtualized, with its own kernel. And a disk that&#x27;s still there tomorrow. Or in ten years. And a disk that automatically grows when it fills up, without me having to babysit it. And if the disk can resize, might as well resize the CPU and RAM too! This should all happen live, and ideally instantly, without needing to reboot, and without me incidentally getting an AWS certification.<br>We&#x27;re in the cloud for cryin&#x27; out loud. Whatever happened to the virtualization I used to know and love!? The E in EC2 literally stands for Elastic.<br>Surprisingly, this primitive I wanted didn&#x27;t exist. So I built it.<br>I&#x27;m calling it a Dedalus Machine, or a DM for short. It sleeps when idle and wakes in milliseconds with all of your files still there. CPU, RAM and storage resize live, no reboot. And it&#x27;s a real VM with its own kernel, root, Docker and /dev/kvm, so yes, DMs inside your DM. How it works is in the first comment.<br>I got 99 problems, but the E ain&#x27;t one. Now my only problem is agents sliding into my DMs.<br>Take one for a spin at https://dedaluslabs.ai.<br>Let me know what you think!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    FocusED – Exam prep, AI mark-scheme checking, and uni planning in one workspace
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    FocusED19
+  </div>
+
+  <div class="meta">
+    focused-edu.vercel.app
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://focused-edu.vercel.app">Original article</a> · <a href="https://news.ycombinator.com/item?id=50906162">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    GitHub Sponsors is still not paying thousands of dollars to open source devs
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1736 points ·
+    273 comments ·
+    tadhglewis
+  </div>
+
+  <div class="meta">
+    tadhglewis.dev
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #50
+  </div>
+
+  <div class="links">
+    <a href="https://tadhglewis.dev/github-sponsors-not-paid/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50888574">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">GitHub Sponsors is still not paying thousands of dollars to open source devs<br>Edit: 15/12/2026<br>GitHub emailed me and stated they would “We’ll follow up as we learn more.”.<br>They also publicly commented: https://news.ycombinator.com/item?id=50896370<br>This does not address the concerns explicitly outlined in my post. I replied stating so but have not received a reply from @cassidoo<br>————————————————————————————————————<br>TLDR: recently GitHub Sponsors took a $1k fee on a $1k donation from @hyperknot, while GitHub quickly fixed that bug due to bad publicity, they’re still ignoring another bug I reported in 2025 that’s withholding thousands of dollars from open source devs.<br>In 2025, I had A$750 withheld for 131 days (months after their 60 day Terms of Service) and only received it after hassling support.<br>This bug is still present today and I tracked over A$5,553 that is unpaid or paid VERY late only after complaining. This is on the very low end and is likely tens of thousands as I only counted people complaining publicly.<br>What’s worse is I directly contacted the COO and 2 other GitHub staff who apologised to @hyperknot and was blatantly ignored.<br>“Do I need to make a Hacker News post before you care?” ~me<br>Backstory &amp; triaging reports of missing funds<br>On Jul 24, 2025, I received my first A$750 sponsorship from Tailscale. Awesome right??<br>So I waited… and waited.. to receive MY money for open source contributions. Still waiting after 60 days despite their own Terms of Service.<br>GitHub will remit to you all Sponsored Developer Payments 60 days after the first sponsorship is initiated<br>EDIT: this is also a violation of Stripe Connect terms of service<br>You must pay out the funds within the time period specified below, based on the business’s country<br>COUNTRY HOLDING PERIOD Thailand 10 days United States 2 years All other countries 90 days<br>Okay benefit of the doubt, maybe it’s on the 1st of each month… NOPE 90 days later still waiting.<br>After 123 days of waiting, I created<br>- A support ticket<br>- https://github.com/orgs/community/discussions/180328<br>- Tried contacting GitHub support on Twitter<br>It took a few weeks but I got a reply on the support ticket:<br>It looks like your profile remained on manual payouts pending a manual review to ensure the integrity of the program<br>...<br>I&#x27;ve also checked that going forward you&#x27;re set to receive funds automatically, monthly, around the 22nd.<br>Weird considering I received an email saying my GitHub Sponsors account was APPROVED.<br>It seems there’s a bug that permanently puts your account in manual payout mode without notice AND they only fix it if you complain?? but whatever. I got paid after 131 days, 71 days past their own ToS.<br>Then last week on Hacker News GitHub Sponsors took a $1k fee on a $1k donation. IT TOOK 2 YEARS AND BAD PUBLICITY before staff actually cared!<br>So I go back and check my original GitHub Discussion and surprise surprise other people are running into my issue since 2025 too! AND multiple other discussions on it<br>So if you don’t hassle support GitHub just keeps your money? On the low end, there are 13 people who ran into this same issue and over A$5,553 that was either paid VERY late or still NOT paid!<br>Considering how helpful the COO and 2 staff members were to Hyperknot (AFTER the bad publicity), I thought I’d reach out to them multiple times across GitHub and Twitter… Post ref<br>- Asked @cassidoo for help - IGNORED<br>- Asked @ashleywolf for help - IGNORED<br>- Sent followup message - IGNORED<br>Edit: maybe I was a little harsh. employees should be encouraged/resourced to proactively fix this stuff<br>Original: Absolutely unprofessional and unacceptable form from them. I guess they only care when Hacker News flames them.<br>My request to GitHub<br>- Immediately pay all owed sponsorships from #180328, #187512 and #208563 which are all the same bug as me<br>- Fix the root cause and pay anybody who hit this bug<br>- Publish a postmortem including how many users had money withheld, how much and for how long<br>- Why does your Terms of Service state 60 days but the dashboard sometimes show 90 days payout? - Edit: also fyi &gt;90 days also violates Stripe Connect Terms of Service<br>In addition, bloody hell all of this could have been avoided if you actually cared enough to triage GitHub discussions. It’s not a lot of effort!<br>There are 11 total discussions on Sponsors five of which (#146835, #180328, #15446, #187512, #208563) result in financial loss to devs!!<br>Data I found in 5 minutes and a basic af search - why am I doing GitHub’s job here??<br>Unpaid as of their last post<br>| Handle | Thread | First posted | Last posted | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @devcool20 | #180328, #208563 | 23 Sep 2026 | 27 Sep 2026 | about $1,000 (₹94,352.20 in Stripe) | First $ 26 Jun 2026. Stripe: manual, GitHub has to release. Ticket #4779738 ignored. Support &quot;literally non existent&quot; |<br>| @mercuryy-1337 | #208563 | 24 Sep 2026 | 19 Oct 2026 | over $2,000 | Past 60 and 90 days. Tickets ignored. Flipped to automatic 19 Oct, never said if paid |<br>| @WILLFX | #180328 | 18 Nov 2026 | 18 Nov 2026 | not given | Payout started 28 Jun 2026. 144 days, nothing, no contact |<br>| @wallacemartinss | #208563 | 23 Nov 2026 | 23 Nov 2026 | about R$760 | Paid fine Apr 2025 to Aug 2026. Stopped after bank update 17 Aug. Tickets #4891807, #5028759 ignored |<br>| @yatotm | #208563 | 30 Sep 2026 | 16 Nov 2026 | not given | Last paid 21/22 Jul. Jul 28, Aug 14, Aug 31 income never paid. Tickets #4780316, #4825217. Waits &quot;at least three to four months&quot; |<br>| @gosom | #208563 | 8 Nov 2026 | 8 Nov 2026 | not given | Stuck since June. Ticket #4638654 |<br>| @SikandarJODD | #208563 | 24 Nov 2026 | 24 Nov 2026 | not given | 2 months no payout. Ticket #4910681 closed |<br>| @NevermindNilas | #208563(OP) | 22 Sep 2026 | 11 Oct 2026 | not given | ~2 months no payout. Stripe: manual. Ticket #4700909 open since 26 Aug |<br>| @mohan-bee | #208563 | 24 Sep 2026 | 19 Oct 2026 | not given | Payout date slid 22 Sep to 22 Oct. Funds sitting in Stripe, manual. Ticket ignored |<br>| @bobsingor | #208563 | 28 Sep 2026 | 28 Sep 2026 | not given | Was being paid, then stopped. Stripe: &quot;Contact GitHub Sponsors to get paid out.&quot; Ticket #4722880 from 2 Sep |<br>| @herobuxx | #180328, #208563 | 27 Sep 2026 | 27 Sep 2026 | not given | Sponsored 16 May 2026. 2 tickets (Jul, Aug), no reply |<br>| @Keavon | #180328 | 11 Sep 2026 | 11 Sep 2026 | not given | Support never answers. &quot;clearly requires a human&quot; |<br>| @GearsDatapacks (probably) | #208563 | 15 Nov 2026 | 15 Nov 2026 | not given | Asked how long others waited. Own ticket 2 weeks, no answer. Didn&#x27;t say outright |<br>Stale: last heard over a year ago<br>| Handle | Thread | First posted | Last posted | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @colecrouter | #180328 | 25 Nov 2025 | 4 Dec 2025 | &quot;Thousands of dollars&quot; | First $ late Jul/early Aug 2025, unpaid. Ticket #3923292. Stripe: nothing wrong on their end |<br>Paid, but only after chasing support<br>| Handle | Thread | First posted | Paid | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @alyssaxuu (org @seriallabs) | #187512 | 19 Feb 2026 | Fixed 2 Mar 2026, ~116 days after first sponsorship (6 Nov 2025) | &quot;several thousand dollars&quot; | Ticket #4035595 ignored. 2nd ticket: org stuck on manual after probation. Didn&#x27;t confirm money landed |<br>| @potatameister | #208563 | 24 Sep 2026 | 19 Oct 2026, after 3 to 4 months | not given | Ticket #4594910. GitHub flipped manual to automatic |</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Principles of Loop Engineering
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    265 points ·
+    156 comments ·
+    goatley
+  </div>
+
+  <div class="meta">
+    jonathannen.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #28
+  </div>
+
+  <div class="links">
+    <a href="https://jonathannen.com/principles-of-loop-engineering/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50903585">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Loop Engineering aims to design loops that allow AI to work autonomously, evaluate results, and provide corrections. Repeatedly.<br>For this to work you need one thing first: (1) a strong understanding of what you are iterating towards. That is, the goal, and one that is (ideally) directly or indirectly measurable or observable.<br>However, the aim can&#x27;t be a slow march towards perfection. Software is complex, users are capricious, and the world changes. In this context, it is more important that the system is adaptable than strictly correct at a moment in time. Equally you do not want a system that sits happily in a local maximum. The goal isn&#x27;t absolute, it&#x27;s meta-stability.<br>The solution is (2) tolerance for a level of regression. You understand the consequence and you can measure it. Plus you have the ability to test, control, and revert changes (either forward-only correction or literal reverts).<br>But how does this look in practice? To deliver on this model I&#x27;ve got some principles that I apply when building and testing loops.<br>- Backpressure. Stop making PRs when the queue is full.<br>- Avoid cycles. One owner per output, so loops don&#x27;t undo each other.<br>- Close the loop. Get feedback on what ships.<br>- Give loops a purpose. One measurable purpose each. Don&#x27;t tack extras on the end.<br>- The codebase is the harness. Keep the harness in the repo and fixes compound.<br>- A loop has to be able to subtract. If no loop can remove code, the loop is incomplete.<br>- Slow feedback makes a loop unstable. The later the measure, the more there is to revert.<br>- The loop cannot rewrite its own instructions. Another loop can.<br>- Stop triggers and a kill switch. A number that pauses the loop, and a way to stop it by hand.<br>1. Backpressure<br>There is no point producing another PR if the inbox/queue already has 500 piled up. In fact, over a certain backlog depth you&#x27;re just inviting conflicts and a potential logjam (backlogjam?).<br>Backpressure is the slow end of a system telling the fast end to wait. Here the slow end is me, reviewing and merging.<br>The easiest method is simply stopping at a limit L of open PRs for that loop. If the number of open PRs reaches that limit that loop is paused[1].<br>Every loop has an L of its own. The automations I run for bugfixes, patching, monitoring, and FIXMEs would each fill the queue by lunchtime if I let them, so each one has a cap on its open PRs. How often a loop hits its limit comes down to how fast its PRs clear.<br>Automerge is my goal, but it&#x27;s not absolute. Not everything should automerge. My goal is to continue to review a number of PRs a day, but still increase throughput. Throughput is a simple formula of the capacity an engineer can review in a period (C) and the automerge ratio (A):<br>The day I merged 100 PRs, 23 of them automerged and I merged the other 77 by hand. That&#x27;s 77 / (1 − 0.23) = 100. When I lifted to 200 it wasn&#x27;t by reviewing more, but improving the automerge process[2]. In fact, I was reviewing less[3].<br>The good news is that at 100, 200 isn&#x27;t far away:<br>As A approaches 100% review capacity stops being the limit. Other bottlenecks dominate, like CI/CD speed and the ability for users to absorb the changes.<br>If A is high enough, you have a lot of &quot;flex&quot; in the system. Or to put it another way, you can usually produce a significant number of PRs before risking hitting the limit. This number is important as you don&#x27;t want to be shackled to the system 24/7.<br>2. Avoid cycles<br>Each loop should have an output it owns in particular. Ideally. If two agents own the same asset, you have the chance of oscillation. Agent A changes X, agent B changes it back, and then they loop.<br>This is bad. Not only is your system unstable, you&#x27;re burning tokens for no gain.<br>A feedback loop is cyclic by nature. The cycles to avoid are the ones between loops, in write ownership and dependencies.<br>Think of your agentic loops as a directed acyclic graph (DAG). Loop outputs should flow to another agent and (again ideally) not backwards. This prevents many of the sources of oscillation.<br>For certain agents this is easy - for example, I have a loop that does keyword research. It&#x27;s the only one that writes to the keyword data. Other agents consume this and produce downstream works. Standalone &quot;research&quot; assets like these are a good start for loops.<br>For coding agents it&#x27;s harder. You can have lanes, but guaranteeing ownership is harder. Most software just isn&#x27;t structured that conveniently. In this case I keep track of merge conflicts as a proxy. If they hit a threshold, the loop pauses.<br>3. Close the loop<br>A feature that ships and never gets feedback is an open loop. A system can carry a surprising number of those. However, past a certain point they collapse on themselves. And unfortunately that point is usually a cliff rather than a gradual decline.<br>Many engineers adopting loops have built one half. It comes from an obsession with shipping. The loop ships new features and nobody sees how they land in production.<br>The ultimate dream is tying the loop to &quot;value&quot;, or simply revenue. However, that&#x27;s a long bow to draw for the vast majority of cases, so I start simple. Pick measures you trust, like usage and bugs, and anchor on those. Once that feedback flows you can layer in more.<br>At Pyn an agent has access to PostHog session recordings. It finds problems in the recordings and fixes them. It saw one user click in, change something, go back and find stale data. It saw another struggle to log in because the error message didn&#x27;t appear. It diagnosed both and fixed them, with help from the review bot.<br>4. Give loops a purpose<br>Give each loop a single, measurable purpose. That&#x27;s what makes the AI successful.<br>Resist the temptation to have &quot;mega loops&quot;. For example, find, build, document, and measure the feature. You end up tacking extra things to the end of the loop and it becomes unwieldy. Worse the goal of the loop becomes more and more obscure.<br>Agents have tunnel vision. The feature they&#x27;re working on is the most important thing in the world. If the change and the support documentation are produced together the agent will tend to make that feature have undue focus. You may have seen this where the agent will add verbose comments for what is really a minor change. If that was your whole reason for being of course you&#x27;d want to write a thesis in the comments on it.<br>Instead, have the support documentation as a separate loop. The aim of this loop is comprehensive documentation overall, not adding a specific feature. This gives the agent a more singular purpose that is aligned with your intended outcome.<br>My docs loop is a runner on a schedule. It picks up a small batch of recent changes and looks at the whole feature before it touches the document. It never saw the tasks that made those changes, so it has no stake in any of them. Its one purpose is the whole support site.<br>Some loops may be temporary (or intermittent). It could be distracting to focus on performance for every change. In fact, on a narrow focus performance issues might not be visible (or again, find local maxima or minima). Whilst an individual change might have performance boundaries, overall performance may be better as its own loop.<br>5. The codebase is the harness<br>Put the &quot;harness&quot; in the codebase and you get compounding interest. That is, the harness improves as the codebase does. It should grow and align with the aims and goals of the codebase itself.<br>By harness I don&#x27;t necessarily mean the coding interface itself. I use existing tools, but have built systems and processes that support end to end development. Take for example, the automerge process. An evaluator sorts each PR by how many eyes it needs, and a separate agent grades how far the PR description can be relied on.<br>A codebase can only improve itself if it understands itself. So at Pyn the harness is in the codebase. The bots that work on the code come with markdown files, databases and MCPs of their own, and all of it sits in one monorepo with the product. Code review is in there too. An agent that changes the product can change the harness the same way.<br>The session recordings agent from principle 3 is the example again. Bugs like those turn up when you watch someone use the product. The codebase can do that watching, and act on it.<br>The fix to the product is the first half. After a fix, the agents check whether it worked, and the instructions change to suit. The instructions live in the repo, next to the code. They can be changed to go looking for similar issues and to keep them out of new code.<br>The second change is the one that matters. A bug fix fixes one bug. A change to the instructions applies to every change after it, so each one improves the ones that follow. It&#x27;s a tiny increment and a powerful one.<br>To start with, you&#x27;ll do this by hand. In fact that&#x27;s one of the most important human inputs to the system. For me, half of every day goes to the harness, on the Axe Branch. It&#x27;s slower at first. Then it pays back, and by more with every model release.<br>Only part of the codebase improves itself so far. Support documentation, patching and customer-reported bugs run without me. It&#x27;s a carve-out, a human still sets the macro direction, and it&#x27;s growing.<br>6. A loop has to be able to subtract<br>Could one of your loops remove code? Deprecate a feature, do a refactor, clear a TODO? If none of them can, your loop is incomplete.<br>Engineers have agentified the part of the day they know best, and that part is shipping features. Cleaning out old features and cruft is hard to fit into a busy backlog.<br>Refactoring is where I&#x27;d start. Shared utilities and global styles hurt parallelism, so I let agents repeat code for longer than DRY would allow and come back later with a refactoring pass. AI is very good at that pass. It&#x27;s easy enough now that it can be a loop of its own.<br>The old backlog is the same kind of work. A bug that sat there for years, picked up a dozen times and put down again, is stale inventory. Let the system clear it.<br>The harness needs subtracting too. Each model release moves the AI&#x27;s mistakes around, so a hook that was essential last quarter is noise this quarter. I delete those tools as readily as I build them.<br>7. Slow feedback makes a loop unstable<br>Short loops are worth a lot.<br>A loop that gets its feedback late keeps building on a regression it hasn&#x27;t measured yet. By the time the measure arrives there&#x27;s more to revert.<br>In control theory, delayed feedback increases the risk of instability. Whether a loop goes unstable also depends on gain, the size of each correction and how often corrections are made.<br>The shortest &quot;loop&quot; I have fires before there&#x27;s a PR. Lint rules run from a PostToolUse hook after every file write, and each error message is written as a prompt. The agent reads it and fixes the problem in the same flow.<br>Then the build. At 100 PRs a day, the CI we had in January came to more than 13 hours of builds, and a PR can&#x27;t merge until its build passes. Over a few weeks ours went from ten minutes to ninety seconds[4]. The bigger win was contention. Fewer build runners spin up and fewer jobs queue for one. It&#x27;s queuing theory. Take a little load off a busy pool and the waiting drops by a lot more.<br>After the build comes the cold read. An agent that hasn&#x27;t seen the PR description describes the change from the diff, and a judge gives a grade for how well the two agree. Each time a PR got stuck we looked into it and corrected the sequence that led there. PRs graded C or worse went from 33% in September to 15% a month later and 8% in November[5].<br>Rollbacks and testing give you feedback too. But be mindful of how long user loops can really take.<br>8. The loop cannot rewrite its own instructions<br>... But a supervisor loop can rewrite subordinate instructions.<br>The instruction changes in principle 5 follow this rule. The loop that changes the instructions is a different loop from the one that follows them.<br>I keep the same separation elsewhere. The agents that review a PR didn&#x27;t write it, and the review runs on a different model. The cold read works from the diff and the codebase alone. The docs loop in principle 4 is another case.<br>I rewrite instructions too. When I review a PR and see the AI repeat a mistake, I change the prompt, the skill or the lint rule that let it through.<br>9. Make sure you have stop triggers and a kill switch<br>I&#x27;ve already described two stop triggers. A loop pauses when its open PRs reach the limit. A loop pauses when its merge conflicts hit the threshold. Both are the tolerance for regression from the top of this post, written as a number the loop can check.<br>Automerge has its own. An evaluator decides how many eyes each PR needs. A change to the architecture, to security or to an interface stops there and waits for me. And a PR the cold read grades below an A can&#x27;t automerge.<br>A kill switch is you stopping the loop by hand. Toyota had the andon cord, which anyone on the line could pull so a problem got fixed at the source and not passed downstream. My version is to stop the line when a PR goes wrong, and fix the tool before carrying on.<br>Then there&#x27;s what already shipped. Make sure deploys are cheap and rollback is easy. This will give you the confidence to push harder.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: CV Maker – a local-first job search app that works with Claude (MCP)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    5 points ·
+    0 comments ·
+    Tibab
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · New #42
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/Tibab222/cvMaker">Original article</a> · <a href="https://news.ycombinator.com/item?id=50905802">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Your job search, on your machine.<br>Tailor a resume to any offer in a minute, track every application, and let Claude help: no cloud, no subscription.<br>- One profile, a tailored resume per offer. The app picks your most relevant experiences and bullets, you check and export.<br>- 100% local. Your profile, applications and offers stay on your computer. Matching runs offline.<br>- Free and open source. No account, no paywall, MIT license.<br>| Resume builder | Master profile → tailored resume → clean PDF. Show or hide any section or bullet. |<br>| Offer matching | Match score, skills you have and lack, best evidence from your profile. Semantic search runs locally. |<br>| Pipeline | Kanban from backlog to offer, timeline, reminders, response and interview rates. |<br>| Job discovery | Daily search on Adzuna and company boards (Greenhouse, Lever, Ashby), ranked against your profile. |<br>| Browser extension | Save offers from LinkedIn, Indeed, Workday… in one click, autofill application forms. Chrome &amp; Firefox. |<br>| Interview prep | Questions library, your prepared answers, linked to each hiring process. |<br>| Cover letters | Generated from the offer and your profile. |<br>| Templates | Built-in designs, or make your own .cvm template (guide). |<br>| Claude integration | Claude reads your profile and pipeline and drafts resumes in the app (below). |<br>- Download the latest release (Windows .exe, macOS .dmg).<br>- Create your profile: experiences, projects, skills.<br>- Paste a job offer → get a tailored resume.<br>macOS says the app is &quot;damaged&quot;?<br>The app is not signed yet. Run:<br>xattr -d com.apple.quarantine /Applications/cv-maker.app<br>codesign --force --deep --sign - /Applications/cv-maker.app<br>open /Applications/cv-maker.app<br>Settings → Claude → Connect to Claude Desktop. That&#x27;s it.<br>Then ask things like:<br>- &quot;Tailor my resume to this offer&quot; → a draft appears in CV Maker for you to review<br>- &quot;What happened in my job search this week?&quot;<br>- &quot;Prepare me for my interview at Acme&quot;<br>- &quot;Which offers in my queue are worth applying to?&quot;<br>You choose what Claude can read and change, area by area. Contact details and your photo are never shared. Works with Claude Code too. How it works →<br>- No AI needed: matching and scoring run offline.<br>- Local: Ollama, detected and set up by the app.<br>- Cloud: OpenAI, Gemini or Claude with your own API key.<br>git clone https://github.com/Tibab222/cvMaker.git<br>cd cvMaker<br>npm install<br>npm run dev<br>Stack: Electron · React · TypeScript · Tailwind · shadcn/ui · Zustand · SQLite · transformers.js (MiniLM embeddings)<br>How matching works<br>- Sync: each experience and bullet becomes a vector, stored in SQLite.<br>- Analyze: keywords are extracted from the offer, locally or with an LLM.<br>- Score: cosine similarity + keyword match rank your bullets; the best ones are preselected.<br>Project layout<br>electron/     main process: services, IPC, local server, MCP tools<br>src/          React UI<br>shared/       types shared by both<br>mcp-bridge/   stdio bridge for Claude<br>navigator_extension/   browser extension<br>Architecture · Claude / MCP · Templates · Browser extension · Contributing<br>Ideas, bugs and PRs are welcome. Start with a good first issue or open your own. ARCHITECTURE.md shows where things live.<br>If CV Maker helps your job search, a star helps others find it.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Linus Torvalds&#x27; advice for US devs: &#x27;Ignore that LLM noise&#x27; until at least 2027
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    CrankyBear
+  </div>
+
+  <div class="meta">
+    zdnet.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50906157">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">ZDNET’s power user brief<br>- We’re still on track for a Christmas Linux kernel release.<br>- It will include early support for Apple M4 and A18 chips.<br>- Torvalds encourages developers to take the holidays off.<br>In Linus Torvalds’ latest announcement to the Linux Kernel Mailing List (LKML) on Sunday, Dec. 13, the head penguin said, “So there’s nothing particularly surprising here. And that obviously includes the ‘it’s not surprising at all that it’s a big rc7’.”<br>This release candidate (rc) includes many small fixes. He continued, “There are various small random fixes everywhere, and I suspect that the vast majority of them were for things that were pointed out by various AI tooling.”<br>More from ZDNET<br>Torvalds added that he hadn’t tried to do the stats, so readers should “take that with a grain of salt.” In his words, the fixes are “lots of random small edge cases, often in setup/teardown ordering etc.”<br>As usual, he noted, the changes are mostly drivers, plus some filesystem work in SMB and FUSE. There’s also some core kernel and networking work, along with the usual self-tests and documentation updates.<br>Linux 7.4 itself adds initial Apple M4 and A18 Pro support, although it’s only enough to boot to a console. This version also adds Google Tensor 5 support and AMDGPU improvements. It completely removes Google’s C implementation of the Android Binder driver, leaving the Rust version as the only one.<br>That aligns with Torvalds’ earlier comments. When he released rc6, he said the candidates were “slowly — oh so slowly — starting to shrink” but were still “way above the historical sizes.”<br>Still on schedule<br>“So we’re still on track,” Torvalds wrote. The kernel normally goes through seven release candidates, so the final 7.4 should arrive on Dec. 20, just before Christmas, and that means, pay attention, Linux developers: You should get your “ducks in a row before the holiday season starts, and just take the season off.”<br>If your code isn’t ready for the merge window, you should “just admit it, and then let it go.” His reasoning: “If it didn’t happen before the holidays, it sure as hell shouldn’t happen during the holidays.”<br>Also: I tried 3 popular Linux tiling window managers<br>He also told maintainers to ignore automated review output over the holiday break: “Just ignore that LLM noise for the season — just delete it. No need to feel guilty about ignoring it. The machines will happily repeat it endlessly later anyway; you’re not missing anything important.”<br>Earlier, Torvalds had said the Linux 7.5 merge window would be “a very leisurely one.” He said he would take his time “because I have family around and other things to do. I expect everybody to relax over the holidays. Including me.”<br>The bottom line for power users<br>In a postscript, Torvalds said US developers shouldn’t treat the holidays as “two days around Christmas day.” He wrote, “It’s two weeks, for chrissake! Take some lessons from Europeans for a change.” He added that “August does not exist in the work calendar and nobody should get anything done late December and the first few days of January.”<br>What are American workaholics to do? Take it easy for once and relax. It won’t kill you. No, really it won’t! Mind you, I write this as someone who’s on a holiday cruise and has already written nine stories so far while on “vacation,” so do as Torvalds says, not as I do!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Skydive
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1563 points ·
+    1342 comments ·
+    amima
+  </div>
+
+  <div class="meta">
+    openai.com
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #7
+  </div>
+
+  <div class="links">
+    <a href="https://openai.com/index/meet-skydive/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50895017">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Meet Skydive<br>Use your computer at the speed of thought.<br>Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.<br>With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.<br>Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.<br>This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.<br>We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.<br>How Skydive works<br>To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.<br>After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.<br>To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.<br>Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to use layer masks in a photo-editing tool, and it can circle where on the screen you should click. It can also respond to you via on-screen text, for faster iteration than turn-by-turn voice. You can even customize how the words show up: just ask Skydive to change the color of the background or text.<br>You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session.<br>At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed. ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost. Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it’s listening—here is how long you could use it on each plan if you spent your entire allowance on Skydive:<br>- Pro 100: 5 hours/week<br>- Pro 200: 10 hours/week<br>- Pro 500 (Default): 25 hours/week<br>- Pro 500 (Fastest): 2.7 hours/week<br>- Business Premium: 5 hours/week<br>You will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible.<br>A new era of computing<br>Skydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).<br>To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1(opens in a new window), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.<br>While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster. For context, the reported median human time is 1.6 hours per task.<br>How we built this<br>To make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control.<br>In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.<br>These updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration.<br>A faster safety stack, built for Skydive<br>Because Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens.<br>To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason. We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern.<br>Skydive is made to work alongside you. You can adjust the speed of its cursor or interrupt it—Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse. It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.<br>You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card(opens in a new window).<br>Limitations<br>Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go. Some apps may also put a limit on how fast users can operate them. We plan to continue refining and improving the product over time.<br>Availability<br>We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally.<br>To try Skydive, update your ChatGPT desktop app(opens in a new window) for Mac to the latest version.<br>Looking ahead<br>For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use. Skydive makes it easier for anyone to navigate a computer and use any software. It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried, and giving you the agency to take control exactly when you want.<br>Hear more about how Skydive can empower people from Danny Kurtzman and Steve Way—best friends, creatives, and the co-founders of The Good Bad Things, a platform dedicated to rewriting the story of disability. Together, they’re using humor, storytelling, and unapologetic conversations to disrupt the way the world sees disability and show that the future is disabled.</div>
+</div>
+
+</div>
+
+</body>
+</html>
