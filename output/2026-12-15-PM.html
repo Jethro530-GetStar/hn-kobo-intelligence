@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-15 PM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-15 PM · Generated 2026-12-15 14:53 CST</div><div class="issue-sub">Stories 10 · Full 7</div><div class="issue-sub">Sources: api-docs.deepseek.com, fpgator.com, github.com, news.ycombinator.com, openai.com, reuters.com, simonwillison.net, tadhglewis.dev</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Show HN: Grad – open-source post-training stack for developers
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    186 points ·
+    18 comments ·
+    james_impliu
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #29 · Best #40
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/gradiated/grad">Original article</a> · <a href="https://news.ycombinator.com/item?id=50893397">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Docs · Quickstart · Recipes · Trainers &amp; RL · Self-hosting<br>grad is an open-source post-training stack for building task-specific models.<br>A small model (100M-27B parameters) trained on the right context outperforms Astra / Fable for a tiny fraction of the cost and latency, often being 100-1000x cheaper. This allows you to use them in production for use cases a frontier model would be prohibitively expensive or slow for - like model-routing, safety classifiers, decision models or embeddings.<br>grad makes training and deploying these models easy. It does that by providing a CLI to manage training jobs, and recipes you can apply to your production data to turn them into useful models.<br>You can run it locally (grad local up), self-host on Kubernetes, or use Gradiated. You keep your data and own your models, you can serve them yourself or let us serve them for you.<br>Beta: grad is in active development and currently in beta. APIs, CLI flags, and recipes may change between releases. If you hit a bug or have feedback, please open an issue.<br>This quickstart trains a small model with grad. Prefer to run locally? See local development - or self-hosting for setting up in your Kubernetes cluster.<br>brew install gradiated/tap/gradgrad login<br>Use grad login --device over SSH or in containers.<br>grad datasets import hf gradiated/yoda --split train<br>Let&#x27;s pull in some Yoda conversations to train on. Much to learn, your model has. You can pull your own data in from integrations like Langfuse, Braintrust or PostHog.<br>grad train --plan \<br>--dataset yoda --name yoda --recipe sft \<br>--model qwen/qwen3.5-0.8b --batch-size 8 --epochs 2 --thinking off<br>This training run will use the SFT recipe, we&#x27;ll train a 0.8B parameter Qwen 3.5 model to talk like Yoda.<br>The --plan flag gives you the configuration for the run (learning rate, training data size, estimated cost etc.). This run would cost about $0.02, covered from your free credits.<br>Run the training job in your terminal, and watch the loss go down:<br>grad train \<br>--dataset yoda --name yoda --recipe sft \<br>--model qwen/qwen3.5-0.8b --batch-size 8 --epochs 2 --thinking off \<br>--max-cost-usd 1 --wait<br>Deploy the model:<br>grad deploy yoda@latest<br>or download the LoRA adapter weights to serve on your own GPUs using vLLM or SGLang:<br>grad artifacts download yoda@latest --output ./yoda<br>vllm serve Qwen/Qwen3.5-0.8B --enable-lora --lora-modules yoda=./yoda<br>Use an SDK to automate training in CI or run it in a background job:<br>SDK examples (Python, TypeScript, Go, Rust)<br>import os<br>from grad import Grad<br>from grad.recipes import SFTRecipe<br>client = Grad(api_key=os.environ[&quot;GRADIATED_API_KEY&quot;])<br>dataset = client.datasets.from_hf(<br>&quot;gradiated/yoda&quot;,<br>split=&quot;train&quot;,<br>)<br>recipe = SFTRecipe(model=&quot;qwen/qwen3.5-0.8b&quot;, batch_size=8, epochs=2, thinking=&quot;off&quot;)<br>print(client.runs.plan(dataset=dataset, name=&quot;yoda&quot;, recipe=recipe))<br>run = client.runs.create(dataset=dataset, name=&quot;yoda&quot;, recipe=recipe, max_cost_usd=0.05).wait()<br>run.download(&quot;./yoda&quot;, format=&quot;files&quot;)import { Grad, recipes } from &quot;@gradiated/grad&quot;;<br>const grad = new Grad({ apiKey: process.env.GRADIATED_API_KEY });<br>const dataset = await grad.datasets.fromHf(&quot;gradiated/yoda&quot;, {<br>split: &quot;train&quot;,<br>});<br>const params = {<br>dataset,<br>name: &quot;yoda&quot;,<br>recipe: recipes.sft({ model: &quot;qwen/qwen3.5-0.8b&quot;, batchSize: 8, epochs: 2, thinking: &quot;off&quot; }),<br>maxCostUsd: 0.05,<br>};<br>console.log(await grad.runs.plan(params));<br>const run = await grad.runs.create(params).wait();<br>await run.download(&quot;./yoda&quot;, { extract: true });client := grad.NewClient(grad.WithAPIKey(os.Getenv(&quot;GRADIATED_API_KEY&quot;)))<br>dataset, _ := client.Datasets.FromHF(ctx, &quot;gradiated/yoda&quot;, grad.HFOptions{<br>Split: &quot;train&quot;,<br>})<br>params := grad.RunParams{<br>Dataset:    dataset,<br>Name:       &quot;yoda&quot;,<br>Recipe:     grad.SFTRecipe{Common: grad.Common{Model: &quot;qwen/qwen3.5-0.8b&quot;, BatchSize: 8, Epochs: 2}},<br>MaxCostUSD: 0.05,<br>}<br>plan, _ := client.Runs.Plan(ctx, params)<br>fmt.Println(plan)<br>run, _ := client.Runs.Create(ctx, params).Wait(ctx)<br>_, _ = run.Download(ctx, &quot;./yoda&quot;, grad.Extract())use grad::{Client, CreateOptions, DownloadOptions, PlanRunRequest, RecipeKind, RecipeSpec, WaitOptions};<br>let client = Client::builder().api_key(std::env::var(&quot;GRADIATED_API_KEY&quot;)?).build()?;<br>let recipe = RecipeSpec::new(RecipeKind::Sft).model(&quot;qwen/qwen3.5-0.8b&quot;);<br>let req = PlanRunRequest::new(&quot;yoda&quot;, &quot;yoda&quot;, recipe).max_cost_usd(0.05);<br>println!(&quot;~${:.2}&quot;, client.runs().plan(&amp;req).await?.estimated_cost_usd);<br>let run = client.runs().create(&amp;req, &amp;CreateOptions::default()).await?;<br>client.runs().wait(&amp;run.id, &amp;WaitOptions::default()).await?;<br>client.artifacts().download(&quot;yoda@latest&quot;, &amp;DownloadOptions::extract(&quot;./yoda&quot;)).await?;<br>Recipes allow you to use pre-defined training setups for common use cases, like training a router, decision model or running RL.<br>We sweat over the defaults of these recipes a lot, and make sure they are sensible across different datasets, but everything is configurable by you or an agent.<br>You can import data from .jsonl/.parquet, Hugging Face, or live trace sources (Langfuse, LangSmith, Braintrust, PostHog).<br>| Recipe | What it trains | Input data |<br>|---|---|---|<br>| RouterRecipe | Picks the cheapest model that meets your quality bar | Prompts + scores, or a Judge |<br>| DecisionModelRecipe | Calibrated answers to structured SystemOne questions ( grad deploy ready) | State + questions + expected_output |<br>| SFTRecipe | Supervised LoRA fine-tune | Chat messages or prompt + completion |<br>| DPORecipe (coming soon) | Preference-aligned LoRA | prompt + chosen + rejected |<br>| GRPORecipe (coming soon) | Verifiable RL with deterministic validators | Prompts + expected_output |<br>| CartridgeRecipe (coming soon) | PrefixKV cartridge replacing a long system prompt | Static Context + prompts |<br>| EmbeddingRecipe (coming soon) | Domain-tuned dense retrieval encoder | query + positive (+ negatives) |<br>| DistillRecipe (coming soon) | Small LoRA student trained from a larger teacher | Prompts + teacher model |<br>When a managed recipe isn&#x27;t flexible enough, you can drive a custom training loop with the Trainer API.<br>This splits the work into two: the training loop, data loading and any environment code run on your laptop or compute, and weight updates run on a cloud GPU - so you can do training runs without needing to manage your own training infrastructure.<br>Here is a simple training loop with the Python SDK:<br>import os<br>from grad import Grad, losses, optim<br>client = Grad(api_key=os.environ[&quot;GRADIATED_API_KEY&quot;])<br>with client.trainers.create(model=&quot;qwen/qwen3.5-0.8b&quot;, max_cost_usd=20) as trainer:<br>fb = trainer.forward_backward(batch, loss=losses.CrossEntropy())<br>trainer.optim_step(optim.AdamW(lr=&quot;auto&quot;))<br>print(fb.result().loss)<br>artifact = trainer.export(&quot;my-lora&quot;).result().artifact<br>All the SDKs support this, so you can run training loops in your own backend or in CI in the language you use.<br>We&#x27;ve implemented popular training methods for you using the Trainer API:<br>- GRPO: Generate several answers to the same question and reinforce the ones that score above the group average.<br>- DAPO: Trains on questions with mixed outcomes and gives promising rare tokens more room to gain probability.<br>- Dr. GRPO: Keeps long mistakes from getting a lighter penalty per token.<br>- GKD: The student writes its own answer and learns what the teacher would predict next at each step.<br>- SDFT: Helps a model learn to answer on its own by using a version of itself that sees a worked example as its teacher.<br>See more in the paper library.<br>Self-hosted grad keeps all prompts, traces, checkpoints, and weights inside your own infrastructure.<br>We try to keep the external infrastructure dependencies to a minimum to keep things simple - the grad stack depends on Postgres, S3 and Redis.<br>Read through the self-hosting guide to get grad set up in your Kubernetes cluster. We want to make this as easy as possible to do, so if you run into any problems please file an issue in the repo.<br>grad local up                    # start the stack in mprocs (one pane per service)<br>grad local up -d                 # start core services in the background (for CI, scripts or agents)<br>export GRADIATED_PROFILE=local   # only needed if you already have a Cloud profile<br>grad doctor                      # verify the local stack and auth<br>Core services (API, CPU trainer, eval worker, Postgres, S3, Valkey) start automatically, with optional panes for extra services. If no default profile exists yet, grad local up sets local as your default profile automatically.<br>Every local stack includes tiny CPU test models (test/tiny-qwen3, test/tiny-bert) and a Web UI and Playground (grad ui). To run the quickstart locally without a GPU, run grad local up instead of grad login, pass --model test/tiny-qwen3 to grad train, and download the adapter with grad artifacts download (larger models also run on CPU when no GPU is available, but will be slow).<br>| Client | Install | Docs |<br>|---|---|---|<br>| Python | pip install grad-sdk (PyPI) | sdks/python/README.md |<br>| TypeScript | npm install @gradiated/grad (npm) | sdks/typescript/README.md |<br>| Go | go get github.com/Gradiated/grad/sdks/go@latest (pkg.go.dev) | sdks/go/README.md |<br>| Rust | cargo add grad-sdk (crates.io) | sdks/rust/README.md |<br>| CLI | brew install gradiated/tap/grad, cargo install --locked grad-cli@0.4.2, or GitHub Releases | CLI reference |<br>The CLI is designed to be agent friendly, all commands support --json for scripts and running --help on any command will explain how to use it. The docs are also built in at grad docs list.<br>| Guide | What it covers |<br>|---|---|<br>| Training overview | Quickstart, installing the CLI, and running your first job |<br>| Model router | Train a router that picks the cheapest model for each prompt |<br>| Decision models | Train a fast model for categories, yes/no checks, and scores |<br>| Supervised fine-tuning (SFT) | Fine-tune a small model on curated input/output examples |<br>| Trajectories &amp; datasets | Push chat logs, import from Hugging Face, and format datasets |<br>| Integrations | Sync traces and feedback from Langfuse, LangSmith, Braintrust, and PostHog |<br>| Deploying | Deploy to Gradiated Cloud or download weights for vLLM and SGLang |<br>| Trainer API | Custom training loops, sampling, RL losses, distillation, and checkpoints |<br>| Self-hosting | Run grad locally with Docker Compose or on Kubernetes with Helm |<br>| Paper library | Runnable implementations of GRPO, DAPO, Dr. GRPO, GKD, SDFT, and more |<br>| CLI reference | Commands for datasets, runs, trainers, integrations, and artifacts |<br>If you&#x27;re a fan, the number one way you contribute is to give us feedback! What was good, what was bad, what was missing, and what was broken. See community section below.<br>Else PRs (and issues) are welcome - see CONTRIBUTING.md for local setup, codegen, and test commands.<br>Release history is in CHANGELOG.md.<br>PRs and issues are welcome - just raise one on the repo. If you want to ship a huge PR then it may be worth you talking to us first.<br>Community discord - to chat to us informally, give us feedback, feature requests or just to meet others using the platform<br>MIT. See LICENSE.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    DeepSeek-v4.1-Flash-1214
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2054 points ·
+    877 comments ·
+    dares2573
+  </div>
+
+  <div class="meta">
+    api-docs.deepseek.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #3
+  </div>
+
+  <div class="links">
+    <a href="https://api-docs.deepseek.com/zh-cn/updates/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50889013">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">更新日志<br>时间: 2026-12-14<br>DeepSeek-V4.1-Flash-1214 更新<br>DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。<br>相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：<br>- Terminal Bench 4.1: 61.1<br>- Terminal Bench Science 0.1: 46.5<br>- SWE-sweep: 13.1<br>- OSWorld V2.1: 83.3*<br>- THU-ResearchMath: 65.7<br>说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。<br>在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。<br>自动电脑操作（Computer Use）<br>DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。<br>项目构建与自我改进能力增强<br>以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。<br>时间: 2026-11-13<br>发布全家桶应用 API<br>在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。<br>deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力：<br>- 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。<br>- 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。<br>- 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。<br>- 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。<br>- 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。<br>此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。<br>我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。<br>使用方法请参阅 构建 Chatbot，价格见 模型 &amp; 价格。<br>时间: 2026-10-17<br>开放自研搜索 API<br>DeepSeek 网页端与 API 端的搜索能力均由自研 DeepSeek 搜索引擎提供底层支持，稳定处理每天来自全球各地的数亿次搜索请求。DeepSeek 搜索是 AI 原生的通用搜索引擎，索引了全球千亿级网页，支持多语言搜索，实时返回高相关、高权威、高时效的优质结果。针对 SEO 作弊、GEO 操纵和低质 AIGC，我们通过严格的识别机制进行过滤，确保向用户与 LLM 呈现权威可信的信息。使用方式请参考网页搜索与抓取指南。<br>DeepSeek-V4.1-Flash-1017 更新<br>DeepSeek V4.1 Flash 已升级至 DeepSeek-V4.1-Flash-1017，官方网页端与 APP 模型也已同步更新至新版本。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。<br>相比上一版本的 DeepSeek V4.1，新模型在各基准测试中取得了显著提升：<br>- HLE (w/o tools): 42.6 (44.0*)<br>- Terminal-Bench 4.0: 42.3<br>- DeepSWE v1.1: 77.0<br>- ProgramBench: 29.1<br>- NL2Repo-Bench: 68.2<br>- Automation-Bench v1.0.6: 60.5<br>- Agents&#x27; Last Exam: 35.4<br>- Apex Bench v1.1: 72.1<br>- Chartography (w/tools): 83.0<br>- BabyVision (w/tools): 92.5<br>- ZeroBench-main (w/tools): 51.0<br>* 表示仅在 HLE 评测集的纯文本子集上进行了测试；Terminal-Bench 4.0 使用 Claude Code 框架测试，DeepSWE 使用 Mini-SWE-V2 框架测试；ZeroBench-main 使用 Pass@5 评测。<br>在提升性能的同时，我们还缩短了模型的任务运行时间与输出长度，让用户能够以更低成本、更快速度完成任务，在多个 Harness 下达到新的性能-费用帕累托最优。我们特别针对 DeepSeek Harness、腾讯 CodeBuddy、WorkBuddy 等平台框架进行了优化。请升级至 DeepSeek Harness 0.2.1-rc.1 及以上版本，以获得适配新版模型的最佳体验。<br>时间: 2026-09-10<br>DeepSeek-V4.1-Flash 发布<br>今天，我们正式发布 DeepSeek-V4.1-Flash 模型。这是我们全新模型结构系列中的最小尺寸的模型，具备原生多模态视觉理解能力。新模型结构的设计初衷是：能力上限更高、推理速度更快、吞吐更大、可扩展到更大参数模型。<br>- GPQA Diamond: 90.9<br>- HLE: 36.8 (39.1*)<br>- Codeforces (Rating): 3471<br>- MathArena Apex: 65.6<br>- Terminal-Bench 2.1: 90.6<br>- Terminal-Bench 3.0: 30.0<br>- Terminal-Bench 4.0: 31.2<br>- DeepSWE v1.1: 74.2<br>- ProgramBench: 20.3<br>- NL2Repo-Bench: 65.4<br>- CyberGym: 88.1<br>- SEC-Bench Pro: 62.8<br>- ExploitGym: 15.3<br>- HLE (w/tools): 63.9<br>- Automation-Bench: 54.8<br>- Agents&#x27; Last Exam: 31.8<br>- Chartography (w/tools): 78.9<br>- BabyVision (w/tools): 89.6<br>- ZeroBench-main (w/tools): 49.0<br>* 表示仅在 HLE 评测集的纯文本子集上进行了测试。<br>DeepSeek V4.1 Flash 已同步上线 DeepSeek API，原生支持多模态，将模型名称更改为 deepseek-flash 即可调用最新的 V4.1 Flash 模型。旧版本模型 V4 Flash 与 V4 Flash Vision Exp 现已下线，出于兼容考虑，模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 将被暂时路由到 V4.1 Flash。<br>为响应广大用户的需求，我们决定在 2026 年 9 月 14 日之后继续提供 DeepSeek V4 Pro 的 API 调用服务，计费方式保持不变；如有变动，我们将另行通知。感谢您的理解与支持！<br>API 定价调整<br>随着 DeepSeek-V4.1-Flash 上线，API 价格同步下调。详细价格请参考模型与价格。<br>详细更新内容请参阅文档。<br>时间: 2026-08-21<br>DeepSeek-V4-Flash-Vision-Exp 发布<br>今天，全新的多模态视觉理解模型 DeepSeek-V4-Flash-Vision-Exp 上线 DeepSeek API 平台，这是一个实验性质的模型，用户可以通过设置 model=&#x27;deepseek-v4-flash-vision-exp&#x27; 访问该模型。<br>- Terminal Bench 2.1: 83.9<br>- NL2Repo: 57.7<br>- DeepSWE: 59.3<br>- DSBench-Hard: 63.6<br>- AutomationBench (Public): 25.7<br>- ApexBench (Pass@1): 36.5<br>- Agents&#x27; Last Exam: 27.3<br>- Chartography: 64.3<br>- ZeroBench (Pass@5): 35.0<br>* 对于公开基准测试集中的 Code Agent 文本任务，DeepSeek 系列模型使用 DeepSeek Harness 极简模式作为框架进行测试，并使用 max 档位，topp=0.95，temperature=1.0；在 ApexBench 与 Agents&#x27; Last Exam 测评中，文本模型 DeepSeek-V4-Flash 会忽略其中的多模态元素<br>在纯文本能力（Agent、推理、世界知识等）方面，DeepSeek-V4-Flash-Vision-Exp 与 DeepSeek-V4-Flash 正式版持平。<br>在需要视觉理解的 Agent Benchmark 上，DeepSeek-V4-Flash-Vision-Exp 相比 DeepSeek-V4-Flash 实现了大幅跃升，多模态 Agent 能力已接近 Opus-4.8。<br>详细调用方法请参阅文档。<br>时间: 2026-08-13<br>DeepSeek-V4-Pro 更新<br>DeepSeek-V4-Pro 正式版已同步在 APP、网页端和 API 更新上线。API 调用方式不变，模型名设置为 deepseek-v4-pro，即可使用最新版本。<br>正式版 DeepSeek V4 Pro 极大增强了 Agent 能力，在生产环境中的性能表现提升尤为显著。<br>- HLE (wo / w tools): 42.7/60.0<br>- Terminal Bench 2.1: 87.9<br>- NL2Repo: 61.5<br>- Cybergym: 83.3<br>- DeepSWE: 62.7<br>- Toolathlon-Verified: 74.1<br>- Agents&#x27; Last Exam: 25.7<br>- AutomationBench (Public): 31.8<br>- DSBench-FullStack: 71.1<br>- DSBench-Hard: 67.2<br>原生支持 Responses API<br>DeepSeek API 现已原生支持 OpenAI Responses API 格式，并针对性适配 Codex。用户可以参考官方文档，通过一键配置脚本完成 Codex 的配置。<br>更灵活的思考强度控制<br>V4-Pro 和 V4-Flash 思考模式现支持 low / high / max 三档思考强度，用户在实际使用中可以根据任务复杂度灵活选择：简单任务使用 low，日常 Agent 任务使用 high，更复杂的任务场景使用 max。设置方法请参考官方 API 文档：思考模式。<br>API 定价调整<br>随着 DeepSeek V4 全系列模型正式版上线，我们将对 API 价格进行更新调整。为了更加合理地调配资源，我们将采用峰谷定价，闲时价格为高峰时段价格的一半，鼓励用户根据实际使用情况调整任务时间。新价格将于北京时间 2026 年 8 月 17 日 0 时开始生效。<br>详细更新内容请参阅文档<br>时间: 2026-07-31<br>DeepSeek-V4-Flash 更新<br>DeepSeek-V4-Flash 正式版 API 上线公测，API 调用方式不变，模型名设置为 deepseek-v4-flash 即可使用最新版本。<br>- Terminal Bench 2.1: 82.7<br>- NL2Repo: 54.2<br>- Cybergym: 76.7<br>- DeepSWE: 54.4<br>- Toolathlon verified: 70.3<br>- Agent Last Exam: 25.2<br>- Automation Bench (Public): 25.1<br>- DSBench-FullStack: 68.7<br>- DSBench-Hard: 59.6<br>注1：对于公开基准测试集中的 Code Agent 任务，正式版 DeepSeek-V4-Flash 使用 DeepSeek Harness 极简模式（即将发布）作为框架进行测试，并使用 max 档位，topp=0.95，temperature=1.0<br>注2：DSBench-FullStack 是内部使用的全栈开发测试集，DSBench-Hard 是内部使用的 Coding Agent 难题测试集<br>DeepSeek-V4-Flash-0731 的模型结构、尺寸和 DeepSeek-V4-Flash-Preview 保持一致，仅重新进行了后训练。<br>注意：本次仅升级了 DeepSeek-V4-Flash 的 API 接口，DeepSeek-V4-Pro API 及 APP/WEB 端模型未做更改。<br>DeepSeek-V4-Pro 正式版将会尽快发布。<br>时间: 2026-04-24<br>DeepSeek-V4<br>DeepSeek API 已支持 V4-Pro 与 V4-Flash，支持 OpenAI ChatCompletions 接口与 Anthropic 接口。访问新模型时，base_url 不变, model 参数需要改为 deepseek-v4-pro 或 deepseek-v4-flash。<br>旧有的 API 接口的两个模型名 deepseek-chat 与 deepseek-reasoner 将于三个月后（2026-07-24）停止使用。当前阶段内，这两个模型名分别指向 deepseek-v4-flash 的非思考模式与思考模式。<br>详细更新内容请参阅文档<br>时间: 2025-12-01<br>DeepSeek-V3.2<br>deepseek-chat 和 deepseek-reasoner 都已升级为 DeepSeek-V3.2.<br>- deepseek-chat 对应 DeepSeek-V3.2 的非思考模式<br>- deepseek-reasoner 对应 DeepSeek-V3.2 的思考模式<br>DeepSeek-V3.2-Speciale<br>我们非正式部署了 DeepSeek-V3.2-Speciale 的 API 服务，API 用户可以通过设置 base_url=&quot;https://api.deepseek.com/v3.2_speciale_expires_on_20251215&quot; 访问该模型。该模型 API 价格不变，只支持思考模式下的对话功能，不支持工具调用等功能，最大输出长度默认为 128K，支持时间截止至北京时间 2025-12-15 23:59。<br>详细更新内容请参阅文档<br>时间: 2025-09-29<br>DeepSeek-V3.2-Exp<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.2-Exp。<br>- deepseek-chat 对应 DeepSeek-V3.2-Exp 的非思考模式<br>- deepseek-reasoner 对应 DeepSeek-V3.2-Exp 的思考模式<br>详细更新内容请参阅文档<br>时间: 2025-09-22<br>DeepSeek-V3.1-Terminus<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.1-Terminus。deepseek-chat 对应 DeepSeek-V3.1-Terminus 的非思考模式，deepseek-reasoner 对应 DeepSeek-V3.1-Terminus 的思考模式。<br>此次更新在保持模型原有能力的基础上，针对用户反馈的问题进行了改进，包括：<br>- 语言一致性：缓解了中英文混杂、偶发异常字符等情况；<br>- Agent能力：进一步优化了 Code Agent 与 Search Agent 的表现。<br>时间: 2025-08-21<br>DeepSeek-V3.1<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.1。deepseek-chat 对应 DeepSeek-V3.1 的非思考模式，deepseek-reasoner 对应 DeepSeek-V3.1 的思考模式。<br>- DeepSeek-V3.1 包含以下主要变化：<br>- 混合推理架构：一个模型同时支持思考模式与非思考模式<br>- 更高的思考效率：相比 DeepSeek-R1-0528，DeepSeek-V3.1-Think 能在更短时间内给出答案<br>- 更强的 Agent 能力：通过 Post-Training 优化，新模型在工具使用与智能体任务中的表现有较大提升<br>- SWE-bench Verified: 66.0<br>- SWE-bench Multilingual: 54.5<br>- Terminal-bench: 31.3<br>时间: 2025-05-28<br>deepseek-reasoner<br>deepseek-reasoner 模型升级为 DeepSeek-R1-0528：<br>- 推理能力增强<br>- 基准测试提升显著（Pass@1）<br>- AIME 2025: 70.0→ 87.5 (+17.5)<br>- GPQA: 71.5 → 81.0 (+9.5)<br>- LCB_v6: 63.5 → 73.3 (+9.8)<br>- Aider: 57.0 → 71.6 (+14.6)<br>- 注：复杂推理问题相比老版本R1会使用更多tokens<br>- Web前端开发能力优化<br>- 生成的网页与游戏更加美观<br>- 幻觉降低<br>- 极大程度抑制了老版本R1所存在的幻觉问题<br>- Json Output与Function Calling 支持<br>- Function call性能<br>- Tau-bench score: 53.5 (Airline)/63.9 (Retail)<br>时间: 2025-03-24<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V3-0324：<br>- 推理能力增强<br>- 基准测试提升显著<br>- MMLU-Pro: 75.9 → 81.2 (+5.3)<br>- GPQA: 59.1 → 68.4 (+9.3)<br>- AIME: 39.6 → 59.4 (+19.8)<br>- LiveCodeBench: 39.2 → 49.2 (+10.0)<br>- Web前端开发能力优化<br>- 代码生成准确率提升<br>- 生成的网页与游戏前端更加美观<br>- 中文写作能力升级<br>- 风格与内容优化<br>- 实现与R1写作风格对齐<br>- 中长篇写作内容质量提升<br>- 功能增强<br>- 多轮交互式改写能力提升<br>- 翻译质量与书信写作优化<br>- 中文搜索能力优化<br>- 报告分析类请求优化，输出内容详实<br>- Function Calling 能力改进<br>- Function Calling 准确率提升，修复 V3 之前的问题<br>时间: 2025-01-20<br>deepseek-reasoner<br>- deepseek-reasoner 是我们的新模型 DeepSeek-R1. 可以通过指定 model=deepseek-reasoner 调用。<br>- 详细更新，请参考: DeepSeek-R1 正式发布<br>- 调用指南，请参考: 推理模型<br>时间: 2024-12-26<br>deepseek-chat<br>- deepseek-chat 模型升级为 DeepSeek-V3，接口不变，可以通过指定 model=deepseek-chat 调用。<br>- 详细更新，请参考：DeepSeek-V3 正式发布<br>时间：2024-12-10<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2.5-1210，模型各项能力提升，相关基准测试：<br>- 数学能力：在 MATH-500 基准测试中的表现从 74.8% 提升至 82.8%<br>- 代码能力：在 LiveCodebench (08.01 - 12.01) 基准测试中的准确率从 29.2% 提升至 34.38%<br>- 中文写作与推理能力：在内部测试集中表现也有相应提升<br>与此同时，全新版本的模型对文件上传和网页总结功能的用户体验进行了优化。<br>时间：2024-09-05<br>deepseek-coder &amp; deepseek-chat 升级为 DeepSeek V2.5 模型<br>DeepSeek V2 Chat 和 DeepSeek Coder V2 两个模型已经合并升级，升级后的新模型为 DeepSeek V2.5。<br>为向前兼容，API 用户通过 deepseek-coder 或 deepseek-chat 均可以访问新的模型。<br>新模型在通用能力、代码能力上，都显著超过了旧版本的两个模型。<br>新模型更好的对齐了人类的偏好，在写作任务、指令跟随等多方面进行了优化：<br>- ArenaHard winrate从 68.3% 提升至 76.3%<br>- AlpacaEval 2.0 LC winrate从 46.61% 提升至 50.52%<br>- MT-Bench 分数从 8.84 提升至 9.02<br>- AlignBench 分数从 7.88 提升至 8.04<br>新模型在原Coder模型的基础上进一步提升了代码生成能力，对常见编程应用场景进行了优化，并在标准测试集上取得了以下成绩：<br>- HumanEval: 89%<br>- LiveCodeBench (1-9月): 41%<br>时间：2024-08-02<br>API 上线硬盘缓存技术<br>DeepSeek API 创新采用硬盘缓存，价格再降一个数量级<br>更新详情请跳转文档 API 上线硬盘缓存 2024/08/02<br>时间：2024-07-25<br>API 接口更新<br>- 更新接口 /chat/completions<br>- JSON 输出<br>- Function 调用<br>- 对话前缀续写（Beta）<br>- 8K 最长输出（Beta）<br>- 新增接口 /completions<br>- FIM 补全（Beta）<br>更新详情请跳转文档 API 升级新功能 2024/07/25<br>时间：2024-07-24<br>deepseek-coder<br>deepseek-coder 模型升级为 DeepSeek-Coder-V2-0724。<br>时间：2024-06-28<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2-0628，模型推理能力提升，相关基准测试：<br>- 代码，HumanEval Pass@1 79.88% -&gt; 84.76%<br>- 数学，MATH ACC@1 55.02% -&gt; 71.02%<br>- 推理，BBH 78.56% -&gt; 83.40%<br>在 Arena-Hard 测评中，与 GPT-4-0314 的对战胜率从 41.6% 提升到了 68.3%。<br>模型角色扮演能力显著增强，可以在对话中按要求扮演不同角色。<br>时间：2024-06-14<br>deepseek-coder<br>deepseek-coder 模型升级为 DeepSeek-Coder-V2-0614，代码能力显著提升，在代码生成、代码理解、代码修复和代码补全上达到了 GPT-4-Turbo-0409 的水平，并拥有卓越的数学和推理能力，其通用能力与 DeepSeek-V2-0517 持平。<br>时间：2024-05-17<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2-0517，模型在指令跟随方面的性能得到了显著提升，IFEval Benchmark Prompt-Level 准确率从 63.9% 跃升至 77.6%。此外，我们对API端的“system”区域指令跟随能力进行了优化，显著增强了沉浸式翻译、RAG 等任务的用户体验。<br>模型对于 JSON 格式输出的准确性得到了提升。在内部测试集中，JSON 解析率从 78% 提高到了85%。通过引入恰当的正则表达式，JSON 解析率进一步提高至 97%。</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Ask HN: How do you deal with AI anxiety?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    613 points ·
+    693 comments ·
+    JacquesLRB
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Best #7
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50890747">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The last couple of years have been exhausting for me as I&#x27;ve been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there&#x27;s a lot of incentive to farm interactions online with it, and feeling like there&#x27;s an actual massive job apocalypse coming soon as models become much and much better.<br>It feels awful since I feel like there&#x27;s nothing I can do about it.<br>White collar jobs? Done. Blue collar and supposedly other &quot;safe&quot; ones? Overcrowded soon, apocalypse too since white collars won&#x27;t be able to pay them and ultimately automated.<br>I absolutely hate to be stuck in this dooming state but my rational side always brings it back, it&#x27;s been severely affecting my mental health and motivation to do anything. It feels like nothing is worth doing anymore, aside from engaging with friends and family but that won&#x27;t put food in the table long term. I&#x27;ve become an empty husk going to work while seeing the writing on the wall and it&#x27;s terrible.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    GPT-6.3 Astra is a beast at video creation and 3D modeling
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    451 points ·
+    190 comments ·
+    bigwheels
+  </div>
+
+  <div class="meta">
+    simonwillison.net
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #17
+  </div>
+
+  <div class="links">
+    <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50899404">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">GPT-6.3 Astra is a beast at video creation and 3D modeling<br>13th December 2026<br>It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.<br>I’ll share some of my own experiments and dig into how it achieved these results.<br>2D animated AI mega-slop<br>Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself.<br>I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:<br>Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:<br>The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.<br>OpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video?<br>Unsurprisingly, the answer is code, combined with their static image generation model.<br>Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6, which was released on November 4th.<br>Here’s one of those reference images:<br>I extracted the prompts it sent to the image generator into this markdown file. Some highlights:<br>Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...]<br>Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder’s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.<br>Why a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature.<br>When I asked why it had picked a pelican, it said:<br>It was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark.<br>Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.<br>Astra has a dry sense of humor which I am rather enjoying.<br>But let’s talk about the code<br>In Astra’s own words:<br>I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.<br>Astra is the first model I’ve used which seems keen to use C++!<br>I had it provide me a zip file with all of the build scripts, which I’ve pushed to this GitHub repository. It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.<br>There are some neat tricks in there.<br>The video is crafted from six generated images (0, 1, 2, 3, 4, 5), each of which is a triptych (the model’s own term) of three panels, as seen above.<br>The C++ code then animates them. tears.h is a fluid simulation engine for the tears (there are a lot of tears in this video). money.h generates rotating coins and fluttering bank notes entirely in code. cycling.h extracts and then deforms the leg parts of a pelican image to make it appear like it’s cycling.<br>When I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed:<br>The audio narration was created using CMU’s Flite speech synthesis engine, driven by Python ctypes in speech.py.<br>The musical score is composed using Python, with FluidSynth (again via ctypes) and the TimGM6mb.sf2  sound font providing the instruments.<br>The captions are rendered by this type.js Node script, using OpenSans-ExtraBold.ttf and NotoColorEmoji.ttf. Here’s the list of captions:<br>const captions=[<br>[0,0,925,&#x27;THIS KITTEN&#x27;,&#x27;🥺&#x27;],[0,2,1010,&#x27;GOT 0 LIKES&#x27;,&#x27;💔&#x27;,&#x27;red&#x27;],[0,5,1005,&#x27;ON HIS BIRTHDAY&#x27;,&#x27;😭&#x27;],<br>[1,0,915,&#x27;HE CRIED&#x27;,&#x27;😭&#x27;,&#x27;blue&#x27;],[1,2,919,&#x27;SO HARD...&#x27;,&#x27;😭&#x27;],<br>[2,0,928,&#x27;HIS TEARS&#x27;,&#x27;💦&#x27;,&#x27;blue&#x27;],[2,2,929,&#x27;FLOODED&#x27;,null],[2,3,932,&#x27;DUBAI&#x27;,&#x27;😱&#x27;,&#x27;red&#x27;],<br>[3,0,982,&#x27;THE RICH&#x27;,&#x27;💸&#x27;,&#x27;green&#x27;],[3,2,982,&#x27;ESCAPED&#x27;,null],[3,3,982,&#x27;ON PRIVATE&#x27;,null],[3,5,982,&#x27;BANANAS&#x27;,&#x27;🍌&#x27;],<br>[4,0,853,&#x27;BUT THIS&#x27;,null],[4,2,855,&#x27;PELICAN&#x27;,&#x27;😳&#x27;],[4,3,941,&#x27;A SINGLE DAD&#x27;,null],[4,6,932,&#x27;OF 47&#x27;,&#x27;🤯&#x27;],<br>[5,0,939,&#x27;PEDALED&#x27;,null],[5,1,956,&#x27;6,000 MILES&#x27;,&#x27;🔥&#x27;,&#x27;green&#x27;,[1,3]],[5,4,937,&#x27;THROUGH THE TEARS&#x27;,&#x27;💦&#x27;,&#x27;blue&#x27;],<br>[6,0,973,&#x27;JUST TO&#x27;,null],[6,2,974,&#x27;GIVE HIM...&#x27;,null],[7,0,99,&#x27;ONE LIKE&#x27;,&#x27;❤️&#x27;],<br>[8,0,922,&#x27;20 YEARS LATER&#x27;,null],[9,0,886,&#x27;THAT KITTEN&#x27;,null],[9,2,900,&#x27;BECAME...&#x27;,&#x27;👑&#x27;],<br>[10,0,1081,&#x27;THE CEO&#x27;,&#x27;💰&#x27;,&#x27;green&#x27;],[10,4,1081,&#x27;OF WATER&#x27;,&#x27;💧&#x27;,&#x27;blue&#x27;],<br>[11,0,913,&#x27;EVERY TIME&#x27;,null],[11,2,913,&#x27;YOU SCROLL&#x27;,&#x27;📱&#x27;],[12,0,945,&#x27;HE FIRES&#x27;,&#x27;🔥&#x27;,&#x27;red&#x27;],[12,2,949,&#x27;A DOLPHIN&#x27;,&#x27;💔&#x27;],<br>[13,0,840,&#x27;TYPE “AMEN”&#x27;,&#x27;🙏&#x27;,&#x27;green&#x27;],[13,2,880,&#x27;TO SAVE GARY&#x27;,&#x27;😭&#x27;]<br>];<br>There are a lot of component parts to all of this!<br>I used “Ultra” mode for the video, and most of my experiments so far with GPT-6.3 Astra—both in ChatGPT Work and in Codex—have used Ultra mode. I’m on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still staying well within my credit budget.<br>Game projects come with a clear aesthetic<br>I decided to let it loose on my Battle Drones RTS project, which was mainly assembled by Claude Opus 5.5. I fired up Codex and said:<br>In ~/dev/battledrones start your own worktree branch and be ambitious and wildly creative in improving this game - make it much more fun and give the graphics a significant upgrade too<br>I haven’t merged the branch into main yet, but you can see what it came up with on the PR or via this Cloudflare Pages preview.<br>It’s definitely got more of a sense of “fun” now—it added a weird Afterglow “arcade mode” where you control an individual Goliath, and applied a number of different graphical upgrades—my favorite is the new tire tracks left by the tanks.<br>It also redesigned the launch screen to look like this:<br>Then David Cramer shared this image of his game project, also by Astra, saying “I’ve seen a half dozen that look like this today”:<br>It turns out Astra has a very obvious preferred aesthetic for game projects, which really stands out once you’ve seen a few examples.<br>Does it Blend?<br>I love trying these models with Blender, so I fired up a fresh Codex session and prompted:<br>You have Blender on this machine. Use it to create a short extremely realistic 3D video of a kakapo parrot - research online for reference images first<br>I was impressed by the initial frame—really great feathers!—but when I clicked “play”, the face started moving in a way that didn’t seem to connect with the body.<br>I opened up the Blender file it had created (130MB! presumably because of all those feathers) and found that it had only bothered with the areas of the bird that would be in the shot:<br>I expect I could get a better result if I encouraged Astra to find some videos of Kākāpō and use its video analysis abilities for extra inspiration.<br>And some stuff other people have built<br>Twitter is flooded with impressive GPT-6.3 Astra 3D projects right now. Here are a few that caught my eye, imported (by Astra driving a browser in Codex) from my Twitter bookmarks:<br>More recent articles<br>- dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026<br>- A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026<br>- Lenny&#x27;s Podcast: Coding is solved—now what do we do? - 29th November 2026<br>- Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    frostbyte64
+  </div>
+
+  <div class="meta">
+    reuters.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.reuters.com/business/retail-consumer/bytedance-alibaba-tencent-place-over-35-billion-worth-nvidia-chip-orders-2026-10-20/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50901743">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    GitHub Sponsors is still not paying thousands of dollars to open source devs
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1693 points ·
+    264 comments ·
+    tadhglewis
+  </div>
+
+  <div class="meta">
+    tadhglewis.dev
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #41
+  </div>
+
+  <div class="links">
+    <a href="https://tadhglewis.dev/github-sponsors-not-paid/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50888574">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">GitHub Sponsors is still not paying thousands of dollars to open source devs<br>TLDR: recently GitHub Sponsors took a $1k fee on a $1k donation from @hyperknot, while GitHub quickly fixed that bug due to bad publicity, they’re still ignoring another bug I reported in 2025 that’s withholding thousands of dollars from open source devs.<br>In 2025, I had A$750 withheld for 131 days (months after their 60 day Terms of Service) and only received it after hassling support.<br>This bug is still present today and I tracked over A$5,553 that is unpaid or paid VERY late only after complaining. This is on the very low end and is likely tens of thousands as I only counted people complaining publicly.<br>What’s worse is I directly contacted the COO and 2 other GitHub staff who apologised to @hyperknot and was blatantly ignored.<br>“Do I need to make a Hacker News post before you care?” ~me<br>Backstory &amp; triaging reports of missing funds<br>On Jul 24, 2025, I received my first A$750 sponsorship from Tailscale. Awesome right??<br>So I waited… and waited.. to receive MY money for open source contributions. Still waiting after 60 days despite their own Terms of Service.<br>GitHub will remit to you all Sponsored Developer Payments 60 days after the first sponsorship is initiated<br>EDIT: this is also a violation of Stripe Connect terms of service<br>You must pay out the funds within the time period specified below, based on the business’s country<br>COUNTRY HOLDING PERIOD Thailand 10 days United States 2 years All other countries 90 days<br>Okay benefit of the doubt, maybe it’s on the 1st of each month… NOPE 90 days later still waiting.<br>After 123 days of waiting, I created<br>- A support ticket<br>- https://github.com/orgs/community/discussions/180328<br>- Tried contacting GitHub support on Twitter<br>It took a few weeks but I got a reply on the support ticket:<br>It looks like your profile remained on manual payouts pending a manual review to ensure the integrity of the program<br>...<br>I&#x27;ve also checked that going forward you&#x27;re set to receive funds automatically, monthly, around the 22nd.<br>Weird considering I received an email saying my GitHub Sponsors account was APPROVED.<br>It seems there’s a bug that permanently puts your account in manual payout mode without notice AND they only fix it if you complain?? but whatever. I got paid after 131 days, 71 days past their own ToS.<br>Then last week on Hacker News GitHub Sponsors took a $1k fee on a $1k donation. IT TOOK 2 YEARS AND BAD PUBLICITY before staff actually cared!<br>So I go back and check my original GitHub Discussion and surprise surprise other people are running into my issue since 2025 too! AND multiple other discussions on it<br>So if you don’t hassle support GitHub just keeps your money? On the low end, there are 13 people who ran into this same issue and over A$5,553 that was either paid VERY late or still NOT paid!<br>Considering how helpful the COO and 2 staff members were to Hyperknot (AFTER the bad publicity), I thought I’d reach out to them multiple times across GitHub and Twitter… Post ref<br>- Asked @cassidoo for help - IGNORED<br>- Asked @ashleywolf for help - IGNORED<br>- Sent followup message - IGNORED<br>Edit: maybe I was a little harsh. employees should be encouraged/resourced to proactively fix this stuff<br>Original: Absolutely unprofessional and unacceptable form from them. I guess they only care when Hacker News flames them.<br>My request to GitHub<br>- Immediately pay all owed sponsorships from #180328, #187512 and #208563 which are all the same bug as me<br>- Fix the root cause and pay anybody who hit this bug<br>- Publish a postmortem including how many users had money withheld, how much and for how long<br>- Why does your Terms of Service state 60 days but the dashboard sometimes show 90 days payout? - Edit: also fyi &gt;90 days also violates Stripe Connect Terms of Service<br>In addition, bloody hell all of this could have been avoided if you actually cared enough to triage GitHub discussions. It’s not a lot of effort!<br>There are 11 total discussions on Sponsors five of which (#146835, #180328, #15446, #187512, #208563) result in financial loss to devs!!<br>Data I found in 5 minutes and a basic af search - why am I doing GitHub’s job here??<br>Unpaid as of their last post<br>| Handle | Thread | First posted | Last posted | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @devcool20 | #180328, #208563 | 23 Sep 2026 | 27 Sep 2026 | about $1,000 (₹94,352.20 in Stripe) | First $ 26 Jun 2026. Stripe: manual, GitHub has to release. Ticket #4779738 ignored. Support &quot;literally non existent&quot; |<br>| @mercuryy-1337 | #208563 | 24 Sep 2026 | 19 Oct 2026 | over $2,000 | Past 60 and 90 days. Tickets ignored. Flipped to automatic 19 Oct, never said if paid |<br>| @WILLFX | #180328 | 18 Nov 2026 | 18 Nov 2026 | not given | Payout started 28 Jun 2026. 144 days, nothing, no contact |<br>| @wallacemartinss | #208563 | 23 Nov 2026 | 23 Nov 2026 | about R$760 | Paid fine Apr 2025 to Aug 2026. Stopped after bank update 17 Aug. Tickets #4891807, #5028759 ignored |<br>| @yatotm | #208563 | 30 Sep 2026 | 16 Nov 2026 | not given | Last paid 21/22 Jul. Jul 28, Aug 14, Aug 31 income never paid. Tickets #4780316, #4825217. Waits &quot;at least three to four months&quot; |<br>| @gosom | #208563 | 8 Nov 2026 | 8 Nov 2026 | not given | Stuck since June. Ticket #4638654 |<br>| @SikandarJODD | #208563 | 24 Nov 2026 | 24 Nov 2026 | not given | 2 months no payout. Ticket #4910681 closed |<br>| @NevermindNilas | #208563(OP) | 22 Sep 2026 | 11 Oct 2026 | not given | ~2 months no payout. Stripe: manual. Ticket #4700909 open since 26 Aug |<br>| @mohan-bee | #208563 | 24 Sep 2026 | 19 Oct 2026 | not given | Payout date slid 22 Sep to 22 Oct. Funds sitting in Stripe, manual. Ticket ignored |<br>| @bobsingor | #208563 | 28 Sep 2026 | 28 Sep 2026 | not given | Was being paid, then stopped. Stripe: &quot;Contact GitHub Sponsors to get paid out.&quot; Ticket #4722880 from 2 Sep |<br>| @herobuxx | #180328, #208563 | 27 Sep 2026 | 27 Sep 2026 | not given | Sponsored 16 May 2026. 2 tickets (Jul, Aug), no reply |<br>| @Keavon | #180328 | 11 Sep 2026 | 11 Sep 2026 | not given | Support never answers. &quot;clearly requires a human&quot; |<br>| @GearsDatapacks (probably) | #208563 | 15 Nov 2026 | 15 Nov 2026 | not given | Asked how long others waited. Own ticket 2 weeks, no answer. Didn&#x27;t say outright |<br>Stale: last heard over a year ago<br>| Handle | Thread | First posted | Last posted | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @colecrouter | #180328 | 25 Nov 2025 | 4 Dec 2025 | &quot;Thousands of dollars&quot; | First $ late Jul/early Aug 2025, unpaid. Ticket #3923292. Stripe: nothing wrong on their end |<br>Paid, but only after chasing support<br>| Handle | Thread | First posted | Paid | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @alyssaxuu (org @seriallabs) | #187512 | 19 Feb 2026 | Fixed 2 Mar 2026, ~116 days after first sponsorship (6 Nov 2025) | &quot;several thousand dollars&quot; | Ticket #4035595 ignored. 2nd ticket: org stuck on manual after probation. Didn&#x27;t confirm money landed |<br>| @potatameister | #208563 | 24 Sep 2026 | 19 Oct 2026, after 3 to 4 months | not given | Ticket #4594910. GitHub flipped manual to automatic |</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Skydive
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1305 points ·
+    1134 comments ·
+    amima
+  </div>
+
+  <div class="meta">
+    openai.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #3
+  </div>
+
+  <div class="links">
+    <a href="https://openai.com/index/meet-skydive/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50895017">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Meet Skydive<br>Use your computer at the speed of thought.<br>Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.<br>With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.<br>Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.<br>This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.<br>We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.<br>How Skydive works<br>To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.<br>After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.<br>To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.<br>Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to use layer masks in a photo-editing tool, and it can circle where on the screen you should click. It can also respond to you via on-screen text, for faster iteration than turn-by-turn voice. You can even customize how the words show up: just ask Skydive to change the color of the background or text.<br>You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session.<br>At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed. ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost. Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it’s listening—here is how long you could use it on each plan if you spent your entire allowance on Skydive:<br>- Pro 100: 5 hours/week<br>- Pro 200: 10 hours/week<br>- Pro 500 (Default): 25 hours/week<br>- Pro 500 (Fastest): 2.7 hours/week<br>- Business Premium: 5 hours/week<br>You will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible.<br>A new era of computing<br>Skydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).<br>To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1(opens in a new window), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.<br>While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster. For context, the reported median human time is 1.6 hours per task.<br>How we built this<br>To make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control.<br>In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.<br>These updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration.<br>A faster safety stack, built for Skydive<br>Because Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens.<br>To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason. We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern.<br>Skydive is made to work alongside you. You can adjust the speed of its cursor or interrupt it—Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse. It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.<br>You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card(opens in a new window).<br>Limitations<br>Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go. Some apps may also put a limit on how fast users can operate them. We plan to continue refining and improving the product over time.<br>Availability<br>We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally.<br>To try Skydive, update your ChatGPT desktop app(opens in a new window) for Mac to the latest version.<br>Looking ahead<br>For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use. Skydive makes it easier for anyone to navigate a computer and use any software. It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried, and giving you the agency to take control exactly when you want.<br>Hear more about how Skydive can empower people from Danny Kurtzman and Steve Way—best friends, creatives, and the co-founders of The Good Bad Things, a platform dedicated to rewriting the story of disability. Together, they’re using humor, storytelling, and unapologetic conversations to disrupt the way the world sees disability and show that the future is disabled.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    4 points ·
+    0 comments ·
+    mmaly
+  </div>
+
+  <div class="meta">
+    fpgator.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · New #55
+  </div>
+
+  <div class="links">
+    <a href="https://fpgator.com">Original article</a> · <a href="https://news.ycombinator.com/item?id=50901135">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">USB driver help<br>openFPGALoader reaches the FTDI FT2232 JTAG interface through WebUSB.<br>On Windows that interface must be bound to WinUSB; the<br>vendor FTDI driver blocks WebUSB.</div>
+<div class="para">Use the JTAG interface from the browser (Zadig)<br>- Close Gowin Programmer, serial terminals and any other program using the board.<br>- Download Zadig from zadig.akeo.ie and run it as administrator.<br>- In Zadig, open Options → List All Devices.<br>- Select USB Serial Converter A (interface 0, VID 0403, PID 6010). Interface A is JTAG; interface B is the UART.<br>- Set the target driver to WinUSB and click Replace Driver (or Install Driver).<br>- Unplug and reconnect the board, reload this page and choose the board again.<br>Interface B can stay on the FTDI driver, so the UART / COM port keeps working.</div>
+<div class="para">Restore the FTDI driver for Gowin IDE<br>- Close this IDE and any browser tab that is using the board.<br>- Open Device Manager (Win+X → Device Manager).<br>- Under Universal Serial Bus devices (or libusb-win32 devices / WinUSB), find USB Serial Converter A.<br>- Right-click it → Uninstall device. Tick Attempt to remove the driver if offered.<br>- Unplug and reconnect the board. Windows normally reinstalls the FTDI driver automatically.<br>- If it does not: right-click the device → Update driver → Browse my computer and pick the FTDI driver, or install the FTDI VCP driver from ftdichip.com.<br>- Open Gowin Programmer and scan for the cable again.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Profiting from Uber with GPS Spoofing
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    5 points ·
+    3 comments ·
+    airbreather
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50901056">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">It appears that something I thought might happen with Uber is here, with in my experience.<br>I ordered an Uber to get to work this morning, a few minutes later it shows him on the app as here, I go outside and look around and see no Uber there.<br>I try to ring him, no answer, definitely not there and position on the map showing him right there.<br>I come to the conclusion he was spoofing his GPS location and I had to cancel him, but had no option to do so without paying an $8 fee.<br>But this opens up some fairly serious safety concerns, an Uber pretending to be somewhere he is not.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Show HN: BackTape – a language whose compiled programs turn back to source
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    turtle170
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/BackTape-Language/backtape">Original article</a> · <a href="https://news.ycombinator.com/item?id=50901741">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">An esolang that turned out useful. It reads like it has cassette symbols stuck to it, compiles to small native programs for macOS, Linux and Windows, and can rewind a program back into BackTape.<br>limit := $ 10 * 1000                          // $  = computed at compile time<br>total := [&lt;                                   // [&lt; = start a rewind block<br>nums    := each n in 0..limit -&gt; n % 100  // each = runs on all cores<br>squares := each n in nums -&gt; n * n        // when the work is big enough<br>sum squares                               // last value is copied out<br>&gt;]                                            // &gt;] = rewind, free everything<br>print! total<br>Try it in your browser, nothing to install.<br>With pip, on macOS, Linux and Windows:<br>pip install backtape<br>macOS and Linux, with Homebrew:<br>brew install BackTape-Language/tap/backtape<br>macOS and Linux, without:<br>curl -fsSL https://raw.githubusercontent.com/BackTape-Language/backtape/main/install.sh | sh<br>Windows, with Scoop:<br>scoop bucket add backtape https://github.com/BackTape-Language/scoop-bucket<br>scoop install backtape<br>Windows, without:<br>irm https://raw.githubusercontent.com/BackTape-Language/backtape/main/install.ps1 | iex<br>Anything else with Rust (Raspberry Pi and friends):<br>cargo install backtape --lockedecho &#x27;print! &quot;hello&quot;&#x27; &gt; hello.bt<br>bt run hello.bt              # compile and run<br>bt build hello.bt            # a native program, here<br>bt decompile hello           # the source, back again<br>| Usual problem | BackTape |<br>|---|---|<br>| Compiling is one-way | bt decompile turns programs back into BackTape |<br>| Shipping means one build per system | --target cross-builds from any machine; --polyglot makes one script that runs on all three |<br>| Using the GPU means a second language and a pile of setup | gpu each (Metal on macOS) |<br>| Using all cores means threads, locks and care | each splits large pure work by itself |<br>| Compile-time code is a separate macro language | $ expr is ordinary BackTape, run while compiling |<br>| Readable or fast, pick one | Plain syntax, native code, no garbage collector |<br>| Any function might touch the disk or network | Names ending in ! do I/O. Nothing else can |<br>| Importing a library can run its code, or read your files | import only adds definitions. A fetched one cannot read your files while you build |<br>| Map order is random, or depends on the runtime | Maps keep the order keys arrived in, on every system |<br>| Memory is a GC or a borrow checker | [&lt; ... &gt;]: everything made inside is freed at the end |<br>| Bad input ends the program, or every call returns an error to check | int(s) ?? 0, or match on the int? |<br>| Release crashes say Segmentation fault | crash.bt:4: index 3 is out of bounds (length 3) |<br>| Making Python fast means a C extension and a build chain | bt build --python makes the extension module directly |<br>// values<br>n := 10                      // new variable; the type is inferred<br>n = n + 1                    // assign<br>xs: [int] := []              // an empty list needs its type<br>name := &quot;tape&quot;<br>half := 7.0 / 2.0            // int and float do not mix by accident: float(n), int(x)<br>print! &quot;{name} has {n} items, next is {n + 1}&quot;<br>// flow<br>if n &lt; 5 { print! &quot;few&quot; } else if n &lt; 50 { print! &quot;some&quot; } else { print! &quot;lots&quot; }<br>for i in 0..n { xs.push(i * i) }<br>for x in xs { show! &quot;{x} &quot; }             // show! prints without a newline<br>while n &gt; 0 { n -= 1 }                   // break and continue work<br>kind := match len(xs) { 0 =&gt; &quot;empty&quot;  11 =&gt; &quot;eleven&quot;  else =&gt; &quot;other&quot; }<br>// functions: the last expression is the result<br>fn add(a: int, b: int) -&gt; int { a + b }<br>fn greet!(who: str) { print! &quot;hi {who}&quot; }<br>print! add(2, 3)<br>greet! &quot;you&quot;                             // brackets optional when the line starts with the call<br>// records<br>type Song { title: str, plays: int }<br>side := [Song { title: &quot;Hiss&quot;, plays: 3 }]<br>side[0].plays += 1<br>// transforming lists, on all cores when it pays<br>big := each x in xs where x % 2 == 0 -&gt; x * 3<br>hot := gpu each x in xs -&gt; x * x         // GPU on macOS, CPU elsewhere<br>// maps: keys are int or str, and stay in the order they arrived<br>plays := {&quot;Hiss&quot;: 3, &quot;Hum&quot;: 0}<br>plays[&quot;Hum&quot;] += 1<br>empty: {str: [int]} := {}                // an empty map needs its type<br>for title in plays { print! &quot;{title}: {plays[title]}&quot; }<br>print! get(plays, &quot;Wow&quot;, 0), contains(plays, &quot;Wow&quot;)   // no crash for a missing key<br>print!({&quot;a&quot;: 1})                         // a map written in place needs the brackets<br>// generic functions: the types come from what you pass<br>fn biggest&lt;T&gt;(a: T, b: T) -&gt; T { if a &gt; b { a } else { b } }<br>print! biggest(2, 9), biggest(&quot;ape&quot;, &quot;bee&quot;)<br>// generic types: the types come from the values, or from what you write<br>type Stack&lt;T&gt; { items: [T] }<br>tapes: Stack&lt;str&gt; := Stack { items: [] }<br>tapes.items.push(&quot;B side&quot;)<br>// closures: functions as values, with their own copy of the variables they use<br>fn adder(n: int) -&gt; fn(int) -&gt; int { fn(x: int) -&gt; int { x + n } }<br>add5 := adder(5)<br>print! add5(1), tapes                    // 6 Stack { items: [&quot;B side&quot;] }<br>// $ constants: built once, read by every function, not changed through their names<br>// ($ bytes(n) is n zeroed bytes kept for the whole run, written with poke)<br>cubes := $ each i in 0..100 -&gt; i * i * i<br>fn cube(i: int) -&gt; int { cubes[i] }<br>// memory<br>report := [&lt;<br>lines := lines(read! &quot;log.txt&quot;)      // everything built in here...<br>&quot;{len(lines)} lines&quot;                 // ...except the result...<br>&gt;]                                       // ...is freed here<br>Built in: len push pop sum min max abs sqrt floor sort filter split lines words join trim upper lower find contains slice repeat chr ord range copy str int float assert get remove keys values<br>Outside world: print! show! read! write! input! eof! args! exit! clock! sleep! random!<br>read! &quot;file&quot; is the text; read! &quot;file&quot;, 100 is its first 100 numbers. $ read! &quot;file&quot; bakes a file<br>into the program.<br>// T? is a T or none<br>count := int(&quot;12x&quot;) ?? 0                 // not a number: 0 instead of a crash<br>port: int? := int(&quot;80&quot;)                  // kept as int?, to look at later<br>xs := [1, 2, 3]<br>print! xs[9] ?? -1, pop(xs) ?? 0, port == none<br>match port {<br>none =&gt; print! &quot;no port&quot;<br>p =&gt; print! &quot;port {p}&quot;<br>}<br>fn half(n: int) -&gt; int? { if n % 2 == 0 { n / 2 } else { none } }<br>// enum: one of several shapes; &#x27;match&#x27; must cover every one<br>enum Shape { Circle(float), Rect(float, float), Empty }<br>fn area(s: Shape) -&gt; float {<br>match s {<br>Circle(r) =&gt; 3.14159 * r * r<br>Rect(w, h) =&gt; w * h<br>Empty =&gt; 0.0<br>}<br>}<br>print! area(Shape.Rect(2.0, 3.0)), Shape.Empty<br>// two values at once<br>fn divmod(a: int, b: int) -&gt; (int, int) { return a / b, a % b }<br>q, r := divmod(17, 5)<br>q, r = r, q<br>// your own filter and order; the characters of a text; decimals<br>big := filter(xs, fn(x: int) -&gt; bool { x &gt; 1 })<br>sort(big, fn(a: int, b: int) -&gt; bool { a &gt; b })<br>for c in &quot;héllo&quot; { show! c }<br>print! &quot; {area(Shape.Circle(1.0)):.2}&quot;   // 3.14<br>Where an optional is wanted (left of ??, in match with a none arm, next to == none, or going<br>into a T?), int(s), float(s), read!, xs[i], m[k] and pop give none instead of ending<br>the program. Everywhere else they behave as before. An enum may be generic (enum Tree&lt;T&gt; { Leaf, Node(Tree&lt;T&gt;, T, Tree&lt;T&gt;) }). for c in s gives each character as a str; s[i] is still the<br>number of the byte at i. The loop makes all the characters before it starts, so a very long text costs memory.<br>A closure&#x27;s type is written fn(int, str) -&gt; bool. It cannot call ! functions, so a name without<br>! still means no I/O. It cannot assign to a variable it captured; a captured list, map or record is<br>the same one, so what goes into it is seen outside. To pass a named function as a value, wrap it:<br>fn(x: int) -&gt; int { double(x) }.<br>A generic function is checked once for each set of types it is used with, so a mistake in one that<br>is never called goes unreported, and biggest above fails for records with a message saying which<br>type it was given. Generic types work the same way.<br>The logical operators are and, or, not. Raw memory (peek64, poke8, bytes), unsigned<br>arithmetic, syscall! and extern exist for low-level work, and are what decompiled code is made of.<br>// shapes.bt<br>type Rect { w: float, h: float }<br>fn area(r: Rect) -&gt; float { r.w * r.h }<br>// main.bt<br>import &quot;shapes&quot;                      // or &quot;lib/shapes&quot;: the path starts beside this file<br>r := shapes.Rect { w: 2.0, h: 3.0 }<br>print! shapes.area(r)<br>- A module holds functions, types, $ constants, extern and import. Other top-level code is<br>refused, so importing never runs anything. $ read! in a module starts beside that module.<br>- Everything a module defines is used as module.name. The module sees its own names and the ones it<br>imports, never the main file&#x27;s.<br>- A program and all its modules compile into one output. bt decompile gives back one .bt file:<br>your main file, then each module behind a //bt:module path line. It builds and runs as it is.<br>import &quot;github.com/user/repo/path/shapes@v1&quot;      // user/repo, the file path/shapes.bt, at v1<br>- The part after @ is required: a tag, a branch or a full commit.<br>- The first build fetches it with git, which must be installed, into your cache folder. bt.lock,<br>beside your main file, records the commit. Later builds use that commit, with no network. Keep bt.lock in version control. To move to a newer commit, delete its line.<br>- Fetched code stays in its repository: its imports cannot leave it, and it cannot use $ read!.<br>Its other $ expressions run while you build, where they can compute but not touch files or the<br>system. Its ! functions do what their names say when you call them, so read what you import.<br>- bt fetches over https only and never asks for a password. BT_CACHE moves the cache.<br>- Visual Studio Code: download backtape.vsix from the<br>latest release, then run code --install-extension backtape.vsix.<br>- Vim and Neovim: copy the folders in editors/vim into ~/.vim (Neovim: ~/.config/nvim).<br>bt run FILE [ARGS...]      run a .bt or .btb file (--interpret skips compiling)<br>bt build FILE [options]    compile<br>-o NAME                where to write it<br>--target T             macos-arm64, macos-x64, linux-x64, linux-arm64, windows-x64, wasm<br>--btb                  portable BackTape Binary, runs anywhere bt does<br>--polyglot             one script that runs on macOS, Linux and Windows<br>--strip                leave the source out<br>--python               a Python module of the &#x27;export fn&#x27; functions<br>--lib [--mirror]       a C library of them, with its header<br>bt check FILE              report mistakes without building<br>bt decompile PROGRAM       turn an executable, .btb or bt library into BackTape (-o NAME.bt);<br>a translation goes to NAME.bt instead of the screen<br>bt shader FILE             print the WGSL for each &#x27;gpu each&#x27; loop<br>- Programs bt built carry their compressed source. You get it back exactly, comments and all.<br>Use --strip if you do not want to ship your source. C libraries are the other way round: they<br>carry it only with --mirror.<br>- Stripped programs and .btb files are translated from the code itself. The result behaves like<br>the original and compiles again, but it is thousands of lines: registers, memory and jumps, written<br>out in BackTape. A translated native program builds only for the system it came from.<br>- Programs from other compilers keep calling the real C library, so ordinary macOS command-line<br>tools (pwd, echo, cat, wc, uname) translate and run as before. Where something has no<br>exact translation, bt lists it, still writes the file, and the program stops with a message if<br>it gets there. It never carries on with a guess.<br>- What stops: library functions that call back into the program (qsort, signal handlers, so ls and shells such as bash), functions that take or return floating-point numbers, setjmp,<br>threads, Objective-C and Swift, and most vector instructions.<br>- This is for arm64. Intel, Linux and Windows programs from other compilers usually stop within their first few instructions.<br>- One thing is left out of the running program: a handler for Ctrl+T. The translated file says so.<br>No tool can turn every executable back into good source. BackTape does not pretend to.<br>Mark a function export and build with --python. The result is a real Python extension module, with<br>no binding code, no Python headers and no C compiler:<br>// speed.bt<br>export fn total(xs: [float]) -&gt; float { sum xs }<br>export fn shout(s: str) -&gt; str { upper(s) }<br>bt build speed.bt --python           # speed.abi3.so (speed.pyd on Windows)<br>python3 -c &quot;import speed, array; print(speed.total(array.array(&#x27;d&#x27;, [1, 2, 3.5])))&quot;<br>| In BackTape | In Python |<br>|---|---|<br>| int, float, bool, str | int, float, bool, str |<br>| [int], [float] | a list, or an array, memoryview or NumPy array of 64-bit ints or doubles ([float] also takes float32) |<br>| [[int]], [[float]] | a list of lists, or a C-contiguous 2-D array of the same (arguments only) |<br>| [bool], [str] | a list |<br>- Arrays are not copied. The function reads and writes the caller&#x27;s memory, so an array you pass in is changed in place; each row of a 2-D array is a view of it. A plain list is copied in and never changed.<br>- float32 is copied to float64 on the way in, and copied back if the function writes to it. The same float32 array passed for two parameters is two copies, so a write through one is not seen through the other.<br>- Writing into m[i][j] reaches a 2-D array; replacing a whole row with m[i] = ... does not. A<br>function that loops for row in m, or keeps a row, counts as writing, so it needs a writable array.<br>- A slice such as a[:, ::2] is not C-contiguous: pass np.ascontiguousarray(it).<br>- Mistakes are Python exceptions. A wrong type or argument count is a TypeError; a crash such as index 3 is out of bounds (length 3) is a RuntimeError with that text; exit! 3 is SystemExit(3). The module stays usable afterwards.<br>- One call at a time per module. Other threads wait for their turn, with Python&#x27;s lock released.<br>Inside a call, each still uses every core.<br>- Output goes to file descriptor 1, not to sys.stdout, so it can come out ahead of Python&#x27;s<br>own buffered output.<br>- Records, enums, T?, tuples, maps, closures and deeper or other lists of lists cannot cross, and bytes() is refused: bt says so when it builds.<br>- Needs Python 3.11 or newer. bt decompile speed.abi3.so gives the source back.<br>- --target builds for other systems, as for programs.<br>Measured on the same Apple M5 (Python 3.15; benches/python.py): a call to add(1, 2) takes 42 ns, and<br>the same function through ctypes takes 163 ns. Summing 10 million floats in an array takes 5.0 ms,<br>against 63.6 ms for Python&#x27;s sum. The same numbers as float32 take 18 ms, against 137 ms when turned into<br>a list first; as a 10,000 x 1,000 array they take 5.2 ms, against 141 ms.<br>Build the same export fn functions into a .dylib, .so or .dll, with no C compiler (for<br>.wasm, see WebAssembly):<br>bt build speed.bt --lib            # libspeed.dylib (.so, or speed.dll) and speed.h<br>cc main.c -L. -lspeed              # or load it with ctypes, cgo, Rust, C#, ...int64_t total_len = 3;<br>double xs[] = {1, 2, 3.5};<br>double sum = total(xs, total_len);          /* export fn total(xs: [float]) -&gt; float */<br>char *loud = shout(&quot;tape&quot;);                 /* export fn shout(s: str) -&gt; str */<br>if (speed_error()) puts(speed_error());     /* NULL when the last call worked */<br>speed_free(loud);<br>| In BackTape | In C |<br>|---|---|<br>| int, float, bool | int64_t, double, bool |<br>| str | const char * in, char * out, both UTF-8 ending in a zero |<br>| [int], [float] taken | a pointer and a length; written in place unless the header says const |<br>| [int], [float] given | a pointer, with the length stored through the last argument |<br>- A returned str or array is the caller&#x27;s: free it with NAME_free.<br>- A call that fails returns 0 or NULL. NAME_error() then tells the thread that made it why,<br>until that thread calls again. exit! 3 is the error exit 3; the host is never ended.<br>- One call runs at a time; other threads wait. each and gpu each run on the calling thread.<br>- An exported name cannot be one the C library uses (free, write, exit, ...).<br>- A library only defines things: top-level code other than $ constants is refused. $ bytes(n) is memory that lasts between calls.<br>- Records, enums, T?, tuples, maps, closures and other lists cannot cross.<br>- On Windows a NAME.def comes too, for Microsoft&#x27;s linker: lib /def:NAME.def /machine:x64.<br>Decompiling. A library does not carry its source. bt decompile libspeed.dylib translates the<br>machine code, with the same exports, into BackTape that builds back into a library:<br>bt build translated.bt --lib -o libspeed.dylib. The translation is long and builds only for the<br>same target. Build with --mirror to put the exact source inside instead.<br>bt build tool.bt --target wasm           # tool.wasm, a WASI program<br>node --no-warnings run.mjs tool.wasm     # a WASI preview1 host; tested with Node<br>bt build speed.bt --lib --target wasm    # speed.wasm and speed.h<br>tests/wasm/run.mjs is a ten-line Node host for programs. Programs see the<br>files under the directory the host opens first. There is one thread, so each and gpu each run in<br>order, and extern reaches only WASI.<br>A library is called as C on 32-bit WebAssembly would be: speed.h is the list of its functions.<br>An int is a BigInt in JavaScript, a bool is 0 or 1, and a str or array is a place in the<br>library&#x27;s memory, which speed_alloc hands out and speed_free takes back:<br>const wasi = new WASI({ version: &#x27;preview1&#x27; });<br>const module = await WebAssembly.compile(fs.readFileSync(&#x27;speed.wasm&#x27;));<br>const instance = await WebAssembly.instantiate(module, wasi.getImportObject());<br>wasi.initialize(instance);<br>const lib = instance.exports;<br>const text = new TextEncoder().encode(&#x27;tape\0&#x27;);<br>const at = lib.speed_alloc(BigInt(text.length));<br>new Uint8Array(lib.memory.buffer).set(text, at);<br>const loud = lib.shout(at);                  // export fn shout(s: str) -&gt; str<br>Errors work as in the other libraries: the call gives 0, and speed_error() points at why. A library<br>needs WebAssembly exception handling (try_table), which Node 26 has; that and Node&#x27;s WASI are what<br>is tested.<br>tests/wasm/call.mjs shows every kind of value.<br>bt decompile reads both. A program carries its source unless you --strip it, a library only with<br>--mirror; otherwise you get a translation that builds back with --target wasm.<br>Apple M5, best of three, seconds. clang -O2 is the yardstick.<br>| Benchmark | BackTape | clang -O2 | Python 3 |<br>|---|---|---|---|<br>| fib (recursive calls) | 0.031 | 0.019 | 0.446 |<br>| sieve | 0.176 | 0.121 | 1.875 |<br>| mandelbrot (floats) | 0.113 | 0.075 | 5.386 |<br>| string building | 0.017 |  | 0.034 |<br>| parallel sum | 0.177 | 0.295 (one thread) |  |<br>So: about 1.5 times the time of optimised C on one core, and ahead only where it can use more cores. Building a &quot;hello&quot; takes 3 ms (clang: 32 ms). The compiler is under 1 MB with no dependencies.<br>A stripped &quot;hi&quot; is 2 KB as WebAssembly, 1.4 KB on Linux x86-64, 1.5 KB on Linux arm64, 3 KB on Windows, 8.5 KB on Intel<br>macOS and 33 KB on Apple silicon (mostly page padding and the signature). Run benches/run.sh.<br>- GPU execution is Metal (macOS) only. Elsewhere gpu each runs on the CPU. bt shader gives you the<br>WGSL; there is no built-in WebGPU runtime.<br>- Rewind blocks are the only way memory is given back. A list that keeps growing keeps its old copies until its block ends: 100 million pushes use about 1.8 GB.<br>- Closures cannot do I/O. Windows is x86-64 only.<br>- == compares numbers, text, flags, == none, and enums against a variant that holds nothing. Records,<br>tuples, lists and enums holding values have no ==; use match.<br>- A $ constant cannot be written through its own name. Another name for it can: after ys := cubes, push(ys, 1) changes what every function reads. copy it first.<br>- No package registry: import takes files you have, or files in a public GitHub repository.<br>- Module names are shared by the whole program. A fetched util and your own util.bt collide; rename<br>yours.<br>- remove from a map moves every later entry, so removing many keys from a big map is slow.<br>- On systems with no code generator (32-bit, BSD, RISC-V) bt run interprets. Untested there.<br>- WebAssembly: how deep calls may go is the host&#x27;s to say, about 5,000 in Node by default (native<br>programs go far deeper), and running out is the host&#x27;s RangeError, not a BackTape message. node --stack-size=8000 goes further.<br>- A --polyglot script unpacks a program into a cache folder and runs it. Some antivirus tools<br>object to that.<br>git clone https://github.com/BackTape-Language/backtape<br>cd backtape<br>cargo build --release<br>cargo test --release<br>python3 tests/fuzz.py 0 200     # random programs: interpreter vs compiled vs decompiled<br>web/build.sh &amp;&amp; node tests/web.mjs   # the browser page (rustup target add wasm32-wasip1)<br>BSD 3-Clause.</div>
+</div>
+
+</div>
+
+</body>
+</html>
