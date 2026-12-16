@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-16 PM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-16 PM · Generated 2026-12-16 17:34 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: api-docs.deepseek.com, github.com, jeremykun.com, krebsonsecurity.com, news.ycombinator.com, sparkyniner.github.io, tadhglewis.dev, youtube.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Ask HN: Are you using your co-workers vibecoded tools?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    345 points ·
+    282 comments ·
+    ex-aws-dude
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #24 · Best #25
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50908326">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools<br>Things to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;<br>But something I&#x27;ve noticed is that it seems like everyone is making tools but no one is using anyone else&#x27;s tools<br>Just wondering has anyone else noticed this? I&#x27;m not exactly sure why that is the case.<br>On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    DeepSeek-v4.1-Flash-1214
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2339 points ·
+    998 comments ·
+    dares2573
+  </div>
+
+  <div class="meta">
+    api-docs.deepseek.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #46
+  </div>
+
+  <div class="links">
+    <a href="https://api-docs.deepseek.com/zh-cn/updates/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50889013">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">更新日志<br>时间: 2026-12-14<br>DeepSeek-V4.1-Flash-1214 更新<br>DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。<br>相比 DeepSeek-V4.1-Flash-1017，新模型在各基准测试中取得了显著提升：<br>- Terminal Bench 4.1: 61.1<br>- Terminal Bench Science 0.1: 46.5<br>- SWE-sweep: 13.1<br>- OSWorld V2.1: 83.3*<br>- THU-ResearchMath: 65.7<br>说明：v4.1-flash-1214 的 coding agent 分数通过 Claude Code 框架测试得到；OSWorld V2.1 中标*的分数在官方无网子集（82 题）上评测得到，以防止模型联网检索答案；THU-ResearchMath 为来自清华大学的 65 道研究级数学问题的私有测试集。<br>在总输出长度与前代相近的情况下，新模型借助并行工具调用显著减少等待工具返回的次数与时间，大幅缩短端到端任务耗时。<br>自动电脑操作（Computer Use）<br>DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。新模型的 CUA 能力可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用，并适配 DSH CUA、Trycua、Codex CUA 等 Computer Use 后端组合。配置方法见自动电脑操作。<br>项目构建与自我改进能力增强<br>以较少的提示和素材参考从零构建完整项目的能力持续提升，包括 3D 建模与视频动态场景重建；模型自我训练所需的算子编写、基础设施与框架设计等能力也得到增强。<br>时间: 2026-11-13<br>发布全家桶应用 API<br>在 DeepSeek App（含网页端）的对话服务中，联网搜索、文件输入、阅读链接、语音交互及安全等能力与模型推理相互配合，构成了用户熟悉的对话体验。今天，我们把这些能力开放给开发者：在原有 API 中开启对应参数，即可获得联网搜索、文件输入、阅读链接等对话功能，相关的工具调用与上下文拼接均由服务端完成。<br>deepseek-flash 模型已在 Messages、Responses 与 Chat Completions 接口下支持以下能力：<br>- 联网搜索：在非思考模式下，打开 deepseek_web_search 工具后，模型可根据提问自动发起网页或图片搜索并附引用作答。<br>- 深度思考搜索：在思考模式下，打开 deepseek_web_search 工具后，模型可在多步推理中自主联网搜索与阅读链接。<br>- 文件输入：支持上传 PDF、Office、图片等格式的文件，完成纯文本提取或图文混排解析后，拼入对话上下文供模型作答。<br>- 阅读链接：将 deepseek_read_url 工具打开后，模型可自动识别用户消息中的链接，抓取网页内容并结合上下文作答。<br>- 模型安全：开启安全校验参数后，我们将提供基础风控，审核模型输入输出，命中风险时返回拒答标识。如您对外提供服务，请开启该参数，并承担内容安全审核、大模型登记、AI 标识等义务。<br>此外，上述底层能力及语音能力均支持作为独立接口单独调用，包括：Search、Fetch、OCR、ASR、TTS。<br>我们还基于这些 API 构建并开源了一个演示用的对话客户端，支持导入 DeepSeek 历史对话，见 演示客户端。<br>使用方法请参阅 构建 Chatbot，价格见 模型 &amp; 价格。<br>时间: 2026-10-17<br>开放自研搜索 API<br>DeepSeek 网页端与 API 端的搜索能力均由自研 DeepSeek 搜索引擎提供底层支持，稳定处理每天来自全球各地的数亿次搜索请求。DeepSeek 搜索是 AI 原生的通用搜索引擎，索引了全球千亿级网页，支持多语言搜索，实时返回高相关、高权威、高时效的优质结果。针对 SEO 作弊、GEO 操纵和低质 AIGC，我们通过严格的识别机制进行过滤，确保向用户与 LLM 呈现权威可信的信息。使用方式请参考网页搜索与抓取指南。<br>DeepSeek-V4.1-Flash-1017 更新<br>DeepSeek V4.1 Flash 已升级至 DeepSeek-V4.1-Flash-1017，官方网页端与 APP 模型也已同步更新至新版本。API 调用方式与价格保持不变，仍使用 deepseek-flash 即可访问最新模型。<br>相比上一版本的 DeepSeek V4.1，新模型在各基准测试中取得了显著提升：<br>- HLE (w/o tools): 42.6 (44.0*)<br>- Terminal-Bench 4.0: 42.3<br>- DeepSWE v1.1: 77.0<br>- ProgramBench: 29.1<br>- NL2Repo-Bench: 68.2<br>- Automation-Bench v1.0.6: 60.5<br>- Agents&#x27; Last Exam: 35.4<br>- Apex Bench v1.1: 72.1<br>- Chartography (w/tools): 83.0<br>- BabyVision (w/tools): 92.5<br>- ZeroBench-main (w/tools): 51.0<br>* 表示仅在 HLE 评测集的纯文本子集上进行了测试；Terminal-Bench 4.0 使用 Claude Code 框架测试，DeepSWE 使用 Mini-SWE-V2 框架测试；ZeroBench-main 使用 Pass@5 评测。<br>在提升性能的同时，我们还缩短了模型的任务运行时间与输出长度，让用户能够以更低成本、更快速度完成任务，在多个 Harness 下达到新的性能-费用帕累托最优。我们特别针对 DeepSeek Harness、腾讯 CodeBuddy、WorkBuddy 等平台框架进行了优化。请升级至 DeepSeek Harness 0.2.1-rc.1 及以上版本，以获得适配新版模型的最佳体验。<br>时间: 2026-09-10<br>DeepSeek-V4.1-Flash 发布<br>今天，我们正式发布 DeepSeek-V4.1-Flash 模型。这是我们全新模型结构系列中的最小尺寸的模型，具备原生多模态视觉理解能力。新模型结构的设计初衷是：能力上限更高、推理速度更快、吞吐更大、可扩展到更大参数模型。<br>- GPQA Diamond: 90.9<br>- HLE: 36.8 (39.1*)<br>- Codeforces (Rating): 3471<br>- MathArena Apex: 65.6<br>- Terminal-Bench 2.1: 90.6<br>- Terminal-Bench 3.0: 30.0<br>- Terminal-Bench 4.0: 31.2<br>- DeepSWE v1.1: 74.2<br>- ProgramBench: 20.3<br>- NL2Repo-Bench: 65.4<br>- CyberGym: 88.1<br>- SEC-Bench Pro: 62.8<br>- ExploitGym: 15.3<br>- HLE (w/tools): 63.9<br>- Automation-Bench: 54.8<br>- Agents&#x27; Last Exam: 31.8<br>- Chartography (w/tools): 78.9<br>- BabyVision (w/tools): 89.6<br>- ZeroBench-main (w/tools): 49.0<br>* 表示仅在 HLE 评测集的纯文本子集上进行了测试。<br>DeepSeek V4.1 Flash 已同步上线 DeepSeek API，原生支持多模态，将模型名称更改为 deepseek-flash 即可调用最新的 V4.1 Flash 模型。旧版本模型 V4 Flash 与 V4 Flash Vision Exp 现已下线，出于兼容考虑，模型名 deepseek-v4-flash、deepseek-v4-flash-vision-exp 将被暂时路由到 V4.1 Flash。<br>为响应广大用户的需求，我们决定在 2026 年 9 月 14 日之后继续提供 DeepSeek V4 Pro 的 API 调用服务，计费方式保持不变；如有变动，我们将另行通知。感谢您的理解与支持！<br>API 定价调整<br>随着 DeepSeek-V4.1-Flash 上线，API 价格同步下调。详细价格请参考模型与价格。<br>详细更新内容请参阅文档。<br>时间: 2026-08-21<br>DeepSeek-V4-Flash-Vision-Exp 发布<br>今天，全新的多模态视觉理解模型 DeepSeek-V4-Flash-Vision-Exp 上线 DeepSeek API 平台，这是一个实验性质的模型，用户可以通过设置 model=&#x27;deepseek-v4-flash-vision-exp&#x27; 访问该模型。<br>- Terminal Bench 2.1: 83.9<br>- NL2Repo: 57.7<br>- DeepSWE: 59.3<br>- DSBench-Hard: 63.6<br>- AutomationBench (Public): 25.7<br>- ApexBench (Pass@1): 36.5<br>- Agents&#x27; Last Exam: 27.3<br>- Chartography: 64.3<br>- ZeroBench (Pass@5): 35.0<br>* 对于公开基准测试集中的 Code Agent 文本任务，DeepSeek 系列模型使用 DeepSeek Harness 极简模式作为框架进行测试，并使用 max 档位，topp=0.95，temperature=1.0；在 ApexBench 与 Agents&#x27; Last Exam 测评中，文本模型 DeepSeek-V4-Flash 会忽略其中的多模态元素<br>在纯文本能力（Agent、推理、世界知识等）方面，DeepSeek-V4-Flash-Vision-Exp 与 DeepSeek-V4-Flash 正式版持平。<br>在需要视觉理解的 Agent Benchmark 上，DeepSeek-V4-Flash-Vision-Exp 相比 DeepSeek-V4-Flash 实现了大幅跃升，多模态 Agent 能力已接近 Opus-4.8。<br>详细调用方法请参阅文档。<br>时间: 2026-08-13<br>DeepSeek-V4-Pro 更新<br>DeepSeek-V4-Pro 正式版已同步在 APP、网页端和 API 更新上线。API 调用方式不变，模型名设置为 deepseek-v4-pro，即可使用最新版本。<br>正式版 DeepSeek V4 Pro 极大增强了 Agent 能力，在生产环境中的性能表现提升尤为显著。<br>- HLE (wo / w tools): 42.7/60.0<br>- Terminal Bench 2.1: 87.9<br>- NL2Repo: 61.5<br>- Cybergym: 83.3<br>- DeepSWE: 62.7<br>- Toolathlon-Verified: 74.1<br>- Agents&#x27; Last Exam: 25.7<br>- AutomationBench (Public): 31.8<br>- DSBench-FullStack: 71.1<br>- DSBench-Hard: 67.2<br>原生支持 Responses API<br>DeepSeek API 现已原生支持 OpenAI Responses API 格式，并针对性适配 Codex。用户可以参考官方文档，通过一键配置脚本完成 Codex 的配置。<br>更灵活的思考强度控制<br>V4-Pro 和 V4-Flash 思考模式现支持 low / high / max 三档思考强度，用户在实际使用中可以根据任务复杂度灵活选择：简单任务使用 low，日常 Agent 任务使用 high，更复杂的任务场景使用 max。设置方法请参考官方 API 文档：思考模式。<br>API 定价调整<br>随着 DeepSeek V4 全系列模型正式版上线，我们将对 API 价格进行更新调整。为了更加合理地调配资源，我们将采用峰谷定价，闲时价格为高峰时段价格的一半，鼓励用户根据实际使用情况调整任务时间。新价格将于北京时间 2026 年 8 月 17 日 0 时开始生效。<br>详细更新内容请参阅文档<br>时间: 2026-07-31<br>DeepSeek-V4-Flash 更新<br>DeepSeek-V4-Flash 正式版 API 上线公测，API 调用方式不变，模型名设置为 deepseek-v4-flash 即可使用最新版本。<br>- Terminal Bench 2.1: 82.7<br>- NL2Repo: 54.2<br>- Cybergym: 76.7<br>- DeepSWE: 54.4<br>- Toolathlon verified: 70.3<br>- Agent Last Exam: 25.2<br>- Automation Bench (Public): 25.1<br>- DSBench-FullStack: 68.7<br>- DSBench-Hard: 59.6<br>注1：对于公开基准测试集中的 Code Agent 任务，正式版 DeepSeek-V4-Flash 使用 DeepSeek Harness 极简模式（即将发布）作为框架进行测试，并使用 max 档位，topp=0.95，temperature=1.0<br>注2：DSBench-FullStack 是内部使用的全栈开发测试集，DSBench-Hard 是内部使用的 Coding Agent 难题测试集<br>DeepSeek-V4-Flash-0731 的模型结构、尺寸和 DeepSeek-V4-Flash-Preview 保持一致，仅重新进行了后训练。<br>注意：本次仅升级了 DeepSeek-V4-Flash 的 API 接口，DeepSeek-V4-Pro API 及 APP/WEB 端模型未做更改。<br>DeepSeek-V4-Pro 正式版将会尽快发布。<br>时间: 2026-04-24<br>DeepSeek-V4<br>DeepSeek API 已支持 V4-Pro 与 V4-Flash，支持 OpenAI ChatCompletions 接口与 Anthropic 接口。访问新模型时，base_url 不变, model 参数需要改为 deepseek-v4-pro 或 deepseek-v4-flash。<br>旧有的 API 接口的两个模型名 deepseek-chat 与 deepseek-reasoner 将于三个月后（2026-07-24）停止使用。当前阶段内，这两个模型名分别指向 deepseek-v4-flash 的非思考模式与思考模式。<br>详细更新内容请参阅文档<br>时间: 2025-12-01<br>DeepSeek-V3.2<br>deepseek-chat 和 deepseek-reasoner 都已升级为 DeepSeek-V3.2.<br>- deepseek-chat 对应 DeepSeek-V3.2 的非思考模式<br>- deepseek-reasoner 对应 DeepSeek-V3.2 的思考模式<br>DeepSeek-V3.2-Speciale<br>我们非正式部署了 DeepSeek-V3.2-Speciale 的 API 服务，API 用户可以通过设置 base_url=&quot;https://api.deepseek.com/v3.2_speciale_expires_on_20251215&quot; 访问该模型。该模型 API 价格不变，只支持思考模式下的对话功能，不支持工具调用等功能，最大输出长度默认为 128K，支持时间截止至北京时间 2025-12-15 23:59。<br>详细更新内容请参阅文档<br>时间: 2025-09-29<br>DeepSeek-V3.2-Exp<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.2-Exp。<br>- deepseek-chat 对应 DeepSeek-V3.2-Exp 的非思考模式<br>- deepseek-reasoner 对应 DeepSeek-V3.2-Exp 的思考模式<br>详细更新内容请参阅文档<br>时间: 2025-09-22<br>DeepSeek-V3.1-Terminus<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.1-Terminus。deepseek-chat 对应 DeepSeek-V3.1-Terminus 的非思考模式，deepseek-reasoner 对应 DeepSeek-V3.1-Terminus 的思考模式。<br>此次更新在保持模型原有能力的基础上，针对用户反馈的问题进行了改进，包括：<br>- 语言一致性：缓解了中英文混杂、偶发异常字符等情况；<br>- Agent能力：进一步优化了 Code Agent 与 Search Agent 的表现。<br>时间: 2025-08-21<br>DeepSeek-V3.1<br>deepseek-chat 和 deepseek-reasoner 都已经升级为 DeepSeek-V3.1。deepseek-chat 对应 DeepSeek-V3.1 的非思考模式，deepseek-reasoner 对应 DeepSeek-V3.1 的思考模式。<br>- DeepSeek-V3.1 包含以下主要变化：<br>- 混合推理架构：一个模型同时支持思考模式与非思考模式<br>- 更高的思考效率：相比 DeepSeek-R1-0528，DeepSeek-V3.1-Think 能在更短时间内给出答案<br>- 更强的 Agent 能力：通过 Post-Training 优化，新模型在工具使用与智能体任务中的表现有较大提升<br>- SWE-bench Verified: 66.0<br>- SWE-bench Multilingual: 54.5<br>- Terminal-bench: 31.3<br>时间: 2025-05-28<br>deepseek-reasoner<br>deepseek-reasoner 模型升级为 DeepSeek-R1-0528：<br>- 推理能力增强<br>- 基准测试提升显著（Pass@1）<br>- AIME 2025: 70.0→ 87.5 (+17.5)<br>- GPQA: 71.5 → 81.0 (+9.5)<br>- LCB_v6: 63.5 → 73.3 (+9.8)<br>- Aider: 57.0 → 71.6 (+14.6)<br>- 注：复杂推理问题相比老版本R1会使用更多tokens<br>- Web前端开发能力优化<br>- 生成的网页与游戏更加美观<br>- 幻觉降低<br>- 极大程度抑制了老版本R1所存在的幻觉问题<br>- Json Output与Function Calling 支持<br>- Function call性能<br>- Tau-bench score: 53.5 (Airline)/63.9 (Retail)<br>时间: 2025-03-24<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V3-0324：<br>- 推理能力增强<br>- 基准测试提升显著<br>- MMLU-Pro: 75.9 → 81.2 (+5.3)<br>- GPQA: 59.1 → 68.4 (+9.3)<br>- AIME: 39.6 → 59.4 (+19.8)<br>- LiveCodeBench: 39.2 → 49.2 (+10.0)<br>- Web前端开发能力优化<br>- 代码生成准确率提升<br>- 生成的网页与游戏前端更加美观<br>- 中文写作能力升级<br>- 风格与内容优化<br>- 实现与R1写作风格对齐<br>- 中长篇写作内容质量提升<br>- 功能增强<br>- 多轮交互式改写能力提升<br>- 翻译质量与书信写作优化<br>- 中文搜索能力优化<br>- 报告分析类请求优化，输出内容详实<br>- Function Calling 能力改进<br>- Function Calling 准确率提升，修复 V3 之前的问题<br>时间: 2025-01-20<br>deepseek-reasoner<br>- deepseek-reasoner 是我们的新模型 DeepSeek-R1. 可以通过指定 model=deepseek-reasoner 调用。<br>- 详细更新，请参考: DeepSeek-R1 正式发布<br>- 调用指南，请参考: 推理模型<br>时间: 2024-12-26<br>deepseek-chat<br>- deepseek-chat 模型升级为 DeepSeek-V3，接口不变，可以通过指定 model=deepseek-chat 调用。<br>- 详细更新，请参考：DeepSeek-V3 正式发布<br>时间：2024-12-10<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2.5-1210，模型各项能力提升，相关基准测试：<br>- 数学能力：在 MATH-500 基准测试中的表现从 74.8% 提升至 82.8%<br>- 代码能力：在 LiveCodebench (08.01 - 12.01) 基准测试中的准确率从 29.2% 提升至 34.38%<br>- 中文写作与推理能力：在内部测试集中表现也有相应提升<br>与此同时，全新版本的模型对文件上传和网页总结功能的用户体验进行了优化。<br>时间：2024-09-05<br>deepseek-coder &amp; deepseek-chat 升级为 DeepSeek V2.5 模型<br>DeepSeek V2 Chat 和 DeepSeek Coder V2 两个模型已经合并升级，升级后的新模型为 DeepSeek V2.5。<br>为向前兼容，API 用户通过 deepseek-coder 或 deepseek-chat 均可以访问新的模型。<br>新模型在通用能力、代码能力上，都显著超过了旧版本的两个模型。<br>新模型更好的对齐了人类的偏好，在写作任务、指令跟随等多方面进行了优化：<br>- ArenaHard winrate从 68.3% 提升至 76.3%<br>- AlpacaEval 2.0 LC winrate从 46.61% 提升至 50.52%<br>- MT-Bench 分数从 8.84 提升至 9.02<br>- AlignBench 分数从 7.88 提升至 8.04<br>新模型在原Coder模型的基础上进一步提升了代码生成能力，对常见编程应用场景进行了优化，并在标准测试集上取得了以下成绩：<br>- HumanEval: 89%<br>- LiveCodeBench (1-9月): 41%<br>时间：2024-08-02<br>API 上线硬盘缓存技术<br>DeepSeek API 创新采用硬盘缓存，价格再降一个数量级<br>更新详情请跳转文档 API 上线硬盘缓存 2024/08/02<br>时间：2024-07-25<br>API 接口更新<br>- 更新接口 /chat/completions<br>- JSON 输出<br>- Function 调用<br>- 对话前缀续写（Beta）<br>- 8K 最长输出（Beta）<br>- 新增接口 /completions<br>- FIM 补全（Beta）<br>更新详情请跳转文档 API 升级新功能 2024/07/25<br>时间：2024-07-24<br>deepseek-coder<br>deepseek-coder 模型升级为 DeepSeek-Coder-V2-0724。<br>时间：2024-06-28<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2-0628，模型推理能力提升，相关基准测试：<br>- 代码，HumanEval Pass@1 79.88% -&gt; 84.76%<br>- 数学，MATH ACC@1 55.02% -&gt; 71.02%<br>- 推理，BBH 78.56% -&gt; 83.40%<br>在 Arena-Hard 测评中，与 GPT-4-0314 的对战胜率从 41.6% 提升到了 68.3%。<br>模型角色扮演能力显著增强，可以在对话中按要求扮演不同角色。<br>时间：2024-06-14<br>deepseek-coder<br>deepseek-coder 模型升级为 DeepSeek-Coder-V2-0614，代码能力显著提升，在代码生成、代码理解、代码修复和代码补全上达到了 GPT-4-Turbo-0409 的水平，并拥有卓越的数学和推理能力，其通用能力与 DeepSeek-V2-0517 持平。<br>时间：2024-05-17<br>deepseek-chat<br>deepseek-chat 模型升级为 DeepSeek-V2-0517，模型在指令跟随方面的性能得到了显著提升，IFEval Benchmark Prompt-Level 准确率从 63.9% 跃升至 77.6%。此外，我们对API端的“system”区域指令跟随能力进行了优化，显著增强了沉浸式翻译、RAG 等任务的用户体验。<br>模型对于 JSON 格式输出的准确性得到了提升。在内部测试集中，JSON 解析率从 78% 提高到了85%。通过引入恰当的正则表达式，JSON 解析率进一步提高至 97%。</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    648 points ·
+    147 comments ·
+    zdw
+  </div>
+
+  <div class="meta">
+    youtube.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #11
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=1Lka-hNXP74">Original article</a> · <a href="https://news.ycombinator.com/item?id=50912948">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    52 points ·
+    13 comments ·
+    1sairajbalaji
+  </div>
+
+  <div class="meta">
+    sparkyniner.github.io
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #17
+  </div>
+
+  <div class="links">
+    <a href="https://sparkyniner.github.io/undertone/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50914988">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc to test it between your devices for ex your laptop and your phone. It might take a bit extra time since transfer of information is slow. I have gotten a max range of 20 metres outdoors. it is fully open source. https://github.com/sparkyniner/undertone</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    VaheALEX
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak">Original article</a> · <a href="https://news.ycombinator.com/item?id=50916991">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Preliminary measurement on emulators (Android emulator and iOS simulator on one computer), not on real phones and not on mobile networks.<br>The protection is released in Umbera 2.1.10. If you use the app, update.<br>You need two phones of your own and a computer that shares Wi-Fi with one of them.<br>- sudo tcpdump -i &lt;interface&gt; -w call.pcap udp<br>- Call your other phone. Talk for ten seconds, stay quiet for ten, repeat.<br>- python3 scripts/check.py call.pcap<br>The script prints packet size and the header loudness byte second by second (plain Python, no packages). It reads header extension id 1; another application may use a different id. Capture only your own calls.<br>Only what anyone on the network path sees: the time, length and direction of every packet, and the parts of the protocols that are not encrypted (the RTP header with its extensions among them). Nothing is decrypted, no connection is modified, nothing is installed on a phone for the observation.<br>- A recording with known pauses (synthetic voice) is fed into the microphone of one side of a one-to-one audio call.<br>- All packets of the call are captured.<br>- From the capture alone, every 100 ms is classified as &quot;speaking&quot; or &quot;silent&quot;.<br>Methods: a random forest and a logistic regression on packet sizes, gaps, counts, control packets and the opposite direction, with smoothing of 0.3 to 3 s, trained on other recordings (other pause schedules) and tested on a recording they have not seen; a threshold on packet size with no training at all; the unencrypted volume byte of the RTP header (RFC 6464) when it is present.<br>Score: balanced accuracy. 50% is guessing. &quot;Chance&quot; is the same method run with the speech labels shifted in time.<br>All recordings begin with 4 s of silence, and the first seconds of a call carry connection set-up packets, so a<br>classifier can learn &quot;start of call = silent&quot;. SKIP_S=8 leaves out the first 8 s of every call; both variants are<br>in RESULTS.md.<br>- demofix: the test build with the protection (constant audio bitrate, no volume byte in the header).<br>- democtl: the control. The same build with the constant-bitrate switch turned off. It shows that the method<br>does find pauses when sizes follow the voice.<br>- before: the older build, without the protection. The volume byte is in every packet.<br>- after: an intermediate build with a constant bitrate only. Sizes are flat, the volume byte is still there.<br>This was our first fix, and it was not enough.<br>The protection fails the test if the score on demofix is clearly above the 95th percentile of chance, or if a<br>volume byte is found in the captured headers. A method that does not find pauses in democtl proves nothing.<br>- captures/: PCAP (raw IP) with one JSON per call: pause labels, device types. Addresses, ports, host data,<br>STUN attribute values and DTLS records are removed; lengths, timing, RTP headers and encrypted media are as captured.<br>- audio/: the recordings and their labels. Voice: Piper, model en_US-libritts_r (trained on LibriTTS-R, CC BY 4.0).<br>- scripts/: parsing, analysis, sanitizing, video, and the test-bench tool that replaces the simulator microphone.<br>- video/: the recording with pauses, the running call, the capture and the analysis on one time line.<br>- screenshots/: charts of single calls from each build, and frames of the videos.<br>- RESULTS.md, SHA256SUMS.<br>Python 3 with numpy and scikit-learn:<br>AUDIO_DIR=audio python3 scripts/analyze.py captures results.json &#x27;*&#x27;<br>SKIP_S=8 AUDIO_DIR=audio python3 scripts/analyze.py captures results-skip8.json &#x27;*&#x27;<br>python3 scripts/report.py results.json results-skip8.json<br>- Use your own two devices and your own test accounts. Capture only your own traffic.<br>- Put the sender on a network where you can capture (for example a computer sharing Wi-Fi, with tcpdump).<br>- Play a recording from audio/ into the sender&#x27;s microphone and write down the moment it starts.<br>- Capture UDP for the whole call. Place the capture as &lt;name&gt;.pcap in the raw-IP form with the sender as<br>10.0.0.1 (see scripts/sanitize.py) and a &lt;name&gt;.json with start, wav, path, labels, flows: true.<br>- Name the files &lt;condition&gt;_&lt;path&gt;_&lt;recording&gt; so that runs of one condition are trained against each other,<br>and use at least three recordings per condition.<br>Real phones, real cameras, mobile networks, Tor, video calls (picture movement can show in video traffic), group calls, the desktop application, the fact and length of a call, longer or human recordings, stronger models than the ones listed. No statement is made about the absence of leaks outside the listed methods.<br>Measured, fixed and published by Umbera (https://umbera.app). Questions and corrections are welcome in the issues of this repository.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Researcher releases iOS zero-day after no response from Apple
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2164 points ·
+    1078 comments ·
+    edent
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/lostfnm/hotd0g">Original article</a> · <a href="https://news.ycombinator.com/item?id=50906571">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)<br>Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):<br>- /private/var/mobile/Containers<br>- /private/var/mobile/Media<br>- /private/var/mobile/Library<br>siriactionsd coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as mobile but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it.<br>In the following I&#x27;ll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in PhotosFileProvider to largely improve its impact.<br>As you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that&#x27;s not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to and returns a URL with the sandbox extension.<br>A bookmark (NSURL bookmark data) is a table of records. What actually matters for us is the FileProvider identifier:<br>fp:/&lt;blob&gt;/&lt;provider&gt;/&lt;domain&gt;/&lt;item&gt;<br>fp:/&lt;base64 HMAC&gt;/com.apple.CloudDocs.iCloudDriveFileProvider/&lt;domain UUID&gt;/__fp/fs/fileID(58147)<br>&lt;blob&gt; is Apple&#x27;s integrity check on the identifier, a per-app HMAC-SHA256 over the provider/domain/item. This surely works as intended...<br>&lt;provider&gt; tells iOS what FileProvider owns that file.<br>&lt;domain&gt; this field lets us pick which domain we want because a provider can serve more than one.<br>&lt;item&gt; is the file we actually want resolved and will become more interesting once we point it to where we want it :p<br>So how do we get something to resolve one of these for us? Back to siriactionsd.<br>siriactionsd vends the mach service com.apple.siri.VoiceShortcuts.xpc which exports the VCVoiceShortcutManagerXPCInterface with around 70 methods. Particularly interesting is -[VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:] which takes bookmark data from the caller, resolves it and returns an FPSandboxingURLWrapper.<br>- (void)resolveBookmarkData:(NSData *)bookmarkData<br>completion:(void (^)(FPSandboxingURLWrapper *, NSError *))completion<br>{<br>NSError *error = nil;<br>BOOL stale = NO;<br>NSURL *url = [NSURL URLByResolvingBookmarkData:bookmarkData<br>options:0<br>relativeToURL:nil<br>bookmarkDataIsStale:&amp;stale<br>error:&amp;error];<br>if (!url) { completion(nil, error); return; }<br>[url startAccessingSecurityScopedResource];<br>NSFileCoordinator *coordinator = [NSFileCoordinator new];<br>[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {<br>BOOL writable = [u wf_fileIsWritable];<br>FPSandboxingURLWrapper *wrapper =<br>[FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];<br>completion(wrapper, error);<br>}];<br>}<br>Interestingly enough this method does not utilize the check that is used for all the other ones, the VCAccessSpecifier, whose allowFileBookmarksAccess property decides whether the calling app is allowed to resolve file bookmarks at all.<br>Here is a comparison of the vulnerable VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion: and the very similar but properly gated resolveFilePath:workflowID:completion:.<br>- (void)resolveFilePath:(NSString *)path<br>workflowID:(NSString *)workflowID<br>completion:(void (^)(FPSandboxingURLWrapper *, NSError *))completion<br>{<br>if (![self.accessSpecifier allowFileBookmarksAccess]) {<br>completion(nil, [NSError vc_voiceShortcutErrorWithCode:1011 reason:@&quot;Access was denied&quot;]);<br>return;<br>}<br>NSError *error = nil;<br>NSData *bookmark = [[WFDatabase defaultDatabase]<br>bookmarkDataForWorkflowID:workflowID<br>path:[path stringByStandardizingPath]<br>error:&amp;error];<br>if (!bookmark) { completion(nil, error); return; }<br>BOOL stale = NO;<br>NSURL *url = [NSURL URLByResolvingBookmarkData:bookmark.bookmarkData<br>options:0<br>relativeToURL:nil<br>bookmarkDataIsStale:&amp;stale<br>error:&amp;error];<br>if (!url) { completion(nil, error); return; }<br>[url startAccessingSecurityScopedResource];<br>NSFileCoordinator *coordinator = [NSFileCoordinator new];<br>[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {<br>BOOL writable = [u wf_fileIsWritable];<br>FPSandboxingURLWrapper *wrapper =<br>[FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];<br>completion(wrapper, error);<br>}];<br>}<br>It differs in two ways, it looks up the bookmark in WFDatabase by workflowID instead of taking it from the caller and it checks allowFileBookmarksAccess first and returns an error when the caller isn&#x27;t allowed.<br>It looks like Apple just forgot to add the check LOL.<br>On top of that siriactionsd also resolves the blob on a path that never actually checks it, so we can keep a real blob, swap the provider and item to anything, and it will still resolve.<br>The obvious first target were iCloud containers but I wanted more impact and the ability to read the apps real data and not just iCloud data containers.<br>This is where PhotosFileProvider comes into the equation, it is vulnerable to a path traversal out of its own tree into /private/var/mobile/Containers and /private/var/mobile/Media. The only thing that actually limits us here are its own sandbox grants. So by changing the provider to PhotosFileProvider and setting the item to &lt;item&gt; = ../../../../Data/Application we now have read and write to the containers of other apps!<br>The same forge also works with LocalStorage. We can hand it an item like fid=&lt;inode&gt; and it resolves the inode and returns the file. For this we use fsgetpath, it turns an inode into its real path and back, so we can now also access /private/var/mobile/Library.<br>I could not figure out if the impact here can be further improved. Feel free to let me know on Discord @lostfnm or submit a PR :)<br>I really didn&#x27;t want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.<br>I found and reported this vulnerability on 24/07/2026, that&#x27;s FIVE months ago! Since then it looks like nothing has happened, the report hasn&#x27;t moved and the Fall 2026 fix estimate just disappeared one day.<br>I have not shared this exploit with anyone, yet at least two different people also have it in hand. I wanted to just get a bounty and go down the good path, but I cannot do that anymore. I know that I will not receive a payout if anyone releases this publicly before it&#x27;s patched, and I will also get no recognition if I am not first to release it.<br>If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn&#x27;t be forced to drop it as a 0 day.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Ask HN: Is the mood tense?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    37 points ·
+    27 comments ·
+    asdfsa32
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #34
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50914832">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hello Hackernews,<br>I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to rather tense.<br>I have feel the change across many open source projects, old and new, and even on HackerNews and elsewhere.<br>I am not sure what I can attribute this to but it feels like people are generally being treated far more disposable and replaceable than I would consider respectful.<br>It is also possible that AI allows people who are generally apt at politicking and toxic behaviour to get more sway over things now that they can fake, or honestly maybe even substitute, competence with AI more? I am not sure.<br>Thoughts?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Computing an inverse modulo a power of two
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    Brajeshwar
+  </div>
+
+  <div class="meta">
+    jeremykun.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50916983">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Problem: Compute the modular inverse of a number modulo a power of two.<br>Solution: (in Python)<br>def inverse_mod_pow2(a: int, k: int) -&gt; int:<br>&quot;&quot;&quot;Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k &gt;= 1.&quot;&quot;&quot;<br>if k &lt; 1 or a % 2 == 0:<br>raise ValueError()<br># use mask to quickly reduce mod 2^k<br>mask = (1 &lt;&lt; k) - 1<br>a &amp;= mask<br># Base case: a is odd, so a * 1 ≡ 1 (mod 2). x = 1 is correct to m = 1 bit.<br>x = 1<br>m = 1<br># Apply Newton&#x27;s method<br>while m &lt; k:<br>m *= 2<br>x = (x * (2 - a * x)) &amp; mask<br>return x<br>Discussion: Every odd integer has a multiplicative inverse modulo any power of two. While the above algorithm produces this inverse, it does so in a strange way.<br>The typical algorithm for finding multiplicative inverses is the extended Euclidean algorithm, which I covered on this blog way back in 2014 in Programming with Finite Fields, as part of a series of articles on elliptic curves. That algorithm operates by computing divisions with remainder, and it works for any modulus. This algorithm does not require any divisions because the modulus is a power of two.<br>The curious part is the note, # Apply Newton&#x27;s method.<br>Indeed, the Newton-Raphson method,<br>is an algorithm from numerical analysis to estimate the approximate<br>root of a real-valued function by following its derivative.<br>It was one of the original “gradient descent” techniques.<br>Newton’s method is approximate and meant for floating point arithmetic. But the goal here is to find a discrete modular inverse. How could Newton’s method possibly apply? In what sense does it converge?<br>Let’s first give a simple proof that the algorithm works. Fix the input $a$ we’d like to invert modulo $2^k$ (and fix $k$). The proof will ensure the following loop invariant: at step $i = 0, \dots, k$, the intermediate value $x_i$ satisfies $x_i * a \equiv 1 \mod 2^{2^i}$. Note the exponent will double in every step. As $i$ grows, $2^i$ will eventually reach $k$, at which point we have found the desired inverse.<br>The base case, $i=0$: since $a$ is odd and $x_0 = 1$, their product is 1 mod 2. Now suppose we are at step $i$, and we’d like to show the formula given for $x_{i+1}$ satisfies the invariant at step $i+1$. That is, we assume $x_i \cdot a \equiv 1 \mod 2^{2^i}$. Another way to express this is that there exists some integer $t_i$ such that<br>\[ 1 - ax_i = t_i 2^{2^i} \]<br>Then, we can write the same formula for $x_{i+1}$ and expand it by its definition:<br>\[ 1 - ax_{i+1} = 1 - a(x_i(2 - ax_i)) = 1 - 2ax_i + a^2x_i^2 = (1 - ax_i)^2 \]<br>Inspect the last expression, $(1 - ax_i)^2$. Inside the parentheses we have our inductive hypothesis, which can be replaced by $t_i 2^{2^i}$. Squaring this multiplies the exponent by 2, so we have:<br>\[ 1 - ax_{i+1} = t_i^2 2^{2^{i+1}} \]<br>AKA, $ax_{i+1} \equiv 1 \mod 2^{2^{i+1}}$, completing the proof.<br>By further masking out the least-order bits in the code, we ensure that the final result fits in the range $[0, 2^k)$.<br>This explains why the algorithm works, but not how we got this curious formula. It is the same formula as in Newton’s method, where we are finding a “root” of the function $f(x) = 1 - ax$, using the “derivative” $f&#x27;(x) = -a$. I would say I don’t fully understand the history behind this, but it comes from a mathematician named Kurt Hensel, and the reason this algorithm works is sometimes called “Hensel’s lifting lemma”.<br>Stated simply, Hensel’s lemma says that if you have any univariate polynomial with a simple root modulo a prime $p$, then this root can be “lifted” to a (unique) root modulo any power of $p$. This is unusual because, in general, you get expressions to be equivalent by reducing them modulo some factors, but here we are reversing that process.<br>In the limit of doing this, you get roots in the $p$-adic integers, though I will overlook that here since in this article our program will always stop at a finite power of two. I bring this up primarily because Kurt Hensel is credited for inventing the $p$-adic numbers,1 and mathematicians tend to enjoy them. Though apparently Gauss also had unpublished notes on it, that scamp. Thank goodness he didn’t intentionally obfuscate his work like some modern mathematicians do.<br>Where it gets hazy for me is the inspiration to use Newton’s method’s formulas to construct the lift. My loose understanding is that Hensel himself did not think of it this way, rather he modeled his work on Weierstrass power-series expansions. The formulas happened to work out the same as Newton’s method, and later computer algebra folks connected the dots. I was hoping somehow for a relationship between this method and the geometry of the spectrum of a ring, but if there is a clear connection there, at best it is ahistorical.<br>Hensel lifting is used in many areas of symbolic computation, including the Lenstra–Lenstra–Lovász lattice reduction method and solving for Gröbner bases. I first encountered it studying algorithms for efficient modular computations on computers, such as Montgomery multiplication, in which case you specifically need inverses modulo machine-word-sized powers of two.<br>James Propp has a very nice article on the topic of $p$-adic numbers and Hensel lifting, which I recommend reading.<br>- I believe he actually first described $p$-adics by including all sequence limits, in the metric space “completion” sense, of this lifting process. ↩︎<br>Want to respond? Send me an email, post a webmention, or find me elsewhere on the internet.<br>This article is syndicated on:</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    AI attack tools are making margin calls on tech debt
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    207 points ·
+    133 comments ·
+    notfried
+  </div>
+
+  <div class="meta">
+    krebsonsecurity.com
+  </div>
+
+  <div class="meta ranks">
+    Top #3 · Best #42
+  </div>
+
+  <div class="links">
+    <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50914441">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.<br>The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn.<br>Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms.<br>Using natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys.<br>According to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.”<br>There is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by obscurity” that involves hiding and limiting access to all of the IT stuff that’s woefully insecure, often while repeatedly kicking the can down the road on a variety of important security initiatives.<br>Tech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks — vulnerability enumeration and exploitation — meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.<br>Patrick Gray, co-host of the Risky Business podcast, put it succinctly in a recent show that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.<br>“I think there’s a lot of chickens coming home to roost,” Gray said. “I think for too long people really have relied on the fact that there aren’t enough man hours in the underground to go and exploit everything, and AI changes that.”<br>Many of these attack frameworks lack basic authentication features and are wide open to anyone who wishes to abuse them. Security firms report that they are increasingly finding wildly different types of threat actors conducting attack campaigns at the same time from the same hosts, which can muddy the waters and make correctly attributing cyberattacks more challenging.<br>“There are overlaps right now between the tools, the models, and the actors,” said Chris Krebs, former director of the Cybersecurity and Infrastructure Security Agency (CISA), in an interview with KrebsOnSecurty [no relation].<br>“A Chinese criminal group might be using the exact same operational setup as an MSS actor [China’s Ministry of State Security], so that their workflow and everything about it are going to be substantially the same as a state actor,” Krebs said. “There are a lot of people doing these attacks that don’t have the operational security you’d typically associate with a successful cybercrime group. So they’re leaving things wide open, making notes sitting on an unsecured server, and you can see everything.”<br>In late October, KrebsOnSecurity spoke with Snorre Fagerland, founding researcher with the security firm NorForge, as he pointed out several web-based panels for the Cairn exploitation framework that were openly accessible (Fagerland’s research was first covered by Reuters). The homepage of each attack tool featured multiple projects or prior tasks set by users of the platform, and each of these could be viewed to see the various steps and logic that the platform’s AI agents followed to accomplish the requested task or “goal.”<br>“These tasks trigger multiple workers to solve problems like, ‘How can I compromise this webpage?,’ and they would all then try to solve that in different ways and post their findings to an internal blackboard of sorts that they’d use to keep each other up to date,” Fagerland said, describing an attack panel powered by Cairn.<br>We can see this information sharing process in action in the screenshot below, with the blue rectangles representing “facts” about the target that the platform’s agents were able to uncover in their quest to reach their goal — which in this case was to steal payment card data from a financial services company based in Singapore.<br>“Now, if you create a new project in this dashboard, you are essentially the king of the agents,” Fagerland explained. “You define what you want and the agents do their damnedest to make that happen.”<br>These “agentic” attack platforms also increasingly are being used to exploit newly patched security vulnerabilities, and they are massively shortening the window of time that organizations have to apply critical security updates before those flaws are exploited widely. On December 11, the security firm Infrawatch described how a Chinese-speaking threat actor using ARTEX planted working backdoor “web shells” on 81 U.S. government servers, granting the attackers remote control over these servers in under 13 hours by exploiting a vulnerability (CVE-2026-142748) that Microsoft had just patched 24 hours earlier.<br>The Internet infrastructure monitoring firm Censys reports that it found nearly 1.5 million Internet-facing Microsoft servers vulnerable to this attack, and that only a low single-digit percentage of servers reporting identifiable build numbers showed a patched build the day after Microsoft released a security update for the flaw.<br>Chris Ueland is co-founder and CEO of Hunt Intelligence, a cybersecurity firm that has been ingesting the report logs and data from ARTEX attack platforms and others like it, and then tracking whether those attacks accomplished their assigned goal in the process.<br>Ueland said somewhere between five and ten percent of ARTEX’s targets are getting breached, and that the number of these attacks and attack platforms continues to ramp up. Ueland said Hunt has tracked nearly 12,000 unique Internet addresses associated with active ARTEX agentic platforms in the past 30 days, with a sizable increase in attack hosts just in the past week.<br>Ueland said some of the more impactful breaches involving the use of tools like ARTEX have hit organizations that recently were acquired or that acquired the IT infrastructure of another company.<br>“Seems like acquisitions are a great way for ARTEX [attackers] to get into companies,” he said. “A lot of it involves a bunch of things that need to be chained together. It’s mostly tech debt combined with improperly scoped API keys, and then combined with supply chain weaknesses.”<br>Krebs said many organizations that have suffered intrusions at the hands of ARTEX probably don’t know it yet, and that detecting ARTEX attacks has less to do with looking for the usual “indicators of compromise” like known malicious Internet addresses and hostnames.<br>“You’re looking for behavior, not indicators,” he said. “Bursts of activity, speed, brute-force logins, the noisy stuff. Defenders have caught activity like this with behavioral detection before. Both sides are adapting.”<br>This tracks with a report released December 7 by the security firm Huntress, which found most ARTEX-driven intrusions are both uncommonly fast and noisy. Huntress said in one incident it investigated late last month, they saw an agent executing more than 270 commands in under an hour, with 82 of those happening in a single 10-minute interval.<br>“Across every incident the SOC has handled that we have assessed to be linked to an agentic offensive framework, what sticks out is the sheer breadth of commands and the extremely fast pacing of the incident,” the Huntress report observed, noting that organizations should be looking for “account activity spikes, disabled security tools, and unusual outbound traffic that may indicate exploitation or data exfiltration.”<br>Unfortunately, many organizations weighed down by tech debt are also now struggling to find help from competent cyber incident response firms, which appear to be understaffed and overwhelmed with incidents involving platforms like ARTEX. From conversations with people at many of the leading incident response companies over the past month, it is clear that hardly any of them are taking on new clients, and most are already struggling to service clients who paid retainers to have the company’s assistance on-call.<br>Several months of non-stop tech outages, global patch emergencies, breaches and disruptions at banks, airlines and other critical infrastructure providers have left many consumers shaken and feeling powerless. Meanwhile, experts are telling people to get used to these inconveniences, and that organizations should make every effort to reduce the number of Internet-facing devices that require defending. That last bit was a core message of a new cyber directive on securing AI issued by the White House on December 11, which instructs agencies to inventory and “remove any internet exposure that is not operationally necessary.”<br>There is another lesson to take from all of this uncertainty: the importance of not putting all of your eggs into one basket. Take stock of and reduce your single points of failure, whether it has to do with technology, your finances, or something else that could immediately put you in a bind if it were suddenly unavailable.<br>Some of the world’s top financial experts are urging the same. Both Australia and New Zealand have been hit by a wave of banking outages and cyber incidents this month. Last week, New Zealand’s Reserve Bank reportedly took its website offline as a precaution against an unspecified “potential cybersecurity exploit.” According to 1news.co.nz, the Reserve Bank apologized for any inconvenience, and actually encouraged New Zealanders to consider opening accounts with a second banking provider to help minimize the impact of future disruptions.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    GitHub Sponsors is still not paying thousands of dollars to open source devs
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1767 points ·
+    279 comments ·
+    tadhglewis
+  </div>
+
+  <div class="meta">
+    tadhglewis.dev
+  </div>
+
+  <div class="meta ranks">
+    Best #3
+  </div>
+
+  <div class="links">
+    <a href="https://tadhglewis.dev/github-sponsors-not-paid/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50888574">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">GitHub Sponsors is still not paying thousands of dollars to open source devs<br>Edit: 15/12/2026<br>GitHub emailed me and stated they would “We’ll follow up as we learn more.”.<br>They also publicly commented: https://news.ycombinator.com/item?id=50896370<br>This does not address the concerns explicitly outlined in my post. I replied stating so but have not received a reply from @cassidoo<br>————————————————————————————————————<br>TLDR: recently GitHub Sponsors took a $1k fee on a $1k donation from @hyperknot, while GitHub quickly fixed that bug due to bad publicity, they’re still ignoring another bug I reported in 2025 that’s withholding thousands of dollars from open source devs.<br>In 2025, I had A$750 withheld for 131 days (months after their 60 day Terms of Service) and only received it after hassling support.<br>This bug is still present today and I tracked over A$5,553 that is unpaid or paid VERY late only after complaining. This is on the very low end and is likely tens of thousands as I only counted people complaining publicly.<br>What’s worse is I directly contacted the COO and 2 other GitHub staff who apologised to @hyperknot and was blatantly ignored.<br>“Do I need to make a Hacker News post before you care?” ~me<br>Backstory &amp; triaging reports of missing funds<br>On Jul 24, 2025, I received my first A$750 sponsorship from Tailscale. Awesome right??<br>So I waited… and waited.. to receive MY money for open source contributions. Still waiting after 60 days despite their own Terms of Service.<br>GitHub will remit to you all Sponsored Developer Payments 60 days after the first sponsorship is initiated<br>EDIT: this is also a violation of Stripe Connect terms of service<br>You must pay out the funds within the time period specified below, based on the business’s country<br>COUNTRY HOLDING PERIOD Thailand 10 days United States 2 years All other countries 90 days<br>Okay benefit of the doubt, maybe it’s on the 1st of each month… NOPE 90 days later still waiting.<br>After 123 days of waiting, I created<br>- A support ticket<br>- https://github.com/orgs/community/discussions/180328<br>- Tried contacting GitHub support on Twitter<br>It took a few weeks but I got a reply on the support ticket:<br>It looks like your profile remained on manual payouts pending a manual review to ensure the integrity of the program<br>...<br>I&#x27;ve also checked that going forward you&#x27;re set to receive funds automatically, monthly, around the 22nd.<br>Weird considering I received an email saying my GitHub Sponsors account was APPROVED.<br>It seems there’s a bug that permanently puts your account in manual payout mode without notice AND they only fix it if you complain?? but whatever. I got paid after 131 days, 71 days past their own ToS.<br>Then last week on Hacker News GitHub Sponsors took a $1k fee on a $1k donation. IT TOOK 2 YEARS AND BAD PUBLICITY before staff actually cared!<br>So I go back and check my original GitHub Discussion and surprise surprise other people are running into my issue since 2025 too! AND multiple other discussions on it<br>So if you don’t hassle support GitHub just keeps your money? On the low end, there are 13 people who ran into this same issue and over A$5,553 that was either paid VERY late or still NOT paid!<br>Considering how helpful the COO and 2 staff members were to Hyperknot (AFTER the bad publicity), I thought I’d reach out to them multiple times across GitHub and Twitter… Post ref<br>- Asked @cassidoo for help - IGNORED<br>- Asked @ashleywolf for help - IGNORED<br>- Sent followup message - IGNORED<br>Edit: maybe I was a little harsh. employees should be encouraged/resourced to proactively fix this stuff<br>Original: Absolutely unprofessional and unacceptable form from them. I guess they only care when Hacker News flames them.<br>My request to GitHub<br>- Immediately pay all owed sponsorships from #180328, #187512 and #208563 which are all the same bug as me<br>- Fix the root cause and pay anybody who hit this bug<br>- Publish a postmortem including how many users had money withheld, how much and for how long<br>- Why does your Terms of Service state 60 days but the dashboard sometimes show 90 days payout? - Edit: also fyi &gt;90 days also violates Stripe Connect Terms of Service<br>In addition, bloody hell all of this could have been avoided if you actually cared enough to triage GitHub discussions. It’s not a lot of effort!<br>There are 11 total discussions on Sponsors five of which (#146835, #180328, #15446, #187512, #208563) result in financial loss to devs!!<br>Data I found in 5 minutes and a basic af search - why am I doing GitHub’s job here??<br>Unpaid as of their last post<br>| Handle | Thread | First posted | Last posted | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @devcool20 | #180328, #208563 | 23 Sep 2026 | 27 Sep 2026 | about $1,000 (₹94,352.20 in Stripe) | First $ 26 Jun 2026. Stripe: manual, GitHub has to release. Ticket #4779738 ignored. Support &quot;literally non existent&quot; |<br>| @mercuryy-1337 | #208563 | 24 Sep 2026 | 19 Oct 2026 | over $2,000 | Past 60 and 90 days. Tickets ignored. Flipped to automatic 19 Oct, never said if paid |<br>| @WILLFX | #180328 | 18 Nov 2026 | 18 Nov 2026 | not given | Payout started 28 Jun 2026. 144 days, nothing, no contact |<br>| @wallacemartinss | #208563 | 23 Nov 2026 | 23 Nov 2026 | about R$760 | Paid fine Apr 2025 to Aug 2026. Stopped after bank update 17 Aug. Tickets #4891807, #5028759 ignored |<br>| @yatotm | #208563 | 30 Sep 2026 | 16 Nov 2026 | not given | Last paid 21/22 Jul. Jul 28, Aug 14, Aug 31 income never paid. Tickets #4780316, #4825217. Waits &quot;at least three to four months&quot; |<br>| @gosom | #208563 | 8 Nov 2026 | 8 Nov 2026 | not given | Stuck since June. Ticket #4638654 |<br>| @SikandarJODD | #208563 | 24 Nov 2026 | 24 Nov 2026 | not given | 2 months no payout. Ticket #4910681 closed |<br>| @NevermindNilas | #208563(OP) | 22 Sep 2026 | 11 Oct 2026 | not given | ~2 months no payout. Stripe: manual. Ticket #4700909 open since 26 Aug |<br>| @mohan-bee | #208563 | 24 Sep 2026 | 19 Oct 2026 | not given | Payout date slid 22 Sep to 22 Oct. Funds sitting in Stripe, manual. Ticket ignored |<br>| @bobsingor | #208563 | 28 Sep 2026 | 28 Sep 2026 | not given | Was being paid, then stopped. Stripe: &quot;Contact GitHub Sponsors to get paid out.&quot; Ticket #4722880 from 2 Sep |<br>| @herobuxx | #180328, #208563 | 27 Sep 2026 | 27 Sep 2026 | not given | Sponsored 16 May 2026. 2 tickets (Jul, Aug), no reply |<br>| @Keavon | #180328 | 11 Sep 2026 | 11 Sep 2026 | not given | Support never answers. &quot;clearly requires a human&quot; |<br>| @GearsDatapacks (probably) | #208563 | 15 Nov 2026 | 15 Nov 2026 | not given | Asked how long others waited. Own ticket 2 weeks, no answer. Didn&#x27;t say outright |<br>Stale: last heard over a year ago<br>| Handle | Thread | First posted | Last posted | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @colecrouter | #180328 | 25 Nov 2025 | 4 Dec 2025 | &quot;Thousands of dollars&quot; | First $ late Jul/early Aug 2025, unpaid. Ticket #3923292. Stripe: nothing wrong on their end |<br>Paid, but only after chasing support<br>| Handle | Thread | First posted | Paid | Amount | Notes |<br>|---|---|---|---|---|---|<br>| @alyssaxuu (org @seriallabs) | #187512 | 19 Feb 2026 | Fixed 2 Mar 2026, ~116 days after first sponsorship (6 Nov 2025) | &quot;several thousand dollars&quot; | Ticket #4035595 ignored. 2nd ticket: org stuck on manual after probation. Didn&#x27;t confirm money landed |<br>| @potatameister | #208563 | 24 Sep 2026 | 19 Oct 2026, after 3 to 4 months | not given | Ticket #4594910. GitHub flipped manual to automatic |</div>
+</div>
+
+</div>
+
+</body>
+</html>
