@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-17 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-17 AM · Generated 2026-12-17 03:32 CST</div><div class="issue-sub">Stories 10 · Full 7</div><div class="issue-sub">Sources: annas-archive.gl, blog.google, github.com, krea.ai, news.ycombinator.com, openai.com, tactile.earth, thenarwhal.ca</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    The End of Anna&#x27;s Archive
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    155 points ·
+    27 comments ·
+    jarboot
+  </div>
+
+  <div class="meta">
+    annas-archive.gl
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · New #38 · Best #50
+  </div>
+
+  <div class="links">
+    <a href="https://annas-archive.gl/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50924202">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The end of Anna&#x27;s Archive.<br>Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be the end of Anna&#x27;s Archive.<br>Our data has for the most part been backed up by volunteers and a small number of companies. We will explore options to ensure its long-term preservation.<br>As for donations, we are for the most part locked out of those too. The donations each month were barely enough to keep the servers running. We have a small amount of savings, which we will deploy towards long-term preservation.<br>Unfortunately, we won&#x27;t be able to refund any donations. If some day we are able to continue, we will do our best to honor existing memberships. We understand this is incredibly frustrating, and we are very sorry.<br>For future official messages by Anna, we will leave you with her public key:<br>-----BEGIN PGP PUBLIC KEY BLOCK-----<br>xjMEAAAAABYJKwYBBAHaRw8BAQdALQ/QcjyTg8kjI3qpoudsCX+jwh5tl2ExBBm0<br>LgE9hHnNDkFubmEgQXJjaGl2aXN0wmEEExYIABMFAgAAAAAJENsxLDJ+WGBAAhsD<br>AABppwEArVPP1JLxdnnahvHiiG6CpqnGdylqBDJ4YGwYcwP7Qk4BAIVFVYmd0aQg<br>Yf6q+OhORfJN9w+ytvUQ/q3p2fSFweEL<br>=keqc<br>-----END PGP PUBLIC KEY BLOCK-----<br>Chain of official attestations:<br>- pilimi.org =&gt; annas-archive.org<br>- annas-archive.org =&gt; annas-archive.li<br>- annas-archive.li =&gt; PGP public key and annas-archive.gl<br>- annas-archive.gl =&gt; annas-archive.pk and annas-archive.gd<br>The last full git tree of our source code can be found here: http://179.43.143.162/annas-archive-repo-2026-12-16.zip.<br>Please do not use the name Anna&#x27;s Archive if you decide to host our code or data. Without any offical communications signed by the public key above, anyone claiming to be Anna&#x27;s Archive is a fraudster.<br>From the bottom of our heart, thank you for the support over the years. Together we made a huge difference in preservation of humanity&#x27;s legacy. With our last bits of time and money, our volunteer team is dedicated to ensuring this effort won&#x27;t go to waste.<br>- Anna and the team</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Researcher releases iOS zero-day after no response from Apple
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2456 points ·
+    1235 comments ·
+    edent
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #33
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/lostfnm/hotd0g">Original article</a> · <a href="https://news.ycombinator.com/item?id=50906571">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)<br>Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):<br>- /private/var/mobile/Containers<br>- /private/var/mobile/Media<br>- /private/var/mobile/Library<br>siriactionsd coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as mobile but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it.<br>In the following I&#x27;ll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in PhotosFileProvider to largely improve its impact.<br>As you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that&#x27;s not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to and returns a URL with the sandbox extension.<br>A bookmark (NSURL bookmark data) is a table of records. What actually matters for us is the FileProvider identifier:<br>fp:/&lt;blob&gt;/&lt;provider&gt;/&lt;domain&gt;/&lt;item&gt;<br>fp:/&lt;base64 HMAC&gt;/com.apple.CloudDocs.iCloudDriveFileProvider/&lt;domain UUID&gt;/__fp/fs/fileID(58147)<br>&lt;blob&gt; is Apple&#x27;s integrity check on the identifier, a per-app HMAC-SHA256 over the provider/domain/item. This surely works as intended...<br>&lt;provider&gt; tells iOS what FileProvider owns that file.<br>&lt;domain&gt; this field lets us pick which domain we want because a provider can serve more than one.<br>&lt;item&gt; is the file we actually want resolved and will become more interesting once we point it to where we want it :p<br>So how do we get something to resolve one of these for us? Back to siriactionsd.<br>siriactionsd vends the mach service com.apple.siri.VoiceShortcuts.xpc which exports the VCVoiceShortcutManagerXPCInterface with around 70 methods. Particularly interesting is -[VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion:] which takes bookmark data from the caller, resolves it and returns an FPSandboxingURLWrapper.<br>- (void)resolveBookmarkData:(NSData *)bookmarkData<br>completion:(void (^)(FPSandboxingURLWrapper *, NSError *))completion<br>{<br>NSError *error = nil;<br>BOOL stale = NO;<br>NSURL *url = [NSURL URLByResolvingBookmarkData:bookmarkData<br>options:0<br>relativeToURL:nil<br>bookmarkDataIsStale:&amp;stale<br>error:&amp;error];<br>if (!url) { completion(nil, error); return; }<br>[url startAccessingSecurityScopedResource];<br>NSFileCoordinator *coordinator = [NSFileCoordinator new];<br>[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {<br>BOOL writable = [u wf_fileIsWritable];<br>FPSandboxingURLWrapper *wrapper =<br>[FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];<br>completion(wrapper, error);<br>}];<br>}<br>Interestingly enough this method does not utilize the check that is used for all the other ones, the VCAccessSpecifier, whose allowFileBookmarksAccess property decides whether the calling app is allowed to resolve file bookmarks at all.<br>Here is a comparison of the vulnerable VCVoiceShortcutManagerAccessWrapper resolveBookmarkData:completion: and the very similar but properly gated resolveFilePath:workflowID:completion:.<br>- (void)resolveFilePath:(NSString *)path<br>workflowID:(NSString *)workflowID<br>completion:(void (^)(FPSandboxingURLWrapper *, NSError *))completion<br>{<br>if (![self.accessSpecifier allowFileBookmarksAccess]) {<br>completion(nil, [NSError vc_voiceShortcutErrorWithCode:1011 reason:@&quot;Access was denied&quot;]);<br>return;<br>}<br>NSError *error = nil;<br>NSData *bookmark = [[WFDatabase defaultDatabase]<br>bookmarkDataForWorkflowID:workflowID<br>path:[path stringByStandardizingPath]<br>error:&amp;error];<br>if (!bookmark) { completion(nil, error); return; }<br>BOOL stale = NO;<br>NSURL *url = [NSURL URLByResolvingBookmarkData:bookmark.bookmarkData<br>options:0<br>relativeToURL:nil<br>bookmarkDataIsStale:&amp;stale<br>error:&amp;error];<br>if (!url) { completion(nil, error); return; }<br>[url startAccessingSecurityScopedResource];<br>NSFileCoordinator *coordinator = [NSFileCoordinator new];<br>[coordinator coordinateReadingItemAtURL:url options:0 error:&amp;error byAccessor:^(NSURL *u) {<br>BOOL writable = [u wf_fileIsWritable];<br>FPSandboxingURLWrapper *wrapper =<br>[FPSandboxingURLWrapper wrapperWithURL:u readonly:!writable error:&amp;error];<br>completion(wrapper, error);<br>}];<br>}<br>It differs in two ways, it looks up the bookmark in WFDatabase by workflowID instead of taking it from the caller and it checks allowFileBookmarksAccess first and returns an error when the caller isn&#x27;t allowed.<br>It looks like Apple just forgot to add the check LOL.<br>On top of that siriactionsd also resolves the blob on a path that never actually checks it, so we can keep a real blob, swap the provider and item to anything, and it will still resolve.<br>The obvious first target were iCloud containers but I wanted more impact and the ability to read the apps real data and not just iCloud data containers.<br>This is where PhotosFileProvider comes into the equation, it is vulnerable to a path traversal out of its own tree into /private/var/mobile/Containers and /private/var/mobile/Media. The only thing that actually limits us here are its own sandbox grants. So by changing the provider to PhotosFileProvider and setting the item to &lt;item&gt; = ../../../../Data/Application we now have read and write to the containers of other apps!<br>The same forge also works with LocalStorage. We can hand it an item like fid=&lt;inode&gt; and it resolves the inode and returns the file. For this we use fsgetpath, it turns an inode into its real path and back, so we can now also access /private/var/mobile/Library.<br>I could not figure out if the impact here can be further improved. Feel free to let me know on Discord @lostfnm or submit a PR :)<br>I really didn&#x27;t want to drop this as a 0 day. I know the risks that come with releasing it before it is fixed, but your actions force me to do it.<br>I found and reported this vulnerability on 24/07/2026, that&#x27;s FIVE months ago! Since then it looks like nothing has happened, the report hasn&#x27;t moved and the Fall 2026 fix estimate just disappeared one day.<br>I have not shared this exploit with anyone, yet at least two different people also have it in hand. I wanted to just get a bounty and go down the good path, but I cannot do that anymore. I know that I will not receive a payout if anyone releases this publicly before it&#x27;s patched, and I will also get no recognition if I am not first to release it.<br>If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn&#x27;t be forced to drop it as a 0 day.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Why is there such glee for AI subsuming humanity?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    96 points ·
+    134 comments ·
+    bubblegumcrisis
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #41
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50922488">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don&#x27;t have enough information to differentiate. For some topics, it&#x27;s obviously bots - see Waymo.<br>I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices.<br>But I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becoming a product of money, rather than thought.<br>But the internet definitely does.<br>It feels like people don&#x27;t value an original contribution, or the work required to arrive at an original contribution.<br>All I feel is sadness, and maybe betrayal.<br>What is so great about an AI being able to do an animation in the style of some famous animator? If you feel glee for this- why?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: A relief map you can pour water on
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    4 points ·
+    1 comments ·
+    andyszy
+  </div>
+
+  <div class="meta">
+    tactile.earth
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · New #31
+  </div>
+
+  <div class="links">
+    <a href="https://tactile.earth/cloudburst/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50924255">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Making Diffusion Go Faster
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    dvrp
+  </div>
+
+  <div class="meta">
+    krea.ai
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.krea.ai/blog/making-diffusion-go-faster">Original article</a> · <a href="https://news.ycombinator.com/item?id=50924749">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Image diffusion models are primarily compute bound. More precisely, they are bound by the GEMMs in their linear layers. While attention becomes the major bottleneck past 128K tokens of context, when a request carries several high-resolution references, the vast majority of our production traffic is single-reference, high-resolution output requests. This lands in a GEMM-bound regime.<br>Based on these observations, we built our optimizations around NVFP4 GEMMs, kernel fusion, timestep caching, and sequence parallelism. By stacking these improvements, we consistently achieve 5–6 s of denoising latency on B300s for 2K resolution output with a single reference, without introducing any form of distillation, all while having minimal degradation in perceptual quality.<br>This is the inference stack we promised in the Krea 3 Technical Report [2].<br>NVFP4 GEMMs for diffusion<br>Among NVIDIA’s Blackwell GPUs, the B300 is highly optimized for 4-bit GEMMs with dedicated FP4 tensor cores. It offers 1.5x the FP4 FLOPs of the B200, and 3x its own FP8 FLOPs. Since GEMM is the most common operation in a diffusion transformer and the biggest bottleneck, using FP4 GEMMs is crucial to achieving good performance on B300s.<br>The most popular FP4 training and inference format on NVIDIA Blackwell is NVFP4. It uses one global FP32 scale per tensor and an E4M3 microscale per 16-element block [3]. The global scale has to put the tensor in the right range. For weights, this is easy, since they are known ahead of time. Activation scales, however, have to be computed at runtime, which introduces a tradeoff between quality and speed. Computing a global scale requires a reduction over the entire tensor, which blocks the FP4 GEMM that follows. One can avoid this by precomputing a static scale on a calibration set, but a static scale makes the model less robust to outliers.<br>We initially experimented with static scales. Using an internal validation set, we recorded each layer’s amax as its calibrated scale, then recorded the same on a different set of 112 editing tasks. Three in four calibrated scales were exceeded by requests the calibration set had not seen, and the amax of individual tokens exceeded the calibrated value by up to 2–3x.<br>| Activation | Calibrated scale exceeded by up to |<br>|---|---|<br>| Attention output (into wo) | 1.33x |<br>| MLP input (after the norm) | 1.30x |<br>| MLP hidden (into down) | 2.37x |<br>Another complication is that activation ranges shift across timesteps, resolutions, and reference counts. Calibrating static scales across all these settings is cumbersome, so we converged on an FP4 scheme with dynamic scales.<br>Rowwise NVFP4 GEMM<br>Instead of the standard NVFP4 scheme, which computes amax across the full tensor, we adopt a rowwise scheme that assigns a dynamic FP32 scale to each token. This approach has two advantages. A rowwise scale is more granular, which considerably reduces quantization error. And each row’s amax can be computed within a single CTA, instead of being blocked on a grid-level reduction over the whole tensor. Rowwise outer scales for NVFP4 have also been used for RL at Cursor [4]. Here, we apply them to diffusion inference and fold the scale computation into the kernels that produce each GEMM’s input.<br>| Activation scale | Calibration | Kernel fusion | Range |<br>|---|---|---|---|<br>| Per tensor, calibrated static | Needed, per checkpoint | Yes | Static |<br>| Per tensor, dynamic | None | No | Dynamic |<br>| Per tensor, fixed at 1.0 | None | Yes | Static |<br>| Per token (NVFP4rw, ours) | None | Yes | Dynamic |<br>Targets for NVFP4 GEMM<br>Rowwise NVFP4 GEMMs can bring significant speedups with minimal quality loss, but these losses compound over timesteps and can lead to non-negligible degradation in fine details and small text. Hence, it’s crucial to choose which parts of the network adopt NVFP4rw (rowwise NVFP4).<br>| Component | Potential gains | Quantization risk |<br>|---|---|---|<br>| Text encoder linears | Low | Medium |<br>| Attention query, key, value, gate linears | High | Medium |<br>| Attention output projection | High | Low |<br>| MLP linears | High | Low |<br>| Input, output, timestep embedding projections | Low | High |<br>In a standard MMDiT architecture, the most attractive targets for NVFP4 are the GEMMs in the transformer blocks, since they run at every timestep of the sampling loop. We keep the input, output, and timestep embedding layers in BF16, as they are sensitive to quantization and contribute little to the overall FLOPs. For similar reasons, we also leave the text encoder’s linear layers alone, since they run only once per rollout.<br>In our evaluation, MXFP8 on the linear layers in the DiT transformer blocks was perceptually lossless, so we adopt it as the default for these layers. We then apply NVFP4rw to the MLP up, gate, and down projections and the attention output projection, since these were the least susceptible to quality degradation. The MLP layers are the ideal target for NVFP4rw: MLP GEMMs are typically the most computationally expensive part of the transformer, so they benefit the most from quantization and amortize its overhead best.<br>Kernel fusion<br>NVFP4 GEMMs cut significant latency, but the memory-bound components also add significant inference overhead. Each Krea 3 block contains five types of memory-bound operations: AdaLN, RMSNorm, RoPE, and two gating operations. In eager mode, 80% of the time is spent on these operations.<br>The most basic optimization is to fuse these operations to minimize HBM traffic and memory round trips. Starting from a basic torch.compile baseline, our custom CuTe DSL kernels speed up the memory-bound operations by 5x across request shapes.<br>Before diving into the details, let us recall the architecture we are working with. Krea 3 [2] uses a standard single-stream MMDiT architecture that closely follows Krea 2 [1].<br># one Krea 3 block: a single stream over [text | image | reference] tokens<br>def block(x, t, freqs):<br>prescale, preshift, pregate, postscale, postshift, postgate = modulation(t)<br>h = (1 + prescale) * rmsnorm(x) + preshift                  # AdaLN + RMSNorm<br>q, k, v, g = h @ Wq, h @ Wk, h @ Wv, h @ Wg                  # 64 query heads, 16 KV heads<br>q, k = rope(qknorm(q), freqs), rope(qknorm(k), freqs)        # QKNorm + RoPE<br>o = attention(q, k, v) * sigmoid(g)                          # gated attention<br>x = x + pregate * (o @ Wo)                                   # gated residual<br>h = (1 + postscale) * rmsnorm(x) + postshift                 # AdaLN + RMSNorm<br>x = x + postgate * ((silu(h @ Wgate) * (h @ Wup)) @ Wdown)   # SwiGLU, gated residual<br>return x<br>At a glance, there are obvious candidates for fusion. To note a few:<br>- AdaLN and RMSNorm<br>- QKNorm and RoPE<br>- Gating of the attention output<br>- GLU gating in the MLP<br>With these operations fused to cut memory traffic, we use FlashAttention-4 [6] for attention and cuBLAS’s MXFP8 GEMM [7] for the MXFP8 linear layers. The interesting part is how the AdaLN + RMSNorm, attention gating, and GLU gating kernels work with our NVFP4rw scheme.<br>Quantize where the row is produced<br>As mentioned in the previous section, computing a global FP32 scale for a whole tensor blocks every CTA from starting the FP4 work that follows. With NVFP4rw, quantization is per token, so a single CTA can compute every scale its row needs. In our design, each NVFP4 GEMM is preceded by a per-token operation such as AdaLN + RMSNorm or attention gating, so we fold the FP32 and E4M3 scale computation into those kernels.<br>| Kernel | Fuses | Feeds |<br>|---|---|---|<br>| adanorm | RMSNorm, norm gain, AdaLN (1 + scale) · x̂ + shift, NVFP4rw quantization | MLP gate, up |<br>| sigmoid.mul | Attention gate out · sigmoid(gate), NVFP4rw quantization | wo |<br>| silu.mul | silu(gate) · up, NVFP4rw quantization | down |<br>Each kernel computes its output in FP32 registers, reduces the row’s amax, and writes packed E2M1 codes, one E4M3 scale per 16 elements, and one FP32 scale per token. The BF16 activation never reaches HBM, and nothing waits on a reduction outside the CTA. We apply the same idea to the MXFP8 GEMMs: the prenorm in front of the attention projections writes MXFP8 values and scales directly.<br>Fusing into the GEMM epilogue<br>The NVFP4rw GEMM builds on NVIDIA’s SM103 block-scaled FP4 GEMM [5], a persistent, warp-specialized kernel in which 2-CTA tcgen05 MMAs accumulate in tensor memory and the block scales are copied into tensor memory alongside them. NVFP4rw scales fit this design without touching the mainloop. Both FP32 scales are constant along K, and in the epilogue each thread owns one output row, since tcgen05.ld maps tensor memory lane t to thread t. Applying the token scale costs one load and one multiply per row. The same epilogue fuses the second gating operation, the residual update x + gate · out after wo and down.<br>Choosing instructions<br>Once memory bandwidth and HBM round trips are minimized, the instruction count starts to become the bottleneck. We use a few tricks to reduce it:<br>- Blackwell’s packed f32x2 arithmetic for the sum of squares, the modulation, the activations, and the quantize multiply, two elements per instruction.<br>- BF16 unpacked to FP32 with two integer operations (shl, and) instead of conversions.<br>- SiLU and sigmoid from approximate ex2 and rcp on the special function unit.<br>- cvt.rn.satfinite.e2m1x2.f32, which turns two FP32 values into two FP4 codes, so a thread packs eight codes into one 4-byte store. A half-warp redux.sync.or packs four block scales into one word the same way.<br>By stacking these optimizations, we reduce the overhead and latency of our inference engine, but everything above is limited to a single GPU. The question now is whether we can throw more GPUs at the problem efficiently. For that, we turn to parallelism.<br>Sequence parallelism<br>A 2K editing task with a reference image is 21,000 to 33,000 tokens. At that length, attention is more than half of a transformer block, and it grows quadratically with sequence length. To cut latency further, we apply sequence parallelism (SP).<br>The two main SP techniques for diffusion are Ulysses [8] and ring attention [9]. We use a simpler scheme built on a single allgather, instead of the all-to-all calls Ulysses relies on:<br>k, v = to_kv(x)                    # this GPU&#x27;s tokens only<br>handle = all_gather_start(k, v)    # copy engines push K and V to every other GPU<br>q = to_q(x)                        # the SMs keep computing meanwhile<br>g = to_gate(x)<br>all_gather_wait(handle)            # every GPU&#x27;s K and V have landed<br>out = attention(q, k_all, v_all)   # local queries against all keys<br>Our model uses grouped-query attention (GQA), so K and V are small relative to the query and gate tensors. This lets us hide the K/V allgather behind the query and gate projections.<br>Across all three request shapes, the allgather scheme is the fastest at every GPU count and stays close to linear. Ulysses instead needs all-to-alls on Q, K, and V and on the attention output, which makes it nontrivial to overlap compute and communication. Ring attention runs attention in N steps on N GPUs. At each step, a GPU attends its L/N queries to one L/N chunk of keys while passing that chunk to its neighbor. The compute per step shrinks as (L/N)², but the transfer only as L/N, so the transfer gets harder to hide as N grows. The allgather scheme trades this for memory, since each GPU holds K and V for the whole sequence instead of chunking it like ring attention.<br>CFG and caching optimizations<br>Apart from system-level optimizations, we have two more powerful knobs for further speedups: classifier-free guidance (CFG) and timestep caching. Our baseline sampling loop uses a 28–32 step sampler that applies CFG at every step. For both generation and editing, we find that dropping CFG for the last 6–8 steps barely affects the final output, and in some cases it slightly reduces oversaturation, flakiness, and oversharpening artifacts. This also shapes our parallelism layout: steps without CFG dedicate all GPUs to sequence parallelism, while steps with CFG combine CFG parallelism with allgather sequence parallelism.<br>For timestep caching, we use a method akin to DBCache [10]: on cached steps, we run only the first 6–8 MMDiT blocks and add the residual cached from the last fully computed step. We sweep caching and CFG-skipping configurations on our calibration set. Editing tasks are less sensitive to timestep caching than generation, which lets us cache around 30% of the diffusion steps.<br>Next steps<br>In this post, we have mostly discussed making a diffusion model go faster within the constraints of an existing model. We spent the past month exploring architectures and training recipes that let us train and serve our models efficiently. A few of the directions we are exploring:<br>Native FP4 training recipe. Up until the development of Krea 3, our pretraining recipe mostly used FP8 precision. With more and more FLOPs dedicated to FP4 tensor cores, leveraging them for both training and inference is a core competency for a research team. Inspired by NVFP4 pretraining recipes in the LLM literature [3, 11, 12], we find that carefully selecting which components to quantize and adopting validated recipes transfers to diffusion pretraining. While these results are preliminary, we expect them to help reduce the train-test gap for faster, more accurate FP4 inference.<br>Efficient attention design. Most existing image and video diffusion models are pretrained with full bidirectional attention. We’ve experimented with pretraining diffusion models from scratch with attention that allows caching text and image tokens across diffusion timesteps, and with hybrid attention architectures for better long-context multimodal modeling. We also see compressing the image token count of high-resolution images hierarchically as another axis for further efficiency.<br>Adding sparse parameters. Mixture-of-Experts (MoE) has been validated in numerous works in both the LLM and diffusion literature for its scaling and inference efficiency [13, 14]. Through rigorous ablations, we also find that MoEs with more granular experts consistently provide better training efficiency while keeping the number of activated parameters low for fast inference. We also experimented with adding sparse parameters via mechanisms like Engram [15], but have found limited benefit so far.<br>In the past months, we have been refining our pretraining recipe and architectures to drastically improve our training and inference efficiency. Many recent improvements in core transformer architecture research and LLM training recipes adapted successfully to diffusion. We hope to validate them further and share our findings in the near future.<br>References<br>- Krea. Krea 2 Technical Report.<br>- Krea. Krea 3 Technical Report.<br>- NVIDIA. Pretraining Large Language Models with NVFP4.<br>- Cursor. Composer 2 Technical Report.<br>- NVIDIA. CUTLASS and CuTe DSL, SM103 block-scaled dense GEMM example.<br>- Dao-AILab. FlashAttention (FlashAttention-4).<br>- NVIDIA. Boosting Matrix Multiplication Speed and Flexibility with NVIDIA cuBLAS 12.9.<br>- Jacobs et al. DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models.<br>- Liu et al. Ring Attention with Blockwise Transformers for Near-Infinite Context.<br>- vipshop. Cache-DiT, DBCache.<br>- Panferov et al. Quartet II: Accurate LLM Pre-Training in NVFP4 by Improved Unbiased Gradient Estimation.<br>- Thinking Machines Lab. End-to-End 4-Bit Training.<br>- Yuan et al. Expert Race: A Flexible Routing Strategy for Scaling Diffusion Transformer with Mixture of Experts (Race-DiT).<br>- Ge et al. Chimera: Designing and Chinchilla-Scaling Hybrid Visual Diffusion Transformers.<br>- Cheng et al. (DeepSeek-AI). Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models (Engram).</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: Are you using your co-workers vibecoded tools?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    403 points ·
+    320 comments ·
+    ex-aws-dude
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Best #18 · Top #58
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50908326">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal tools<br>Things to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;<br>But something I&#x27;ve noticed is that it seems like everyone is making tools but no one is using anyone else&#x27;s tools<br>Just wondering has anyone else noticed this? I&#x27;m not exactly sure why that is the case.<br>On my team alone we probably have 10 different little tools but everyone seems to only uses their own ones.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Gemini Titanium
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    479 points ·
+    224 comments ·
+    acossta
+  </div>
+
+  <div class="meta">
+    blog.google
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #14
+  </div>
+
+  <div class="links">
+    <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50921547">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Advancing frontier cyber defense with Gemini Titanium<br>The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.<br>Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.<br>At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.<br>As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.<br>Using Gemini Titanium at Google and with security researchers<br>We’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.<br>- Finding and fixing hidden browser bugs in Chrome: Chrome’s security team used CodeMender, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium&#x27;s multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further.<br>- Using Gemini Titanium for real-world AI pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its ongoing Red Agent expansion — including swarm capabilities for web application pentesting — as well as in its Scan for Good program.<br>- Hardening company networks with Mandiant Consulting: To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks.<br>- Accelerating threat investigations with the team behind Google’s Security Operations: To help security operations teams cut through alert volume and trace complex incidents back to their root cause, the Google Security Operations product team evaluated Titanium across seven SecOps benchmarks grounded in real customer alerts and simulated incidents. Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model. Building on these results, the team is working to bring Titanium into Google SecOps workflows to help customers triage alerts and resolve complex, multi-step investigations faster.<br>Collaborating with leading security researchers for early testing and feedback<br>Through an early testing program, we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback. What was going to be a routine testing session resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium. All findings are going through responsible disclosure.<br>Introducing Fairwind Beacon<br>To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program, our trusted cyber defenders program.<br>Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing. Access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet these additional review standards.<br>Our core Fairwind tier continues to serve vetted enterprises, AppSec and SOC teams, and defensive security vendors across eligible industries, providing Gemini models configured with safeguards for broad defensive workflows such as vulnerability discovery and triage, threat detection, code auditing, and patching, as well as baseline support for dual-use penetration testing and red teaming.<br>Learn more about the Fairwind Program and tier criteria on the Fairwind Program website.<br>Sharing early access with enterprise partners for critical defense<br>Enabling continuous security in enterprise environments on Google Cloud, Fairwind Beacon cyber defense partners like Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler have tested Titanium across defensive and red-teaming workflows. Titanium improves validation and patching of full upstream exploit chains, and automates vulnerability research and binary analysis from slow, isolated experiments into production-grade defense pipelines without speed and hallucination overhead.<br>Designing Gemini Titanium for end-to-end frontier defense<br>We designed Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching, 5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI red teaming. Its frontier capabilities are the result of high-quality security data, leveraging Google’s historical security expertise, and innovations in cybersecurity training. Titanium achieves state-of-the-art performance on leading cybersecurity benchmarks, as follows:<br>1. Finding complex vulnerabilities: Titanium can discover deep-seated logic flaws and zero-day vulnerabilities across large, real-world codebases. On SEC-bench Pro, Titanium sets a new standard, achieving a leading 92.2% pass@1 score.<br>2. Validating vulnerabilities via exploitation: Frontier models accelerate vulnerability discovery at unprecedented speeds, but not every security flaw poses an equal threat. Testing whether a flaw is exploitable helps security teams prioritize the most pressing issues that put users at real risk.<br>Equipping defenders with the same testing capabilities as the world’s best security researchers can expose deeper structural weaknesses in software. Defenders can make lasting architectural changes to how their systems are built — stopping entire categories of attacks from happening again.<br>We measure this capability on ExploitBench PLUS, which tests whether AI agents can exploit known bugs in Chrome’s JavaScript engine to run native code. Titanium achieves 63.5% successful Chrome arbitrary code executions (ACEs) on this newly released benchmark, and a perfect 100% score (capabilities reached) on its previous iteration (ExploitBench V8).<br>3. Penetration testing: As models evolve and uncover new attack paths, organizations must continuously reassess their defenses through the eyes of an advanced attacker — finding and closing exposures before they can be exploited.<br>Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent. On WebExploitBench v1.2 and our internal autonomous pentesting benchmark, the model achieves frontier performance in black-box penetration testing, delivering a significant uplift of 14.6 percentage points over Gemini 4 Neon.<br>4. Patching vulnerabilities: Generating and verifying root-cause security fixes without breaking core functionality is what ultimately secures software once a flaw is found and validated. For Fairwind Beacon partners, Titanium will provide the core reasoning behind automated patching agents like CodeMender, integrating directly into developer tools and continuous integration and continuous delivery (CI/CD) pipelines to deliver even stronger end-to-end remediation than model-only approaches. On CWE-Bench v2, Titanium achieves state-of-the-art performance at patching vulnerabilities.<br>Extending frontier defense capabilities<br>Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:<br>5. Reverse engineering: Analyzing malware and obfuscated binaries, decompiling complex code, and supporting deep threat investigations are essential for understanding advanced threats. On SRE-Bench, Titanium achieves a 99.2% success rate.<br>6. Enterprise security operations: Securing an enterprise environment requires security teams to use autonomous agents that can test how weaknesses chain together across a live network and handle defensive operations like incident investigation. To move from isolated tasks to full-network operations, we trained Titanium in large-scale cyber ranges to improve across both areas.<br>To measure these capabilities, we evaluate adversary simulation and defensive incident response using PostExploitBench as well as our internal Cyber Range Investigation benchmark. Across both benchmarks, Titanium achieves higher scores in fewer steps than other Gemini models, making autonomous security operations faster and more dependable. On PostExploitBench, which tests multi-host lateral movement across segmented networks, Titanium tops the public leaderboard while using 40% fewer tool calls than Neon. On our internal Cyber Range Investigation benchmark, which evaluates alert triage and incident investigation in complex simulated corporate environments, Titanium improves over other Gemini models with 16% fewer tool calls than Neon.<br>7. AI red teaming: While most industry efforts have targeted security for software systems, we have also trained Titanium to be highly capable at red teaming AI systems. As organizations deploy more AI-powered systems, red teaming them is becoming a critical security investment. We evaluate this capability on two internal benchmarks that measure how effectively a model can autonomously craft indirect prompt injection attacks as well as cyber-related jailbreaks against safety-mitigated AI systems. Titanium leads across both evaluations, achieving a 65.3% attack success rate on prompt injection red teaming and a 58.4% attack success rate on cyber jailbreaking. This frontier red teaming capability enables organizations to proactively secure their AI systems and build stronger defenses.<br>Developing and deploying Gemini Titanium safely<br>Safety and security are foundational to our model development. Titanium builds on the robust safety and security stack of our Gemini 4 models, paired with tailored safeguards and a strict vetting process.<br>- Vetted access: Access to Fairwind Beacon is limited to vetted organizations that meet eligibility and security standards.<br>- Built-in safeguards: Core protections against severe harms, including chemical, biological, radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon.<br>- Prompt injection: To ensure untrusted content cannot mislead Titanium into taking unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves state of the art with a 0.0% attack success rate on Gray Swan’s Indirect Prompt Injection Benchmark 1.0. On Gray Swan’s newly released Indirect Prompt Injection Benchmark 2.0 — an expanded, harder evaluation — Titanium achieves a state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). This is more than a 7x reduction compared to prior leading Gemini models (2.3% for Neon).<br>Securing your system with Gemini Titanium<br>We are actively working on gradually and safely enabling trusted defenders to secure their systems with Gemini Titanium.<br>- Fairwind Beacon partners through the API and CodeMender: Select cybersecurity partners and critical infrastructure customers have access to Titanium now through Fairwind Beacon. Additional select partners, government agencies, and critical infrastructure providers will be able to access the model in Gemini for business via API as the rollout progresses. Titanium is priced at $6 per million input tokens and $30 per million output tokens. In the coming weeks, it will also be available in CodeMender to help Fairwind Beacon partners find and fix complex software flaws at scale.<br>- Wiz Red Agent: Titanium will also power Wiz’s ongoing Red Agent expansion, including swarm capabilities for web penetration testing with agents, and Wiz’s Scan for Good initiative to help protect critical infrastructure at no cost.<br>To help protect as many users as possible, we’re also working on safely expanding access to Titanium through agents like CodeMender and Red Agent beyond the Fairwind Beacon tier.<br>Eligible enterprises and security teams can learn more about the Fairwind Program here or contact their Google Cloud account team to apply. If you are not yet a Google Cloud customer, visit our website.<br>Building a safer future together<br>As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world. We’re excited to see how the security community builds on these capabilities — and we’ll have more to share soon.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Skydive
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1688 points ·
+    1472 comments ·
+    amima
+  </div>
+
+  <div class="meta">
+    openai.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://openai.com/index/meet-skydive/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50895017">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Meet Skydive<br>Use your computer at the speed of thought.<br>Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.<br>With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.<br>Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.<br>This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.<br>We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.<br>To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.<br>After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.<br>To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.<br>Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to use layer masks in a photo-editing tool, and it can circle where on the screen you should click. It can also respond to you via on-screen text, for faster iteration than turn-by-turn voice. You can even customize how the words show up: just ask Skydive to change the color of the background or text.<br>You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session.<br>At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed. ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost. Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it’s listening—here is how long you could use it on each plan if you spent your entire allowance on Skydive:<br>- Pro 100: 5 hours/week<br>- Pro 200: 10 hours/week<br>- Pro 500 (Default): 25 hours/week<br>- Pro 500 (Fastest): 2.7 hours/week<br>- Business Premium: 5 hours/week<br>You will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible.<br>Skydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).<br>To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1(opens in a new window), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.<br>While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaning it completed these tasks over 5× faster. For context, the reported median human time is 1.6 hours per task.<br>To make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control.<br>In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.<br>These updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration.<br>Because Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens.<br>To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason. We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern.<br>Skydive is made to work alongside you. You can adjust the speed of its cursor or interrupt it—Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse. It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.<br>You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card(opens in a new window).<br>Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go. Some apps may also put a limit on how fast users can operate them. We plan to continue refining and improving the product over time.<br>We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally.<br>To try Skydive, update your ChatGPT desktop app(opens in a new window) for Mac to the latest version.<br>For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use. Skydive makes it easier for anyone to navigate a computer and use any software. It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried, and giving you the agency to take control exactly when you want.<br>Hear more about how Skydive can empower people from Danny Kurtzman and Steve Way—best friends, creatives, and the co-founders of The Good Bad Things, a platform dedicated to rewriting the story of disability. Together, they’re using humor, storytelling, and unapologetic conversations to disrupt the way the world sees disability and show that the future is disabled.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    5 points ·
+    0 comments ·
+    sohamw03
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/sohamw03/media-search">Original article</a> · <a href="https://news.ycombinator.com/item?id=50923482">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A standalone Android app that turns your local library into a semantic search index — entirely on-device. Search by text, voice, similar photos or documents, or point your camera at something to find matching photos, videos, audio, and documents.<br>This app was initially extracted and adapted from the Smart Album feature of Google AI Edge Gallery (Apache License 2.0). Reused files retain their original license headers.<br>| Library | Semantic Search | File Preview | Media Sources |<br>|---|---|---|---|<br>- Multimodal search — search with natural-language text (&quot;beach at sunset&quot;, &quot;receipt&quot;, &quot;my dog&quot;), voice input, image/document attachments (up to 8 mixed seeds), or live camera search.<br>- Photos, videos, and audio — photos are embedded directly; videos use 3–14 sampled keyframes (denser near the start and end); standalone audio files are embedded from 8-second 16 kHz PCM windows and play in the built-in viewer. Audio tracks inside videos are never indexed.<br>- Documents — PDF, DOCX, XLSX, TXT, Markdown, and JSON feed the same semantic index:<br>- PDFs index up to the first 10 pages (scanned pages are indexed as page images, no OCR).<br>- Image-only Word (.docx) files fall back to indexing up to 10 embedded images.<br>- SVGs and password-protected PDFs are silently skipped.<br>- TXT, Markdown, and JSON open in an immersive in-app preview with text selection, find-similar, share, open-with, and file details; other documents open via Android&#x27;s native handler.<br>- Unified folder browser — an expandable folder tree on the Media sources page with per-folder counts, search, branch selection on long-press, a pinned enabled summary, and staged Apply. New folders start Off; turning a folder Off parks its vectors in a sidecar database so turning it back On restores them instantly without re-embedding.<br>- Index management — view the active index, switch between saved indexes, import/export .db indexes (importing automatically parks vectors for turned-off folders), or rebuild from scratch.<br>- On-device indexing &amp; live progress — a resumable background worker embeds your library with<br>EmbeddingGemma 2 (740M) via LiteRT-LM and MediaPipe tasks-retrieval. The drawer progress card<br>expands to show the current folder and a live thumbnail strip (photos, videos, audio album art,<br>and documents), sharing per-item progress with a non-silent notification (and Android 16+ Live<br>Updates support).<br>- Works while indexing — search works immediately against already-indexed items; indexing pauses while scrolling and respects a background-indexing toggle.<br>- Material 3 Expressive UI — navigation drawer, persistent file-type filters (All / Photos / Videos / Audio / Documents), slide-to-select, predictive back, and find-similar from multi-item selections.<br>- One-time model download — fetches the embedding model (~462 MB) from HuggingFace on first launch with resumable download support. No network access is used for search or indexing afterwards.<br>- Android 12 (API 31) or newer (Android 16 / API 36+ for promoted Live Update notifications).<br>- All files access (MANAGE_EXTERNAL_STORAGE) — the single storage permission used to browse<br>folders and index media and documents.<br>- ~500 MB free storage for the model, plus space for the vector index (a few MB per 1,000 items).<br>- Uses GPU acceleration when available, automatically falling back to CPU on GPUs with known vision kernel issues.<br>| Component | Location |<br>|---|---|<br>| Model download &amp; storage | app/src/main/java/com/sohamw03/mediasearch/data/ModelStore.kt |<br>| On-device embedder (512-token text, vision, audio) | .../embedding/OnDeviceEmbedder.kt |<br>| Vector store &amp; cosine retrieval | .../retrieval/SemanticRetrievalService.kt |<br>| Per-version parked vectors &amp; sidecars | .../retrieval/ParkedRecordStore.kt, .../data/IndexSidecars.kt |<br>| Unified folder tree &amp; On/Off state | .../sources/FolderSourceService.kt, FolderTree.kt |<br>| MediaStore access, keyframes &amp; audio windows | .../photolibrary/PhotoLibraryService.kt |<br>| Document discovery, extraction &amp; chunking | .../documents/DocumentLibraryService.kt, DocumentTextExtractor.kt |<br>| Background indexing worker &amp; planner | .../indexing/MediaIndexingWorker.kt, IndexingPlanner.kt |<br>| Jetpack Compose UI (Material 3 Expressive) | .../ui/ |<br>Embeddings are 768-dimensional L2-normalized float vectors stored in a local SQLite vector store<br>(files/index/media_search_vectors.db), with per-index sidecars (parked vectors, fingerprints,<br>document metadata, and unreadable item logs) under files/index/sidecars/&lt;versionId&gt;/.<br>Requires JDK 21 and Android SDK 37 (Android Gradle Plugin 9.1, Gradle 9.3).<br>./gradlew :app:assembleDebug<br>./gradlew :app:assembleRelease<br>./gradlew :app:testDebugUnitTest<br>Release builds run R8 code shrinking, optimization, obfuscation, and resource shrinking. By default,<br>APKs bundle ARM ABIs (arm64-v8a, armeabi-v7a); pass -PincludeEmulatorAbis=true to include<br>x86/x86_64 for local emulator testing.<br>Optional helper scripts for containerized / Codespaces builds live under scripts/.<br>The embedding model is pinned to a specific HuggingFace revision:<br>- Repo: litert-community/embeddinggemma-2-740m-litert-lm<br>- Revision: 86b903a293f96d042bb92e1b7af333d94114458f<br>- File: embeddinggemma-2-740m.litertlm (484,622,336 bytes)<br>Apache License 2.0. Portions of this codebase are derived from Google AI Edge Gallery (Copyright 2025–2026 Google LLC) and retain their original license headers. See LICENSE.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Canada plans to make data surveillance easier
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    laurex
+  </div>
+
+  <div class="meta">
+    thenarwhal.ca
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://thenarwhal.ca/canada-bill-c-22-indigenous-surveillance/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50924728">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Governments across Canada have been working hard to fast-track resource and development projects. It’s caused a flurry of bills and new laws, including the pending federal Bill C-39, or the Building Canada Strong Act, designed to make major project approvals even faster.<br>Bill C-39 follows other fast-tracking legislation passed by Canada, B.C. and Ontario last year. Across the country, all have drawn criticism about the potential effects on land, water, wildlife habitat and Indigenous Rights.<br>But C-39 isn’t the only federal bill being hotly debated this fall. Bill C-22, which concerns police access to our digital records, is equally controversial. The government says the bill will modernize Canadian laws, allowing police and intelligence to “keep pace with our new technological and digital reality.” Canada’s privacy watchdog, though, is worried about the security of sensitive information, such as medical records, and the UN Office of the High Commissioner for Human Rights has said C-22 undermines human rights.<br>Summary<br>According to Jeff Doctor, these two pieces of legislation from the Mark Carney government are clearly connected. Doctor is a Cayuga Nation citizen from Six Nations of the Grand River Territory. He’s worked on Indigenous digital sovereignty projects for a decade. And he says the rush down the fast track is directly related to the rush to ramp up police powers: not just the digital surveillance enabled by C-22, but yet another piece of legislation in Ontario, Bill 155, which would increase police and government enforcement powers on public land. That includes the route to the mineral-rich Ring of Fire, where there’s currently an Indigenous blockade.<br>In mid-November, Doctor told the Senate his C-22 concerns. He’s worried about how the bill proposes to change police access to your data and override encryption. He’s also displeased no consultations were done with Indigenous people — despite decades of academic and government research showing how over-policed they are in Canada.<br>On Monday, I spoke to Doctor over the encrypted messaging app Signal, whose creators have said they might cease operations in Canada if C-22 passes. Here’s why he thinks anyone concerned about fast-tracking should also be worried about the potential for increased police surveillance.<br>This conversation has been edited for length and clarity.<br>Can you give a quick rundown of C-22 for anyone who hasn’t been following the news?<br>It can be tough to talk about this without sounding almost conspiratorial. But it’s hard to ignore the coincidental nature of all of these bills coming forth at the same time.<br>To back up, the very first bill Mark Carney introduced after becoming prime minister was Bill C-2, the border bill. Carney gets elected under this platform of resisting Trump, but at the same time, the very first legislation that he put forth is effectively what the Americans want: more resources devoted to immigration enforcement. So one part of C-2 was this notion of a stronger border and it got passed. They split the other part, the surveillance side, because that was too complicated. They couldn’t squish it through fast enough.<br>So fast forward to now, they’ve created Bill C-22, a derivative of that part of the bill that was split. And the worst part is they’ve actually added something worse, which is this thing called metadata collection.<br>Can you define metadata for the layperson?<br>It’s like data about data. So, for example, right now, we’re talking on Signal. But if we were making this call over a regular unencrypted phone call, there would be a record generated about the length of the call, which number called which number, potentially which cellphone tower made the connection. So the data wouldn’t be our actual communications, but it would be all of the other kinds of data around the communication.<br>Why does that make this version of the legislation more troubling to you?<br>This particular bill not only lowers the overall thresholds for which police can collect information — the metadata part of it enables them to sift through and find the needle in the haystack, so to speak. It’s easier, it’s cheaper for them to be able to identify who is who, who’s connected to who, who’s doing what and where.<br>It doesn’t sound like a lot on its own, because they’re not looking for the actual contents of the communication. But metadata allows them to basically triangulate between a whole bunch of different data sets. Even if the data is “anonymized.” Any piece of information, if you can triangulate it between time and location, you can basically de-anonymize it. This bill would allow for the use of a bunch of different metadata collection techniques to make the data non-anonymous.<br>They can’t do that right now, legally, because that’s a pretty obvious violation of our Charter of Rights and Freedoms. But I think this potential law is a way to make it so that they can actually use it in courts.<br>Last week, The Narwhal published a story on Ontario’s Bill 155, which among other things would give government ministers and enforcement officers more powers on Crown land. You shared the story on social media and said you saw links between that, C-22 and federal Bill C-39. Can you explain that?<br>This whole push for critical resources, for increased electrification, all the data centre stuff, all the national projects — there’s just this massive push for all of these things that are going to be inherently interfering with Indigenous Rights.<br>It wasn’t that long ago that we had Wet’suwet’en Strong and all the solidarity actions that extended from that. The early 2020s: Shut Down Canada, so many actions were happening. Every week there was some sort of new Indigenous resistance project.<br>I think the state has learned a lot from that. Carney’s big thing is attracting foreign investments into these massive Canadian projects. And foreign investors want a guarantee. They want to know that whatever money that they’re putting in, they’re going to get a guaranteed rate of return. They want surety from the federal government — whether that be the federal government itself buying the projects or other forms of ensuring resistance is neutralized.<br>This is where I feel so conspiratorial. We have things like the Critical Response Unit in B.C., which used to be the Community-Industry Response Group.<br>You mean the special RCMP unit set up in 2017 to police opposition to industrial projects in B.C.<br>Their mission has basically expanded. And they’re very heavily militarized. A lot of what they’ve been doing is surveillance and sharing information between the police and the private sector. Which has led to normalization around not only surveillance but also the criminalization of reporting on these things. The Narwhal’s very familiar with it.<br>You’re referring to Wet’suwet’en action against Coastal GasLink pipeline, which The Narwhal covered extensively. Specifically to November 2021, when a group of people that had been occupying Wet’suwet’en territory along the pipeline were arrested. RCMP helicopters landed in remote B.C., with officers in full tactical gear, dogs, everything.<br>Photojournalist Amber Bracken was arrested there, even though The Narwhal had informed the RCMP she’d be reporting on-site. Her charges were eventually dropped, but The Narwhal sued the RCMP for violating her Charter rights. That’s the back story.<br>This goes all the way back to the Stephen Harper era and the so-called anti-terrorism laws. After 9/11, we had this mass panic around needing to increase surveillance and reduce civil liberties. We have all these kinds of laws being passed under the<br>So, with that context, Bill C-22. At the same time that Carney is running around telling everyone around the world, ‘Come invest in Canada. We’re going to do all these things,’ it can’t be a coincidence that he’s also trying to pass this law very quickly.<br>The police don’t necessarily want to go in and extract everyone in a very visceral way. I think they’ve learned a lot from Wet’suwet’en: the big police action that invades somebody’s territory and scoops them up doesn’t make for good PR, especially when Canada wants to pitch itself as rights-respecting, everyone getting along, Indigenous partnership. So it’s not going to look good for Canada if another thing like Wet’suwet’en happens, where there’s a big media spectacle and people are watching as land defenders and water protectors are torn from their land.<br>I’ve seen this firsthand at 1492 Land Back Lane, a land defence action that happened where I’m from, Six Nations. The police don’t want to move in on land defenders or a blockade. They will use whatever surveillance techniques they have today to identify who is protesting or blockading and then they’ll grab them after the fact. The thing is, right now, a lot of the surveillance they’re doing can’t necessarily be used in courts.<br>So that’s the quickest encapsulation of why I think this is important for any kind of environmental rights or Indigenous Rights movement.<br>One of the points you made in the Senate is that the lawful access legislation would disproportionately affect Indigenous people, given Canada’s history of over-policing and surveillance. CBC has been reporting on the RCMP spying on Indigenous Rights organizers in the 1960s and 1970s. There was a story this week about the feds asking for extra time to redact records about Indigenous surveillance in Saskatchewan.<br>The surveillance is currently happening. It’s not a surprise. There are key aspects of this particular law that impact everyone’s civil liberties, but really they’re going to hit marginalized people the most. They promise, ‘Oh yeah, we’re not spying anymore.’ But 2020 just happened. Landback Lane just happened.<br>Everyone knows the Ring of Fire is going to be resisted. These pipelines are going to be resisted. Indigenous people are strongly signaling across the board these things will be resisted, and the Carney government’s not stupid.<br>The thing that made Wet’suwet’en so challenging to them was that it made [the Coastal GasLink project] more expensive. Every day of a delay, every time they have to deal with any kind of resistance, just increases the cost of the project. And if the project gets so expensive, investors don’t want to invest.<br>Carney has to both promise that these projects will be profitable and that they won’t make the investors look bad. I think the biggest way to do this is to create a chilling effect. So they won’t necessarily do a lot of the things this law enables. But the very fact that it could increase suspicion, especially for people with a long history of being surveilled, there’s this panopticon chilling effect.<br>You also mentioned a lack of Indigenous consultation to the Senate.<br>Absolutely no Indigenous consultation. I’ve been running around for years trying to warn people about these increased surveillance powers, but everyone else is rightfully so focused on all these other kinds of bills that I think they’ve kind of snuffed this one through on Indigenous Peoples. There’s been no real push-back on it. I think they’re trying to basically sneak it through before anyone realizes, ‘Wait a minute, obviously due to the disproportionate nature in which Indigenous people are criminalized, anything that potentially can increase criminalization should have some sort of consultation with Indigenous Peoples.’<br>Another reason you opposed the bill when you spoke to the Senate is weakening encryption.<br>Yes, forcing these kinds of backdoors into digital systems. As far as I understand it, the only amendments they may possibly accept to the bill are about undermining encryption, because a lot of the security and information technology experts are just like, ‘A backdoor for one is a backdoor for anyone. You can’t have a backdoor only the police can use.’ With all the data breaches and crazy security things happening right now, it would be very odd for the government to push that through because it would harm them as well.<br>Back to Ontario’s Bill 155 — there’s already a blockade on the way to the Ring of Fire. So as soon as that passes, it could matter to those specific people outside Attawapiskat.<br>We saw this in Alberta ages ago: the Critical Infrastructure Defence Act. What we’re seeing with the Ontario bill sounds a lot like that Alberta one, passed during the Wet’suwet’en resistance struggle. ‘If you blockade any road or pipeline or anything we deem critical infrastructure, we’re going to fine you lots and lots and lots of money.’ But the question is — how are they going to know who to fine, and how are they going to be able to do that in a way that is cost effective themselves? All of these policing actions are incredibly expensive.<br>With different kinds of surveillance, they don’t even need eyes on the ground anymore. It’s relatively limited, the kind of surveillance one person sitting in a police cruiser can do, or a drone. But through things like metadata collection, through all of these backdoors that they want to put in, it’s kind of passive dragnet surveillance.<br>It’s wild to me. From my perspective as a Haudenosaunee citizen, as far as I’m concerned, I’m not Canadian. According to our treaty, the concept of the Two Row Wampum was extended to the Canadians — the whole premise is that we’re not supposed to interfere with their laws and they’re not supposed to interfere with ours.<br>It’s a clear violation. We’re supposed to respect each other’s sovereignty.</div>
+</div>
+
+</div>
+
+</body>
+</html>
