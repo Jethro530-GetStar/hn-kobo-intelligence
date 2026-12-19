@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-19 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-19 AM · Generated 2026-12-19 08:47 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: eh-ws.ca, femto.style, github.com, mistral.ai, modulovalue.com, news.ycombinator.com, openmedia.org, project-elyx.github.io, vitalik.eth.link</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    189 points ·
+    68 comments ·
+    V3sr
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #6 · Best #52
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/V3sr/chonk.cpp">Original article</a> · <a href="https://news.ycombinator.com/item?id=50956530">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Mistral 5 Nano (95B) on one RTX 3090. With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K. At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).<br>With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill. The demo below shows v1.<br>Run on Windows | See the benchmarks | Check output quality | Try Colab G4<br>| Watch the terminal demo | Compare workloads |<br>|---|---|<br>Rebuild llama.cpp with the v1.1 patch. Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.<br>$launcher = &#x27;.\release_bundle\run_nemochonk_3090_108tps.ps1&#x27;<br>&amp; $launcher -BinDir &#x27;.\bin&#x27; -ModelRoot &#x27;E:\models\nemochonk-nano&#x27;<br>The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080. For the optional Q6_K-MXFP4 speed tier, put its GGUF in q6k_trunk_mxfp4 and add -Q6K. It edged out Q8_0 at 16K decode but trailed at 32K.<br>The notebook targets a 96 GB RTX PRO 6000 Blackwell. The benchmarks below ran on the 3090.<br>I used one RTX 3090, a Ryzen 9 9950X3D2, 64 GB DDR5 and Windows 11. The base was llama.cpp #35028 at 80ca635e13fe0baadbb82861e5937b0400ce7ba2.<br>v1.1 vs v1, Q8_0-MXFP4, MTP-2 on. The matrix repeats code and prose in numbered [Record NNNN] blocks. In a separate 2C test, Q6_K read 4,096 tokens of mixed prose at 1,605.17 tok/s cold and 1,591.32 warm. The prompt cycles 12 paragraphs. Cold means the first prose pass on a running server. The 2.55 s measures prompt processing, a proxy for TTFT.<br>I took the median of three runs after the needle check, with 128 tokens out and prompt caching off.<br>| Capacity / input tokens | Prefill tok/s, v1 to v1.1 | Decode tok/s, v1 to v1.1 |<br>|---|---|---|<br>| 4K / 3,806 | 424.42 to 1,532.78 | 90.17 to 91.29 |<br>| 16K / 16,128 | 392.06 to 1,638.45 | 72.42 to 79.39 (+9.6%) |<br>| 32K / 32,512 | 412.51 to 1,625.37 | 67.63 to 79.33 (+17.3%) |<br>I retried Q6_K at 32K with a smaller expert cache to stay under the 22.0 GiB PDH cap. The first run stopped before timing.<br>Short prompt. Each run generated 256 tokens for the same Python task, merging overlapping intervals. The final configuration reached 3.32x cold and 3.55x warm against stock&#x27;s cold result.<br>| Configuration | Cold tok/s | Warm tok/s |<br>|---|---|---|<br>| Stock static offload | 28.00 | n/a |<br>| Compact GDP3 and expert cache | 62.95 | n/a |<br>| Add PCIe prefetch | 69.64 | n/a |<br>| Q4_K_M draft with MTP-2 | 68.70 | 71.94 |<br>| chonk.cpp with Q3Kout-Q2Kexp, MTP-2, rollback and GPU argmax | 93.09 | 99.41 |<br>Other workloads. The 4k test used a repeated passage. The code edit used a separate prompt and the concurrency test measured total throughput across requests.<br>| Workload | Result | What the rate counts |<br>|---|---|---|<br>| 4,096 in, 128 out | 107.92 tok/s | Median decode across three runs, excluding prefill |<br>| Code edit | 158.34 tok/s | Warm decode with ngram-mod and MTP-2 |<br>| 8 simultaneous requests | 209.08 tok/s | Total tokens divided by elapsed time, 128 per request |<br>Stock and prefetch | Q4_K_M runs | Final runs and other workloads<br>WikiText-2 mean KLD vs BF16-MXFP4 was 0.00211 for Q8_0 and 0.00475 for Q6_K over 32 chunks of 512 tokens.<br>Token SHA-256 hashes matched bit for bit in 2C selective prefill (4/4) and 3A-4 target argmax (4/4). The matrix lacks output hashes for 11/12 configurations. 12/12 50%-depth needle substring checks passed. The one saved excerpt included extra text.<br>The 49.72 GiB Q8_0 model keeps 44.6 GiB of MXFP4 experts in pinned system RAM. Windows counts it as shared memory. The launcher sizes the GPU expert cache to fit available memory.<br>The router picks experts before the mixer finishes. A CUDA stream fetches missing weights over PCIe while the mixer and shared feed-forward network run. Prefetch raised decode from 62.95 to 69.64 tok/s at the same 85.24% cache hit rate in v1. When the model rejects draft tokens, chonk.cpp rolls back the recurrent state in place.<br>- CPU sharing at 0.15 and 0.25 cost 8.7 and 9.2 warm tok/s against 0.00 without drafting. Moving Q4_K_M draft experts to the CPU cost 6.0 cold tok/s.<br>- The 32K draft head dropped acceptance from 69.48% to 58.55%. MXFP4 reuse cost 1.5 warm tok/s.<br>- The fastest decode setup read 4,096 input tokens at 576 tok/s. A separate run without drafts reached 1,618 tok/s with -ub 8192.<br>Apply the full v1.1 patch once to a clean llama.cpp checkout at 80ca635e13fe0baadbb82861e5937b0400ce7ba2 with git apply /path/to/chonk-v1.1.patch, then rebuild with CUDA. It includes v1, selective expert streaming, CUDA graph caching and greedy target argmax. The lab receipts use the name v2.<br>The upstream patches below are separate submissions. Skip them when building v1.1.<br>| Patch | Change | Status | Link |<br>|---|---|---|---|<br>| llama.cpp 01 | Preserve key precision in the 4-head CUDA lightning indexer | Open upstream | #35101 |<br>| llama.cpp 02 | Fix CUDA ARGMAX lowest-index tie-breaking and leading-NaN parity | Patch ready (upstream 1-at-a-time) | patch |<br>| llama.cpp 03 | Stream MoE cache fills with __ldcs and skip hit-only layers | Patch ready (upstream 1-at-a-time) | patch |<br>| llama.cpp 04 | Overlap NemoChonk shortcut MoE cache fills with mixer and shared FFN | Patch ready (upstream 1-at-a-time) | patch |<br>| llama.cpp 05 | Add rectangular GATED_DELTA_PRODUCT op and 24 MiB compact state | Patch ready (upstream 1-at-a-time) | patch |<br>| llama.cpp 06 | Add multi-slot snapshot retention for compact GDP3 rollback | Stacked on 05 | patch |<br>| vLLM 07 | Enable SM12x Triton sparse MQA and guard SM100-only MNNVL residual fusion | Hold on vLLM #75326 | patch |</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Mistral 5 Nano and Flash
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1644 points ·
+    389 comments ·
+    terramex
+  </div>
+
+  <div class="meta">
+    mistral.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #46
+  </div>
+
+  <div class="links">
+    <a href="https://mistral.ai/news/mistral-5/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50940325">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Thinking<br>Summary<br>Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.<br>Introducing the NemoChonks<br>Worth the weight.<br>We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition.<br>Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API. Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir.<br>Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index, it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller.<br>These are preview releases; more improvement coming soon.<br>Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.<br>Raising the bar, pound for pound<br>The current leaders in general intelligence are behemoths at sizes over 1 trillion parameters. In a world where every token matters, efficiency is critical to scale. This is especially true if you want to host it in your own datacenter or VPC. The two Mistral 5 models shift the pareto curve for open intelligence on the Artificial Analysis Intelligence Index by achieving the results of frontier open models more efficiently.<br>Looking at general intelligence alone, Flash and Nano take 2 out of the top 5 spots among open weight models on the Artificial Analysis Intelligence Index which is a composite of evaluations for real world use, spanning knowledge work, coding, science and general intelligence.<br>When enterprises need to connect AI with their IP and sensitive data, evaluations, workflows, and production feedback to create custom and optimized models that give them Sovereign AI, we make it happen with Mistral Forge.<br>Start building with NemoChonk<br>Download the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform.<br>Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.<br>Mistral 5 Flash and Nano previews are available to try, deploy, and customize today and to all paid users in Mistral Vibe.<br>Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted.<br>Mistral would like to sincerely thank NVIDIA, Bryan Catanzaro, Mohammed Shoeybi, and all the NVIDIA team for the collaboration and on this journey to build Mistral 5.<br>Accelerating Mistral with Mistral<br>We built Mistral 5 to speed up real-world knowledge work, including the coding tasks that fill an engineer’s day: navigating large codebases, shipping features end to end, and maintaining production code. While Mistral 5 scores well on public agentic benchmarks, these saturate quickly and capture only part of that work. So we’ve been&#x27; testing it on our own work. We turned 200 merged PRs from our monorepo, all held out from training, into verifiable coding tasks to create an uncontaminated real-world coding evaluation.<br>Over the past twelve months, our models went from solving 6% of these tasks (Devstral 2) to 60% (Mistral Large 4 in October) to 77% (Mistral 5 Flash). At less than half the size of Mistral Large 4, NemoChonk Flash now matches DeepSeek V4.1 Flash and comes close to Claude Opus 5.5. Our 95B Mistral 5 Nano outperforms Mistral Large 4 while running over 15x faster!<br>As our coding models became good enough to handle real tasks in our monorepo, weekly contributions grew more than 5x in November alone. Faster engineering means faster iteration on evals, data and RL. That&#x27;s a big part of how we were able to ship Mistral 5 just ten weeks after ML4.<br>We wanted to see how well agents hold up over broader knowledge-work tasks. In day-to-day work, an agent might claim it ran tests it skipped, ignore a correction, forget a constraint, make up a detail, or get stuck retrying a failed tool call.<br>To measure these failures, we also built an internal benchmark with 301 multi-turn tasks drawn from common coding and knowledge-work scenarios. We graded each run against a strict rubric tailored to the task.<br>On this benchmark, Mistral 5 Flash scores 45 percentage points higher than Mistral Large 4. It outperforms DeepSeek and Kimi’s latest models, approaching frontier closed models. Mistral 5 Nano comes close to Flash and beats DeepSeek at a fraction of its size.<br>Code<br>Mistral 5 Flash outperforms leading open models on agentic coding tasks. In third-party evaluations conducted by Surge AI, it achieved win rates of 68% against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214. On FrontierCode 2.0, Mistral 5 Flash is competitive with its open-weight peers.<br>The models are particularly strong at front-end design. We evaluated them on 100 tasks across 12 languages, drawn from anonymized production requests and spanning websites, dashboards, web apps, games, and 3D scenes. An agentic judge evaluated each build end-to-end on functionality, interface quality, and visual design.<br>Mistral 5 Flash outperforms Kimi K3.1 Pro and Claude Haiku 5.5 and scores within about 2 points of the larger DeepSeek-V4.1-Flash-1012. Mistral 5 Nano nearly matches Claude Haiku 5.5 at a fraction of its price.<br>The NemoChonks shine at turning simple ideas into rich, lifelike 3D worlds and interactive visual experiences. With the Chonks&#x27; strong multimodal and coding capabilities, the model can inspect its own renders and refine its work step by step, iterating to write custom shaders, lighting, animation, and procedural geometries.<br>Knowledge Work<br>We evaluated Mistral 5 on the kinds of tasks professionals handle every day, from analyzing data and drafting memos to reasoning over long PDFs and completing workflows across multiple apps. Both Flash and Nano hold their own against much larger models. Flash rivals Gemini 4 Neon on the private AA-Briefcase evaluation and Claude Fable 5.2 on GDP.pdf.<br>Mistral 5 particularly shines on financial knowledge tasks. We tested the NemoChonks on our internal spreadsheet benchmark where the model has to create, edit and fix complex spreadsheets and documents. Both Mistral 5 Flash and Nano are at the OSS frontier, performing similarly as Kimi-K3.1, while being close behind GPT 6.1-Sol.<br>AI for Science and Engineering<br>Mistral 5 shows dramatic improvements in Science and Engineering.<br>Among scientific domains, what makes physics hard for models is not the knowledge but the chain: you must choose the right approximation, apply it consistently, and know when it breaks. On CritPt, a benchmark where models reason through research-level theoretical problems in physics, Mistral 5 Flash is the best open model, and it even scores above Claude Fable 5.1.<br>Mistral’s models have been created with our industrial partners in mind, making sure they are useful for their specialised tasks.<br>Chip design is a domain where teams protect sensitive silicon IP and need models they can run inside their sovereign infrastructure. On NVIDIA&#x27;s CVDP benchmark, which evaluates real-world RTL design and verification against open-source EDA simulators, Mistral 5 Flash outperforms DeepSeek V4.1, lands within two points of the much larger Kimi K3.1 at a fraction of the footprint, and brings open-weight chip design within roughly five points of frontier closed-weight models Gemini 4 Neon and Opus 5.5.<br>In mechanical engineering, teams rely on 3D CAD models containing proprietary designs that cannot leave internal networks. On Agentic CAD-QA, our internal evaluation of agentic CAD inspection and geometric reasoning, Mistral 5 Flash and Nano both outperform open-weight peers DeepSeek V4.1 and Kimi K3.1 as well as closed-weight Opus 5.5, bringing open-weight CAD reasoning within two points of Gemini 4 Neon.<br>Shifting the balance toward defenders<br>Attackers are already using AI agents to find and exploit vulnerabilities in hours rather than days, and critical systems are among their targets. Cyber has always been asymmetric: an attacker needs one flaw, a defender has to fix them all. As builders of frontier models, we see it as our responsibility to give defenders the tools to find and fix vulnerabilities first.<br>Cyberdefense cannot depend on someone else’s terms. Closed model APIs create an external dependency, with providers able to change pricing, restrict geographic access, or suspend service, sometimes on short notice. With Mistral 5, defenders can run frontier-class cyberdefense entirely on their own infrastructure, with capabilities that help them keep pace with attackers and that can’t be taken away.<br>On the Artificial Analysis Cyber Index, Flash scores highest among open models, with Nano tying Kimi K3.1, a model 28 times its size. Open models that score as well on cyber need a cluster of GPUs; Nano runs on a single GPU: every enterprise security team can now run it in-house.<br>Cyber capabilities are double-edged: the skills that find and patch a vulnerability are the same ones that can exploit it. We’ve specifically trained our models to push back against requests that look to harm real systems. Mistral 5 Flash and Nano refuse more malicious cyber requests than any open weights model at the frontier, both in internal safety testing and on cyber tasks in external benchmarks (CyberSecEval 4, StrongREJECT, JailbreakBench).<br>We will support legitimate offensive security work, such as red teaming and penetration testing, for vetted partners that will be able to request access to the models through our Cyber Program requiring a Know Your Customer (KYC) process.<br>What&#x27;s Next<br>We are very excited to unleash the NemoChonks into the wild and see what sovereign builders do with frontier intelligence they can actually run. From coding to science, across text and images, they punch way above their weight class, doing more per parameter (and per dollar) than models many times their size. Together with NVIDIA, we&#x27;ll keep making the open frontier faster, smarter and chonkier, and the NemoChonks are just the first of the family. Go feed them your hardest problems. They&#x27;re hungry. Start building today on our API.<br>Mistral 5 Flash<br>Text-to-text<br>Multimodal<br>Agentic<br>Reasoning<br>Coding<br>Open-weight MoE model balancing frontier intelligence, speed, and cost for agentic and coding workloads.<br>Licence<br>Mistral Ecosystem Open-Weight<br>Input<br>$0.21<br>/M Tokens<br>Cached input<br>$0.025<br>/M Tokens<br>Output<br>$0.6<br>/M Tokens<br>mistral-5-flash<br>Mistral 5 Nano<br>Text-to-text<br>Multimodal<br>Agentic<br>Reasoning<br>Coding<br>Lightweight<br>Compact open-weight MoE model built for high-volume, latency- and cost-sensitive reasoning and agentic tasks.<br>Licence<br>Mistral Ecosystem Open-Weight<br>Input<br>$0.105<br>/M Tokens<br>Cached input<br>$0.0125<br>/M Tokens<br>Output<br>$0.3<br>/M Tokens<br>mistral-5-nano</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Three bugs in Anthropic&#x27;s verified Rattle parser
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    156 points ·
+    31 comments ·
+    modulovalue
+  </div>
+
+  <div class="meta">
+    modulovalue.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · New #56
+  </div>
+
+  <div class="links">
+    <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50958822">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I found three bugs in the syntax of Rattle, a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research preview, together with AnTT, the proof assistant its contracts and proofs are written in. Here is one of the bugs.<br>fn f(c: char) -&gt; u8 {<br>match c {<br>#[allow(unreachable_patterns)]<br>&#x27;a&#x27; =&gt; 1,<br>_ =&gt; 0,<br>}<br>}<br>How can a verified parser have bugs? There is an old joke about mathematicians hunting lions. How do you catch a lion? One of the methods in A Contribution to the Mathematical Theory of Big Game Hunting goes roughly like this: build a small cage, step inside it, and define the rest of the world to be the inside of the cage. Now the lion is in the cage, and you&#x27;re outside.<br>Rattle&#x27;s correctness proof works a bit like that. Its parser is proved to agree with its specification, a grammar written as an executable program. The proof checks, and the parser appears to do exactly what the specification says. The specification just says something slightly different from what its authors probably meant.<br>So are these bugs? You can argue either way. By definition the parser is correct, and the programs it rejects are, formally, not Rattle. But I don&#x27;t think anyone meant for a hint before a char literal to break a match, or for a supertrait named spec to break a trait declaration. The programs are rejected by accident of how the specification is written, not by design. That&#x27;s what I&#x27;d call a bug.<br>The three bugs<br>All three come with a control, a program that differs in a few tokens and is accepted.<br>A hint before a literal<br>match c {<br>#[allow(unreachable_patterns)]<br>&#x27;a&#x27; =&gt; 1,   // falsely rejected<br>_ =&gt; 0,<br>}<br>match n {<br>#[allow(unreachable_patterns)]<br>1 =&gt; 1,     // rightly accepted<br>_ =&gt; 0,<br>}<br>A hint is an attribute like #[allow(...)] that says nothing about what the program means. Rattle allows hints before match arms, parameters and statements, and drops them. It checks every token of a hint for strays, and that check also looks at the token right after the closing ]. When that token is a string, char or byte literal, the hint is refused and the file fails.<br>A trait named like a contract keyword<br>trait Shown: spec {}           // falsely rejected<br>trait Shown: spec + Sized {}   // rightly accepted<br>The words always, canceled, panics_only_if, spec and total_if start contract clauses but are ordinary names elsewhere. After a list of bounds, the parser stops at such a word followed by {, so that -&gt; impl Tr always {..} works. It does that even after a trait&#x27;s bounds, where no clause can stand.<br>A target clause after bounds<br>fn f() -&gt; impl Copy for &quot;x86-64-v3&quot; { .. } { 1 }  // falsely rejected<br>fn f() -&gt; impl Copy ensures { .. } { 1 }          // rightly accepted<br>fn f() -&gt; u8 for &quot;x86-64-v3&quot; { .. } { 1 }         // rightly accepted<br>Two different things start with for in Rattle. One is a higher-ranked bound, for&lt;&#x27;a&gt; Fn(&amp;&#x27;a u8), and the other is a clause that states a contract for one target, for &quot;x86-64-v3&quot; { .. }. After a list of bounds, the parser takes any for as the start of another bound, so the target clause is read as one and the file fails. Checking for the &lt; that follows a bound&#x27;s for would have been enough.<br>Conclusion<br>Formal verification proves that a parser does what its specification says. It can&#x27;t prove that the specification says what its authors meant. Rattle&#x27;s proofs hold, and still a hint before a char literal breaks a match, and a supertrait named spec breaks a trait declaration.<br>I&#x27;m working on specification derived compiler development. I&#x27;ve found similar bugs in other projects before, like in Dart&#x27;s parser and in the SQLite parser of drift.<br>If you&#x27;re working on a language and want a second pair of eyes on its syntax, its grammar, parser or specification, I&#x27;m available for consulting, with tooling I&#x27;ve spent years building for exactly this kind of work. And if you just want to talk about grammars, or your project can&#x27;t pay for consulting, feel free to reach out anyway.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Ask HN: Intentional Typos on HN?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    56 points ·
+    110 comments ·
+    dw1014
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #27
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50953555">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Is anyone noticing an uptick of odd typos? I&#x27;m used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.<br>Recently, I&#x27;ve come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.<br>Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making &#x27;good&#x27; typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity.<br>This is completely unscientific and I could be totally wrong. Also, I don&#x27;t mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn&#x27;t an idea connected to a real person at all.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    A shallow dive into formal verification – Vitalik Buterin
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    gurjeet
+  </div>
+
+  <div class="meta">
+    vitalik.eth.link
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://vitalik.eth.link/general/2026/05/18/fv.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50959836">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Special thanks to Yoichi Hirai, Justin Drake, Nadim Kobeissi and Alex Hicks for feedback and review<br>Over the last couple of months, a new programming paradigm has been rapidly gaining traction within Ethereum&#x27;s frontier research and development circles, and many other corners of computing: writing code directly either in very low-level languages (eg. EVM bytecode, assembly language) or in Lean, and verifying its correctness with automatically-checkable mathematical proofs written in Lean.<br>If done right, this has potential to both output extremely efficient code, and be far more secure than the way programming has been done before. Yoichi Hirai calls this the &quot;final form of software development&quot;. This post will attempt to demystify the basics of what is going on here, what formal verification of software can do, and where its weaknesses and limits are, in Ethereum and beyond.<br>Formal verification refers to writing proofs of mathematical theorems in such a way that these theorems can be checked automatically. To give a reasonably simple but still interesting example, let&#x27;s take a basic theorem about the Fibonacci sequence: every third number is even, the others are odd.<br>1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 ...<br>A simple way to prove this is proof by induction, walking forward three at a time.<br>First, the base case. Let F1 = F2 = 1 and<br>F3 = 2. By inspection, we see that the statement<br>(&quot;Fi is even for multiples of 3, odd otherwise&quot;) is true, up<br>to x = 3.<br>Now, the inductive case. Assume that the statement is true up to<br>3k+3, ie. we already know that F3k+1,<br>F3k+2, F3k+3 are odd, odd, even. We can compute<br>the parity of the next triple:<br>F3k+4 = F3k+2 + F3k+3 = odd + even = odd<br>F3k+5 = F3k+3 + F3k+4 = even + odd = odd<br>F3k+6 = F3k+4 + F3k+5 = odd + odd = even<br>Thus, we&#x27;ve gone from knowing that the statement is true up to<br>3k+3, to knowing that the statement is true up to<br>3k+6. We can apply this inference over and over again, and<br>thereby be sure that the rule holds for all integers.<br>This argument is convincing to a human. But what if you want to prove something a hundred times more complicated, and you want to be really really sure you didn&#x27;t make a mistake? Well, you can make a proof that is convincing to a computer.<br>Here&#x27;s what that looks like:<br>-- Fibonacci with fib 0 = 0, fib 1 = 1, fib 2 = 1 (indices offset by 1)<br>def fib : Nat → Nat<br>| 0     =&gt; 0<br>| 1     =&gt; 1<br>| n + 2 =&gt; fib (n + 1) + fib n<br>-- Claim: fib (3k+1) is odd, fib (3k+2) is odd, fib (3k+3) is even.<br>-- Equivalently: every third Fibonacci number starting from fib 3 is even.<br>-- We prove all three at once by induction on k, since each case<br>-- of the next block is built from the previous block.<br>theorem fib_triple (k : Nat) :<br>fib (3 * k + 1) % 2 = 1 ∧<br>fib (3 * k + 2) % 2 = 1 ∧<br>fib (3 * k + 3) % 2 = 0 := by<br>induction k with<br>| zero =&gt; decide<br>| succ k ih =&gt;<br>-- Rewrite the new indices into the form (something) + 2 so fib unfolds.<br>refine ⟨?_, ?_, ?_⟩<br>· show (fib (3 * k + 3) + fib (3 * k + 2)) % 2 = 1<br>omega<br>· show (fib (3 * k + 3) + fib (3 * k + 2) + fib (3 * k + 3)) % 2 = 1<br>omega<br>· show (fib (3 * k + 3) + fib (3 * k + 2) + fib (3 * k + 3)<br>+ (fib (3 * k + 3) + fib (3 * k + 2))) % 2 = 0<br>omega<br>It&#x27;s the same reasoning, but expressed in Lean, a programming language often used for writing and verifying mathematical proofs.<br>This looks different than the &quot;human&quot; proof I gave above, and for<br>good reason: what is intuitive to a computer (in the old sense of<br>&quot;computer&quot; - a &quot;deterministic&quot; program made up of if/then statements -<br>not an LLM) is very different from what is intuitive to a human. In the<br>above proof, you&#x27;re not highlighting the fact that<br>fib(3k+4) = fib(3k+3) + fib(3k+2), rather you&#x27;re<br>highlighting the fact that fib(3k+3) + fib(3k+2) is odd,<br>and Lean&#x27;s appropriately grandiosely-named omega<br>tactic automatically combines that with its knowledge about the<br>definition of fib(3k+4). In more complicated proofs, you<br>sometimes have to explicitly specify at each step what law of<br>mathematics allows you to take the step you&#x27;re taking, sometimes with<br>obscure names like Prod.mk.inj. But on the other hand, you<br>can expand huge polynomial expressions in one step, and justify it<br>simply by writing single-line expressions like &quot;omega&quot; or &quot;ring&quot;.<br>The unintuitiveness and tediousness here is a big part of why, despite the existence of machine-verifiable proofs for almost 60 years, the area has remained niche. But on the other hand, a lot of formerly impossible things are now rapidly becoming possible, thanks to the rapid progress of AI.<br>So far you might be thinking: okay, so we can have computers verify proofs about mathematical theorems, so we finally know for sure which of our crazy new results about prime numbers or whatever are true, and which are just mistakes inside hundred-page long pdf papers. Maybe we&#x27;ll even figure out if Shinichi Mochizuki is right about the ABC conjecture! But aside from curiosity value, so what?<br>There are many possible answers. But one answer that is very dear to me, is verifying correctness of computer programs, especially programs that are doing anything cryptographic or security-related. After all, a computer program is a mathematical object, and so proving that a computer program behaves in a certain way is a mathematical theorem.<br>Suppose, for example, you wanted to prove whether or not an encrypted messenger like Signal is actually secure. You could write down what &quot;secure&quot; mathematically means in this context. At a high level, you&#x27;re proving that, assuming some cryptographic assumptions are true, only someone who has the private key can learn anything about the contents of the messages. In reality, there are many different security properties that matter.<br>Well, as it turns out, there is a group trying to figure out exactly this! This is what one of their security theorems looks like:<br>theorem passive_secrecy_le_ddh<br>(g : G)<br>(adv : PassiveAdversary G SK) :<br>passiveSecrecyAdvantage (F := F) g adv ≤<br>ProbComp.boolDistAdvantage<br>(DiffieHellman.ddhExpReal (F := F) g (ddhReduction adv))<br>(DiffieHellman.ddhExpRand (F := F) g (ddhReduction adv))<br>And here&#x27;s how Leanstral summarizes what this means:<br>The passive_secrecy_le_ddh theorem is a tight reduction<br>showing that X3DH&#x27;s<br>passive message secrecy is at least as hard as the DDH assumption under<br>the Random Oracle Model.<br>If an adversary can break X3DH&#x27;s passive message secrecy, then<br>they<br>can also break DDH. Since DDH is assumed to be hard, X3DH is also secure<br>against passive attacks.<br>This theorem proves that if an adversary can passively observe<br>Signal&#x27;s key<br>exchange messages, they cannot distinguish the resulting session key<br>from a random key with better than negligible probability.<br>If you combine this with a proof that the AES encryption is implemented correctly, you get a proof that the Signal protocol&#x27;s encryption is secure against passive attackers.<br>Similar verification projects exist that prove secure implementations of TLS and other pieces of in-browser cryptography.<br>If you formally verify end-to-end, then you are proving not just that some description of the protocol is secure in theory, but that the specific piece of code that the user runs is secure in practice. And from a user&#x27;s perspective, this greatly improves trustlessness: in order to fully trust the code, you don&#x27;t need to check over the entire code, you simply need to check over the statements that are proven about it.<br>Now, there are some big important asterisks to keep in mind here, particularly with regard to what that all-important word &quot;secure&quot; actually means. It&#x27;s very easy to forget to prove the claims that are actually important. It&#x27;s very easy to find situations where there is no simpler description of the claims that need to be proven than the code itself. It&#x27;s very easy to sneak in assumptions into the proofs that end up not actually true. And it&#x27;s very easy to decide that only one part of the system really needs to be formally proven, but then still get hit by a critical bug in the other parts (or even hardware). Even the Lean implementation itself can have bugs. But before we talk about all of these annoying nuances, let&#x27;s first dig deeper into the kind of utopia that formal verification done ideally and correctly could potentially bring.<br>Bugs in computer code are scary.<br>Bugs in computer code become more scary when you put cryptocurrency into immutable onchain smart contracts from which North Korea can automatically drain all your money with no recourse if there&#x27;s a bug in the code.<br>Bugs in computer code become even more scary when this all gets wrapped in zero-knowledge proofs, so if someone manages to hack the zero-knowledge proof system, they can extract all the money, and we have no idea what went wrong - or worse, when something has gone wrong.<br>Bugs in computer code become even even more scary when we have powerful AI models, like Claude Mythos but after two more years of improvement, that can automate discovering them.<br>Some people are responding to this reality by advocating giving up on the fundamental idea of smart contracts, or even that the cyber domain even can be a domain where defenders can have an asymmetric advantage against attackers.<br>Some quotes:<br>to harden a system you need to spend more tokens discovering exploits than attackers will spend exploiting them<br>And:<br>We built our profession around deterministic code. Write it, test it, ship it, know it works - but in my experience that contract is breaking. Inside the top few percent of operators at truly AI-native companies, the codebase has started to become something you believe works, with a probability you can no longer precisely state.<br>Worse, some think that the only solution is to give up on open source.<br>This would be a bleak future for cybersecurity. It&#x27;s especially an extremely bleak future for those of us who care about internet decentralization and freedom. The entire cypherpunk ethos is fundamentally based on the idea that on the internet, the defender has an advantage: it&#x27;s much easier to build a digital &quot;castle&quot; (whether that means encryption, signatures or proofs) than to destroy one. If we lose that, then internet security can only come from economies of scale, from going all over the world to chase down possible attackers, and more generally from a binary choice between domination and doom.<br>I disagree, and I have a much more optimistic vision of the future of cybersecurity.<br>I think the challenge brought by powerful AI bug-finding is a serious challenge, but it is a transitional challenge. Once the dust settles and we get into the new equilibrium, we will get to something far more defense-favoring than what we had before.<br>Mozilla agrees with me. Quoting them:<br>You may need to reprioritize everything else to bring relentless and single-minded focus to the task, but there is light at the end of the tunnel. We are extremely proud of how our team rose to meet this challenge, and others will too. Our work isn&#x27;t finished, but we&#x27;ve turned the corner and can glimpse a future much better than just keeping up. Defenders finally have a chance to win, decisively.<br>...<br>The defects are finite, and we are entering a world where we can finally find them all.<br>Now, if you Ctrl+F for the words &quot;formal&quot; and &quot;verification&quot; in Mozilla&#x27;s post, you will find zero hits for either. The positive future of cybersecurity does not strictly depend on formal verification, or for that matter any other single technology.<br>What does it depend on? Basically, this chart:<br>There are many technologies that have contributed to number go down over the decades:<br>Formal verification, aided by AI, should be viewed not as totally new paradigm, but as a powerful accelerant of a trend and a paradigm that was already marching forward.<br>Formal verification is not a panacea. But it is particularly well-suited for situations where the goal is much simpler than the implementation. This is particularly true in some of the most devilishly hard pieces of technology that we will need to deploy in the next major iteration of Ethereum: quantum-resistant signatures, STARKs, consensus algorithms, and ZK-EVMs.<br>A STARK is a very<br>complex piece of software. But the core security property that it<br>achieves is simple to understand and formalize: if you see a proof that<br>points to a hash H of program P, input<br>x, and output y, then either (i) the hash<br>algorithm used in the STARK is broken, or (ii) P(x) = y .<br>And so we have the Arklib project,<br>which is trying to create a fully formally-verified implementation of a<br>STARK (see also, VCV-io, which<br>provides the foundational oracle computation infrastructure that can be<br>used to formally verify all kinds of other cryptographic protocols, many<br>of which are dependencies in a STARK). is formally-verifying all kinds<br>of other cryptographic algorithms, many of which are dependencies in a<br>STARK).<br>Even more ambitious is evm-asm: a project building an entire EVM implementation that is formally verified. Here, the security property is not so clean: basically, the goal is to prove equivalence to a different implementation of the EVM written in Lean - though the implementation can be written to maximize intuitiveness and readability without regard for concrete efficiency. It&#x27;s possible that we&#x27;ll have ten implementations of the EVM, all provably equivalent to each other, all with the same fatal flaw that somehow lets an attacker drain all the ETH from an address they have no permissions for. But that&#x27;s vastly less likely than one EVM implementation having that kind of flaw today. And another security property whose importance we came to understand only after painful experience, DoS resistance, is easy to specify.<br>Two other important areas are:<br>A huge part of the value-add in all of these cases is that the proofs are truly end-to-end. Often, the nastiest bugs are interaction bugs, that sit at the edge of two sub-systems that are considered separately. For a human, it&#x27;s too difficult to reason about the entire system end-to-end. But an automated rule-checking system can.<br>Let&#x27;s look again at evm-asm. This is an EVM implementation. But it&#x27;s an EVM implementation written directly in RISC-V assembly.<br>Literally.<br>Here&#x27;s the ADD opcode:<br>import EvmAsm.Rv64.Program<br>namespace EvmAsm.Evm64<br>open EvmAsm.Rv64<br>/-- 256-bit EVM ADD: binary, pops 2, pushes 1.<br>Limb 0: LD, LD, ADD, SLTU (carry), SD (5 instructions).<br>Limbs 1-3: LD, LD, ADD, SLTU (carry1), ADD (carryIn), SLTU (carry2), OR (carryOut), SD (8 each).<br>Then ADDI sp, sp, 32.<br>Registers: x12=sp, x7=acc, x6=operand, x5=carry, x11=carry1. -/<br>def evm_add : Program :=<br>-- Limb 0 (5 instructions)<br>LD .x7 .x12 0 ;; LD .x6 .x12 32 ;;<br>ADD .x7 .x7 .x6 ;; SLTU .x5 .x7 .x6 ;; SD .x12 .x7 32 ;;<br>-- Limb 1 (8 instructions)<br>LD .x7 .x12 8 ;; LD .x6 .x12 40 ;;<br>ADD .x7 .x7 .x6 ;; SLTU .x11 .x7 .x6 ;;<br>ADD .x7 .x7 .x5 ;; SLTU .x6 .x7 .x5 ;;<br>OR&#x27; .x5 .x11 .x6 ;; SD .x12 .x7 40 ;;<br>-- Limb 2 (8 instructions)<br>LD .x7 .x12 16 ;; LD .x6 .x12 48 ;;<br>ADD .x7 .x7 .x6 ;; SLTU .x11 .x7 .x6 ;;<br>ADD .x7 .x7 .x5 ;; SLTU .x6 .x7 .x5 ;;<br>OR&#x27; .x5 .x11 .x6 ;; SD .x12 .x7 48 ;;<br>-- Limb 3 (8 instructions)<br>LD .x7 .x12 24 ;; LD .x6 .x12 56 ;;<br>ADD .x7 .x7 .x6 ;; SLTU .x11 .x7 .x6 ;;<br>ADD .x7 .x7 .x5 ;; SLTU .x6 .x7 .x5 ;;<br>OR&#x27; .x5 .x11 .x6 ;; SD .x12 .x7 56 ;;<br>-- sp adjustment<br>ADDI .x12 .x12 32<br>end EvmAsm.Evm64<br>RISC-V was chosen because the ZK-EVM provers being built generally work by proving RISC-V and compiling Ethereum clients to RISC-V. So if you have an EVM implementation written in RISC-V directly, this should be the fastest possible implementation that you can get. RISC-V can also be emulated inside regular computers very efficiently (and RISC-V laptops exist). Of course, to be truly end-to-end, you have to formally verify the RISC-V implementation (or prover arithmetization) itself, but don&#x27;t worry - that exists too.<br>Writing code directly in assembly is the sort of thing we used to do all the time, fifty years ago. Since then, we&#x27;ve moved away from that, toward writing code in high-level languages. High-level languages take a penalty in efficiency, but in exchange they are must faster to write code in, and importantly, much faster to understand other people&#x27;s code - a necessary thing for security.<br>With the combination of formal verification and AI, we have an opportunity to go &quot;back to the future&quot;. Specifically, we have AI write the assembly, and then write a formal proof verifying that the assembly has the desired properties. At the very least, the desired property can just be perfect equivalence to an implementation optimized for readability and written in some human-friendly high-level language.<br>Instead of there being a single code object that has to balance between readability and efficiency, we have two separate objects: one (the assembly implementation) that optimizes for efficiency only, taking into account the needs of the specific environment it&#x27;s executing in, and another (the security claims, or the high-level-language implementation) that optimizes for readability only, and then we have a mathematical proof that proves the equivalence between the two. A user can (automatically) verify this proof once, and then from that point forward, they just run the fast version.<br>This is powerful, and there is a reason why Yoichi Hirai has called it &quot;the final form of software development&quot;.<br>There is a tradition in cryptography and computer science that is almost as old as the tradition of formal methods: the tradition of criticizing formal methods (or reliance on &quot;proofs&quot; more generally). This literature is rich with practical examples. Let&#x27;s start with hand-written proofs from the older and simpler ages of cryptography, here criticized by Menezes and Koblitz in 2004:<br>In 1979 Rabin [51] produced an encryption function that ... was<br>in some sense &quot;provably&quot; secure, that is, it had a reductionist security<br>property.<br>Reductionist security claim. Someone who can find messages m from<br>the<br>ciphertext y must also be able to factor n.<br>...<br>Soon after Rabin proposed his encryption scheme, Rivest (see [63])<br>pointed<br>out that, ironically, the very feature that gave it an extra measure of<br>security<br>would also lead to total collapse if it were confronted with a different<br>type<br>of adversary, called a &quot;chosen-ciphertext&quot; attacker. Namely, suppose<br>that the<br>adversary could somehow fool Alice into decrypting a ciphertext of its<br>own<br>choosing. The adversary could then follow the same procedure that Sam<br>used<br>in the previous paragraph to factor n.<br>Menezes and Koblitz proceed to give a few more examples. The common pattern: designing cryptographic protocols around making them more &quot;provable&quot; often makes them less &quot;natural&quot;, which makes it more likely that they break down in some situation that the designer did not even consider.<br>Now, let&#x27;s go back to machine-verifiable proofs and code. Here&#x27;s a paper from 2011 finding bugs in formally verified C compilers:<br>The second CompCert problem we found was illustrated by two bugs that resulted in generation of code like this:<br>stwu r1, -44432(r1)<br>Here, a large PowerPC stack frame is being allocated. The problem is that the 16-bit displacement field is overflowed. CompCert&#x27;s PPC semantics failed to specify a constraint on the width of this immediate value, on the assumption that the assembler would catch out-of-range values.<br>And a paper from 2022:<br>In CompCert-KVX, commit e2618b31 fixed a bug— &quot;nand&quot; instructions would be printed as &quot;and&quot;; &quot;nand&quot; is selected only for the rare ~(a &amp; b) pattern. The bug was found by compiling randomly generated programs.<br>And today, in 2026, here&#x27;s Nadim Kobeissi describing vulnerabilities in formally-verified software in Cryspen:<br>In November 2025, Filippo Valsorda independently reported [50] that libcrux-ml- dsa v0.0.3 produced different public keys and signatures on different platforms given identical deterministic inputs. The bug resided in the _vxarq_u64 intrin- sic wrapper (Listing 1.1), which implements the XAR operation used in SHA-3&#x27;s Keccak-f permutation. The fallback passed incorrect arguments to the shift oper- ations, corrupting SHA-3 digests on ARM64 platforms without hardware SHA-3 support. This is a Type I failure: the intrinsic was marked [1], and the entire NEON backend had no completed proofs for runtime safety or correctness<br>The libcrux-psq crate [13] implements a post-quantum pre-shared-key<br>protocol.<br>In the decrypt_out method, the AES-GCM 128 decryption path calls<br>.unwrap()<br>on the decryption result instead of propagating the error (Listing 1.3).<br>A single<br>malformed ciphertext crashes the process<br>The above four issues all fall into two types:<br>Nadim&#x27;s post contains a categorization of formal verification of failure modes; he also gives other types of failure modes (eg. another major one is situations where &quot;the formal specification itself is wrong, or the proofs contain false claims that are silently accepted by the build system&quot;).<br>Finally, we can look at formal verification failures at the boundary of software and hardware. A common issue here is verifying side-channel attack resistance. Even if you have a perfectly secure form of encryption protecting your messages, if someone a few meters away can pick up on electrical fluctuations and extract your private key after a few hundred thousand encryptions, you&#x27;re still insecure. Here&#x27;s an article on &quot;differential power analysis&quot;, a now well-understood example of such a technique.<br>Differential power analysis is a common type of side channel attack. Source: Wikipedia<br>There have been attempts to prove security against such attackers. However, any such proof requires some kind of mathematical model of an attacker, that you can prove security against. Sometimes, the &quot;d-probing model&quot; is used: we assume there is a known limit on how many locations in a circuit an attacker can query. However, there are forms of leakage that such a model does not capture.<br>A common issue, observed in this article, is transitional leakage: if you can observe a signal that depends not on the value at a location but on the change in that value, then often that is enough to recover the information you need from two values (the old and the new) rather than just one. This article gives a taxonomy of other forms of leakage.<br>These lines of criticism of formal verification have, over the decades, helped to make formal verification much better. We are much better at watching out for these kinds of issues than we used to be. But even today, it&#x27;s not perfect.<br>Zooming out, there is a common thread here. Formal verification is powerful. But regardless of the marketing that makes it sound like formal verification gives you &quot;provable correctness&quot;, so-called &quot;provable correctness&quot; fundamentally does not prove that software (or hardware) is &quot;correct&quot;.<br>As understood by most human beings, &quot;correct&quot; means something like: &quot;the behavior of the thing matches the user&#x27;s understanding of the developer&#x27;s intentions&quot;.<br>And &quot;secure&quot; means something like: &quot;the behavior of the thing does not deviate from the user&#x27;s expectations in a way that is adverse to the user&#x27;s interests&quot;.<br>In both cases, correctness and security boil down to a comparison between a mathematical object and human intention or expectation. Human intention and expectation are technically mathematical objects - after all, human brains are part of the universe, which follows laws of physics that you could simulate if you had enough compute. But they are incredibly complex mathematical objects, that neither computers or we ourselves can understand or even read. For all intents and purposes, they are black boxes; we only understand anything about our intentions and expectations at all because we each have many years of experience observing our own thoughts and making inferences about the thoughts of others.<br>And because we cannot stick raw human intention inside a computer, formal verification has no way to prove comparisons against human intentions. And so, &quot;provable correctness&quot; and &quot;provable security&quot; are not, in fact, proving what we human beings understand by &quot;correctness&quot; and &quot;security&quot; - until we can simulate human brains, nothing can.<br>I like to view test suites, type systems and formal verification, as all being different implementations of the same underlying approach to programming language safety - probably the only approach that makes any sense. They are all about redundantly specifying our intentions in different ways, and then automatically checking that these different specifications are compatible with each other.<br>Take, for example, this python code:<br>def fib(n: int) -&gt; int:<br>if n &lt; 0:<br>raise Exception(&quot;Negative values not supported&quot;)<br>elif 0 &lt;= n &lt; 2:<br>return n<br>else:<br>return fib(n-1) + fib(n-2)<br>if __name__ == &#x27;__main__&#x27;:<br>assert [fib(i) for i in range(10)] == [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]<br>assert fib(15) == 610<br>Here, you are expressing your intention in three different ways:<br>Running the file checks the formula against the examples. A type checker can verify that the types are compatible: adding two integers together is a valid thing to do, and produces another integer. Type systems are often a good way to check your work in physics: if you are computing an acceleration, and you get an answer whose units are \(\frac{m}{s}\) and not \(\frac{m}{s^2}\), you know you&#x27;ve done something wrong. And a bag-of-examples &quot;definition&quot;, which test cases are an instance of, is often just a much more natural way for humans to deal with concepts than a direct explicit definition.<br>The more different ways in which you can specify your intent, ideally very different ways that require you to approach the issue with different styles of thinking, the more likely it is that, if all of those expressions prove compatible with each other, you actually expressed the thing that you wanted.<br>Safe programming is about expressing your intention in multiple different ways, and then automatically verifying that the expressions are all compatible with each other.<br>Formal verification lets you extend this approach even further. With formal verification, you can specify your intent in an almost arbitrary number of different redundant ways, and the program only verifies if they are all compatible. You can specify an optimized implementation and a very inefficient but human-readable implementation, and verify that they match. You can ask ten of your friends to provide lists of mathematical properties that your program should have, and then check if it passes them all - and if it doesn&#x27;t, figure out if the program is wrong or the mathematical property. And you can use AI to do all of the above extremely efficiently.<br>Realistically, you won&#x27;t be writing proofs yourself. The entire reason why formal methods have not taken off is that most people can&#x27;t wrap their heads around writing the damn things. Can you tell me what the code below means?<br>/-- Helper: pointwise ≤ at the foldl level with an accumulator. -/<br>private theorem foldl_acc_le (ds1 ds2 : List Nat) (w : Nat) (a b : Nat) (hAcc : a ≤ b)<br>(hLE : Forall₂ (· ≤ ·) ds1 ds2) :<br>List.foldl (λ acc d =&gt; acc * w + d) a ds1 ≤<br>List.foldl (λ acc d =&gt; acc * w + d) b ds2 := by<br>match ds1, ds2, hLE with<br>| [], [], .nil =&gt; exact hAcc<br>| d1::ds1&#x27;, d2::ds2&#x27;, .cons hd htl =&gt;<br>simp [List.foldl]<br>refine foldl_acc_le ds1&#x27; ds2&#x27; w (a * w + d1) (b * w + d2) ?_ htl<br>exact Nat.add_le_add (Nat.mul_le_mul hAcc (Nat.le_refl _)) hd<br>(If you want to know, it&#x27;s one of the many sub-lemmas in this proof of one particular security claim about a variant of SPHINCS signaures - namely, that, unless there is a hash collision, a signature for one message will require a value higher up on at least one hash ladder than a signature for any other message - and hence requires information that cannot be computed from that other signature)<br>Instead of writing code and proofs by hand, you ask AI to write the program for you (either writing in Lean directly, or if you want speed, writing in assembly), and prove any desired properties along the way.<br>One of the nice things about this task is that it&#x27;s inherently self-verifying, and so you don&#x27;t need to supervise - you can just let the AI run for hours all on its own. The worst thing that can happen is that it will go in circles without making progress (or, as my leanstral did on one occasion, decide to make its own job easier by replacing the statement that it&#x27;s asked to prove). The thing you need to check at the end is that the statement proven matches what you want.<br>In the SPHINCS signature variant, here&#x27;s the final statement:<br>theorem wots_fullDigits_incomparable<br>{dig1 dig2 : List Nat} {w l1 l2 : Nat}<br>(hw : 0 &lt; w)<br>(hLen1 : dig1.length = l1) (hLen2 : dig2.length = l1)<br>(hBound1 : ∀ d ∈ dig1, d &lt; w) (hBound2 : ∀ d ∈ dig2, d &lt; w)<br>(hL2suff : l1 * (w - 1) &lt; w ^ l2)<br>(hNeq : dig1 ≠ dig2) :<br>¬ Forall₂ (· ≤ ·) (wotsFullDigits dig1 w l1 l2) (wotsFullDigits dig2 w l1 l2) ∧<br>¬ Forall₂ (· ≤ ·) (wotsFullDigits dig2 w l1 l2) (wotsFullDigits dig1 w l1 l2) This is actually bordering on the edge of readability:<br>IF the digits generated from one hash digest (dig1) are not equal to the digits generated from another hash digest (dig2)<br>THEN it&#x27;s not true that<br>for all digits, dig1&#x27;s digit &lt;= dig2&#x27;s digit<br>for all digits, dig2&#x27;s digit &lt;= dig1&#x27;s digit<br>in the &quot;extended digits&quot; generated by adding a checksum (wotsFullDigits). That is, inevitably in some places the digits in the extension of dig1 will be higher and in other places the digits in the extension of dig2 will be higher.<br>For writing proofs with LLMs, I&#x27;ve found Claude to be sufficient, and Deepseek 4 Pro to be sufficient. Leanstral, a smaller open-weights model specifically fine-tuned for writing Lean, is a promising alternative; with 119B params, 6B active per token, you can run it locally albeit slowly (I get ~15 tok/sec on my laptop). According to benchmarks, Leanstral outperforms much larger general-purpose models:<br>In my personal experience so far, it&#x27;s somewhat worse than Deepseek 4 Pro, but still effective.<br>Formal verification will not solve all our problems. But if we want to have a model of internet security that is not based on everyone trusting a few powerful organizations, we need to be able to instead trust code - including trusting code in the face of powerful AI adversaries. AI-assisted formal verification lets us take large steps in doing just that.<br>Like blockchains and ZK-SNARKs, AI and formal verification are very complementary technologies.<br>Blockchains give you open verifiability and censorship resistance at the cost of privacy and scalability, and ZK-SNARKs give you back ... privacy and scalability (in fact, even more than you had before).<br>AI gives you the ability to write large volumes of code at the cost of accuracy, and formal verification gives you back ... accuracy (in fact, even more than you had before).<br>By default, AI will enable large amounts of very sloppy code, and the number of bugs will increase. Indeed, in some situations it&#x27;s the correct tradeoff to let the bugs increase: if the bugs are mild, even buggy software is better than not having that software. But there is an optimistic future for cybersecurity here: software will (continue to) split into &quot;insecure edge pieces&quot; around a &quot;secure core&quot;.<br>The insecure edge pieces will be run in sandboxes, and trusted with the minimum authority they need to do their job. The secure core will administer everything. If the secure core breaks, everything breaks - your personal data, your money, and more. But if some insecure edge breaks, the secure core protects you.<br>When it comes to the secure core, we don&#x27;t let the buggy code multiply. We act aggressively to keep the size of the secure core small, and indeed even shrink it further. Instead, we put the entire extra horsepower that AI brings into making the secure core more secure, so that it can handle the extremely high trust burdens we are putting on it in a highly digitized society.<br>The kernel of your operating system (or at least part of it) will be one such secure core. Ethereum will be another. Hopefully, the hardware you use at least for all non-performance-intensive computations will be a third. Something involving IoT will be a fourth. At least here in these secure cores, the old maxim that bugs are inevitable and you can only strive to find them before the attacker does will become false, replaced by a more hopeful world where you get actual security. But if you want to give up your assets and data to software that is written poorly and may accidentally send it all into a black hole, well, you&#x27;ll have that freedom too.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Bill C-22&#x27;s passage is a generational mistake
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1619 points ·
+    463 comments ·
+    laurex
+  </div>
+
+  <div class="meta">
+    openmedia.org
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #50
+  </div>
+
+  <div class="links">
+    <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Original article</a> · <a href="https://news.ycombinator.com/item?id=50936183">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Bill C-22’s passage is a generational mistake<br>Ottawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead.<br>Dec 9, 2026 — Today the House of Commons passed Bill C-22, the Lawful Access Act, rejecting several critical Senate introduced privacy safeguards. The bill will now go back to the Senate, which is expected to accept the House&#x27;s version quickly, with royal assent likely before it breaks for the year. That makes today’s version of C-22 its probable final form. Despite modest improvements, it continues to give government enormous leeway to require electronic service providers in Canada record the movements and activities of their users, as well as an open-ended right to issue permanently secret orders to them.<br>&quot;Public Safety Minister Anandasangaree and Prime Minister Carney just forced through a surveillance system that can track the daily movements and communications of every Canadian,&quot; said OpenMedia Executive Director Matt Hatfield. &quot;Security experts, tech companies, civil society and our Senate all warned them it didn’t belong in our democracy, and they did it anyway. Every database breach, every abuse, and every Canadian caught up in this system is now on them.&quot;<br>One important Senate fix survived. The government accepted an amendment that will make it easier for providers to attempt to refuse orders that would compromise the security of their services. While not airtight, it will help some providers protect their users’ privacy, some of the time. But the government rejected the rest of the Senate&#x27;s key safeguards: an explicit ban on orders that weaken encryption, a requirement that orders be necessary and proportionate, and annual public reporting on how the powers are used. Before sending the bill back to the House, the Senate had already voted down a stronger encryption protection.<br>What&#x27;s left is permanently secret by design. The Minister of Public Safety can issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies can&#x27;t tell their users, and there&#x27;s no public registry. Over time, these orders risk growing into a vast surveillance infrastructure that Canadians and even most elected MPs will never see.<br>C-22 also lets the government force providers to keep metadata for up to six months on every user, with no suspicion of wrongdoing. While the actual contents of people’s communications need not be disclosed, metadata records where people are, who they talk to, when they communicate, and how long they do it for. This metadata regime will create a wealth of new tempting troves of sensitive Canadian user data at providers who receive these orders, multiplying the risk to Canadian data at the same time all Internet users are weathering a growing storm of AI-enabled cybersecurity attacks.<br>Courts have repeatedly treated this kind of metadata as private. Canada&#x27;s Supreme Court held that Charter privacy protections cover internet subscriber information in R v Spencer (2014), and IP addresses in R v Bykovets (2024). A Charter challenge to C-22 in the near future is therefore likely.<br>“Canadians now face a far more privacy-hostile Internet, imposed by our own government.” continued Hatfield. “But we’re not giving up the fight for our rights. From supporting a Charter challenge, to a complete guide for ordinary Canadians on what this means and how we can adapt, we will be doing everything we can to protect all of us from C-22’s excesses in 2027.”<br>More than 13,000 OpenMedia community members have demanded that Parliament fix or withdraw C-22. In November, 26 organizations and experts urged Prime Minister Carney to intervene. He chose not to.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Anna&#x27;s Archive Torrent Swarm Triage
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    840 points ·
+    269 comments ·
+    rendx
+  </div>
+
+  <div class="meta">
+    project-elyx.github.io
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #6
+  </div>
+
+  <div class="links">
+    <a href="https://project-elyx.github.io/ATor/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50955002">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Ask HN: What is the point of LICENCE in the AI age?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    135 points ·
+    201 comments ·
+    p-o
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #28
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50954030">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">If everyone is using AI, and it&#x27;s assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.<br>From a society and legal standpoint, why should anyone respect any licence any more?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: Femto – Pico CSS rewritten as vanilla CSS
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    9 points ·
+    0 comments ·
+    xd1936
+  </div>
+
+  <div class="meta">
+    femto.style
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2
+  </div>
+
+  <div class="links">
+    <a href="https://femto.style">Original article</a> · <a href="https://news.ycombinator.com/item?id=50953660">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Semantic HTML made beautiful<br>Link one stylesheet and plain HTML looks clean and readable: headings, text, links, buttons, forms, tables, cards, accordions, and modals are styled from their elements alone, with no classes needed.<br>&lt;link rel=&quot;stylesheet&quot; href=&quot;https://cdn.jsdelivr.net/npm/@leoherzog/femto@3/dist/femto.min.css&quot;&gt;<br>Write less markup<br>femto<br>&lt;main class=&quot;container&quot;&gt;<br>&lt;form&gt;<br>&lt;input type=&quot;text&quot;&gt;<br>&lt;button type=&quot;submit&quot;&gt;Action&lt;/button&gt;<br>&lt;/form&gt;<br>&lt;/main&gt;<br>Utility CSS framework<br>&lt;div class=&quot;container display-flex my-md mx-sm&quot;&gt;<br>&lt;form class=&quot;form shadow-md my-md mx-sm align-center&quot;&gt;<br>&lt;div class=&quot;input-wrapper border-radius-sm&quot;&gt;<br>&lt;input type=&quot;text&quot; class=&quot;input text-color-gray placeholder-color-light-gray focus-outline-blue&quot;&gt;<br>&lt;/div&gt;<br>&lt;div class=&quot;button-wrapper border-radius-sm&quot;&gt;<br>&lt;button type=&quot;submit&quot; class=&quot;button bg-color-blue text-color-white focus-light-blue hover-light-blue&quot;&gt;<br>Action<br>&lt;/button&gt;<br>&lt;/div&gt;<br>&lt;/form&gt;<br>&lt;/div&gt;<br>No classes needed<br>Notes that follow you<br>Write on your phone, read on your laptop.<br>Acme Notes keeps your notes in sync on every device. Read the blog to see what is new.<br>| Plan | Notes | Price |<br>|---|---|---|<br>| Free | 100 | $0 |<br>| Pro | Unlimited | $4 a month |<br>Can I export my notes?<br>Yes, as plain text, at any time.<br>Acme Notes is the first app I open every morning.<br>&lt;nav aria-label=&quot;Acme&quot;&gt;<br>&lt;ul&gt;<br>&lt;li&gt;&lt;strong&gt;Acme Notes&lt;/strong&gt;&lt;/li&gt;<br>&lt;/ul&gt;<br>&lt;ul&gt;<br>&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Blog&lt;/a&gt;&lt;/li&gt;<br>&lt;li&gt;&lt;a href=&quot;#&quot;&gt;Pricing&lt;/a&gt;&lt;/li&gt;<br>&lt;/ul&gt;<br>&lt;/nav&gt;<br>&lt;hgroup&gt;<br>&lt;h3&gt;Notes that follow you&lt;/h3&gt;<br>&lt;p&gt;Write on your phone, read on your laptop.&lt;/p&gt;<br>&lt;/hgroup&gt;<br>&lt;p&gt;Acme Notes keeps your notes in sync on every device. &lt;a href=&quot;#&quot;&gt;Read the blog&lt;/a&gt; to see what is new.&lt;/p&gt;<br>&lt;form&gt;<br>&lt;label&gt;<br>Email<br>&lt;input type=&quot;email&quot; name=&quot;email&quot; placeholder=&quot;you@example.com&quot;&gt;<br>&lt;/label&gt;<br>&lt;label&gt;<br>&lt;input type=&quot;checkbox&quot; name=&quot;news&quot; checked&gt;<br>Send me product news<br>&lt;/label&gt;<br>&lt;button type=&quot;submit&quot;&gt;Sign up&lt;/button&gt;<br>&lt;/form&gt;<br>&lt;table&gt;<br>&lt;thead&gt;<br>&lt;tr&gt;&lt;th&gt;Plan&lt;/th&gt;&lt;th&gt;Notes&lt;/th&gt;&lt;th&gt;Price&lt;/th&gt;&lt;/tr&gt;<br>&lt;/thead&gt;<br>&lt;tbody&gt;<br>&lt;tr&gt;&lt;td&gt;Free&lt;/td&gt;&lt;td&gt;100&lt;/td&gt;&lt;td&gt;$0&lt;/td&gt;&lt;/tr&gt;<br>&lt;tr&gt;&lt;td&gt;Pro&lt;/td&gt;&lt;td&gt;Unlimited&lt;/td&gt;&lt;td&gt;$4 a month&lt;/td&gt;&lt;/tr&gt;<br>&lt;/tbody&gt;<br>&lt;/table&gt;<br>&lt;details&gt;<br>&lt;summary&gt;Can I export my notes?&lt;/summary&gt;<br>&lt;p&gt;Yes, as plain text, at any time.&lt;/p&gt;<br>&lt;/details&gt;<br>&lt;article&gt;<br>&lt;p&gt;Acme Notes is the first app I open every morning.&lt;/p&gt;<br>&lt;footer&gt;— Sam, on the Pro plan&lt;/footer&gt;<br>&lt;/article&gt;<br>More than an HTML reset<br>Plain CSS, no build step<br>femto is plain CSS, with no Sass and no build step to use or customize it. dist/femto.min.css holds all of femto in one file, with no JavaScript.<br>Semantic HTML, few classes<br>Skip long, hard-to-read strings of class names and style your HTML elements directly. Using the right elements instead of a sea of &lt;div&gt; tags enhances SEO, accessibility, and readability.<br>Light and dark color schemes<br>femto picks each color with CSS&#x27;s light-dark(), so it follows the visitor&#x27;s system setting (prefers-color-scheme) without JavaScript. data-theme chooses a scheme for the whole page or for one element.<br>Responsive by default<br>Font sizes and spacings step up at each breakpoint, from xs through md to xxl, so your site looks great on every screen.<br>One file per theme or option<br>Azure is built in. Each of the 19 other theme colors and each of the 3 options is one more file to link, and --femto-* custom properties change the rest.<br>Wide compatibility<br>Runs on Baseline Widely Available browser versions from the last few years, with sensible fallbacks. Your site looks great in Chrome, Firefox, Safari, and Edge.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Windscribe launches Canada&#x27;s sovereign Cloud, EhWS
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    1 comments ·
+    slopinthebag
+  </div>
+
+  <div class="meta">
+    eh-ws.ca
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://eh-ws.ca/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50959806">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
