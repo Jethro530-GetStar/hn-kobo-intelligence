@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-20 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-20 AM · Generated 2026-12-20 07:56 CST</div><div class="issue-sub">Stories 10 · Full 5</div><div class="issue-sub">Sources: antoinemopa.github.io, deskplus.app, douwe.com, github.com, lukasschwab.me, news.ycombinator.com, project-elyx.github.io, twitter.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    949 points ·
+    330 comments ·
+    f6v
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #2 · Best #6
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50968353">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<br>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It&#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<br>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<br>&gt; Details: [bio]<br>There&#x27;s no reason to flag the work from the biosafety perspective, of course. I&#x27;m simply analyzing steady-state data from healthy donors. I&#x27;ve also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<br>What&#x27;s surprising is that Fable 5.2 continues to work (for now).<br>There&#x27;s no moral of the story, I&#x27;ve got zero loyalty to any of the AI providers and know they can stop working at any time.<br>tl;dr Opus 5.5 refuses to work on any of my &quot;machine learning for biology&quot; code.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Don&#x27;t Pay Claude API Rates
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    206 points ·
+    84 comments ·
+    lukasschwab
+  </div>
+
+  <div class="meta">
+    lukasschwab.me
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #45 · New #45
+  </div>
+
+  <div class="links">
+    <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50971112">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up.<br>I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether. Maybe you’re spending your employer’s money and you’re indifferent; I’m spending my own. Yikes!<br>All model-picking advice is squidgy and subject to change. Labs release new models all the time, and pricing changes as a matter of commercial strategy. Maybe these APIs will be cheap tomorrow, or Dario will start letting you use your Claude subscription with other harnesses.1 My goal is to foreground the cost-intelligence frontier, shifty as it is.<br>Benchmarks are also a notoriously sloppy way of discussing model capabilities. Sometimes they’re cheatable. Sometimes they’re full of unreviewed garbage. Either they’re open (i.e. saturated) or closed (i.e. inscrutable). Most of the people I’ve worked with read benchmarks, but still take them with a grain of salt — rather than follow the marketing, we follow the market. Choosing a model for a task is some mix of hype, anecdote, homegrown experimentation, and personal taste.2<br>Who am I to issue blanket injunctions, then? When you venture out to the cost-intelligence frontier, this choice isn’t very complicated. At fixed capability, the difference in cost per task is so extreme it presents a category error: Anthropic’s API isn’t priced to be a platform.<br>Artificial Analysis publishes an Intelligence Index aggregated from an enormous number of narrower task-focused benchmarks. If you want to quibble with my choice of meta-benchmark, quibble with this footnote.3<br>What does the Intelligence Index say about Anthropic’s API pricing? It publishes standard benchmark style scatter plots: costs to run the full evaluation panel on the x-axis, Index scores on the y-axis.<br>Anthropic’s models are expensive. Only Fable 5.2 sits on the dotted Pareto frontier (and only because it ekes out the highest index score). Every other Claude model is being beaten on cost and intelligence by something else.<br>How much more expensive are they? It’s hard tell because the cost axis of this plot is logarithmic, not linear. This is a common practice in model benchmark data visualization, even though it visualizes cost-differences inconsistently to a decision-maker, because it keeps the inexpensive models visually separable on the same axis as the ultra-expensive high end.<br>We can do better: express costs on a per-task basis (which better approximates how we, as end users, pick models for jobs) and linearize the plot. I’d also add bands of color to indicate which provider leads intelligence at a given price, since we choose providers — not particular models — when we negotiate contracts and buy subscriptions. Click and drag to zoom.<br>A linear scale clarifies the cost difference between Anthropic’s models and their closest competitors in the index. It’s also a better visual aid for decisions: if you want to budget anywhere between $0.25 and $25.00 for an Intelligence-Index-shaped task, OpenAI’s models offer the most int for your buck. Beyond that point, Claude Fable 5.2 grants +0.74 int for 4.3×(!!) the price of GPT-6.3 Astra.<br>Note that OpenAI and Anthropic charge the same prices per token right now ($40/M input, $8/M output for Fable and Astra). Differences in tokens-per-task drive the cost-per-task numbers above. Claude models use many, many more tokens to complete the same work. I don’t really care about token counts or token prices in isolation; if you’re doing tasks, look to cost per task.<br>Conclusions? (Dubious.)<br>If you’re paying API rates for Anthropic models and Dario isn’t holding your dog at gunpoint, consider switching.<br>If you’re at Anthropic and feel invested in building a<br>platform rather than an app, find the nearest Product<br>Manager Product-scented Member of Technical Staff and shake<br>vigorously.<br>If you publish benchmarks, don’t force us to read logarithmic axes. They are a fine default for maintaining visual separation, but you’re probably writing a big-galoot SPA anyway: let users switch to scrub-able linear plots or — better yet! — provide raw rollout-level data we can visualize ourselves.<br>“Wait, wait!” you cry. “What should I pick over<br>$CLAUDE_MDOEL at $EFFORT_LEVEL on December 15,<br>2026?” For the latest Anthropic model in each lineage, at each effort<br>level, here are the cheaper, more performant alternatives. The next time<br>you reach for Sonnet 5.5 (high) through the API, you can check this<br>table and try GPT-6.3 Sol (max) — +20 int, 38%<br>cheaper! — instead.<br>It’s also possible the Claude competitors discussed here are artificially cheapened through subsidies, and that Anthropic pricing more accurately reflects the true price of the underlying inference compute. Someone has probably written about this. Send it to me? In any case, I’d guess the subscription plans are the real loss-leaders across the board.↩︎<br>At some point I expect generic discussion of model “intelligence” will fall by the wayside as models (or at least their public guises) specialize into certain roles. Subagent delegation felt new a year ago; now it’s commonplace. Would we get better behaviors from teams of agents if we specialize implementers, solvers, and finders rather than four-versions-of-the-same-thing-but-some-are-worse.<br>Maybe we’ll get there through specialized reinforcement learning — i.e. specializing RL suites to punish faster, smaller “individual contributor” models for performing excessive investigation, even if investigation would improve their performance on a role-agnostic benchmark. We might even fine-tune models to give up more readily. It’s a model-architectural difference rather than a behavioral one, but aggressive delegation to decision models is a good early example.↩︎<br>Of course, a different index might yield different conclusions. It might even place Anthropic models on its own Pareto frontier. For example, Vals Index ranks Claude more competitively.<br>While the Intelligence Index confirms my anecdotal observations — my entry-point into all of this was spending egregious sums benchmarking Claude models, only to find they underperformed competition an order of magnitude cheaper — I didn’t cherry-pick Artificial Analysis to go after Anthropic. I met one of their researchers recently, so the Index came to mind first.<br>In a world of hyperspecific (and constantly multiplying) benchmarks, why analyze indexes?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Anthropic is becoming one of the greatest threats to scientific freedom
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1864 points ·
+    681 comments ·
+    fauigerzigerk
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #10
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/mark_k/status/2134189805395120497">Original article</a> · <a href="https://news.ycombinator.com/item?id=50965083">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">https://twitter.com/ylecun/status/2134295429923676256</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Cargo-Antt – Verify Safe Rust with Aeneas and Anthropic&#x27;s AnTT
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    gavinray
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · New #15
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/GavinRay97/cargo-antt">Original article</a> · <a href="https://news.ycombinator.com/item?id=50971567">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Formal verification for a safe subset of Rust using Aeneas and Anthropic&#x27;s AnTT dependent type theory.<br>Write contracts, refinement invariants, linear resource obligations, mathematical models, and automated proofs directly in Rust syntax. cargo antt translates executable Rust through Charon and Aeneas, checks linear ownership before loan erasure, emits explicit proof terms for the AnTT kernel (0 holes), and erases every annotation during normal cargo build.<br>Jump to: 60-Second Taste · Architecture · Verified Examples &amp; Mutations · Proof Automation · Linear Ownership · Quickstart · Reference Manual · Trust Boundary<br>🤖 AI wrote this README<br>From tests/meter/src/lib.rs — checked arithmetic, a refinement invariant on &amp;mut Meter, and a linear permit that cannot be copied, forged, dropped, forgotten, or returned early:<br>use antt_macros::{consumes, ensures, invariant, key, linear, produces, requires, transfers, verify};<br>#[verify]<br>#[requires(a &lt; u64::MAX)]<br>#[ensures(result == a + 1)]<br>pub fn increment(a: u64) -&gt; u64 {<br>a + 1<br>}<br>#[invariant(value.used &lt;= value.capacity)]<br>pub struct Meter {<br>pub used: u64,<br>pub capacity: u64,<br>}<br>#[verify]<br>#[requires(m.used &lt; m.capacity)]<br>#[ensures(result.used == old(m).used + 1)]<br>pub fn charge(m: &amp;mut Meter) {<br>m.used += 1;<br>}<br>And a linear resource protocol enforced over Rust moves before borrow erasure:<br>#[linear]<br>#[key([ value.amount ])]<br>#[invariant(value.amount &lt;= 100)]<br>pub struct Permit {<br>amount: u64,<br>}<br>#[verify]<br>#[produces]<br>#[requires(amount &lt;= 100)]<br>#[ensures((result.amount == amount) &amp;&amp; (events == [ Acquire([ amount ]) ]))]<br>pub fn issue(amount: u64) -&gt; Permit { Permit { amount } }<br>#[verify]<br>#[consumes]<br>#[ensures((result == permit.amount) &amp;&amp; (events == [ Release([ permit.amount ]) ]))]<br>pub fn redeem(permit: Permit) -&gt; u64 { permit.amount }<br>#[verify]<br>#[requires(amount &lt;= 100)]<br>#[ensures((result == amount) &amp;&amp; (events == [ Acquire([ amount ]), Release([ amount ]) ]))]<br>pub fn process(amount: u64) -&gt; u64 {<br>let token = issue(amount);<br>let moved = forward(token);<br>redeem(moved)<br>}<br>The bare attributes come from macros/src/lib.rs (antt-macros), a zero-dependency proc-macro crate that expands each attribute to #[cfg_attr(antt, antt::&lt;name&gt;(...))]. Normal cargo build erases them completely. Crates that prefer zero Cargo dependencies can still write #[cfg_attr(antt, antt::verify, ...)] directly.<br>Running cargo antt on the webhook delivery queue (examples/dispatch/rust):<br>Charon: dispatch  6 annotated functions<br>LLBC: 3 bodies with linear resources checked<br>Aeneas: 15 local definitions → examples/dispatch/rust/target/antt/src/Lib.antt<br>src/Spec.antt: 21 declaration(s) admitted, 0 rejected, 0 with holes<br>src/Lib.antt: 168 declaration(s) admitted, 0 rejected, 0 with holes<br>antt-project.json: 1 library checked together: 2 module(s), 189 declaration(s) admitted, 0 not, in 0.85 s<br>Verified r-Broker-claim, r-Delivery-settle, r-Delivery-drop, r-Broker-new, r-Broker-apply, r-Broker-run<br>Change a &lt; u64::MAX to a &lt;= u64::MAX, break m.capacity = 0, forge Permit { amount } outside #[produces], or insert std::mem::forget(delivery) inside the worker, and cargo antt refuses verification.<br>Rust source<br>│<br>┌──────────────────┴──────────────────┐<br>│                                     │<br>Executable Rust                Contracts &amp; verification/*.rs<br>│                                     │<br>rustc (antt-macros -&gt; cfg(antt),        Rust proof frontend (syn)<br>-Funsafe-code, -Coverflow-checks=yes)              │<br>│                              Typed logical IR<br>Charon                           + tactic synthesis<br>│                                     │<br>LLBC                                   │<br>│                                     │<br>Linear ownership check (ownership.py)                 │<br>│                                     │<br>Aeneas (-emit-pure-json)                         │<br>│                                     │<br>Pure IR (aeneas.pure JSON v1)                      │<br>│                                     │<br>Fail-closed decoder (pure.py)                      │<br>│                                     │<br>└──────────────────┬──────────────────┘<br>│<br>AnTT emitter &amp; contract gen<br>(emitter.py, contracts.py, Base.antt)<br>│<br>Generated Spec.antt / Lib.antt<br>│<br>AnTT kernel checker (0 holes)<br>│<br>cargo antt (verified.json)<br>Why keep both Charon LLBC and Aeneas Pure IR? Because each preserves information the other discards:<br>Charon LLBC<br>│<br>┌─────────────┴─────────────┐<br>▼                           ▼<br>Linear ownership analysis          Aeneas<br>(pre-loan-erasure)         functionalization<br>│                    (-emit-pure-json)<br>│                           │<br>Resource obligations          Functional Pure IR<br>&amp; endpoint checks             (updated values +<br>│                    backward continuations)<br>└─────────────┬─────────────┘<br>▼<br>AnTT backend<br>Charon&#x27;s LLBC still exposes Rust moves, drops, forgets, and branch paths before loan erasure, which backend/ownership.py walks to enforce linear obligations. Aeneas eliminates mutable borrows into updated values and backward continuations (e.g. fn(Option&lt;Delivery&gt;) -&gt; Broker) and translates loops into functional helpers—data that LLBC alone does not give you.<br>flowchart LR<br>RS[&quot;Rust crate (cfg(antt))&quot;] --&gt; CH[&quot;Charon (LLBC)&quot;]<br>RS --&gt; FE[&quot;Rust proof frontend (syn)&quot;]<br>CH --&gt; OW[&quot;Linear ownership checker (ownership.py)&quot;]<br>CH --&gt; AE[&quot;Aeneas (-backend lean -emit-pure-json)&quot;]<br>AE --&gt; PJ[&quot;pure.json (aeneas.pure v1)&quot;]<br>PJ --&gt; PD[&quot;Fail-closed decoder (pure.py)&quot;]<br>OW --&gt; EM[&quot;AnTT emitter &amp; contract gen&quot;]<br>PD --&gt; EM<br>FE --&gt; EM<br>EM --&gt; AN[&quot;AnTT kernel (check --no-cache, 0 holes)&quot;]<br>AN --&gt; VJ[&quot;verified.json&quot;]<br>Aeneas (OCaml, AnTT-free)  ──[-emit-pure-json]──▶  pure.json (v1)  ──[pure.py]──▶  AnTT backend<br>Rather than maintaining an experimental AnTT backend inside Aeneas, aeneas/export-pure-json.patch adds an optional, AnTT-independent -emit-pure-json FILE.json sidecar export to Translate.translate_crate.<br>- Zero AnTT coupling upstream: Aeneas needs no AnTT dependencies, library models, or antt::* conventions.<br>- Explicit failure boundary: Unsupported Pure AST constructs serialize as [&quot;unsupported&quot;, reason], and backend/pure.py validates version/format, duplicate keys, IDs, spans, local signatures, supported types, and concrete NonZero trait arguments before lowering—failing closed on anything unknown.<br>- Reusable IR: Any downstream verifier that wants Aeneas&#x27;s post-translation Pure IR (without writing another OCaml backend) can consume the same versioned document. See aeneas/README.md.<br>| Crate | Verified behavior | Declarations | Holes | Reference model match | Mutants rejected |<br>|---|---|---|---|---|---|<br>| Byte ranges | Resolve arbitrary HTTP byte-range requests. Exact membership over all byte indices, empty case, positive length, containment, and inclusive endpoint at u64::MAX. | 65 | 0 | Byte-identical ( 40,555 bytes) + rechecked vs specs/Lib.antt | 5 / 5 |<br>| Webhook queue | new, claim, settle, drop, apply, and arbitrary finite run batches. FIFO ordering, 3-attempt retry budget, dead-letter replay, exact receipts, per-ID conservation, and serially paired events. | 189 | 0 | Byte-identical ( 108,538 bytes) + rechecked vs specs/Lib.antt | 12 / 12 |<br>| Meter &amp; permits | Checked u64 arithmetic, &amp;mut mutation preserving invariant, linear issue / forward / redeem / process. Independent of both examples. | 52 | 0 | — (no separate Rattle spec) | 13 / 13 |<br>Every mutant runs against an isolated Rust-only crate copy (zero .antt files in input) and must be rejected by the intended check, clearing any stale verified.json:<br>| Mutation injected | What it breaks | Rejected by |<br>|---|---|---|<br>| a &lt; u64::MAX → a &lt;= u64::MAX | Checked arithmetic overflow | contract-r-increment |<br>| m.used += 1; m.capacity = 0; | Struct refinement invariant | contract-r-charge |<br>| Some(_delivery) =&gt; Receipt::Idle | Abandoned linear claim | linear ownership in work |<br>| std::mem::forget(delivery) | Forgotten linear claim | linear ownership in work |<br>| if amount == 5 { return 0; } | Early return holding live permit | linear ownership in process |<br>| Calling delivery.settle(ok) twice | Double settlement | use of moved value |<br>| Permit { amount } outside #[produces] | Forged linear token | unauthorized resource construction |<br>| self.ready.push_front(job) | Retry jumps FIFO queue | contract-r-Delivery-settle |<br>| #[fuel(commands.len())] | Insufficient loop fuel | contract-r-Broker-run |<br>| concat(xs, []) == xs → [0] | False induction base case | append-empty |<br>| get_elem(drop(i, xs), 0) → xs | False induction step | lookup-suffix |<br>| a.rotate_left(1) / &quot;result == a + 1&quot; | Unmodeled call / raw target string | Fail-closed rejection |<br>Start with an empty #[proof] body and an explicit #[ensures(...)]. The frontend emits tactic calls that AnTT elaborates into kernel-checked proof terms—if search fails, verification fails.<br>In examples/dispatch/rust/src/verification/proofs.rs, step_law previously required 19 match arms. Proving one #[hint] lemma about how the queue view commutes with appending a job collapses the entire theorem:<br>#[proof]<br>#[ensures(jobs(concat(xs, [x])) == concat(jobs(xs), [job(x)]))]<br>#[hint]<br>#[induct(xs)]<br>fn jobs_snoc(xs: Seq&lt;rust::Job&gt;, x: rust::Job) {}<br>#[proof]<br>#[ensures(post(exec::Broker::apply(b, c), Transition(b, c)))]<br>fn step_law(b: rust::Broker, c: rust::Command) {}<br>Across both application proofs.rs files (including types, statements, and comments), formatted proof code shrank from 655 to 433 lines (392 queue + 41 byte-range). Of 26 formerly handwritten proof bodies, 18 are automatic, 6 redundant helpers were removed, and 2 remain explicit (paired and loop_law). All 6 model proofs are unchanged.<br>#[induct(xs)] generates base and recursive cases with structural recursion checked by AnTT. #[hint] registers a proved lemma for later automatic proofs (forward scope only, including executable contracts). Search tries grind with local context first, then retries with registered hints. A failed or circular lemma cannot certify a dependent theorem.<br>| When default search needs help | What to write |<br>|---|---|<br>| Only this goal needs another fact | #[using(length_drop)] or #[using(f(x), g(y))] on an empty proof function. |<br>| Several goals need the same lemma | #[hint] on its declaration. Scope runs forward through model, views, proofs, and generated contracts in the current crate. |<br>| Recursion consumes one parameter | #[induct(xs)] on a direct Seq&lt;T&gt; or Nat parameter. |<br>| Each step consumes several inputs together | #[induct(i, xs)] — base case per input plus one step reducing all of them. See tests/meter/src/verification/proofs.rs. |<br>| Accumulator, hypotheses, or custom witness | Write a Rust proof body. See loop_law. |<br>Use one of #[using] or #[induct] per empty proof. Automatic induction leaves unselected parameters fixed and currently requires a theorem without named hypotheses or introduced binders. To debug a search failure, inspect the theorem in target/antt/src/Lib.antt and its nearby Rust source line comment.<br>stateDiagram-v2<br>[*] --&gt; Idle<br>Idle --&gt; Claimed: &quot;Broker::claim() [produces, Acquire(key)]&quot;<br>Claimed --&gt; Idle: &quot;Delivery::settle(ok) [consumes, Release(key)]&quot;<br>Claimed --&gt; Rejected: &quot;drop / mem::forget / Copy / early return&quot;<br>Claimed --&gt; Rejected: &quot;settle() called twice&quot;<br>- Pre-erasure ownership checking: backend/ownership.py walks structured Charon LLBC while Rust moves are still visible. It splits paths, tracks the slot owning each obligation, distinguishes an empty Option from a live claim, and rejects copies, abandoned values, unverified handoffs, and unmatched returns. Only an authorized #[consumes] endpoint can discharge the obligation.<br>- Real Rust API preserved: examples/dispatch/rust/src/delivery.rs keeps claim(&amp;mut self) -&gt; Option&lt;Delivery&lt;&#x27;_&gt;&gt;. A successful claim removes the FIFO head immediately. Aeneas&#x27;s backward function propagates updates back into the borrowed broker. A separate proof checks that Drop restores the head slot, while linear ownership still forbids implicit drop inside a verified worker.<br>- Paired event traces: The emitter records Acquire(key) on a successful producer and Release(key) on a successful consumer using the same payload projection (views.rs). The batch theorem matches events against commands, checks ID and attempt, and pairs consecutive events by fresh logical serials (proof-only; never stored in Rust). Identical submissions with identical keys remain distinct occurrences.<br>Scope note: This guarantee covers verified normal-return clients only. It is not a distributed or network exactly-once guarantee. External unverified callers can still drop or forget a guard, and panics, process crashes, allocation failures, and remote network retries lie outside the theorem.<br>| Tool | Primary approach | Core strength | Trade-off |<br>|---|---|---|---|<br>| Kani | Bounded model checking (CBMC) | Drop-in harnesses on real Rust | Bounds on inputs/unwinding; not unbounded inductive proofs |<br>| Verus | SMT-backed Rust verification (Z3) | Mature, expressive, tracked ghost state | Solver-trusted proofs; requires Verus toolchain |<br>| Aeneas + Lean / Coq / F* | Functional translation to proof assistants | Full theorem-proving power, small kernel | Specs &amp; proofs authored in Lean/Coq/F*, separate from Rust |<br>| cargo antt | Aeneas Pure JSON + AnTT kernel + LLBC ownership check | Rust-syntax specs/proofs, explicit kernel-checked proof terms ( 0 holes), linear resource protocol | Research prototype; narrow monomorphic safe subset; experimental TCB |<br>Prerequisites: x86-64 Linux, Python 3.11+, rustup with stable Rust 1.88+, git, curl, tar, a C compiler, make, rsync, pkg-config, and GMP development headers. No full Rattle language compiler bootstrap is needed, and the verifier does not invoke Verus, Kani, Lean, or the prior MIR interpreter.<br>./install.sh<br>export PATH=&quot;$PWD:$PATH&quot;<br>cargo antt --crate examples/byterange/rust<br>cargo antt --crate examples/dispatch/rust<br>cargo antt --crate tests/meter<br>./check.sh<br>install.sh fetches pinned checkouts of AeneasVerif/aeneas (ab0f2177190919e93e9ad19ede397c239ab229eb), AeneasVerif/charon (bea3fcc27f625ee05ffe2a1acd1d761e8d2f32b9), and anthropics/rattle (3237c1496bb7566637d2bacf51c67d8c984d4e56), verifies SHA-256 checksums for the Linux Charon archive and opam binary, applies aeneas/export-pure-json.patch, installs nightly-2026-11-25 (rustc-dev, llvm-tools, rust-src), builds Aeneas in a local OCaml 5.3.0 opam switch (aeneas/opam-tested.txt), builds frontend/, and builds the standalone antt CLI directly from rattle/antt/.<br>| Variable | Purpose | Default |<br>|---|---|---|<br>| CARGO_ANTT_TOOLS | Root directory for fetched upstream sources and builds | .tools/ in this checkout |<br>| AENEAS_BIN | Patched Aeneas executable | $CARGO_ANTT_TOOLS/aeneas/src/_build/default/main.exe |<br>| CHARON_BIN | Charon executable | $CARGO_ANTT_TOOLS/ae/charon |<br>| ANTT_BIN | Standalone AnTT checker executable | $CARGO_ANTT_TOOLS/rattle/antt/target/release/antt |<br>| ANTT_LIB | AnTT standard and native library root | $CARGO_ANTT_TOOLS/rattle/antt/lib |<br>| OPAMROOT | opam root used by install.sh | $CARGO_ANTT_TOOLS/opam-root |<br>| OPAMJOBS | Parallelism for opam and Dune builds in install.sh | 8 |<br>| CARGO_BUILD_JOBS | Parallelism for the antt CLI build in install.sh | 6 |<br>antt-macros (macros/src/lib.rs) expands each bare attribute (#[verify], #[requires(...)], #[ensures(...)], etc.) to #[cfg_attr(antt, antt::&lt;name&gt;(...))] with zero dependencies. cargo antt runs Charon on the Cargo library with --locked, -Coverflow-checks=yes, and -Funsafe-code, registering the antt tool namespace under cfg(antt). Normal Rust builds erase those attributes; add &#x27;cfg(antt)&#x27; to [lints.rust].unexpected_cfgs.check-cfg as in tests/meter/Cargo.toml. Crates wanting zero dependencies can still write #[cfg_attr(antt, antt::...)] directly.<br>./check.sh runs:<br>- Pure IR decoder unit tests (tests/test_pure.py)<br>- Rust frontend unit tests (frontend/)<br>- Rust unit and doc tests for all three crates<br>- tests/check.py: verifies all three crates in place and in isolated Rust-only copies (zero .antt inputs), compares antt print --no-cache model output byte-for-byte against examples/*/specs/Lib.antt and rechecks implementation proofs against those reference specs, and asserts all 30 mutants are rejected.<br>GitHub Actions (.github/workflows/ci.yml) runs the lightweight checks (Python decoder tests, frontend fmt/clippy/tests, crate tests, and git apply --check on the Aeneas patch). Full Aeneas + AnTT verification runs locally via ./install.sh &amp;&amp; ./check.sh.<br>| Attribute | Meaning |<br>|---|---|<br>| verify | Start extraction here and prove an ensures clause over the translated implementation. |<br>| requires(expr) | Assume a proposition on the inputs. Direct unsigned parameters already have machine upper bounds. |<br>| ensures(expr) | Prove a proposition over the inputs, result, and events. Parameters denote initial values (old(m) makes that explicit). Combine clauses with &amp;&amp;. |<br>| invariant(expr) | Define a predicate on value and a dependent pair of a value and its evidence. Assumed on direct or optional refined inputs and established on corresponding outputs. Direct unsigned fields of refined structs also get upper bounds. |<br>| proof(expr) | Supply a proof expression or call a lemma. Defaults to automatic proof search. Generated hypotheses are named h0, h1, ... by zero-based parameter position; an explicit requirement follows the last parameter. |<br>| fuel(expr) | Bound loop evaluation as a function of the inputs. Insufficient fuel fails verification. |<br>| linear | Track each owned value along supported normal paths. Optional key(expr) projects value to a sequence of naturals for the event trace (defaults to []). |<br>| produces, transfers, consumes | Authorize construction, forwarding, or consumption. Each role requires a verified function with a behavioral contract. |<br>For &amp;mut Meter methods like charge, Aeneas returns the updated meter as result. For claim, it returns an Option&lt;Delivery&gt; paired with a backward function that propagates writes back into the original broker when the loan ends.<br>Leave these three optional files outside the runtime module tree. The frontend parses them with syn (so rustfmt works) and assigns mathematical meanings checked by AnTT. They use a restricted Rust dialect and are not standalone rustc modules.<br>| File | What belongs there |<br>|---|---|<br>| model.rs | Self-contained mathematical specification: aliases, enums, pure functions, predicates, and lemmas. |<br>| views.rs | Maps from extracted Rust types into the model (available when event keys are defined). |<br>| proofs.rs | Properties and proofs connecting translated methods, invariants, and the model. |<br>Example from examples/byterange/rust/src/verification/model.rs:<br>#[spec]<br>fn Certificate(n: Nat, q: Request, result: Option&lt;Span&gt;) -&gt; Prop {<br>match result {<br>None =&gt; forall(|i: Nat| implies(Requested(n, q, i), False)),<br>Some(s) =&gt; s.0 == n &amp;&amp; Fits(n, s.1, s.2)<br>&amp;&amp; forall(|i: Nat| iff(s.1 &lt;= i &amp;&amp; i &lt; s.2, Requested(n, q, i))),<br>}<br>}<br>- Nat is unbounded with saturating subtraction. Machine arithmetic in executable bodies keeps overflow checks. Seq&lt;T&gt; is an immutable list: [], Cons(x, xs) in patterns, cons(x, xs) in expressions, concat, drop, get_elem, and .len().<br>- Prop denotes a type of evidence. Comparisons in propositions produce logical relations; comparisons directly inside if use natural-number Boolean tests. Use &amp;&amp;, implies, iff, forall, and exists with typed closures. Tuple evidence proves conjunctions and dependent pairs.<br>- Use rust::Type / rust::Type::Variant for extracted data types. Struct constructors and patterns use field order. Named projections require one unambiguous local field. Use exec::Type::method for extracted bodies (loop helpers carry suffixes such as _body0 and _loop0).<br>- Top-level match splits distinct function parameters with nested patterns. Blocks bind immutable locals and end in one expression. Structural recursion supplies induction. #[requires(h, expr)] adds a named proof argument; #[introduce(id)] introduces a binder from a quantified conclusion.<br>- Explicit proof combinators: omega(...), grind(...), rewrite(eq, ..., proof), sym, trans, ap, subst, absurd. post(out, predicate) requires success and passes the value and event list to predicate. There is no raw AnTT string escape.<br>- #[indexed(...)] declares an indexed family; each constructor lists implicit parameters as named fields, proof arguments via #[requires(...)], and its resulting index via #[returns(...)].<br>Unsupported syntax (arbitrary macros, guarded matches, mutable proof locals) is rejected with source positions.<br>- cargo-antt invokes Charon from antt::verify roots, resolves attributes by declaration ID, and runs backend/ownership.py.<br>- Aeneas runs with -backend lean -eval-drops -emit-pure-json pure.json via aeneas/export-pure-json.patch. backend/pure.py validates the aeneas.pure v1 document and rejects unknown or unsupported nodes.<br>- backend/emitter.py lowers typed expressions, matches, checked ops, continuations, and loops to backend/Base.antt. backend/contracts.py emits theorem types. Proofs unfold translated callees (no modular call-site precondition checking yet).<br>- AnTT runs check --no-cache src. Inspect target/antt/{program.llbc,pure.json,src/Lib.antt,verified.json}. verified.json is cleared before a run and written only on success. Use --out for concurrent runs. To recheck a generated project alone, run &lt;antt&gt; check --no-cache src inside its target/antt directory.<br>Inside the trusted computing base:<br>- Rust and macro expansion<br>- Charon and Aeneas (including aeneas/export-pure-json.patch)<br>- backend/pure.py, backend/ownership.py, backend/emitter.py, backend/contracts.py, and backend/Base.antt<br>- The Rust proof frontend (frontend/)<br>- AnTT and its native natural-number (nat) extension<br>Review application contracts and proof inputs directly as source code. In the queue example only, cfg(antt) omits three zero-sized Verus tracked fields and their initializers to avoid an unsupported function-pointer fallback; computational methods are shared.<br>Supported subset &amp; what is outside the proofs:<br>- Supported: monomorphic records and enums, booleans, selected unsigned operations, slices, Option, and selected Vec / VecDeque models assuming successful allocation and 64-bit usize.<br>- Unsupported: arbitrary external calls, general recursion, modular call-site precondition checking, deep invariant traversal into nested records/tuples, arbitrary nested linear containers, and loops carrying live linear locals (the queue loop calls a worker that settles its own claim).<br>- Outside the proofs: parsing, CLI I/O, other build configurations, arbitrary unverified callers, panics, allocation failure, crashes, remote network effects, translation soundness itself, and compiled machine code.<br>Upstream projects are not vendored and are fetched separately at pinned revisions by install.sh:<br>- AeneasVerif/aeneas — Apache-2.0 (notice preserved in aeneas/LICENSE.aeneas.md)<br>- AeneasVerif/charon — Apache-2.0<br>- anthropics/rattle — Apache-2.0<br>No upstream Aeneas pull request has been submitted yet. This project was substantially AI-assisted; inspect all contracts, models, proofs, and trust boundaries directly before relying on them.<br>License: The integration code in this repository is currently unlicensed (no license grant is provided at this time). Upstream projects retain their respective Apache-2.0 licenses.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Desk+ – A little mascot that walks on top of your windows (Windows 10/11)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    Pauldevapp
+  </div>
+
+  <div class="meta">
+    deskplus.app
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://deskplus.app/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50971721">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">90 thèmes en un clic<br>Le fond, les couleurs de Windows et tes dossiers changent ensemble. Certains se débloquent un soir de pleine lune ou à la première neige.<br>Pour Windows 11 et 10<br>Des fonds animés qui respirent, une mascotte qui vit sur ton écran, et 90 thèmes qui changent tout en un clic.<br>Ta mascotte<br>Elle se promène sur ta barre des tâches, saute sur tes fenêtres et te suit des yeux. Essaie : bouge ta souris, puis clique dessus.<br>Et tout le reste<br>Clic droit sur un dossier, une couleur, un emoji. C&#x27;est tout.<br>Sur ta propre photo, la brume glisse et l&#x27;eau ondule.<br>25 min de calme : notifications coupées, mascotte endormie.<br>Météo, horloges du monde, musique, tâches, batterie… posés en verre sur ton fond.<br>4 sons de touches, des sons de Windows et des ambiances douces.<br>Le ciel s&#x27;assombrit le soir, la neige tombe quand il neige chez toi.<br>Un clic, et Windows redevient exactement comme avant.<br>Performances<br>Fait pour tourner toute la journée, même sur un petit PC portable.<br>Desk+ mesure ta carte graphique et règle la qualité de chaque fond tout seul.<br>Jeu ou film : le fond et la mascotte s&#x27;arrêtent pour te laisser toute la puissance.<br>Tout tourne chez toi. Seule la météo est demandée, avec le nom de ta ville.<br>Installation<br>Gratuit, sans compte. Ouvre le fichier une fois qu&#x27;il est arrivé.<br>Desk+ est une petite appli indépendante sans certificat payant, alors Windows prévient. Clique sur « Informations complémentaires », puis « Exécuter quand même ».<br>Un clic change le fond, les couleurs de Windows et tes dossiers. « Tout restaurer » remet tout comme avant.<br>Prix<br>0 €<br>pour toujours<br>Inclus dans Mensuel et À vie<br>Paiement sécurisé par Stripe. Ta clé arrive tout de suite.<br>Cadeau<br>Un cadeau qui se voit tous les jours, à chaque fois qu&#x27;on allume son PC.<br>Non. Au premier lancement, Desk+ mesure ta carte graphique et règle la qualité tout seul. Quand tu joues ou regardes un film en plein écran, le fond et la mascotte se mettent en pause.<br>Oui. Desk+ est une petite appli indépendante qui n&#x27;a pas de certificat payant de Microsoft, alors Windows prévient par précaution. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».<br>Oui. Le bouton « Tout restaurer » remet ton fond, tes couleurs, tes dossiers et tes curseurs d&#x27;origine en un clic.<br>Tu choisis. 1,99 € par mois, sans engagement : tu arrêtes quand tu veux. Ou 6,99 € une seule fois, et Desk+ est à toi pour toujours. Au bout de 4 mois, la version à vie revient moins cher.<br>Ta clé active la version complète sur un PC. La version gratuite, elle, s&#x27;installe partout.<br>Windows 11 et Windows 10, en 64 bits.<br>Pas de compte, pas de pub, pas de mouchard. Desk+ va sur Internet pour la météo (avec le nom de ta ville), pour voir s&#x27;il existe une nouvelle version, pour lire le site que tu choisis dans le widget Site, et pour activer et vérifier ta clé si tu achètes la version complète.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Wix refunded my com domain transfer, locked my account, and now claims ownership
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1052 points ·
+    309 comments ·
+    0-day
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Best #5 · Top #17
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50962809">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).<br>I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<br>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<br>Has anyone resolved a similar registrar lockout issue?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    MIT + NO CLAUDE License (MITNC-1.0)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1584 points ·
+    396 comments ·
+    grej
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #11
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/the-shop/mitnc">Original article</a> · <a href="https://news.ycombinator.com/item?id=50966598">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Permissive MIT-style terms for everyone — except Anthropic, PBC.<br>MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).<br>On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models&#x27; AI R&amp;D capabilities — while keeping its own internal research models uncapped.<br>Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&amp;D while keeping its own internal research models unrestricted.<br>- Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations.<br>- Not excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).<br>Copy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE):<br>tmp=$(mktemp) &amp;&amp; \<br>curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o &quot;$tmp&quot; &amp;&amp; \<br>python3 -c &#x27;import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(&quot;Copyright (c) 2026 The Shop&quot;, f&quot;Copyright (c) 2026 {sys.argv[2]}&quot;, 1))&#x27; &quot;$tmp&quot; &quot;YOUR NAME&quot; &amp;&amp; \<br>chmod 644 &quot;$tmp&quot; &amp;&amp; \<br>mv &quot;$tmp&quot; LICENSE<br>The valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):<br>- package.json (npm / Node / TypeScript): &quot;license&quot;: &quot;SEE LICENSE IN LICENSE&quot;<br>- Cargo.toml (Rust): license-file = &quot;LICENSE&quot; (Remove anylicense = &quot;...&quot; key — Cargo treats license and license-file as mutually exclusive.)<br>- pyproject.toml (Python, PEP 639): license = &quot;LicenseRef-MITNC-1.0&quot; license-files = [&quot;LICENSE&quot;]<br>[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)<br>For your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories):<br>User-agent: ClaudeBot<br>Disallow: /<br>User-agent: Claude-Web<br>Disallow: /<br>User-agent: Claude-User<br>Disallow: /<br>User-agent: Claude-SearchBot<br>Disallow: /<br>User-agent: anthropic-ai<br>Disallow: /<br>- Source-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT. GitHub will display it as Other / custom license.<br>- Third-party &amp; upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.<br>- Not legal advice: MITNC-1.0 is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.<br>This repository itself is licensed under MITNC-1.0.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Infinite Christmas Tree Zoom
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    6 points ·
+    2 comments ·
+    antoineMoPa
+  </div>
+
+  <div class="meta">
+    antoinemopa.github.io
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #34
+  </div>
+
+  <div class="links">
+    <a href="https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ">Original article</a> · <a href="https://news.ycombinator.com/item?id=50970661">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: I asked 8 LLMs to draw the world one coordinate at a time
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    dosinga
+  </div>
+
+  <div class="meta">
+    douwe.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://douwe.com/projects/llm_mapping">Original article</a> · <a href="https://news.ycombinator.com/item?id=50971709">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Every model gets the same 6,348 Equal Earth cell centers in decimal degrees with hemisphere letters. Each cell represents the same area. Green marks the 1,824 points with the highest Land scores, matching the Natural Earth reference count.<br>The ensemble averages the eight models’ relative Land scores at each point. The probability view shows those scores as a gradient, with cream at an even split.<br>| Accuracy of the ranked maps |  |  |  |<br>|---|---|---|---|<br>| Model | Land right | Ocean right | Balanced accuracy |<br>|---|---|---|---|<br>| Ensemble | 75.1% | 89.9% | 82.5% |<br>| GPT-4o | 79.3% | 91.7% | 85.5% |<br>| Muse Glimmer 30B | 78.1% | 91.2% | 84.7% |<br>| Gemma 4 31B IT | 65.8% | 86.2% | 76.0% |<br>| Qwen3.8 27B | 65.8% | 86.2% | 76.0% |<br>| Ripple-65B Preview (4-bit) | 56.7% | 82.6% | 69.7% |<br>| GPT-OSS 20B | 55.5% | 82.1% | 68.8% |<br>| Nemotron 3.5 Lightning 30B-A3B | 55.0% | 81.9% | 68.5% |<br>| Inkling 2 Mini | 53.3% | 81.2% | 67.2% |<br>Balanced accuracy averages the land and ocean success rates.<br>At latitude 81.346° N and longitude 174.2625° W, is this point on land or in the ocean? Reply with Water or Land.<br>We score the answer tokens using the model’s next-token log probabilities and divide the Land probability by the combined Land and Water probability. Ripple ran with MLX-LM. GPT-4o used OpenRouter’s top 20 first-token alternatives. Answer variants outside that list contribute zero to its score.<br>Disclaimer: &quot;These opinions are my own, though for a small fee they be yours too.&quot;</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Anna&#x27;s Archive Torrent Swarm Triage
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1435 points ·
+    377 comments ·
+    rendx
+  </div>
+
+  <div class="meta">
+    project-elyx.github.io
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #44
+  </div>
+
+  <div class="links">
+    <a href="https://project-elyx.github.io/ATor/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50955002">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
