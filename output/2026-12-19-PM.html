@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-19 PM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-19 PM · Generated 2026-12-19 23:05 CST</div><div class="issue-sub">Stories 10 · Full 5</div><div class="issue-sub">Sources: github.com, mistral.ai, mlnews.fyi, news.ycombinator.com, openmedia.org, project-elyx.github.io, tadaima.bearblog.dev, thedailyeconomy.org</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Wix refunded my com domain transfer, locked my account, and now claims ownership
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    587 points ·
+    166 comments ·
+    0-day
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #2 · Best #16
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50962809">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).<br>I filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<br>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<br>Has anyone resolved a similar registrar lockout issue?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    369 points ·
+    106 comments ·
+    V3sr
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #17 · Best #27
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/V3sr/chonk.cpp">Original article</a> · <a href="https://news.ycombinator.com/item?id=50956530">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">CUDA extensions for running sparse mixture-of-experts models with llama.cpp when the weights exceed GPU memory.<br>On an RTX 3090 with 24 GB of VRAM, chonk.cpp decodes NemoChonk-Nano-95B-A7B (49.7 GiB on disk) at 108.2 tokens/s on diverse 4,096-token prose prompts and 119.3 tokens/s on warm short-code prompts.<br>The runtime caches frequently used experts in VRAM, overlaps PCIe expert fills with computation, and uses speculative decoding (MTP-2) with compact recurrent-state rollback.<br>Installation | Hardware Requirements | Single-GPU Benchmarks | Controlled Speedups | Quality &amp; Fidelity | Concurrent Serving | Linux Source Build<br>Prebuilt CUDA 12.8 and Vulkan binaries with SHA256SUMS.txt verification and staged upgrade rollback (Python 3 and model weights are separate prerequisites; latest release: v1.2.0):<br>Linux:<br>curl -fsSL https://raw.githubusercontent.com/V3sr/chonk.cpp/main/scripts/install.sh | bash<br>Windows (PowerShell):<br>irm https://raw.githubusercontent.com/V3sr/chonk.cpp/main/scripts/install.ps1 | iex<br>Run with chonk_launch.py (auto-detects GPU VRAM tier, OS headroom, CPU cores, and GGUF architecture):<br>chonk --model /path/to/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4.gguf \<br>--draft /path/to/mtp-NemoChonk-Nano-Q3Kout-Q2Kexp.gguf<br>- Weights: NemoChonk-Nano-95B Q8_0-MXFP4 + MTP-2 draft (49.72 GiB target, 1.80 GiB draft).<br>- Linux source build: ./scripts/build_linux_cuda.sh --v1.2 (see docs/LINUX.md).<br>- Google Colab G4 (96 GB RTX PRO 6000): (setup notes)<br>| GPU VRAM Tier | Execution Mode | Recommended Host RAM | Notes |<br>|---|---|---|---|<br>| 12 GB (RTX 3060) | GPU expert cache + host RAM offload | 64 GB+ | 8K context |<br>| 16 GB (RTX A4000) | GPU expert cache + host RAM offload | 64 GB+ | 16K context |<br>| 24 GB (RTX 3090 / 4090) | GPU expert cache + host RAM offload | 64 GB+ | 16K–32K context |<br>| 32 GB (RTX 5090) | GPU expert cache + host RAM offload | 64 GB+ | 16K–32K context |<br>| 48 GB (RTX A6000) | GPU expert cache + host RAM offload | 64 GB+ | 16K–32K context |<br>| 96 GB (RTX PRO 6000 Max-Q) | Fully VRAM-resident | 32 GB+ | Full model in VRAM |<br>Measured on NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4 + mtp-NemoChonk-Nano-Q3Kout-Q2Kexp (q8_0 KV cache, --temp 0 --seed 35028). The six PCIe-offloaded Linux runs used commit 72aae5a0 (v1.1, 8K context on 12 GB, 16K context on 16–48 GB, separate cloud hosts with 252–1,008 GiB host RAM):<br>| GPU (VRAM) | Diverse 4K Decode | Warm Short Code | Repeated 4K Decode | Diverse 4K Prefill | Receipt |<br>|---|---|---|---|---|---|<br>| RTX 3060 (12 GB) | 18.3 tok/s | 19.2 tok/s | 21.0 tok/s | 389 tok/s | receipt |<br>| RTX A4000 (16 GB) | 54.4 tok/s | 64.3 tok/s | 67.1 tok/s | 1,185 tok/s | receipt |<br>| RTX 3090 (24 GB) | 108.2 tok/s | 119.3 tok/s | 121.2 tok/s | 1,661 tok/s | receipt |<br>| RTX 4090 (24 GB) | 112.2 tok/s | 134.3 tok/s | 150.7 tok/s | 2,187 tok/s | receipt |<br>| RTX 5090 (32 GB) | 122.0 tok/s | 171.4 tok/s | 170.8 tok/s | 1,883 tok/s | receipt |<br>| RTX A6000 (48 GB) | 132.1 tok/s | 127.3 tok/s | 136.0 tok/s | 2,044 tok/s | receipt |<br>| RTX PRO 6000 Max-Q (96 GB) | — | 266.3 tok/s (260.8 cold) | — | — | receipt |<br>From rtx3090_v2_release_matrix_receipt.json (Q8_0-MXFP4, 128 output tokens, prompt cache off):<br>| Context / Input Tokens | Stock llama.cpp (Prefill / Decode) | chonk v1 (Prefill / Decode) | chonk v1.1 (Prefill / Decode) | v1 → v1.1 Prefill | v1.1 vs Stock Decode |<br>|---|---|---|---|---|---|<br>| 4K / 3,806 | 764.3 / 37.2 tok/s | 424.4 / 90.2 tok/s | 1,532.8 / 91.3 tok/s | 3.61× | 2.45× |<br>| 16K / 16,128 | 864.9 / 34.8 tok/s | 392.1 / 72.4 tok/s | 1,638.5 / 79.4 tok/s | 4.18× | 2.28× |<br>| 32K / 32,512 | 852.2 / 35.1 tok/s | 412.5 / 67.6 tok/s | 1,625.4 / 79.3 tok/s | 3.94× | 2.26× |<br>Pinned upstream llama.cpp (80ca635e) includes --moe-cache-fit. All four configurations on the same host (A4000 A/B receipt):<br>| Configuration | Cold Decode | Warm Decode | vs -cmoe | vs Fitted Stock | Token Parity vs Fitted Stock |<br>|---|---|---|---|---|---|<br>| chonk.cpp (prefetch off) | 115.9 tok/s | 131.9 tok/s | 4.39× | +5.2% | 6/6 exact tokens |<br>| Stock --moe-cache-fit | 111.5 tok/s | 125.4 tok/s | 4.17× | 1.00× | Baseline |<br>| Stock manual split ( -ot) | 42.9 tok/s | 50.4 tok/s | 1.68× | — | — |<br>| Stock llama.cpp (-cmoe) | 23.2 tok/s | 30.1 tok/s | 1.00× | — | — |<br>With generalized prefetch enabled (LLAMA_CHONK_MOE_PREFETCH=1), a follow-up A4000 verification reached 137.4 tok/s warm with 6/6 exact token parity across both drafting and non-drafting runs (parity receipt). Prefetch remains opt-in outside NemoChonk by default (--experimental-prefetch).<br>- LiveCodeBench v6 (175 coding problems, PRO 6000, 32K context): 89.1% (156/175 passed; receipt)<br>- GPQA Diamond (198 graduate science questions, PRO 6000, 16K cap): 82.3% (163/198, including 22 answers truncated at the 16K cap; receipt)<br>- WikiText-2 Fidelity (RTX 3090 vs BF16-MXFP4 reference, dual KLD receipt):<br>- BF16-MXFP4 reference: 5.736 PPL<br>- Q8_0-MXFP4: 5.746 PPL (+0.17%), 0.00211 mean KLD, 98.1% same top-1<br>- Q6_K-MXFP4: 5.751 PPL (+0.26%), 0.00475 mean KLD, 96.9% same top-1<br>On a single 24 GB RTX 3090 running NemoChonk-Nano-95B (Q8_0-MXFP4, 128 output tokens per request), concurrent batching amortizes PCIe expert transfers from 161.5 MiB/tok down to 47.8 MiB/tok (receipt):<br>| Concurrent Requests | Wall-Clock Aggregate | Cache Hit Rate | PCIe Traffic |<br>|---|---|---|---|<br>| 1 | 51.7 tok/s | 80.4% | 161.5 MiB/tok |<br>| 2 | 79.4 tok/s | 83.3% | 119.4 MiB/tok |<br>| 4 | 136.0 tok/s | 87.3% | 74.7 MiB/tok |<br>| 8 | 209.1 tok/s | 87.8% | 47.8 MiB/tok |<br>(Wall-clock aggregate = total output tokens divided by elapsed time, including prompt processing.)<br>chonk.cpp builds on pinned upstream llama.cpp (80ca635e13fe0baadbb82861e5937b0400ce7ba2) with three modular patches:<br>- Core MoE Cache &amp; Overlap (release_bundle/chonk-v1.1.patch): router-ahead PCIe expert prefetch overlapped with mixer/shared FFN computation, selective/borrowed prefill streaming, and compact 24 MiB GDP3 recurrent-state rollback for MTP-2.<br>- Multi-Model Prefetch (patches/chonk-v2-broadening.patch): extends deferred expert prefetch (LLAMA_CHONK_MOE_PREFETCH) beyond NemoChonk.<br>- CUDA Cache Overlap &amp; Lookahead (patches/chonk-v2-sniper-strikes.patch): opt-in per-bank split-join synchronization, prefill lookahead prestaging, and CUDA graph cache sizing (--experimental-sniper).<br>Dense models remain unaffected; all optimizations activate automatically on sparse MoE architectures when weights exceed VRAM.<br>Recorded v1 terminal trace replay (1.0× real-time, RTX 3090)<br>Recorded from docs/traces/demo_capture_trace.json (chonk.cpp v1 on Windows RTX 3090, 768 output tokens in 7.61s = 100.78 tok/s eval, prefill 10.21s / 4,123 tokens omitted). Reproducible via python scripts/render_realtime_trace_video.py.<br>MIT (matching upstream llama.cpp).</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Mistral 5 Nano and Flash
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1664 points ·
+    392 comments ·
+    terramex
+  </div>
+
+  <div class="meta">
+    mistral.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #50
+  </div>
+
+  <div class="links">
+    <a href="https://mistral.ai/news/mistral-5/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50940325">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Thinking<br>Summary<br>Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.<br>Introducing the NemoChonks<br>Worth the weight.<br>We are announcing the preview of the Mistral 5 family of models, very officially, the NemoChonks. Mistral 5 Nano and Mistral 5 Flash are pound-for-pound (weight-for-weight?) the best open models ever released. They were developed in close partnership with NVIDIA and the Nemotron Coalition.<br>Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active). Nano delivers more intelligence per dollar than any open model today, available for you to run on a single NVIDIA Hopper GPU, or consume via our API. Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks. Three years ago Mistral 7B proved that a small model could punch well above its weight; Nano is its proud heir.<br>Mistral 5 Flash is even smarter and matches the performance of the latest models from DeepSeek, GLM, and Qwen at a significantly smaller size of 422B (24B active), putting Europe and the US ahead of or at least toe-to-toe with China at the open frontier. With a score of 40.4 on the AA Intelligence Index, it delivers the best balance of frontier intelligence, speed, cost, and trust for 90% of AI workloads, clearly outperforming every US-built open-weight model while being significantly smaller.<br>These are preview releases; more improvement coming soon.<br>Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.<br>Raising the bar, pound for pound<br>The current leaders in general intelligence are behemoths at sizes over 1 trillion parameters. In a world where every token matters, efficiency is critical to scale. This is especially true if you want to host it in your own datacenter or VPC. The two Mistral 5 models shift the pareto curve for open intelligence on the Artificial Analysis Intelligence Index by achieving the results of frontier open models more efficiently.<br>Looking at general intelligence alone, Flash and Nano take 2 out of the top 5 spots among open weight models on the Artificial Analysis Intelligence Index which is a composite of evaluations for real world use, spanning knowledge work, coding, science and general intelligence.<br>When enterprises need to connect AI with their IP and sensitive data, evaluations, workflows, and production feedback to create custom and optimized models that give them Sovereign AI, we make it happen with Mistral Forge.<br>Start building with NemoChonk<br>Download the model weights from Hugging Face or get started instantly with the models on OpenRouter or the Mistral platform.<br>Starting today in Preview, Mistral 5 Flash is priced at $0.21 input / M, $0.025 cached input / M, and $0.60 output / M tokens, with Mistral 5 Nano at: $0.105 input / M, $0.0125 cached input / M, and $0.30 output / M tokens.<br>Mistral 5 Flash and Nano previews are available to try, deploy, and customize today and to all paid users in Mistral Vibe.<br>Both models are available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license). Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies). Of course, testing and benchmarking are permitted.<br>Mistral would like to sincerely thank NVIDIA, Bryan Catanzaro, Mohammed Shoeybi, and all the NVIDIA team for the collaboration and on this journey to build Mistral 5.<br>Accelerating Mistral with Mistral<br>We built Mistral 5 to speed up real-world knowledge work, including the coding tasks that fill an engineer’s day: navigating large codebases, shipping features end to end, and maintaining production code. While Mistral 5 scores well on public agentic benchmarks, these saturate quickly and capture only part of that work. So we’ve been&#x27; testing it on our own work. We turned 200 merged PRs from our monorepo, all held out from training, into verifiable coding tasks to create an uncontaminated real-world coding evaluation.<br>Over the past twelve months, our models went from solving 6% of these tasks (Devstral 2) to 60% (Mistral Large 4 in October) to 77% (Mistral 5 Flash). At less than half the size of Mistral Large 4, NemoChonk Flash now matches DeepSeek V4.1 Flash and comes close to Claude Opus 5.5. Our 95B Mistral 5 Nano outperforms Mistral Large 4 while running over 15x faster!<br>As our coding models became good enough to handle real tasks in our monorepo, weekly contributions grew more than 5x in November alone. Faster engineering means faster iteration on evals, data and RL. That&#x27;s a big part of how we were able to ship Mistral 5 just ten weeks after ML4.<br>We wanted to see how well agents hold up over broader knowledge-work tasks. In day-to-day work, an agent might claim it ran tests it skipped, ignore a correction, forget a constraint, make up a detail, or get stuck retrying a failed tool call.<br>To measure these failures, we also built an internal benchmark with 301 multi-turn tasks drawn from common coding and knowledge-work scenarios. We graded each run against a strict rubric tailored to the task.<br>On this benchmark, Mistral 5 Flash scores 45 percentage points higher than Mistral Large 4. It outperforms DeepSeek and Kimi’s latest models, approaching frontier closed models. Mistral 5 Nano comes close to Flash and beats DeepSeek at a fraction of its size.<br>Code<br>Mistral 5 Flash outperforms leading open models on agentic coding tasks. In third-party evaluations conducted by Surge AI, it achieved win rates of 68% against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214. On FrontierCode 2.0, Mistral 5 Flash is competitive with its open-weight peers.<br>The models are particularly strong at front-end design. We evaluated them on 100 tasks across 12 languages, drawn from anonymized production requests and spanning websites, dashboards, web apps, games, and 3D scenes. An agentic judge evaluated each build end-to-end on functionality, interface quality, and visual design.<br>Mistral 5 Flash outperforms Kimi K3.1 Pro and Claude Haiku 5.5 and scores within about 2 points of the larger DeepSeek-V4.1-Flash-1012. Mistral 5 Nano nearly matches Claude Haiku 5.5 at a fraction of its price.<br>The NemoChonks shine at turning simple ideas into rich, lifelike 3D worlds and interactive visual experiences. With the Chonks&#x27; strong multimodal and coding capabilities, the model can inspect its own renders and refine its work step by step, iterating to write custom shaders, lighting, animation, and procedural geometries.<br>Knowledge Work<br>We evaluated Mistral 5 on the kinds of tasks professionals handle every day, from analyzing data and drafting memos to reasoning over long PDFs and completing workflows across multiple apps. Both Flash and Nano hold their own against much larger models. Flash rivals Gemini 4 Neon on the private AA-Briefcase evaluation and Claude Fable 5.2 on GDP.pdf.<br>Mistral 5 particularly shines on financial knowledge tasks. We tested the NemoChonks on our internal spreadsheet benchmark where the model has to create, edit and fix complex spreadsheets and documents. Both Mistral 5 Flash and Nano are at the OSS frontier, performing similarly as Kimi-K3.1, while being close behind GPT 6.1-Sol.<br>AI for Science and Engineering<br>Mistral 5 shows dramatic improvements in Science and Engineering.<br>Among scientific domains, what makes physics hard for models is not the knowledge but the chain: you must choose the right approximation, apply it consistently, and know when it breaks. On CritPt, a benchmark where models reason through research-level theoretical problems in physics, Mistral 5 Flash is the best open model, and it even scores above Claude Fable 5.1.<br>Mistral’s models have been created with our industrial partners in mind, making sure they are useful for their specialised tasks.<br>Chip design is a domain where teams protect sensitive silicon IP and need models they can run inside their sovereign infrastructure. On NVIDIA&#x27;s CVDP benchmark, which evaluates real-world RTL design and verification against open-source EDA simulators, Mistral 5 Flash outperforms DeepSeek V4.1, lands within two points of the much larger Kimi K3.1 at a fraction of the footprint, and brings open-weight chip design within roughly five points of frontier closed-weight models Gemini 4 Neon and Opus 5.5.<br>In mechanical engineering, teams rely on 3D CAD models containing proprietary designs that cannot leave internal networks. On Agentic CAD-QA, our internal evaluation of agentic CAD inspection and geometric reasoning, Mistral 5 Flash and Nano both outperform open-weight peers DeepSeek V4.1 and Kimi K3.1 as well as closed-weight Opus 5.5, bringing open-weight CAD reasoning within two points of Gemini 4 Neon.<br>Shifting the balance toward defenders<br>Attackers are already using AI agents to find and exploit vulnerabilities in hours rather than days, and critical systems are among their targets. Cyber has always been asymmetric: an attacker needs one flaw, a defender has to fix them all. As builders of frontier models, we see it as our responsibility to give defenders the tools to find and fix vulnerabilities first.<br>Cyberdefense cannot depend on someone else’s terms. Closed model APIs create an external dependency, with providers able to change pricing, restrict geographic access, or suspend service, sometimes on short notice. With Mistral 5, defenders can run frontier-class cyberdefense entirely on their own infrastructure, with capabilities that help them keep pace with attackers and that can’t be taken away.<br>On the Artificial Analysis Cyber Index, Flash scores highest among open models, with Nano tying Kimi K3.1, a model 28 times its size. Open models that score as well on cyber need a cluster of GPUs; Nano runs on a single GPU: every enterprise security team can now run it in-house.<br>Cyber capabilities are double-edged: the skills that find and patch a vulnerability are the same ones that can exploit it. We’ve specifically trained our models to push back against requests that look to harm real systems. Mistral 5 Flash and Nano refuse more malicious cyber requests than any open weights model at the frontier, both in internal safety testing and on cyber tasks in external benchmarks (CyberSecEval 4, StrongREJECT, JailbreakBench).<br>We will support legitimate offensive security work, such as red teaming and penetration testing, for vetted partners that will be able to request access to the models through our Cyber Program requiring a Know Your Customer (KYC) process.<br>What&#x27;s Next<br>We are very excited to unleash the NemoChonks into the wild and see what sovereign builders do with frontier intelligence they can actually run. From coding to science, across text and images, they punch way above their weight class, doing more per parameter (and per dollar) than models many times their size. Together with NVIDIA, we&#x27;ll keep making the open frontier faster, smarter and chonkier, and the NemoChonks are just the first of the family. Go feed them your hardest problems. They&#x27;re hungry. Start building today on our API.<br>Mistral 5 Flash<br>Text-to-text<br>Multimodal<br>Agentic<br>Reasoning<br>Coding<br>Open-weight MoE model balancing frontier intelligence, speed, and cost for agentic and coding workloads.<br>Licence<br>Mistral Ecosystem Open-Weight<br>Input<br>$0.21<br>/M Tokens<br>Cached input<br>$0.025<br>/M Tokens<br>Output<br>$0.6<br>/M Tokens<br>mistral-5-flash<br>Mistral 5 Nano<br>Text-to-text<br>Multimodal<br>Agentic<br>Reasoning<br>Coding<br>Lightweight<br>Compact open-weight MoE model built for high-volume, latency- and cost-sensitive reasoning and agentic tasks.<br>Licence<br>Mistral Ecosystem Open-Weight<br>Input<br>$0.105<br>/M Tokens<br>Cached input<br>$0.0125<br>/M Tokens<br>Output<br>$0.3<br>/M Tokens<br>mistral-5-nano</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    The Wastefulness of Tech
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    138 points ·
+    72 comments ·
+    ExMachina73
+  </div>
+
+  <div class="meta">
+    tadaima.bearblog.dev
+  </div>
+
+  <div class="meta ranks">
+    Top #1
+  </div>
+
+  <div class="links">
+    <a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50964784">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The wastefulness of tech<br>I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven&#x27;t replaced it yet. &quot;Isn&#x27;t it broken?&quot; they ask. &quot;Doesn&#x27;t it overheat? Just buy a new one.&quot; To be honest, even I&#x27;m shocked at how long I&#x27;ve owned this phone. As a klutzy person, I drop my phone often, usually shattering the screen and forcing myself to get a new one. My At&amp;T plan used to offer free upgrades, and that was how I got all my other iPhones. But recently I walked into an At&amp;T store and they told me they didn&#x27;t do that anymore and to &quot;go to Amazon&quot; if I wanted a new phone. That was my first time realizing a new iPhone costs like $500! Call me old school, but a phone should never cost the same as a laptop. I didn&#x27;t want to pay that much for a phone, so I decided to just hold on to my current one until it inevitably broke and then switch to an Android.<br>But here&#x27;s the thing: the phone refuses to break. I&#x27;ve dropped it about a hundred times, but the screen is still pristine. The battery does suck, and the phone does get really hot when running heavy apps, but besides that, it works fine. I&#x27;m not a heavy phone user anyway. I really only use it to text and send/read email. I&#x27;m not addicted to any apps besides maybe Reddit. Why replace something if it still works?<br>I once watched a YouTube video from a Mexican girl describing her life in America (she was a student living with an American family). In the video, she talked about cultural differences between her country and the US. She said one of the things that shocked her the most was Americans&#x27; consumerism. Our homes are full of so much stuff, and we don&#x27;t even use or keep most of them for very long. She said in her culture, you only buy necessities and then hold on to them until they break.<br>I thought that was interesting cause I&#x27;ve always felt that way about my culture, how it pressures you to keep up with the latest thing and be in this perpetual state of consumption. I&#x27;ve been passively watching old episodes of House Hunters (circa 2017) and it&#x27;s crazy the amount of times people walk into a perfectly functioning kitchen and say, &quot;White appliances? No granite? Oh, this whole kitchen will need a complete gut job.&quot; A gut job? You&#x27;re gonna spend thousands of dollars ripping apart a perfectly functioning kitchen because it no longer follows some arbitrary rule of trendiness? It&#x27;s ridiculous when you think about it.<br>Fortunately, I&#x27;m a big-time cheapskate, so I&#x27;ve always rejected consumerist culture since I hate wasting money on things I don&#x27;t need. I just think it&#x27;s funny that people find that odd.<br>However, as much as I&#x27;d love to hold on to my iPhone 8 forever, due to security issues, I think I have to upgrade it now. I read that Apple will no longer release updates for phones made before a certain year, which means my phone will be vulnerable to hacking and other cybersecurity issues. I have no idea what phone I&#x27;ll upgrade to, and I really don&#x27;t care. As long as it&#x27;s durable and lasts longer than five years, I&#x27;ll be happy.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Where Billionaires Are Common, Poverty Is Rare
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    andsoitis
+  </div>
+
+  <div class="meta">
+    thedailyeconomy.org
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://thedailyeconomy.org/article/where-billionaires-are-common-poverty-is-rare/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50965632">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Would the world be better without billionaires?<br>“I don’t think we should have billionaires,” Mayor Zohran Mamdani says.<br>Former Labor Secretary Robert Reich agrees: “Let’s abolish billionaires.”<br>“Billionaires should not exist,” echoes Senator Bernie Sanders.<br>“No one deserves to have a billion dollars,” says Senator Kirsten Gillibrand.<br>Well, what would a nation look like without billionaires? We don’t need to speculate, because most countries don’t have one.<br>How Do Billionaires Happen?<br>As I teach in my favorite course, Global Comparative Economics, humans are endlessly creative. We can learn from humanity’s long experimentation with economic systems, across more than 200 different countries and thousands of years. While we should stay humble about what we can infer without controlled variables or formal laboratory experiments (economic systems have many moving parts) we can glean a few lessons along the way.<br>Forbes’ 2026 list shows 80 countries with one or more billionaires, and 114 countries without. Are any of them economies Americans would want to copy or learn from? I divide them into four quadrants by population and World Bank’s GDP per capita (PPP).<br>Many of the countries without billionaires are simply small and relatively poor. In places like Belize, even dominating the largest industry (international tourism at $786 billion in annual revenue) wouldn’t be enough to earn billionaire status. Some populous countries, such as Bangladesh or the Dominican Republic, lack billionaires and their GDP per capita is still quite low. Insecure property rights, limited access to capital, barriers to trade, and political instability impede wealth accumulation, but also prevent ordinary workers from enhancing their productivity and earning higher wages.<br>Seven countries are in the high-income region of our chart: small and wealthy. San Marino (pop: 34,000) is a microstate in Italy. Iceland has the same population (around 404,000) as Wichita, Kansas, and has the same number of billionaires (one each). Guyana began producing commercial oil less than a decade ago — give them a generation or two of development, and they’ll have a billionaire. Then we have three Eastern European countries: Estonia, Slovenia, and Croatia. Could we emulate their economies? Though these small countries exhibit higher incomes by global standards, their GDP per capita is below that of the US and Western Europe.<br>Now let’s compare those 80 countries with billionaires.<br>The most striking feature is the upper right quadrant. Every sufficiently large and rich country has billionaires. Every single one. Twenty-five higher-income countries have populations above the global median, including US, Sweden, Russia, Saudi Arabia, South Korea, and Poland.<br>This doesn’t mean every nation with a billionaire is prospering. Nigeria is large (a quarter billion people) and has four billionaires, but its GDP per capita is just $9.5k. Some small rich countries have billionaires, such as Singapore. Others, like Bermuda, are tax havens. Even a few small, poor countries have billionaires: Nathan Kirsh built much of his wealth in the United States and resides in his home country of Eswatini, formerly Swaziland.<br>Sweden’s Ingvar Kamprad lowered the cost of a cozy, stylish home by flat-packing build-it-yourself furniture: IKEA shoppers made him a billionaire. Daniel Ek created ad-supported Spotify, digitally obliterating scarcity and delivering access to more recorded music than any billionaire could buy. The UK’s James Dyson tested more than 5,000 prototypes before delivering a successful bagless vacuum: his fortune came from saving us the cost and frustration of billions of replacement bags. Tadashi Yanai expanded his father’s tailor shop to serve up affordable fashion to buyers in 25 countries.<br>Most billionaires simply produce something of value while operating in a large or fruitful economy. With the exception of tax havens, geographic distribution suggests billionaires are most often a byproduct of generalized prosperity.<br>Where Billionaires Are Common, Poverty Is Rare<br>To see this more clearly, take the cross-country correlation between billionaires per capita and poverty. It is tight, at 0.76. The line of best fit says that countries with ten times as many billionaires per capita should have 43 percentage points fewer people living on less than $30 a day that is. Other measures of prosperity, including GDP per capita and child mortality, show similar pictures.<br>Notice that the United States has slightly fewer billionaires per capita than Sweden; 30 per 10 million people in the US compared to 34 in Sweden. The two countries have similar poverty levels, according to this broad $30-a-day measure.<br>The charts present a correlation, not a causal test. But this invites a question: what happens when a country transitions to having billionaires after having none?<br>Following the death of Mao Zedong in 1976, Deng Xiaoping gradually opened China to international trade, foreign investment, stock markets, and private property ownership. He knew this would increase inequality, justifying the policies with the aphorism, “Let some people get rich first.” Indeed, the Gini Coefficient, a common measure of economic inequality, grew from about 0.30 to 0.47 over the subsequent three decades.<br>Fifty years later, China, governed by the Communist Party, has 561 billionaires, second only to the United States (989). By the broader poverty measure of $30-a-day, China requires further development. But by the narrower global measure of “extreme poverty,” China’s population living on $3 per day went from 80 percent to (reportedly) 0 percent — in the same years the billionaires were being minted.<br>“Sharing the Wealth”<br>Every economic system has drawbacks, and each must be judged by its real-world results. Billionaires may be unpalatable to some, but every large country with a high standard of living has them. They seem to be a side-effect of productive enterprise.<br>This observation offers no defense of any particular billionaire. It does suggest, however, that the institutions of private property, voluntary exchange, and free enterprise produce both widespread prosperity and, hardly incidentally, a handful of extraordinary fortunes.<br>Like the products that made them rich, we may find billionaires to be worth the price.<br>Share This Article<br>Post on Facebook<br>Post on X<br>Print Article<br>Email Article</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: How can one help improve open models?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    336 points ·
+    112 comments ·
+    qwertyforce
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #18 · Best #31
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50960937">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Bill C-22&#x27;s passage is a generational mistake
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1635 points ·
+    469 comments ·
+    laurex
+  </div>
+
+  <div class="meta">
+    openmedia.org
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #56
+  </div>
+
+  <div class="links">
+    <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Original article</a> · <a href="https://news.ycombinator.com/item?id=50936183">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Bill C-22’s passage is a generational mistake<br>Ottawa rejects key amendments, locks in mass surveillance and secret government orders that will cost Canadians dearly in the years ahead.<br>Dec 9, 2026 — Today the House of Commons passed Bill C-22, the Lawful Access Act, rejecting several critical Senate introduced privacy safeguards. The bill will now go back to the Senate, which is expected to accept the House&#x27;s version quickly, with royal assent likely before it breaks for the year. That makes today’s version of C-22 its probable final form. Despite modest improvements, it continues to give government enormous leeway to require electronic service providers in Canada record the movements and activities of their users, as well as an open-ended right to issue permanently secret orders to them.<br>&quot;Public Safety Minister Anandasangaree and Prime Minister Carney just forced through a surveillance system that can track the daily movements and communications of every Canadian,&quot; said OpenMedia Executive Director Matt Hatfield. &quot;Security experts, tech companies, civil society and our Senate all warned them it didn’t belong in our democracy, and they did it anyway. Every database breach, every abuse, and every Canadian caught up in this system is now on them.&quot;<br>One important Senate fix survived. The government accepted an amendment that will make it easier for providers to attempt to refuse orders that would compromise the security of their services. While not airtight, it will help some providers protect their users’ privacy, some of the time. But the government rejected the rest of the Senate&#x27;s key safeguards: an explicit ban on orders that weaken encryption, a requirement that orders be necessary and proportionate, and annual public reporting on how the powers are used. Before sending the bill back to the House, the Senate had already voted down a stronger encryption protection.<br>What&#x27;s left is permanently secret by design. The Minister of Public Safety can issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies can&#x27;t tell their users, and there&#x27;s no public registry. Over time, these orders risk growing into a vast surveillance infrastructure that Canadians and even most elected MPs will never see.<br>C-22 also lets the government force providers to keep metadata for up to six months on every user, with no suspicion of wrongdoing. While the actual contents of people’s communications need not be disclosed, metadata records where people are, who they talk to, when they communicate, and how long they do it for. This metadata regime will create a wealth of new tempting troves of sensitive Canadian user data at providers who receive these orders, multiplying the risk to Canadian data at the same time all Internet users are weathering a growing storm of AI-enabled cybersecurity attacks.<br>Courts have repeatedly treated this kind of metadata as private. Canada&#x27;s Supreme Court held that Charter privacy protections cover internet subscriber information in R v Spencer (2014), and IP addresses in R v Bykovets (2024). A Charter challenge to C-22 in the near future is therefore likely.<br>“Canadians now face a far more privacy-hostile Internet, imposed by our own government.” continued Hatfield. “But we’re not giving up the fight for our rights. From supporting a Charter challenge, to a complete guide for ordinary Canadians on what this means and how we can adapt, we will be doing everything we can to protect all of us from C-22’s excesses in 2027.”<br>More than 13,000 OpenMedia community members have demanded that Parliament fix or withdraw C-22. In November, 26 organizations and experts urged Prime Minister Carney to intervene. He chose not to.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: ML News – Hacker News for machine learning related content
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    26 points ·
+    18 comments ·
+    FailMore
+  </div>
+
+  <div class="meta">
+    mlnews.fyi
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #52
+  </div>
+
+  <div class="links">
+    <a href="https://mlnews.fyi/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50962553">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).<br>ML News (https://mlnews.fyi/) is for ML. Every day it finds interesting ML papers, opinion articles, educational articles + YT videos and podcasts.<br>It also has:<br>* A dashboard (also updated daily) which shows the latest rankings on evals, their history and examples to show you what they actually evaluate - e.g. https://mlnews.fyi/?eval=vending-bench-2.<br>* A place to quickly see OpenRouter&#x27;s latest traffic + spend stats: https://mlnews.fyi/?mltab=traffic<br>Another fun thing I have the content research agents do is read the ML papers they find and produce very simple summaries of the underlying concepts (so you can learn something from them even if you are not a ML expert).<br>For example, this paper:<br>https://arxiv.org/abs/2612.09835 (Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases) - pretty complicated unless you know about this part of ML post training/evaluation.<br>Comes with this simple explainer, which at least teaches you something basic/new: https://smalldocs.org/p/words-as-coordinates-simple-visual-e...</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Antigravity CLI tool call re-review bug drains usage
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    whoisflavia
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/google-antigravity/antigravity-cli/issues/1886">Original article</a> · <a href="https://news.ycombinator.com/item?id=50965614">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Anna&#x27;s Archive Torrent Swarm Triage
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1316 points ·
+    350 comments ·
+    rendx
+  </div>
+
+  <div class="meta">
+    project-elyx.github.io
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #4
+  </div>
+
+  <div class="links">
+    <a href="https://project-elyx.github.io/ATor/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50955002">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
