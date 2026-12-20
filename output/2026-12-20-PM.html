@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-20 PM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-20 PM · Generated 2026-12-20 23:22 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: colinhacks.com, github.com, jefftk.com, mightycamera.com, news.ycombinator.com, seangoedecke.com, twitter.com, youtube.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Show HN: A web browser for going down rabbit holes
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    183 points ·
+    94 comments ·
+    johndamaia
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #2 · Best #45
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50975131">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<br>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<br>After a few months of working on this, I&#x27;m sharing my little experiment: https://canvasbrowser.io<br>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter &quot;Focus mode&quot; and browse normally.<br>It&#x27;s free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<br>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<br>I&#x27;m not sure this is a better UX for everyone, but I&#x27;ve been really enjoying it for deep research. I don&#x27;t necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<br>I&#x27;d love to hear what you think, good or bad!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Future of AI
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    29 points ·
+    30 comments ·
+    Mahdiii
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #7 · New #45
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50977135">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Anthropic is becoming one of the greatest threats to scientific freedom
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    2675 points ·
+    885 comments ·
+    fauigerzigerk
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #26
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/mark_k/status/2134189805395120497">Original article</a> · <a href="https://news.ycombinator.com/item?id=50965083">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">See also https://twitter.com/ylecun/status/2134295429923676256</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Block Anthropic traffic from your websites
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    581 points ·
+    271 comments ·
+    ashbreaker
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #13
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/LEXUGE/robotic">Original article</a> · <a href="https://news.ycombinator.com/item?id=50976255">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.<br>On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models&#x27; AI R&amp;D capabilities — while keeping its own internal research models uncapped.<br>Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&amp;D while keeping its own internal research models unrestricted.<br>Review anthropic.nft, then load it:<br>sudo nft --check --file anthropic.nft<br>sudo nft --file anthropic.nft<br>This replaces only inet block_anthropic, leaving other tables intact. It<br>filters all host-input ports/protocols, including replies from blocked addresses,<br>but not forwarded traffic. Keep a rollback path.<br>For persistence, copy the file to /etc/nftables.d/anthropic.nft and add this to<br>your existing nftables configuration after any reset commands:<br>include &quot;/etc/nftables.d/anthropic.nft&quot;<br>To uninstall, remove the include and run:<br>sudo nft delete table inet block_anthropic<br>Create a WAF custom rule, paste rule-inline.txt into the Expression Editor, choose Block, and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition.<br>Alternatively, use a reusable IP list:<br>- Create an account-level custom IP list named anthropic_sources.<br>- Import sources.csv, without a header.<br>- Create a WAF custom rule using rule.txt, with action Block.<br>CSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare&#x27;s size limit, use the list-backed rule.<br>Local updates require Python 3.10+ and curl:<br>python3 data/update.py<br>Refreshes data/anthropic.json and both exports; applies no<br>firewall changes. Source URLs and timestamps are recorded in the JSON. Review<br>the diff before deploying. Use --render to regenerate from local data or<br>--check to check export consistency without fetching.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    My MacBook Can Tell Where My Head Is
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    Brajeshwar
+  </div>
+
+  <div class="meta">
+    jefftk.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.jefftk.com/p/my-macbook-can-tell-where-my-head-is">Original article</a> · <a href="https://news.ycombinator.com/item?id=50977766">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">|  | December 19th, 2026 |<br>|  | tech |<br>Apple included multiple microphones for &quot;beamforming&quot;: using clever math to combine signals from multiple nearby microphones to make a virtual steerable microphone that can be focused in on sound coming from one specific location in space. This lets it home in on your voice during a call, and reject a lot of noise coming from other places like typing or cars driving by.<br>On my Mac they&#x27;re in a row, spanning about an inch, just to the left of Tab and Caps Lock. I think the reason they&#x27;re so closely spaced is that if they&#x27;re more than half a wavelength apart (at the highest frequency you care about, perhaps 10kHz for speech) it&#x27;s hard to merge them into a single audio stream. This makes sense for what Apple is trying to do (pick up a single speaker&#x27;s voice very clearly) but isn&#x27;t ideal for my goal (figure out where in the room a voice is coming from). Still, we can work with the hardware we have.<br>Normally the Mac presents a single &quot;mic in&quot; to all apps, but you can<br>get all three mics if you put it into voice processing mode (AVAudioEngine().inputNode.setVoiceProcessingEnabled(true)).  This<br>seems to be undocumented, but after running that in a process,<br>BuiltInMicrophoneDevice reports three channels.  Then you<br>can do fancy math with FFTs to extract phase, and make a signature.<br>I recorded samples of myself speaking at various orientations around the computer, and Claude put together something showing what direction I was talking from. It works well, though not perfectly:<br>youtube<br>I haven&#x27;t tested this in a lot of rooms, and it&#x27;s possible it doesn&#x27;t generalize well, but to use it for speaker identification this is actually much more than we need. All we need is for a voice coming from some physical location to reliably hit the mics with different phasing than the other participants in a conversation. [2] I haven&#x27;t tried this with anyone other than me moving around, but it seems like it should work!<br>AI estimates it contributed 3% of words and 40% of ideas; it also worked out how to read the three mics separately and wrote the direction demo, while I came up with the project, made the calibration recordings, and wrote the post.<br>[1] In addition to this being attractive as a way to get more<br>information to combine with voiceprints, it might be pretty useful in<br>situations (legal or otherwise) where you don&#x27;t want to be making<br>voiceprints.<br>[2] In real life people do also move during conversations sometimes, and I might move my laptop. I&#x27;m hoping the AI session I use after the meeting to integrate speaker cues with the transcript will be able to figure this out from context, but I&#x27;m not sure yet how much of a problem it will be in practice.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    MIT + NO CLAUDE License (MITNC-1.0)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2017 points ·
+    480 comments ·
+    grej
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #35
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/the-shop/mitnc">Original article</a> · <a href="https://news.ycombinator.com/item?id=50966598">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Permissive MIT-style terms for everyone — except Anthropic, PBC.<br>MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).<br>On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models&#x27; AI R&amp;D capabilities — while keeping its own internal research models uncapped.<br>Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&amp;D while keeping its own internal research models unrestricted.<br>- Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations.<br>- Not excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).<br>Copy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE):<br>tmp=$(mktemp) &amp;&amp; \<br>curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o &quot;$tmp&quot; &amp;&amp; \<br>python3 -c &#x27;import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(&quot;Copyright (c) 2026 The Shop&quot;, f&quot;Copyright (c) 2026 {sys.argv[2]}&quot;, 1))&#x27; &quot;$tmp&quot; &quot;YOUR NAME&quot; &amp;&amp; \<br>chmod 644 &quot;$tmp&quot; &amp;&amp; \<br>mv &quot;$tmp&quot; LICENSE<br>The valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):<br>- package.json (npm / Node / TypeScript): &quot;license&quot;: &quot;SEE LICENSE IN LICENSE&quot;<br>- Cargo.toml (Rust): license-file = &quot;LICENSE&quot; (Remove anylicense = &quot;...&quot; key — Cargo treats license and license-file as mutually exclusive.)<br>- pyproject.toml (Python, PEP 639): license = &quot;LicenseRef-MITNC-1.0&quot; license-files = [&quot;LICENSE&quot;]<br>[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)<br>For your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories):<br>User-agent: ClaudeBot<br>Disallow: /<br>User-agent: Claude-Web<br>Disallow: /<br>User-agent: Claude-User<br>Disallow: /<br>User-agent: Claude-SearchBot<br>Disallow: /<br>User-agent: anthropic-ai<br>Disallow: /<br>- Source-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT. GitHub will display it as Other / custom license.<br>- Third-party &amp; upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.<br>- Not legal advice: MITNC-1.0 is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.<br>This repository itself is licensed under MITNC-1.0.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Tiny Camera with Lidar and SLAM for drones and robots
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    81 points ·
+    18 comments ·
+    asadm
+  </div>
+
+  <div class="meta">
+    mightycamera.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #9
+  </div>
+
+  <div class="links">
+    <a href="https://mightycamera.com/pro">Original article</a> · <a href="https://news.ycombinator.com/item?id=50939404">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">01<br>Color Global Shutter RGB<br>1280 × 800 · UP TO 30 FPS<br>Hardware-synchronized 1280×800 color global shutter camera running up to 30 fps eliminates rolling-shutter distortion on fast drones, handheld rigs, and mobile robots.<br>Synchronized color, metric depth, and 6DoF pose on one tiny board—built for indoor drones, obstacle avoidance, and robot wrists.<br>Color global shutter RGB, direct Time-of-Flight LiDAR depth, and 6DoF visual-inertial odometry streaming together from one compact Mighty Pro board.<br>Integrated 2.3k-zone dToF LiDAR running up to 30 fps delivers true physical metric distance from under 5 cm up to 9 m directly on the board—even on textureless walls, floors, and low-light scenes.<br>Post-process Mighty Pro&#x27;s synchronized RGB and 54×42 dToF streams off-device with relative depth models to reconstruct dense metric depth maps up to full 1280×800 resolution with true physical scale.<br>Runs real-time 6DoF VIO on-device and streams synchronized RGB, raw dToF depth, and pose over USB, UART/MAVLink, or Wi-Fi—with hardware FSYNC for multi-camera arrays.<br>| Specification | Mighty V1 | Mighty Pro |<br>|---|---|---|<br>| Image sensor | Monochrome global shutter (15 fps) | 1280×800 color global shutter (up to 30 fps) |<br>| Depth sensing | Monocular VIO only | 54×42 dToF LiDAR (up to 30 fps · &lt;5 cm – 9 m, 54°×42° FoV) |<br>| Dense metric depth | — | Up to 1280×800 sensor-fused depth (offline / host-side) |<br>| Onboard VIO | 60 Hz 6DoF + 800 Hz IMU | 60 Hz 6DoF + 800 Hz IMU |<br>| Mapping output | Host-side semi-dense | Synced RGB + Depth + 6DoF VIO streams |<br>| Interfaces | USB 2.0 / UART / MAVLink / FSYNC | USB 2.0 / UART / MAVLink / FSYNC / Wi-Fi |<br>| Footprint | 33 × 30 × 20 mm | 33 × 36 × 20 mm |<br>| Price | $89 | $199 (Batch 1 Pre-Order) |<br>Small first production run for robotics, drone, and 3D vision builders. Full refund anytime before your unit ships.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    AI cyberattacks will be good for software engineers
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    Brajeshwar
+  </div>
+
+  <div class="meta">
+    seangoedecke.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50977765">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebuilt. Thin stone walls were replaced with thick earth ramparts that could absorb the impact of cannon. Bastions were made squat and strong, so the recoil of defensive artillery would not tear them apart. The amount of money spent on this work was staggering: between the 1520s and 1550s, fortification expenses increased seven hundred percent, and the salary of skilled engineers often doubled. Expensive or not, it had to be done. The old fortresses simply could not stand against cannon.<br>The 2020s is, among other things, the era of massive widespread cyberattacks. Right now — today! — the shelves at my local supermarket are bare due to a series of successful hacks against Woolworths:<br>This week the Australian federal postal service was hacked as well. And of course there is now a steady drumbeat of vulnerability announcements: in this month alone, PHP2Shell, Ruby2Shell, NemesIIS, and more. HashiCorp’s hosted Terraform service has been down for four days, with no indication of when it’s coming back up. What’s going on?<br>AI models, obviously. Probably abliterated open-source models, tasked with finding and exploiting vulnerabilities in enterprise software products. It was an unspoken truth during the 2000s and 2010s that basically any system could be hacked if the right experts put in the time and effort. Now anyone with a thousand bucks to spend can run a swarm of AI agents that’s as good or better than those experts.<br>Companies with weak engineering capabilities — companies that have small, low-paid engineering teams and rely on contractors to do critical work to a barely sufficient standard — are getting absolutely massacred by AI attacks. Their software systems were built long ago by a group of engineers who are no longer with the company, and are maintained by a skeleton crew who don’t feel comfortable making sweeping infrastructure changes or deploying new instances of services. So when key parts of the system get compromised, and sweeping infrastructure changes become essential (for instance, bringing up1 a new deployment of a service on a different cloud platform), they simply cannot do it.<br>The British Library’s postmortem on their October 2023 ransomware attack is an interesting case study of this point. More than three years later, many core services are still not back online (pre-2023 archives, for instance). Supposedly the “legacy infrastructure” that the British Library relied on was so out-of-date that they were completely unable to bring it back up, despite having secure backups of all of the data on hand and three years to do the work.<br>It is no longer workable for a large company to operate without a competent software engineering team. The way most companies have engaged with software for the past few decades has been to pay the occasional expensive one-off cost to build a new system — usually via contract labor — and then maintain it as cheaply and minimally as possible. The resulting system was vulnerable and fragile, but that didn’t matter because the cost of an attack exceeded the likely gain2. Now that the cost of attack is plummeting, these systems are all going to get popped.<br>Can’t agents fix the problem? Maybe eventually, but not yet. Bringing complex systems back online is precisely the kind of work where humans have the edge: it’s high-stakes, so mistakes are costly, the systems are typically overgrown and mysterious and not amenable to spilling their secrets via MCP tooling, there’s often an enormous amount of relevant context required to make good decisions, and the solutions often require creative, big-picture thinking. Agents can definitely help! But this is a case where LLMs will reward expertise instead of replacing it.<br>Why can’t companies simply engage more security consultants to harden their systems? As the British Library report emphasizes, the problem is not that the system was vulnerable. All systems are vulnerable3. The problem is that disaster recovery is hard — and not just hard, but hard in a way that requires deep familiarity with the systems being recovered. It’s not realistic to parachute in a team once you’re in trouble. You need a team that already has experience with the codebase: ideally a team that has stood up pre-production versions of the system or recently migrated it already.<br>In short, you need to behave like a normal tech company, which means you need to hire and compensate software engineers like a normal tech company. This is going to be a bitter pill to swallow for many executives, just like increasing the military engineering budget by 700% was a bitter pill for the kings and princes of the 16th century. But it’s not avoidable. The companies that don’t do it are going to suffer horrifically. Woolworths is facing $150M in lost revenue from its current security incident, and it isn’t the only major security incident it’s faced this month. This will rapidly become an existential problem for these companies.<br>Despite appearances, I think the 2030s are going to be a good time to be a software engineer. The optimistic case for software engineering post-AI has always been the Jevons paradox: that the demand for software engineering will increase faster than the pace of automation. It’s unclear whether there is demand for a hundred times the number of software systems, but “every single large non-tech company will now require a ‘standing army’ of competent engineers for disaster recovery” is exactly the kind of situation that could 100x the demand for competent software engineers.<br>- Why is this hard? Some legacy services may be effectively undeployable (i.e. requiring extensive manual work that nobody knows the details of), or might require other services to be live in order to come up safely (in the worst case, in a circular dependency that must first be patched), or might flood other services with traffic as they come up with a cold cache, and so on. ↩<br>- It’s like how a locked door won’t deter serious thieves, but (unless you live in a mansion) serious thieves are probably not targeting your two-bedroom unit. ↩<br>- Even if it were possible to fix all the RCEs or whatever, AI will also make phishing attacks far harder to defend against (e.g. a perfect simulation of your boss’s voice calling your phone to ask you to run some command). As with reliability, limiting the blast radius of failures is better than trying to drive the failure rate down to zero. ↩</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    TypeScript&#x27;s new Content Mapper API is a big deal
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    326 points ·
+    85 comments ·
+    colinmcd
+  </div>
+
+  <div class="meta">
+    colinhacks.com
+  </div>
+
+  <div class="meta ranks">
+    Top #3 · Best #35
+  </div>
+
+  <div class="links">
+    <a href="https://colinhacks.com/essays/typescript-content-mappers">Original article</a> · <a href="https://news.ycombinator.com/item?id=50974454">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">TypeScript&#x27;s new Content Mapper API is a big deal<br>TypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers. It&#x27;s a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.<br>The code below compiles using vanilla TypeScript. Yes, you really can import .sql, .toml, and more directly from a .ts. Hover any variable to see its type signature.<br>import { function createApp&lt;Props&gt;(rootComponent: DefineComponent&lt;Props&gt;, rootProps?: Props): {<br>mount(selector: string): void;<br>}<br>createApp } from &quot;vue&quot;;<br>import const getAuthor: Query&lt;{<br>id: number;<br>}, {<br>id: number;<br>name: string;<br>post_count: number;<br>}, &quot;maybeOne&quot;, &quot;postgres&quot;&gt;<br>getAuthor from &quot;./get_author.sql&quot;;<br>import const config: {<br>readonly counter: {<br>readonly label: &quot;Posts&quot;;<br>readonly initial: 0;<br>};<br>}<br>config from &quot;./config.toml&quot;;<br>import const Counter: DefineComponent&lt;{<br>label: string;<br>initial: number;<br>}&gt;<br>Counter from &quot;./Counter.vue&quot;;<br>const author = await const getAuthor: Query&lt;{<br>id: number;<br>}, {<br>id: number;<br>name: string;<br>post_count: number;<br>}, &quot;maybeOne&quot;, &quot;postgres&quot;&gt;<br>getAuthor.<br>Query&lt;{ id: number; }, { id: number; name: string; post_count: number; }, &quot;maybeOne&quot;, &quot;postgres&quot;&gt;.run(client: unknown, params: {<br>id: number;<br>}): Promise&lt;{<br>id: number;<br>name: string;<br>post_count: number;<br>} | null&gt;<br>run(const db: unknowndb, { id: numberid: 1 });<br>createApp&lt;{<br>label: string;<br>initial: number;<br>}&gt;(rootComponent: DefineComponent&lt;{<br>label: string;<br>initial: number;<br>}&gt;, rootProps?: {<br>label: string;<br>initial: number;<br>} | undefined): {<br>...;<br>}<br>createApp(<br>const Counter: DefineComponent&lt;{<br>label: string;<br>initial: number;<br>}&gt;<br>Counter, {<br>label: stringlabel: const config: {<br>readonly counter: {<br>readonly label: &quot;Posts&quot;;<br>readonly initial: 0;<br>};<br>}<br>config.<br>counter: {<br>readonly label: &quot;Posts&quot;;<br>readonly initial: 0;<br>}<br>counter.label: &quot;Posts&quot;label,<br>initial: numberinitial: const author: {<br>id: number;<br>name: string;<br>post_count: number;<br>} | null<br>author?.post_count: number | undefinedpost_count ?? const config: {<br>readonly counter: {<br>readonly label: &quot;Posts&quot;;<br>readonly initial: 0;<br>};<br>}<br>config.<br>counter: {<br>readonly label: &quot;Posts&quot;;<br>readonly initial: 0;<br>}<br>counter.initial: 0initial,<br>});<br>When you edit get_author.sql, config.toml, or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher.<br>Ten years of workarounds<br>For TypeScript&#x27;s entire life, the compiler has only known .ts, .js, and .json. (Okay fine, plus .tsx, .jsx, .mts, .mjs, .cts, .cjs, .d.ts, .d.mts, .d.cts...you get the idea.)<br>Real apps aren&#x27;t made of those formats alone. They&#x27;re full of .vue, .svelte, .astro, .mdx, .css, .sql, .graphql, .toml, .yaml, and .env files.<br>Since tsc couldn&#x27;t read any of them, the ecosystem spent a decade building workarounds:<br>- Codegen watchers (graphql-codegen, prisma generate, sqlc, typed-css-modules). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift.<br>- Wrapper compilers (vue-tsc, svelte-check, astro check). Instead of writing generated files to disk, frontend frameworks monkey-patched tsc in memory and shipped a parallel CLI and editor plugin to check .vue or .svelte files directly. When TypeScript 7 moved to Go, JS monkey-patching stopped working anyway.<br>- Rewriting everything in TypeScript. Tagged templates, query builders, ORM DSLs, and typed .env schemas - we kept dragging non-JS formats into .ts files because leaving TypeScript meant losing type checking.<br>None of these are great. You either gave up static types, babysat a codegen watcher, or crammed another language into a TypeScript DSL.<br>A real plugin system for tsc<br>Content Mappers are the real, first-party plugin system for tsc people have been wanting for a decade. (Uh, pay no heed to the fact that a TypeScript plugin API has existed for 9 years...it&#x27;s for LSPs and no one uses it.)<br>With Content Mappers, both tsc and your editor talk to an external executable over JSON-RPC on stdio. There&#x27;s no magic - you register the package in tsconfig.json:<br>{<br>&quot;compilerOptions&quot;: { /* ... */ },<br>&quot;contentMappers&quot;: [<br>{ &quot;package&quot;: &quot;reylo&quot; },<br>{ &quot;package&quot;: &quot;css-modules-content-mapper&quot; }<br>]<br>}<br>The package itself declares a command to launch and default file extensions in package.json:<br>{<br>&quot;typescript&quot;: {<br>&quot;contentMapper&quot;: {<br>&quot;exec&quot;: [&quot;node&quot;, &quot;src/mapper.js&quot;],<br>&quot;extensions&quot;: [&quot;.sql&quot;, &quot;.reylo.yaml&quot;, &quot;.reylo.yml&quot;]<br>}<br>}<br>}<br>When tsc sees an import for a registered extension, it sends the file contents to the mapper process and gets back a virtual TypeScript module. A mapper can also return two extra things that make editing feel native.<br>Diagnostics let a mapper surface syntax or domain errors from the source file - a bad column in .sql, a malformed .csv row - as normal tsc errors at the right line and column.<br>Span mappings tie ranges in the virtual TypeScript back to positions in the original file, so hover, go-to-definition, and rename work inside non-TS files too. Frameworks like Vue used to maintain a dedicated language server (Volar) and wrapper CLI (vue-tsc) just to pull this off. With span mappings, stock tsc and TypeScript 7&#x27;s built-in language server handle it directly.<br>Because mappers execute external code, CLI runs require --runExternalCode (tsc --noEmit --runExternalCode), and VS Code gates them behind workspace trust. And since the protocol is just JSON-RPC over stdio, a mapper doesn&#x27;t have to be written in JavaScript - it can shell out to Rust or Go, or talk to a live database.<br>Note — Content Mappers only handle type checking (tsc and your editor). TypeScript won&#x27;t emit JS for mapped files, so you still pair them with a bundler plugin (Vite, webpack, Next.js) or a Node --import loader for runtime.<br>Use cases<br>The TypeScript team introduced Content Mappers so frontend frameworks like Vue, Svelte, Astro, Ember, and MDX could work with TypeScript 7&#x27;s Go compiler without parallel *-tsc wrappers. That same mechanism applies to any file format you import into TypeScript.<br>Type-safe SQL imports<br>Reylo is a Content Mapper that lets you import SQL files with full type information. (Disclosure: I built it.) Write a plain .sql file:<br>select u.id, u.name, count(p.id)::int as post_count<br>from users u<br>left join posts p on p.user_id = u.id<br>where u.id = :id::int<br>group by u.id<br>And import it straight into TypeScript with your database client (here, postgres.js):<br>import function postgres(url: string): postgres.Sqlpostgres from &quot;postgres&quot;;<br>import const getAuthor: Query&lt;{<br>id: number;<br>}, {<br>id: number;<br>name: string;<br>post_count: number;<br>}, &quot;maybeOne&quot;, &quot;postgres&quot;&gt;<br>getAuthor from &quot;./get_author.sql&quot;;<br>const const db: postgres.Sqldb = function postgres(url: string): postgres.Sqlpostgres(<br>const process: {<br>env: {<br>DATABASE_URL?: string | undefined;<br>};<br>}<br>process.<br>env: {<br>DATABASE_URL?: string | undefined;<br>}<br>env.DATABASE_URL?: string | undefinedDATABASE_URL!);<br>const author = await const getAuthor: Query&lt;{<br>id: number;<br>}, {<br>id: number;<br>name: string;<br>post_count: number;<br>}, &quot;maybeOne&quot;, &quot;postgres&quot;&gt;<br>getAuthor.<br>Query&lt;{ id: number; }, { id: number; name: string; post_count: number; }, &quot;maybeOne&quot;, &quot;postgres&quot;&gt;.run(client: postgres.Sql, params: {<br>id: number;<br>}): Promise&lt;{<br>id: number;<br>name: string;<br>post_count: number;<br>} | null&gt;<br>run(const db: postgres.Sqldb, { id: numberid: 1 });<br>How it works — Reylo&#x27;s mapper runs a Rust analysis engine against your dev database (Postgres, MySQL, SQLite, or DuckDB) and infers parameter types, column types, nullability, nested JSON shapes, and row cardinality. Rename a column in Postgres or mistype a query in .sql, and tsc flags it immediately. Read more at reylo.dev.<br>Typed CSS Modules<br>The css-modules-content-mapper package (by Remco Haszing and Brody McKee) replaces the classic declare module &quot;*.module.css&quot; { const s: Record&lt;string, string&gt;; export default s; } hack with real generated types for your class names:<br>.button {<br>padding: 8px 16px;<br>}<br>.primary {<br>background: #ec556a;<br>}<br>Import it in TypeScript:<br>import const styles: {<br>readonly button: string;<br>readonly primary: string;<br>}<br>styles from &quot;./button.module.css&quot;;<br>const styles: {<br>readonly button: string;<br>readonly primary: string;<br>}<br>styles.primary;<br>const styles: {<br>readonly button: string;<br>readonly primary: string;<br>}<br>styles.primry;<br>You get autocomplete, go-to-definition back to .module.css, and real type errors on typos - without running a typed-css-modules watcher in the background.<br>Typed GraphQL queries<br>The @gql.tada/content-mapper package (from gql.tada) lets you write operations in plain .graphql files and import them straight into TypeScript as typed gql.tada documents:<br>query Pokemons($limit: Int = 10) {<br>pokemons(limit: $limit) {<br>id<br>name<br>}<br>}<br>Import the query directly in TypeScript:<br>import type { type ResultOf&lt;T&gt; = T extends TadaDocumentNode&lt;infer R, unknown&gt; ? R : neverResultOf, type VariablesOf&lt;T&gt; = T extends TadaDocumentNode&lt;unknown, infer V&gt; ? V : neverVariablesOf } from &quot;gql.tada&quot;;<br>import { const Pokemons: TadaDocumentNode&lt;{<br>pokemons: Array&lt;{<br>id: string;<br>name: string;<br>}&gt;;<br>}, {<br>limit?: number | null | undefined;<br>}&gt;<br>Pokemons } from &quot;./pokemons.graphql&quot;;<br>type Data = type ResultOf&lt;T&gt; = T extends TadaDocumentNode&lt;infer R, unknown&gt; ? R : neverResultOf&lt;typeof const Pokemons: TadaDocumentNode&lt;{<br>pokemons: Array&lt;{<br>id: string;<br>name: string;<br>}&gt;;<br>}, {<br>limit?: number | null | undefined;<br>}&gt;<br>Pokemons&gt;;type Vars = type VariablesOf&lt;T&gt; = T extends TadaDocumentNode&lt;unknown, infer V&gt; ? V : neverVariablesOf&lt;typeof const Pokemons: TadaDocumentNode&lt;{<br>pokemons: Array&lt;{<br>id: string;<br>name: string;<br>}&gt;;<br>}, {<br>limit?: number | null | undefined;<br>}&gt;<br>Pokemons&gt;;<br>Every operation and fragment becomes a named export checked against your GraphQL schema, with GraphQL syntax errors and missing fields reported on the .graphql file itself instead of running a graphql-codegen watcher.<br>And a lot more already out there<br>People have already built Content Mappers for all kinds of formats (tracked in awesome-content-mappers):<br>- Motherload - TOML, YAML, JSONC, CSV, Markdown with typed frontmatter, and .env files<br>- @sanity-labs/groq-content-mapper - GROQ queries checked against a Sanity schema<br>- proto-mapper - Protocol Buffers as gRPC clients, handlers, and messages<br>- json-schema-content-mapper - JSON Schema files imported as TypeScript types<br>- interstage - WGSL GPU shaders typed as TypeGPU modules<br>- ts-polyglot - functions imported from C, C++, and Rust files via Node-API<br>- Workman - a standalone programming language with its own Content Mapper<br>- prompt-content-mapper - typed placeholders for Mustache prompt templates<br>- content-mapper-auto - has Claude implement a module described in plain English<br>Where this goes next<br>With coding agents, people are building entire custom toolchains on a whim:<br>- Custom programming languages and DSLs<br>- Component systems and template formats<br>- Query languages, schemas, and config formats<br>Getting real TypeScript integration used to be the hardest part of shipping any of those. Content Mappers blow the doors open for experimenting with this stuff - you can invent a new file format on a weekend and plug it straight into tsc and VS Code.<br>TypeScript 7.1 is out now (npm install -D typescript). Grab content-mapper-starter if you want tsc plus runtime loaders wired up out of the box, and go build something weird.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    The Age of Heroes – When Mathematics Was Human(AI Generate Video)
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    num42
+  </div>
+
+  <div class="meta">
+    youtube.com
+  </div>
+
+  <div class="meta ranks">
+    New #3
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=kF_80kwXDJU">Original article</a> · <a href="https://news.ycombinator.com/item?id=50977742">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
