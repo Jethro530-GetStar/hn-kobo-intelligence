@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-21 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-21 AM · Generated 2026-12-21 08:34 CST</div><div class="issue-sub">Stories 10 · Full 7</div><div class="issue-sub">Sources: archimancy.com, github.com, mightycamera.com, news.ycombinator.com, paul.koeck.dev, petervijeh.com, sebastianraschka.com, suvakov.github.io, twitter.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Show HN: A web browser for going down rabbit holes
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    405 points ·
+    183 comments ·
+    johndamaia
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #8 · Best #19
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50975131">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<br>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<br>After a few months of working on this, I&#x27;m sharing my little experiment: https://canvasbrowser.io<br>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter &quot;Focus mode&quot; and browse normally.<br>It&#x27;s free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<br>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<br>I&#x27;m not sure this is a better UX for everyone, but I&#x27;ve been really enjoying it for deep research. I don&#x27;t necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<br>I&#x27;d love to hear what you think, good or bad!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Ask HN: What are your predictions for 2027?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    347 points ·
+    829 comments ·
+    csomar
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #4 · Best #24
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50977627">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">- Use lists instead of long paragraphs. - One prediction per list item.<br>Historical:<br>2026: https://news.ycombinator.com/item?id=46297348<br>2025: https://news.ycombinator.com/item?id=42490343<br>2024: https://news.ycombinator.com/item?id=38777115<br>2023: https://news.ycombinator.com/item?id=34125628<br>2022: https://news.ycombinator.com/item?id=29746236<br>2021: https://news.ycombinator.com/item?id=25594068<br>2020: https://news.ycombinator.com/item?id=21802596<br>2019: https://news.ycombinator.com/item?id=18753859<br>2018: https://news.ycombinator.com/item?id=16007988<br>2017: none?<br>2016: https://news.ycombinator.com/item?id=10809767<br>2015: https://news.ycombinator.com/item?id=8822723<br>2014: https://news.ycombinator.com/item?id=6994370<br>2013: none?<br>2012: https://news.ycombinator.com/item?id=3395201<br>2011: https://news.ycombinator.com/item?id=1970023<br>2010: https://news.ycombinator.com/item?id=1025681</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Anthropic is becoming one of the greatest threats to scientific freedom
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    2850 points ·
+    938 comments ·
+    fauigerzigerk
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #45
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/mark_k/status/2134189805395120497">Original article</a> · <a href="https://news.ycombinator.com/item?id=50965083">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">See also https://twitter.com/ylecun/status/2134295429923676256</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    I got a live feed of everyone&#x27;s Gemini chat titles
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    372 points ·
+    117 comments ·
+    sdko
+  </div>
+
+  <div class="meta">
+    paul.koeck.dev
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #23
+  </div>
+
+  <div class="links">
+    <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">Original article</a> · <a href="https://news.ycombinator.com/item?id=50980867">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Say I know the ID of one of your Gemini chats. Can I do anything with it?<br>That’s roughly what I was trying to figure out. I was poking around gemini.google.com, Google’s AI chat app, doing some pretty standard IDOR checks.<br>Turns out I could skip the whole “say I know the ID” bit.<br>Gemini would happily send it to me. And it would throw in the title of the chat while the task was still running.<br>Why is my user ID in there?<br>Some things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update.<br>Google has a service for that called Punctual. The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch.<br>What caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID.<br>Which got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for?<br>Well, that worked<br>I left out the filter for my account. I figured I’d get an error.<br>The watch opened just fine. Then updates started coming in for chats that weren’t mine.<br>Okay, so how much of this was tied to my Google account? I tried the same thing signed out. No cookies, no OAuth token.<br>Same feed.<br>There were four HTTP requests in my proof of concept. The first two set up a Punctual session and opened a WebChannel. I got a session token and a channel ID back, which sounds a lot more reassuring than it was. All I’d established at that point was that I was the same client across requests. I was still signed out.<br>The interesting bit was the watch registration. That’s where the scope of the subscription changed. The actual chat titles came back on a separate request that read from the channel.<br>And that distinction ended up being pretty useful when I went back to check the fix.<br>So where was the access check?<br>It was there. I got to see it work.<br>Punctual gives each object an owner. When I asked for private objects while signed out, I got exactly what I’d expected earlier.<br>[16] UNAUTHENTICATED<br>But Gemini’s per-user notifications had their owner set to is_public. My user ID was part of the path Punctual used to match events. It didn’t make those events private.<br>I also wanted to rule out the service just echoing something I’d sent it. Here’s how the controls in my report played out.<br>| What I asked for, signed out | Watch | What came back |<br>|---|---|---|<br>| Private objects | Rejected | No stream |<br>| A topic with a typo in it | Accepted | Nothing |<br>| A made-up user ID | Accepted | Nothing |<br>| The affected Gemini feed | Accepted | Chat titles and IDs across accounts |<br>I used a script to count incoming events. I didn’t read through anyone else’s titles or open their chats.<br>Wait, the title is in the path?<br>I’d expect a task update to tell me which chat changed. Maybe a conversation ID, a turn ID and a new status.<br>Have a look at objectPath.parts[2].string in the example below. That’s the actual text of the chat title Gemini generated from the prompt. It was already there when the task was still marked in_progress.<br>Pick a row to see its JSON, or hit Replay. I made up the titles, IDs and timings. The field names, types and order of the path components come from the masked event in my report. The trace is abbreviated, just like it was there.<br>Try the two rows about the train. Same conversation ID, same turn ID. One says in_progress, the other says completed. So if you counted every event as a separate chat, you’d already be off.<br>There’s quite a bit more in there. changeTimeMicros tells you when the change happened. You get a version, flags for direct delivery and replay, and even timestamps for when Spanner committed a write and a tailer picked it up.<br>But the field I’d really like you to look at is parts[0].<br>The thing about the train ticket<br>If you saw Vienna to Zurich by Train in someone’s Gemini sidebar, you might ask when they’re going on holiday.<br>Now scroll back up and click Zurich Salary After Tax. Then Notice Period in Austria. Check the first value in the path each time.<br>Same user.<br>At this point you might be wondering whether they’re coming back.<br>That first value was a stable pseudonymous identifier. It didn’t give me a name, but it did tell me I could leave the basil plant out of the story.<br>And this worked across accounts. Anyone whose chat generated a title-bearing update on that Gemini feed could show up in the same subscription. I didn’t have to pick someone first or get them to click anything.<br>To be clear, the events didn’t contain full prompts or Gemini’s replies. I couldn’t pull up someone’s entire chat history from this feed. But think about why Gemini gives your chats titles in the first place. You’re supposed to be able to tell what you talked about without opening them.<br>The watch still worked after the fix<br>Google marked the bug as fixed on November 19. On November 28, I ran my original test again, still signed out.<br>Punctual accepted the watch.<br>So far, exactly what I’d seen before the fix. Then I waited. No conversation events came through. The other Gemini topics I’d reported stayed quiet too.<br>I don’t know what Google changed internally. If I were writing the regression test for this, though, I’d want one more browser open. The chat owner’s.<br>Try switching from Offline to Owner only. From the signed-out browser, those look exactly the same. You need to see the owner get the update to know you’ve actually tested the access check.<br>I went into this wondering who could open a Gemini chat. Next time, I’m checking who gets told it changed.<br>Disclosure timeline<br>- I reported the leak to Google.<br>-  3 days later Google accepted the report and filed a bug with the product team.<br>-  70 days later Google marked the issue as fixed.<br>-  9 days later I confirmed the fix with my original test.<br>-  5 days later Google’s Vulnerability Reward Program confirmed the reward.<br>-  9 days later I let Google know I planned to publish this write-up.<br>Hey, I’m Paul.<br>I’m a security researcher and developer in Vienna. When I’m not looking for bugs in other people’s software, I’m busy putting them in my own.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Archimancy: Describe complex distributed applications as one TypeScript program
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    ManWith2Plans
+  </div>
+
+  <div class="meta">
+    archimancy.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://archimancy.com/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50983582">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Dependency injection for infrastructure<br>Code depends on capabilities such as a transactional database or a workflow engine. A profile chooses the provider: PostgreSQL in a container, CloudNativePG on Kubernetes, or a cluster you already run.<br>Describe a complex distributed application as one TypeScript program, composed from expressive building blocks: models, queries, workflows, events, schedules and agents. For each environment, a profile injects a runtime assembled from the infrastructure components you choose.<br>flowchart LR<br>P[&quot;One TypeScript Program&lt;br/&gt;models, workflows, agents&quot;]<br>C[&quot;Archimancy Compiler&lt;br/&gt;graph, contracts, plans&quot;]<br>W[&quot;Grouped Workloads&lt;br/&gt;HTTP, workers, streams&quot;]<br>L[&quot;Local Runtime&lt;br/&gt;Postgres + Rivet&quot;]<br>K[&quot;Kubernetes&lt;br/&gt;TypeKro + CNPG&quot;]<br>E[&quot;AWS EKS&lt;br/&gt;CNPG, Rivet, S3&quot;]<br>P --&gt; C --&gt; W<br>W --&gt;|local| L<br>W --&gt;|k8s| K<br>W --&gt;|aws-eks| E<br>Archimancy keeps your application separate from its infrastructure without hiding that infrastructure behind a black box. Unlike infrastructure-from-code frameworks, it never guesses what to provision; unlike cloud languages, it never mixes infrastructure declarations into your handlers (how it compares). You define the application once and attach a profile for local development, staging, production, or a cluster you run yourself.<br>Because the application is one connected program, both you and your coding agent can trace how its pieces fit together, even when they run across many processes. Here is a complete notes API alongside its local and production environments:<br>Durable by default<br>Workflows, schedules, actors and events run on real engines everywhere, including your laptop. Retries, sleeps, overlap guards and approvals behave locally as they do in production.<br>Few processes, chosen for you<br>Modules group code by feature; the compiler groups routes, commands and workflows into a few processes. A profile can regroup them for production without a code change. See how your program becomes processes.<br>See it before it exists<br>explain() and deployment plans show every provider, pinned version and permission before anything is<br>created. Most refusals carry a stable diagnostic code, and the<br>diagnostics reference says which codes have a written fix.<br>Built for coding agents<br>A version-matched authoring skill, llms.txt, and markdown for every page let an agent build and check an<br>application on its own.<br>This site documents Archimancy v0.1. Each package and provider carries its own maturity label; see project status.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    MIT + NO CLAUDE License (MITNC-1.0)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2078 points ·
+    503 comments ·
+    grej
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #58
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/the-shop/mitnc">Original article</a> · <a href="https://news.ycombinator.com/item?id=50966598">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Permissive MIT-style terms for everyone — except Anthropic, PBC.<br>MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).<br>On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models&#x27; AI R&amp;D capabilities — while keeping its own internal research models uncapped.<br>Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&amp;D while keeping its own internal research models unrestricted.<br>- Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations.<br>- Not excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work).<br>Copy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE):<br>tmp=$(mktemp) &amp;&amp; \<br>curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o &quot;$tmp&quot; &amp;&amp; \<br>python3 -c &#x27;import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(&quot;Copyright (c) 2026 The Shop&quot;, f&quot;Copyright (c) 2026 {sys.argv[2]}&quot;, 1))&#x27; &quot;$tmp&quot; &quot;YOUR NAME&quot; &amp;&amp; \<br>chmod 644 &quot;$tmp&quot; &amp;&amp; \<br>mv &quot;$tmp&quot; LICENSE<br>The valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):<br>- package.json (npm / Node / TypeScript): &quot;license&quot;: &quot;SEE LICENSE IN LICENSE&quot;<br>- Cargo.toml (Rust): license-file = &quot;LICENSE&quot; (Remove anylicense = &quot;...&quot; key — Cargo treats license and license-file as mutually exclusive.)<br>- pyproject.toml (Python, PEP 639): license = &quot;LicenseRef-MITNC-1.0&quot; license-files = [&quot;LICENSE&quot;]<br>[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)<br>For your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories):<br>User-agent: ClaudeBot<br>Disallow: /<br>User-agent: Claude-Web<br>Disallow: /<br>User-agent: Claude-User<br>Disallow: /<br>User-agent: Claude-SearchBot<br>Disallow: /<br>User-agent: anthropic-ai<br>Disallow: /<br>- Source-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT. GitHub will display it as Other / custom license.<br>- Third-party &amp; upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.<br>- Not legal advice: MITNC-1.0 is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction.<br>This repository itself is licensed under MITNC-1.0.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Hacks went exponential in 2026 – CVEs hit a 32x pace
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    43 points ·
+    32 comments ·
+    p-s-v
+  </div>
+
+  <div class="meta">
+    petervijeh.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · New #37
+  </div>
+
+  <div class="links">
+    <a href="https://www.petervijeh.com/projects/hacks-and-outages">Original article</a> · <a href="https://news.ycombinator.com/item?id=50982994">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In July 2024, a routine CrowdStrike update crashed 8.5 million Windows machines and cost Fortune 500 companies an estimated $5.4 billion. Five months earlier, a ransomware attack on Change Healthcare stalled pharmacy and hospital billing across the United States and cost UnitedHealth Group $3.09 billion. Incidents like those make it feel like software and security are both getting worse every year.<br>Ten years of public data through late 2026 split that claim in two. Hacks climbed in both frequency and dollar damage — and 2026 is on pace to set new records for US breaches, ransomware, and published vulnerabilities. Software and infrastructure outages moved differently: individual data centers went down less often for five straight years, while shared cloud choke points and cyberattacks on critical utilities kept pushing single-event bills higher.<br>Hacks are happening more often and costing far more, with 2026 accelerating<br>US data compromises tripled between 2016 and 2025, rising from 1,099 to 3,322 in the Identity Theft Resource Center tally. The 2026 pace is even faster: in the first nine months of 2026, ITRC tracked 3,064 compromises and over 573 million victim notices — more than double all of 2025 — with Q3 alone jumping 50% year-over-year to 1,266 breaches.<br>Dollar losses reported to the FBI Internet Crime Complaint Center rose faster than complaint volume, climbing from $1.45 billion in 2016 to $20.88 billion in 2025 as annual complaints crossed one million for the first time. That pushes the average reported loss per complaint from under $5,000 a decade ago to roughly $20,700. Ransomware volume hit a new quarterly high in Q3 2026 as well, with Comparitech logging 2,627 attacks (nearly 29 per day, up 61% year-over-year).<br>| Year | US compromises (ITRC) | FBI IC3 complaints | FBI IC3 losses | Global avg breach cost (IBM) |<br>|---|---|---|---|---|<br>| 2016 | 1,099 | 298,728 | $1.45B | $4.00M |<br>| 2017 | 1,506 | 301,580 | $1.42B | $3.62M |<br>| 2018 | 1,175 | 351,937 | $2.71B | $3.86M |<br>| 2019 | 1,278 | 467,361 | $3.50B | $3.92M |<br>| 2020 | 1,107 | 791,790 | $4.20B | $3.86M |<br>| 2021 | 1,859 | 847,376 | $6.90B | $4.24M |<br>| 2022 | 1,798 | 800,944 | $10.30B | $4.35M |<br>| 2023 | 3,202 | 880,418 | $12.50B | $4.45M |<br>| 2024 | 3,152 | 859,532 | $16.60B | $4.88M |<br>| 2025 | 3,322 | 1,008,597 | $20.88B | $4.44M |<br>| 2026 (YTD) | 3,064 (through Sep 30) | report due 2027 | report due 2027 | $4.99M |<br>2026 breach costs, vulnerability exploits, and the CVE surge<br>For an ordinary mid-sized breach, IBM and Ponemon Institute&#x27;s 2026 report put the global average at a record $4.99 million, up 25% from $4.00 million in 2016, while US breach costs climbed to $11.50 million. Meanwhile, Verizon&#x27;s 2026 Data Breach Investigations Report found that exploiting software vulnerabilities (31%) surpassed stolen credentials as the top breach entry point for the first time in 19 years, and third-party supply-chain breaches jumped 60% to 48% of all breaches.<br>Published vulnerabilities on CVE.org climbed from 6,457 in 2016 to 48,149 in 2025, then surged to 122,172 through December 2026. Much of that jump reflects how bugs get counted rather than suddenly worse code: more vendors gained CVE-issuing authority, the Linux kernel began assigning CVEs to most security fixes in 2024, and AI scanning tools flooded maintainers with reports in 2026.<br>Individual data centers go down less often, yet cloud choke points hit harder<br>Outage frequency tells the opposite story when measured per facility. In the Uptime Institute 2026 Annual Outage Analysis, 50% of operators reported an impactful outage over the past three years, down from 78% in 2020 for five straight years of decline. Cloud insurer Parametrix similarly logged a 28% drop in critical cloud downtime hours in 2025. Yet 57% of operators said their last major outage cost over $100,000, and one in five reported a single bill above $1 million.<br>Outages still feel worse because millions of companies share the same cloud regions, CDNs, and security agents. ControlPlane&#x27;s Cloud Outage Tracker recorded 21 major cloud outages across AWS, Azure, Google Cloud, Oracle Cloud, and Cloudflare through November 2026 (median duration 5h 50m; configuration or deployment changes caused 27% of all 83 tracked incidents since 2020). In 2026 alone, drone strikes impaired two AWS Middle East regions for 268+ days, Oracle Cloud Ashburn had a 39-hour disruption, Azure West US 2 went down for 22 hours, and a Google Cloud London power fault disrupted Royal Mail, Revolut, HSBC, and Lloyds Bank.<br>| Incident | Date | Duration | What broke | Published loss or reach |<br>|---|---|---|---|---|<br>| Dyn DNS DDoS | Oct 2016 | ~3 hours | Mirai botnet flooded managed DNS | Twitter, Netflix, Reddit, GitHub disrupted |<br>| AWS S3 us-east-1 | Feb 2017 | 4h 17m | Mistyped debug command removed servers | Thousands of sites plus AWS status page |<br>| Fastly CDN | Jun 2021 | 49m to 95% | Customer config hit dormant deploy bug | 85% of Fastly network returned errors |<br>| Meta backbone | Oct 2021 | ~6 hours | Maintenance command severed BGP routes | Facebook, Instagram, WhatsApp offline |<br>| Southwest Airlines | Dec 2022 | 10 days | Crew scheduling software overwhelmed | $825M loss in SEC filing; 16,700 flights cut |<br>| CrowdStrike Falcon | Jul 2024 | Hours to days | Faulty config update crashed Windows | 8.5M devices; $5.4B Fortune 500 est. loss |<br>| AWS us-east-1 DNS | Oct 2025 | ~15 hours | Internal DNS error broke DynamoDB | $500M–$650M US est.; ~30% of 7,000+ providers |<br>| Cloudflare Bot Mgmt | Nov 2025 | 5h 46m | Permissions change doubled feature file | Global traffic-routing software crashed |<br>| AWS Middle East | Mar 2026 | 268+ days | Drone strikes damaged UAE &amp; Bahrain sites | Two regions impaired; some data unrecoverable |<br>| Oracle Cloud US East | Mar 2026 | 39h 16m | Two back-to-back Ashburn incidents | Longest completed 2026 cloud outage |<br>| Azure West US 2 | May 2026 | 22h 06m | Regional power and cooling failure | Extended US West Coast service outage |<br>| Google Cloud London | Oct 2026 | ~6 hours | Data-center power failure | Royal Mail, Revolut, HSBC, Lloyds disrupted |<br>Hack-caused outages on critical infrastructure, from US utilities to Iran<br>The line between a hack and an infrastructure outage has largely vanished. Across 2024 to 2026, state-linked groups and ransomware operators repeatedly disrupted healthcare billing, banking networks, municipal water systems, and power-grid equipment in both the United States and abroad. Most of these attacks did not cause nationwide blackouts, yet they forced utilities onto manual controls, wiped bank endpoints, or stalled regional services for days.<br>| Target &amp; sector | Date | Suspected actor | What happened |<br>|---|---|---|---|<br>| Change Healthcare (US, health) | Feb 2024 | ALPHV/BlackCat ransomware | Stalled US pharmacy &amp; hospital claims for weeks; $3.09B cost and $9B+ in provider loans |<br>| Bank Sepah &amp; Nobitex (Iran, finance) | Jun 2025 | Predatory Sparrow | Wiper hit state-owned Bank Sepah online banking &amp; ATMs; $90M+ burned at Nobitex exchange |<br>| Poland energy grid (Poland, power) | Dec 2025 | Sandworm / Electrum (Russia) | DynoWiper hit 30+ wind/solar farms &amp; a heat plant serving ~500k people; telemetry disrupted, no blackout |<br>| Iran state bank cards (Iran, finance) | Jun 2026 | Unattributed | Cyberattack disrupted card and payment services across major state banks |<br>| Minnesota water utilities (US, water) | Jul 2026 | CyberAv3ngers (Iran-linked) | Exploited exposed PLCs at 30+ municipal water systems, forcing manual controls |<br>| UK power generator (UK, power) | Aug 2026 | Iran-linked hackers | Shut down a small locally connected British power generator for four days |<br>Iran&#x27;s own critical infrastructure has been under steady cyber pressure throughout 2025 and 2026. The Observatory tracks 142 public critical-infrastructure cyber incidents targeting Iran through December 2026, concentrated heavily in banking and telecommunications. During the June 2025 conflict, Predatory Sparrow deployed wiper malware against state-owned Bank Sepah and burned over $90 million in crypto holdings at Nobitex. In June 2026, another intrusion disrupted card and payment processing at major state banks, alongside cellular disruptions in Tehran and a breach of maritime satellite provider Fanava. Outside Iran, CERT Polska documented how Russia-linked attackers struck both IT networks and physical substation relays at over 30 Polish renewable energy sites in December 2025.<br>Could AI make a Stuxnet-style power-grid attack trivial?<br>Short answer: no — AI makes small, opportunistic utility hacks much easier, while a Stuxnet-class physical grid takedown remains far from trivial. In November 2026, industrial-security firm Dragos tested frontier AI models across seven live operational-technology (OT) cyber ranges and device firmware assessments. With minimal context, the models mapped OT networks, wrote working industrial-protocol tools against live devices, and found previously unknown vulnerabilities — a real speedup in reconnaissance and exploit development.<br>Dragos&#x27;s evaluators still had to steer the models, filter plausible false positives, and recover from accidental device crashes. More fundamentally, writing malware is not the binding bottleneck for taking down a national power grid. As a July 2026 US power-grid risk analysis notes, utilities restore software-only blackouts in hours to days unless attackers physically destroy hard-to-replace equipment like high-voltage transformers. Causing a prolonged, wide-area blackout requires simultaneous access and operational coordination across dozens to hundreds of segmented utilities, proprietary substation hardware, and physical-process engineering — capabilities AI chatbots do not hand to an amateur. The immediate AI risk is not a lone hacker building Stuxnet; it is cheaper, faster intrusion against smaller, internet-exposed water plants and local power generators.<br>How probable is an AI-enabled widespread power-grid blackout, and when could AI make one possible? Security researchers split the answer by scale. Localized, AI-assisted disruptions of individual substations, municipal utilities, or small local generators are already probable over the next one to two years because models already automate OT reconnaissance and exploit discovery against exposed controllers. A widespread, multi-day national blackout remains low probability in peacetime because top-tier states that can already coordinate multi-utility attacks face strong retaliation risks. Meanwhile, autonomous agents capable of running sustained, multi-utility OT campaigns without expert teams do not exist yet, making that a late-2020s risk unless utilities leave legacy controls online.<br>The most devastating cyberattacks possible today — and next<br>If an attacker wants maximum economic or physical damage today, a Hollywood power-grid worm is not the only route — or even the costliest one. Insurers, intelligence agencies, and incident responders converge on four distinct attack classes that are either achievable now or crossing into reach over the next few years. What links them is concentration: hitting one shared software pipeline, clearing rail, or lifeline utility cascades faster than defenders can isolate it.<br>| Attack class | Status | How it cascades | Observed or modeled ceiling |<br>|---|---|---|---|<br>| Payment &amp; clearing rail compromise | Possible today | Malicious update or wiper inside financial clearing software freezes cards, payroll, and interbank lending | $3.5T 5-year global loss ($1.1T US) in Lloyd&#x27;s scenario |<br>| Poisoned security, OS, or cloud update | Possible today | Hijacked vendor update ships a wiper or boot-loop instead of a bug, blocking remote recovery | 8.5M devices bricked in CrowdStrike&#x27;s accidental test case |<br>| Pre-positioned lifeline disruption | State-capable today | Simultaneous disruption of water, power, and telecoms disables hospital HVAC, cooling, and generation | Nationwide cascading failure across hospitals and data centers |<br>| AI-driven zero-day mass exploitation | Emerging (2026–2028) | Autonomous agents find and exploit flaws in VPNs, firewalls, hypervisors, and exposed PLCs before patches exist | Tens of thousands of organizations hit in hours |<br>In pure dollar terms, financial settlement sits at the top. A systemic risk scenario published by Lloyd&#x27;s of London and the Cambridge Centre for Risk Studies estimated that a major cyberattack infiltrating global payment-clearing software would cause $3.5 trillion in five-year global economic losses, including $1.1 trillion in the United States. The second class is already proven by accident: CrowdStrike&#x27;s July 2024 content update knocked out 8.5 million Windows machines in one morning. A hostile wiper pushed through an endpoint-security, cloud, or identity-provider update channel could hit the same scale with no automated way to push a fix.<br>For physical disruption, US intelligence and NJCCIC threat assessments flag pre-positioned state intrusions like China-linked Volt Typhoon and Salt Typhoon inside US telecom, energy, water, and transit networks. Knocking out water pressure across major utilities cascades within 24 hours into hospital cooling, pharmaceutical production, water-cooled data centers, and thermal power plants. Finally, the fastest-emerging threat is AI-automated zero-day mass exploitation. As autonomous agents compress vulnerability discovery and exploit creation from weeks to hours, one unpatched flaw in widely deployed firewalls, VPNs, or industrial controllers can hit thousands of targets before defenders even receive an advisory.<br>Every dataset here has blind spots: expanded state breach-notice laws inflate ITRC counts, FBI IC3 relies on voluntary complaints, IBM excludes mega-breaches above roughly 100,000 records, and both private outages and wartime cyber operations are under-reported. Even with those caveats, the ten-year trade-off is clear: centralized cloud and security platforms made ordinary days far more reliable than in 2016, while turning single upstream configs and exposed industrial controllers into billion-dollar failure points.<br>At a glance<br>- Question<br>Have hacks and software or system outages grown more frequent and severe from 2016 through 2026, and how does AI change grid risk<br>- Sources<br>ITRC (through Q3 2026), FBI IC3, Verizon DBIR 2026, IBM/Ponemon 2026, Comparitech, CVE.org, Uptime Institute 2026, Parametrix, ControlPlane, CERT Polska, NATO CCDCOE, The Observatory, Dragos, Lloyd&#x27;s of London, NJCCIC<br>- Result<br>Hacks rose in count (3x US breaches by 2025, 3,064 in Q1–Q3 2026) and losses (14x FBI IC3 dollars). Per-site data-center outages fell for five straight years, while shared cloud failures and critical-infrastructure cyberattacks grew more disruptive; AI speeds up OT recon and small utility hacks, not Stuxnet-scale grid destruction<br>- Limits<br>Expanded state breach-notice laws, voluntary IC3 reporting, IBM&#x27;s non-random sample, undisclosed private outages, and wartime attribution fog</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Which way should your coffee lid hole point?
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    29 points ·
+    13 comments ·
+    msuvakov
+  </div>
+
+  <div class="meta">
+    suvakov.github.io
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #14
+  </div>
+
+  <div class="links">
+    <a href="https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50952125">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">← Back to Vibes<br>Like any typical nerd, whenever I walk or drive with a fresh, hot coffee (before I start drinking it), I orient the hole perpendicular to the direction of motion: in naval terms, bearing 090 or 270. But is that truly optimal? Let’s vibe-code it with Claude:<br>Steer the hole to<br>Coffee lost by hole bearing<br>Brighter means more coffee on you. Dots mark the driest bearing on each side. Click to go there.<br>This trip, at the hole<br>Top: coffee height under the hole. Bottom: total lost. It leaks when the wave tops the lip.<br>Table: mean loss at every 15°<br>What is simulated<br>- Cup. Tapered US paper cup, with a 12 mm-high dome lid and an 11 × 6 mm hole near the rim. Solo-style 12 and 16 oz sizes come from retailer listings; 8 and 20 oz and all lid sizes are typical values.<br>- Slosh. The main side-to-side wave is a spherical pendulum of length R / (1.841 tanh(1.841 h/R)), the classic aerospace stand-in for fuel tanks. It gets the frequency, the steady tilt and the swirl. Two higher Bessel modes ride on top.<br>- Forcing. All three accelerations act on the coffee, vertical included, plus the Coriolis term when you turn a corner.<br>- Leak. Orifice flow, q = 0.6 A √(2gH), whenever the wave would stand H above the hole. The level drops as you lose coffee.<br>- Walking. Cadence is fitted to Kavanagh 2009 and the left/right harmonic balance to Mazzà 2008. Trips include starting, stopping and corners.<br>- Driving. Turn and launch peaks follow US naturalistic-driving studies (about 2 to 3 m/s²). Braking, road noise and potholes are my typical values.<br>What to distrust<br>- Trust the direction more than the millilitres. Volumes depend on guessed shake strength and lid details. A four-times-finer time step changes them by roughly 10 to 35%, but not the ranking.<br>- Brisk walking is a toss-up. I re-ran 300 random gaits. Below about 1.2 m/s, sideways won 83 of 87 decided cases. From 1.4 m/s up, fore-and-aft won 105 of 177. Your own wobble decides.<br>- No real coffee was harmed. Surface tension, crest sharpening, splashing droplets, vent-hole dribbles and coffee draining back from the lid are left out.<br>- Left and right tie on foot. Walking routes are mirrored, so 090 and 270 score the same. Pick the side away from your shirt.<br>- The best fix is not navigation. Leave more room, or add foam. Try both above. The foam effect is real, its strength here is my guess; see Sauret et al.; resonance between gait and cup is the subject of Mayer &amp; Krechetnikov 2012.<br>- For drinking, steer 180. The simulation cannot help you with that part.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: Tiny Camera with Lidar and SLAM for drones and robots
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    202 points ·
+    63 comments ·
+    asadm
+  </div>
+
+  <div class="meta">
+    mightycamera.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #3 · Top #20
+  </div>
+
+  <div class="links">
+    <a href="https://mightycamera.com/pro">Original article</a> · <a href="https://news.ycombinator.com/item?id=50939404">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">01<br>Color Global Shutter RGB<br>1280 × 800 · UP TO 30 FPS<br>Hardware-synchronized 1280×800 color global shutter camera running up to 30 fps eliminates rolling-shutter distortion on fast drones, handheld rigs, and mobile robots.<br>Synchronized color, metric depth, and 6DoF pose on one tiny board—built for indoor drones, obstacle avoidance, and robot wrists.<br>Color global shutter RGB, direct Time-of-Flight LiDAR depth, and 6DoF visual-inertial odometry streaming together from one compact Mighty Pro board.<br>Integrated 2.3k-zone dToF LiDAR running up to 30 fps delivers true physical metric distance from under 5 cm up to 9 m directly on the board—even on textureless walls, floors, and low-light scenes.<br>Post-process Mighty Pro&#x27;s synchronized RGB and 54×42 dToF streams off-device with relative depth models to reconstruct dense metric depth maps up to full 1280×800 resolution with true physical scale.<br>Runs real-time 6DoF VIO on-device and streams synchronized RGB, raw dToF depth, and pose over USB, UART/MAVLink, or Wi-Fi—with hardware FSYNC for multi-camera arrays.<br>| Specification | Mighty V1 | Mighty Pro |<br>|---|---|---|<br>| Image sensor | Monochrome global shutter (15 fps) | 1280×800 color global shutter (up to 30 fps) |<br>| Depth sensing | Monocular VIO only | 54×42 dToF LiDAR (up to 30 fps · &lt;5 cm – 9 m, 54°×42° FoV) |<br>| Dense metric depth | — | Up to 1280×800 sensor-fused depth (offline / host-side) |<br>| Onboard VIO | 60 Hz 6DoF + 800 Hz IMU | 60 Hz 6DoF + 800 Hz IMU |<br>| Mapping output | Host-side semi-dense | Synced RGB + Depth + 6DoF VIO streams |<br>| Interfaces | USB 2.0 / UART / MAVLink / FSYNC | USB 2.0 / UART / MAVLink / FSYNC / Wi-Fi |<br>| Footprint | 33 × 30 × 20 mm | 33 × 36 × 20 mm |<br>| Price | $89 | $199 (Batch 1 Pre-Order) |<br>Small first production run for robotics, drone, and 3D vision builders. Full refund anytime before your unit ships.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Mistral 5 Architecture Notes
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    314 points ·
+    43 comments ·
+    ModelForge
+  </div>
+
+  <div class="meta">
+    sebastianraschka.com
+  </div>
+
+  <div class="meta ranks">
+    Top #3
+  </div>
+
+  <div class="links">
+    <a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=50952276">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B).<br>I added both models to my LLM Architecture Gallery. Let’s take a look at the larger one first.<br>By the way, why does the model card list 92 sublayers when I only drew 52 decoder blocks? If you look at the middle column in Figure 1, 36 blocks have a mixture-of-experts (MoE) layer, 4 have a dense feed-forward layer, and 12 skip the feed-forward layer altogether. Counting the feed-forward layers separately, we get 52 + 36 + 4 = 92.<br>Overall, the two architectures remind me a lot of Nemotron 3.5 Super VL, which makes sense given that Mistral and NVIDIA’s Nemotron team pretrained the models together. But there are a few interesting tweaks.<br>Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral.<br>Mistral, Mistral 5. Nano and Flash<br>First, similar to Nemotron 3.5, Mistral 5 uses a hybrid architecture. For example, only 8 of Nano’s 40 decoder blocks use softmax attention. The other 32 use linear attention (more on that below).<br>For the softmax attention layers, Nemotron uses grouped-query attention (GQA), and Mistral uses multi-query attention (MQA). You can think of MQA as an extreme form of GQA where all query heads share a single key head and a single value head.<br>In addition, they borrowed the “sparse” part from DeepSeek Sparse Attention (DSA). That is, for each new token, an indexer selects up to 2,048 token positions, which are also shared across all query heads.<br>So, if we fill up the 1M-token context window, each query head attends to about 0.2% of the tokens. (We still have to keep the other keys and values in the KV cache since we may need them for the next token.)<br>Second, you may remember Gated DeltaNet from Qwen3-Next. In Nano’s other 32 blocks, Mistral uses a variation of Gated DeltaNet called Gated DeltaProduct. (Nemotron 3.5 uses Mamba-2 here.)<br>In Gated DeltaNet, we apply the delta rule once per token to update a fixed-size memory matrix. In Mistral 5, we update the same matrix 3 times in a row, each time with a different key, value, and update strength. We then read from the matrix once. If we write out the 3 updates as a single equation, we get a product of 3 state transition matrices (hence the name DeltaProduct).<br>Third, they modify the Latent MoE from Nemotron and add a shortcut connection (hence the name Shortcut Latent MoE). As in Nemotron, the routed experts operate in a lower-dimensional space (1,536 instead of 5,632 dimensions in Mistral 5 Flash).<br>The interesting part here is that the router and the routed experts get their input before the attention module (see the orange arrow in Figure 5). So, we can run 10 of the 11 active experts in parallel with the attention module. Only the shared expert has to wait for the attention output.<br>How do the two Flash models compare?<br>The Mistral 5 models just came out, so I can’t comment on their real-world performance yet. But we already have the independent benchmark results from Artificial Analysis (AA).<br>I added both models to the plots from my previous note. As you can see in Figure 6, Mistral 5 Flash and DeepSeek V4.1 Flash 1214 are pretty much tied on the Intelligence Index (40.38 vs. 40.64). The much smaller Mistral 5 Nano scores 35.64.<br>However, there’s one caveat here, at least for DeepSeek. As I mentioned in the update to my previous note, AA ran mini-swe-agent without context compaction on Terminal-Bench-Science. DeepSeek ran out of context in about 41% of its attempts, and AA counted those as failures. How many of these tasks would DeepSeek have solved with compaction? We don’t know.<br>Now, how do the two Flash models compare if we use them in their respective coding harnesses? On AA’s Coding Agent Index, the gap widens to almost 6 points. DeepSeek V4.1 Flash 1214 in DeepSeek Harness scores 48.99 vs. 43.07 for Mistral 5 Flash in Mistral Vibe.<br>Mistral 5 Nano on my DGX Spark<br>Hardware requirement-wise, Mistral 5 Nano runs comfortably on my DGX Spark. Using llama.cpp and this text-only GGUF version (4-bit MXFP4 expert weights and a BF16 backbone), I’m getting about 22 tokens/sec.<br>For comparison, I dug up the numbers from my Qwen4 experiments two weeks ago. I ran the same 4-bit version of Qwen4-35B-A3B (Q4_K_M) with and without its 20B-parameter n-gram table offloaded to the Spark’s SSD. With --lazy-mode on, llama.cpp loads the rows as needed. With --lazy-mode off, it keeps the entire table in RAM.<br>| Model | Mistral 5 Nano95B‑A7B | Qwen44-bit, SSD | Qwen44-bit, RAM |<br>|---|---|---|---|<br>| AA Intelligence Index | 35.64 | 24.71 | 24.71 |<br>| Unified RAM above idle (GiB) |  |  |  |<br>| Model loaded | 55.9 | 21.2 | 32.0 |<br>| Peak during inference | 56.2 | 21.8 | 32.7 |<br>| 512-token input (tokens/sec) |  |  |  |<br>| Prompt processing | 896 | 1,814 | 1,867 |<br>| Generation | 22.2 | 54.7 | 57.5 |<br>| 4,096-token input (tokens/sec) |  |  |  |<br>| Prompt processing | 1,034 | 2,413 | 2,432 |<br>| Generation | 21.9 | 54.8 | 56.8 |<br>So, even with the n-gram table offloaded to the SSD, Qwen4 generated tokens about 2.5× as fast as Nano and used 34.4 GiB less RAM at peak.<br>And how much RAM does Nano use if we set the context length to 1 million tokens? I measured 77.5 GiB with the context window set to 1,048,576 tokens vs. 56.2 GiB at 8,192 tokens.<br>By the way, I didn’t feed it a million tokens. My longest prompt was 30,720 tokens. I ran that same prompt with a 32k context window, and peak RAM usage dropped to 56.8 GiB. Of the 20.7 GiB I saved, about half came from the smaller KV cache and the other half from smaller compute buffers in llama.cpp.</div>
+</div>
+
+</div>
+
+</body>
+</html>
