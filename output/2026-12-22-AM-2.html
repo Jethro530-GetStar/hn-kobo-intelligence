@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-22 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-22 AM · Generated 2026-12-22 10:47 CST</div><div class="issue-sub">Stories 10 · Full 4</div><div class="issue-sub">Sources: abixb.github.io, claude.ai, github.com, kimi.ai, mesmer.tools, news.ycombinator.com, tokenrate.shiptiffin.app, verne.sh, youtube.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    21 points ·
+    9 comments ·
+    mesmertech
+  </div>
+
+  <div class="meta">
+    mesmer.tools
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #11 · New #57
+  </div>
+
+  <div class="links">
+    <a href="https://mesmer.tools/free-tools/tts-generator">Original article</a> · <a href="https://news.ycombinator.com/item?id=51000025">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Type anything and hear it right away, in any of 10 voices. Heart now runs on the new pdn v3 WebAssembly engine — down to 0.58 MB raw (0.74 MB total cold app compressed) and up to 73× faster than Paradee v1.1 in the browser — alongside the v2 releases and nine voices from Phonon-31m-en (5–7 MB each). Everything runs in this tab, so your text never leaves your device.<br>10<br>voices, American and British, each one small file<br>73×<br>faster than Paradee v1.1 in the browser (Heart v4)<br>1326×<br>realtime on one desktop CPU core (Heart v4, pdn v3)<br>80×<br>realtime on the same core (the nine Phonon voices)<br>VoiceEach voice downloads once, the first time you pick it<br>Heart&#x27;s model:<br>v3 engine<br>v2<br>Demo: the first pages of Alice&#x27;s Adventures in Wonderland (Lewis Carroll, 1865, public domain), about 5 minutes of speech. Press Speak and watch how fast it renders.5,040 / 12,000<br>Generated0:00<br>Playing0:00<br>Render time–<br>Faster than realtime–<br>First sound<br>–<br>after pressing Speak<br>Engine speed<br>–<br>seconds of speech per second of compute<br>Engine<br>pdn v3<br>930 kB model, loads on first use<br>Privacy<br>On device<br>your text never leaves this tab<br>Meet the voices<br>Ten voices, all on your device<br>Tap a voice and it speaks, made on your device right then. Each one is a single file that downloads the first time you play it, then stays in your browser&#x27;s cache. Switch to one line for all to compare them side by side.<br>Heart<br>The original<br>American · female<br>Kokoro-82M&#x27;s af_heart voice, built for Paradee. Now ships on the v3 engine (under 1 MB cold app, ~1,000× realtime) alongside the v2 releases.<br>“Lean in a little. I&#x27;ll keep it gentle, and I&#x27;ll keep it short.”<br>Every play is synthesised on your device when you press it; nothing is pre-recorded. The time under a voice runs from the text to the last sample, on this device, not counting the one-time download. The bench speeds (*) are one core of a desktop i7-14700K, single-threaded. The voices are synthetic: please don&#x27;t use them to pass as a real person.<br>Four voices, one scene<br>A radio play, performed by your device<br>A short scene for four voices, synthesised line by line as it plays. Recast it with any of the ten voices.<br>Cast<br>Recast any part; the play is made again from the text with the voices you pick.<br>First downloads 4 voices, 19 MB<br>Each line is synthesised when the play reaches it, by the voice cast for it. The first line starts as soon as it&#x27;s made, and the rest are ready long before they&#x27;re needed.<br>The Case of the Last Croissant<br>9 lines<br>- Narrator · Wren<br>- It was a quarter past midnight when the bell above the bakery door rang.<br>- Inspector Pike · Maeve<br>- Right. Nobody move. Somebody has eaten the last croissant.<br>- The tourist · Trevor<br>- Whoa, whoa. I just got here! I only came in to ask for directions.<br>- The baker · Bryony<br>- He&#x27;s telling the truth, Inspector. He&#x27;s been holding that map upside down for ten minutes.<br>- Inspector Pike · Maeve<br>- Then tell me, who has crumbs on their sleeve?<br>- Narrator · Wren<br>- Everyone looked down. Everyone had crumbs on their sleeve.<br>- The tourist · Trevor<br>- Okay. In my defence, they were really good croissants.<br>- The baker · Bryony<br>- I&#x27;ll put another batch in the oven.<br>- Narrator · Wren<br>- And that, as they say, was the end of the case.<br>How this text to speech works<br>Step 1<br>həlˈO·wˈɜɹld<br>Text becomes phonemes<br>Heart v3 uses a single compact lossless US-English phonemizer (~250 kB compressed) with built-in unknown-word handling and no eSpeak dependency; v2 and Phonon voices use misaki-lite.<br>Step 2<br>pdn.wasm56 kB br→v3.pdn<br>A tiny model makes the sound<br>The phonemes go to a 0.58–6.9 MB model running on pdn (56 kB compressed WebAssembly), in a background worker so the page stays smooth.<br>Step 3<br>Audio streams to you<br>Sound starts after the first slice of a sentence is ready — as fast as 1–3 ms on Heart v3/v4 — and plays while the rest is made. Download the whole thing as a WAV.<br>Live, on your hardware<br>Race them on your device<br>Same passage, same phonemes, one CPU thread each. These numbers come from your browser, not my benchmark box.<br>The passage every engine reads<br>“I started with a voice model that ran about fifteen times faster than real time in a browser. Then I rebuilt its sound engine, slimmed down every layer, and wrote a tiny WebAssembly runtime just for it. Now the same voice starts talking before you can blink.”<br>Your device<br>CPU: 1 thread per engine SIMD: checking… · WebGPU: no<br>Heart v4mine<br>pdn v3, my engine<br>–<br>realtime<br>Heart v3mine<br>pdn v3, my engine<br>–<br>realtime<br>Heart v2g+mine<br>pdn v3, my engine<br>–<br>realtime<br>v2gmine<br>pdn v2, my engine<br>–<br>realtime<br>v2fmine<br>pdn v2, my engine<br>–<br>realtime<br>v2fmine<br>onnxruntime-web, WASM<br>–<br>realtime<br>Paradee v1.1<br>onnxruntime-web, WASM<br>–<br>realtime<br>First run downloads about 26 MB; after that it comes from your browser cache.<br>Each engine runs in its own fresh Web Worker, one after another, on one CPU thread, with a short warm-up first. Speed is seconds of speech per second of compute. First sound is how long the first sentence takes before it can play: pdn streams, so it&#x27;s the first chunk; onnxruntime-web can&#x27;t, so it&#x27;s the whole sentence. onnxruntime-web is 1.22.0-dev (the build Chickadee ships), loaded from jsDelivr; v1.1 is the published file from Hugging Face. onnxruntime-web needs several hundred MB of memory, so on a phone the tab may reload.<br>The speed-up, step by step<br>How I made it 73× faster<br>Every step below is a real model file, measured in the same run as v1.1 on one desktop core (i7-14700K) in Node, which runs WebAssembly on the same V8 engine as Chrome. Every step that changed the weights had to keep quality: 400 dev sentences × 3 seeds, 1,600 more held-out sentences, and a second speech recogniser as a guard. The test set got one look per release.<br>× realtime, one CPU thread, the same 200 test sentences<br>Where I started<br>- v1.1<br>- Paradee-8M v1.1: Kokoro-82M&#x27;s af_heart voice distilled into 7.6M parameters. It sounds great, but in onnxruntime-web it ran at 15× realtime and took 3.6 s from a cold start to its first sound.<br>- 15×<br>- the baseline · 8.46 MB<br>- 1<br>Faster DSP, same weights<br>- A closed-form sine bank instead of a running-sum oscillator, radix-4 block STFTs, and DSP tables rebuilt when the session starts instead of stored in the file.<br>- 28×<br>- 1.88× v1.1 · 8.12 MB<br>- 2<br>Slimmer text side, packed weights<br>- A smaller text model, and every layer stored at the fewest bits it can take (4, 6 or 8), unpacked at load. The file went from 8.46 MB to 4.60 MB.<br>- 33×<br>- 2.15× v1.1 · 4.60 MB<br>- 3<br>Copy-free decoder head<br>- I laid out the head&#x27;s tensors so the STFT stages never copy data between them. Same function, less memory traffic.<br>- 34×<br>- 2.26× v1.1 · 4.61 MB<br>- 4<br>GAN-trained decoder head<br>- v2d<br>- A new head with a 300-point noise path, trained adversarially. It sounds better than v1.1&#x27;s and does less work.<br>- 41×<br>- 2.70× v1.1 · 5.00 MB<br>- 5<br>A distilled, slimmer trunk<br>- The decoder trunk went from 256 to 192 channels, distilled from the wider one.<br>- 45×<br>- 2.98× v1.1 · 4.26 MB<br>- 6<br>Quantisation-aware training, int8 math<br>- v2e<br>- Fine-tuned for its own 4-bit weights and 8-bit compute, so the biggest matrix multiplies run in int8 without costing quality.<br>- 50×<br>- 3.34× v1.1 · 4.01 MB<br>- 7<br>Slimmer again: 128 channels<br>- A second distillation round. The trunk is now half as wide as v1.1&#x27;s.<br>- 54×<br>- 3.57× v1.1 · 3.56 MB<br>- 8<br>A new DSP head<br>- v2f<br>- Harmonics computed on the noise path&#x27;s grid so one inverse STFT makes both, noise drawn by rows from a small table, and only ops a GPU backend supports.<br>- 73×<br>- 4.85× v1.1 · 3.42 MB<br>- 9<br>A smaller text model<br>- lite<br>- A narrower text encoder: 0.8 MB smaller and about 15% faster, for a small word-error cost. It&#x27;s the generator&#x27;s default.<br>- 85×<br>- 5.62× v1.1 · 2.64 MB<br>- 10<br>No LSTM, fully streamable<br>- v2g<br>- A convolutional text side with a sentence vector, and a decoder with fixed per-channel norms. Both run in chunks, so audio can start after about 10 ms.<br>- 97×<br>- 5.96× v1.1 · 2.32 MB<br>- 11<br>My own engine: pdn v2<br>- pdn v2<br>- A C to WebAssembly engine written for exactly this model: 136 kB instead of onnxruntime-web&#x27;s 21.6 MB, SIMD128 and relaxed-SIMD builds with int8 dot products, FFT-based DSP, its own noise generator, and streaming. Same v2g weights, 2.1× faster again. (v2f on pdn: 149×, 9.6× v1.1.)<br>- 201×<br>- 12.9× v1.1 · 2.32 MB<br>Next generation: pdn v3 (Heart v2g+, v3, v4)<br>Interleaved TEST-200 run on one thread vs v1.1 (18×) and v2g on pdn v2 (234×) · scale up to 1,400×<br>- 12<br>v2g on pdn v2 (reference)<br>- v2 ref<br>- The previous fastest Heart release, re-measured in the same interleaved run as the v3 generation.<br>- 234×<br>- 12.9× v1.1 · 2.32 MB<br>- 13<br>pdn v3 engine + compact phonemizer<br>- v2g+<br>- A redesigned WebAssembly engine and a single compact lossless English phonemizer (~250 kB compressed, built-in unknown-word handling, no eSpeak needed). 1.62 MB total cold app, 3.0 ms first sound, 10.7 MB WASM memory.<br>- 547×<br>- 29.9× v1.1 · 1.62 MB cold app<br>- 14<br>Under 1 MB total browser app<br>- v3<br>- A smaller Heart model built for pdn v3: the entire browser app — model (646 kB compressed), engine, and phonemizer — fits in 0.98 MB and streams from 1.6 ms on one CPU thread.<br>- 990×<br>- 55.4× v1.1 · 0.98 MB cold app<br>- 15<br>Extreme speed and tiny footprint<br>- v4<br>- The smallest and fastest Heart variant: 0.74 MB total cold app (405 kB model compressed), 4.7 MB WASM memory, 1.3 ms first sound, and over 1,300× realtime on one desktop CPU thread.<br>- 1326×<br>- 73.2× v1.1 · 0.74 MB cold app<br>v2f on pdn is already in production as the read-aloud voice of a web-novel reading site. The browser numbers above are on one thread, because a normal web page can&#x27;t count on more: the 4-thread onnxruntime-web build needs cross-origin isolation, and pdn doesn&#x27;t need any of it.<br>Phone speed, emulated<br>Who speaks first on a phone?<br>The same files on a desktop core slowed down to phone speed with Chrome&#x27;s CPU throttling. The lanes start talking at their measured time.<br>Who speaks first?<br>A median 7.4 s sentence, played back at real speed<br>v2g<br>pdn<br>45 ms<br>v2f lite<br>pdn<br>90 ms<br>v2f lite<br>onnxruntime-web<br>326 ms<br>Paradee v1.1<br>onnxruntime-web<br>1.8 s<br>onnxruntime-web can&#x27;t stream: its first sound waits for the whole sentence.<br>Speed on the same throttled CPU<br>× realtime, one thread, 30 test sentences<br>v2g<br>pdn<br>49×<br>12.6× v1.1<br>v2f lite<br>pdn<br>46×<br>11.7× v1.1<br>v2f lite<br>onnxruntime-web<br>22×<br>5.7× v1.1<br>Paradee v1.1<br>onnxruntime-web<br>3.9×<br>the baseline<br>These are pdn&#x27;s relaxed-SIMD numbers (Chrome on Android has it). With plain SIMD128, as on Safari and Firefox, v2g gets 35× and 55 ms to first sound.<br>This is an emulation, not a real phone. I don&#x27;t have a phone lab, so I used Chrome&#x27;s standard CPU throttling (4× is Lighthouse&#x27;s “mid-tier mobile”, 6× is low end) with Chrome pinned to one desktop core. It doesn&#x27;t model ARM chips, heat or memory bandwidth, so trust the ratios more than the absolute numbers. The race above runs on your actual device. First visit on slow 4G at mid-tier speed, from page load to the first sound: v2g 11.6 s, v2f lite 13.2 s, v2f 16.5 s. Nearly all of that is the download (2.1, 2.4 and 3.1 MB); after that it&#x27;s cached.<br>Download, memory, start-up<br>Smaller everything<br>The squares are drawn to scale by area. Cold start means a fresh process to the first sound of a short sentence: 3.6 s with v1.1 on onnxruntime-web, most of it compiling a 21.6 MB WebAssembly runtime.<br>Runtime download<br>100×<br>smaller<br>onnxruntime-web 21.6 MB<br>pdn v3 217 kB<br>Compressed: 3.0 MB vs 56 kB (pdn v2: 38 kB)<br>Model file<br>15×<br>smaller<br>v1.1 8.46 MB<br>Heart v4 580 kB<br>7.57M → 0.68M parameters (405 kB brotli; 0.74 MB total cold app). Heart v3 is 0.93 MB (0.98 MB total app).<br>Memory at start<br>9.2×<br>less<br>v1.1 on ORT-web 646 MB<br>v4 on pdn v3 70.6 MB<br>Peak process RSS (Node is ~40 MB). Engine WASM heap: 4.7 MB for v4, 6.2 MB for v3, 10.7 MB for v2g+.<br>Cold start to first sound<br>202×<br>faster<br>v1.1 on ORT-web 3.6 s<br>v4 on pdn v3 18 ms<br>Runtime compile, model load and a short sentence, local files (v3: 22 ms; v2g on pdn v2: 60 ms)<br>WebGPU<br>What about the GPU?<br>I measured it once, on a desktop graphics card in Chrome.<br>v2f on pdn<br>one CPU core<br>184×<br>v2f on onnxruntime-web<br>WebGPU, RTX 4070 Ti<br>113×<br>v2f on onnxruntime-web<br>WASM, one CPU core<br>89×<br>One core of a desktop CPU running pdn beat a desktop RTX 4070 Ti running onnxruntime-web&#x27;s WebGPU backend, in the same Chrome session. The GPU also needed 1.75 s to start (session plus shader compilation) and can&#x27;t stream, and a laptop&#x27;s integrated GPU or a phone would be slower still. So the CPU is the right default for a model this small. v1.1 can&#x27;t take the GPU route at all. This is one measured run, so read it as a direction, not a decimal.<br>Quality<br>Did the voice get worse?<br>No. Faster and smaller didn&#x27;t cost quality: the naturalness score went up and word errors stayed within noise. Listen for yourself.<br>Listen side by side<br>“White dwarf stars, if they have a near companion, may then become Type Ia supernovae.”<br>Held-out test sentences, rendered with the released files. 96 kbps MP3.<br>Scores on 200 held-out sentences (3 seeds)<br>Model<br>UTMOS (↑)<br>WER (↓)<br>Turbo WER (↓)<br>Kokoro-82M<br>4.520<br>5.67%<br>3.35%<br>Paradee v1.1<br>4.391<br>5.85%<br>3.07%<br>v2f lite (v2)<br>4.453<br>5.64%<br>–<br>v2f (v2)<br>4.462<br>5.65%<br>3.37%<br>v2g (v2)<br>4.453<br>5.48%<br>3.21%<br>Heart v2g+ (v3)<br>4.446<br>5.85%<br>3.13%<br>Heart v3<br>4.447<br>5.74%<br>2.98%<br>Heart v4<br>4.417<br>5.39%<br>2.94%<br>Every row is a 3-seed mean on the same 200 held-out TEST sentences (v2g re-measured in the same v3 confirming run: UTMOS 4.451, WER 5.51%, Turbo WER 3.17%). UTMOS predicts naturalness; WER is Whisper-base, and Turbo WER is Whisper large-v3-turbo as a stronger guard. Heart v3 cuts Whisper-turbo WER to 2.98% (−0.19 pp vs v2g) while fitting the entire browser app in 0.98 MB, and Heart v4 reaches 2.94% Turbo WER (−0.23 pp vs v2g) at 0.74 MB total app.<br>The new voices against their originals<br>Each student is compared with Phonon-31m-en speaking in the same voice, on 400 development sentences: the student rendered 3 times, the original twice, paired by sentence, with 95% bootstrap intervals. These voices haven&#x27;t had a held-out test yet.<br>Voice<br>Naturalness (UTMOS, this / original)<br>Word errors (vs original)<br>Voice match (original vs itself)<br>Download<br>Speed*<br>WrenAmerican · female<br>4.42 / 4.45<br>+0.16 pp same<br>0.86 (0.92)<br>4.8 MB<br>80×<br>EverlyAmerican · female<br>4.35 / 4.43<br>−0.13 pp same<br>0.88 (0.94)<br>4.8 MB<br>80×<br>HadleyAmerican · female<br>4.47 / 4.50<br>+0.05 pp same<br>0.88 (0.94)<br>4.8 MB<br>80×<br>BryonyBritish · female<br>4.17 / 4.33<br>−0.31 pp same<br>0.86 (0.93)<br>4.8 MB<br>80×<br>MaeveBritish · female<br>4.39 / 4.44<br>+0.11 pp same<br>0.88 (0.94)<br>4.8 MB<br>80×<br>MilesAmerican · male<br>4.26 / 4.37<br>−0.07 pp same<br>0.88 (0.93)<br>4.8 MB<br>80×<br>TrevorAmerican · male<br>4.32 / 4.42<br>+0.13 pp same<br>0.85 (0.94)<br>4.8 MB<br>80×<br>EdwinBritish · male<br>4.22 / 4.39<br>−0.11 pp same<br>0.87 (0.94)<br>5.9 MB<br>55×<br>HughBritish · male<br>4.27 / 4.37<br>+0.16 pp same<br>0.88 (0.95)<br>4.8 MB<br>80×<br>UTMOS predicts how natural speech sounds (1 to 5); every student sits 0.03 to 0.17 below its original. Word errors are Whisper-base&#x27;s, capped at 3 per sentence; no student is significantly worse than its original. Voice match is speaker-embedding similarity to the original on the same sentence; in brackets, the original against a second take of itself. *Realtime factor on one core of a desktop i7-14700K, single-threaded, relaxed SIMD, 200 test sentences. The scores are a machine&#x27;s; your ears are the real test.<br>Do it yourself<br>Run it on your own site<br>It&#x27;s all static files: no server, no API key, no GPU. These are the release files byte for byte, with checksums.<br>Nothing to install<br>Drop this into any page. The engine, model and lexicon load from mesmer.tools (CORS is open), so it works from a static site, a CodePen or a local file. Synthesis runs on the page&#x27;s thread here, which is fine for short text.<br>&lt;script type=&quot;module&quot;&gt;<br>import { loadParadee } from &quot;https://mesmer.tools/paradee/v3/paradee.mjs&quot;;<br>// v3 bundle: under 1 MB cold app, compact lossless phonemizer with built-in OOV (no eSpeak required)<br>const tts = await loadParadee({<br>model: &quot;v3&quot;,    // &quot;v3&quot; (under 1 MB app), &quot;v4&quot; (0.74 MB, fastest), or &quot;v2g_v3&quot; (max quality)<br>});<br>document.querySelector(&quot;#speak&quot;).onclick = async () =&gt; {<br>const audio = await tts.synth(&quot;Hello from my own page.&quot;);  // Float32Array, 24 kHz<br>const ctx = new AudioContext({ sampleRate: tts.sampleRate });<br>const buf = ctx.createBuffer(1, audio.length, tts.sampleRate);<br>buf.copyToChannel(audio, 0);<br>const src = ctx.createBufferSource();<br>src.buffer = buf; src.connect(ctx.destination); src.start();<br>};<br>&lt;/script&gt;<br>&lt;button id=&quot;speak&quot;&gt;Speak&lt;/button&gt;<br>Licences. The models are Apache-2.0. They&#x27;re derived from Paradee-8M v1.1 by Sahil Mahendrakar (Apache-2.0), which is distilled from Kokoro-82M by hexgrad (Apache-2.0); please keep both credits. The engine and JavaScript are Apache-2.0, and misaki&#x27;s lexicons are Apache-2.0. The nine new voices are Apache-2.0 too, trained on the speech of Phonon-31m-en and gradium/phonon-voices by Gradium (both Apache-2.0); see their notice.<br>No eSpeak NG needed in v3. The v3 bundle ships a compact lossless US-English lexicon with built-in unknown-word phonemization (Apache-2.0, ~250 kB brotli). The legacy v2 bundle and Phonon voices still use misaki-lite&#x27;s sharded lexicon (96.5% coverage) with optional eSpeak NG fallback (GPL-3.0-or-later, loaded via espeakUrl or npm i phonemizer).<br>Credits<br>The voice is Paradee: Paradee-8M v1.1 by Sahil Mahendrakar (Apache-2.0) is the model I started from, and it was distilled from Kokoro-82M by hexgrad (Apache-2.0), whose af_heart voice it speaks. Text goes through a JavaScript port of hexgrad&#x27;s misaki phonemizer and its lexicons (Apache-2.0). Words outside the lexicon go through eSpeak NG (GPL-3.0-or-later), which your browser loads from jsDelivr only when it&#x27;s needed. The comparisons use onnxruntime-web (MIT) from jsDelivr and the Kokoro-82M ONNX export by onnx-community. The v2 and v3 models, the pdn engine, the compact phonemizer and this page are mine.<br>The nine new voices are students of Phonon-31m-en by Gradium (Apache-2.0), which builds on Kyutai&#x27;s Pocket TTS and Mimi codec. Eight learned from voices in gradium/phonon-voices (Apache-2.0), and Wren from the model&#x27;s built-in voice. They are my own smaller models trained to sound like Phonon, not Phonon&#x27;s weights, and they run on a build of pdn with a text side for them. Wren&#x27;s sound model started from Paradee&#x27;s Heart decoder. The voice descriptions paraphrase Gradium&#x27;s catalogue. All voices on this page are synthetic: please don&#x27;t use them to pass as a real person or to mislead listeners about who is speaking.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Opus 5.6 can&#x27;t write a tokenizer
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    919 points ·
+    308 comments ·
+    ubutler
+  </div>
+
+  <div class="meta">
+    claude.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #5
+  </div>
+
+  <div class="links">
+    <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Original article</a> · <a href="https://news.ycombinator.com/item?id=50999227">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Tell HN: Google Search syndication hearing is on live now
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    36 points ·
+    5 comments ·
+    chris_f
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #54
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=50997356">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Started at 2pm (ET). Still happening.<br>Dial: 833-990-9400<br>Meeting ID: 707542903<br>https://www.dcd.uscourts.gov/public-access-teleconference-information</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Goodbye, Anthropic
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1714 points ·
+    895 comments ·
+    v_e_r_n_e
+  </div>
+
+  <div class="meta">
+    verne.sh
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://verne.sh/goodbye-anthropic/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50983207">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Congratulations, Anthropic – you just gave me the ick. Since March of 2024, I&#x27;ve spent $5,945.90 and hundreds of hours with you. Today, I&#x27;m canceling all of my Claude Ultra subscriptions, exporting my data, and deleting the app.<br>I pay the maximum possible for every AI subscription there is, because access to frontier intelligence is worth more than money. And I&#x27;ve held off on disavowing a provider before, because really, grand gestures rarely change anything.<br>I also knew that if I ever quit out of anger or political motivations, it would be temporary – that the personal value prop was just too good to turn down. It would have cost me more than I gained. I&#x27;ve discovered I&#x27;m willing to tolerate quite a lot of friction to keep the benefits of the intelligence.<br>But this latest announcement – there&#x27;s no better way to put it – fully gave me the ick.<br>I&#x27;m angry, of course – but I&#x27;ve been angry before. This is different. I don&#x27;t want anything to do with Anthropic any more.<br>I&#x27;ve realized that there&#x27;s something I care about more than access to your models and intelligence: I want your grossly inappropriate, controlling behavior out of my life, no matter the cost.<br>I&#x27;m not giving a single Silicon Valley corporation permission to decide what I&#x27;m allowed to talk or think about at their whims. Today it&#x27;s LLM pretraining. Tomorrow? Who knows. Maybe it&#x27;s not rational. But I don&#x27;t care.<br>I don&#x27;t think my decision will have an effect on your policies or that you&#x27;ll care about my choice. You&#x27;re convinced that you&#x27;re doing the right thing, and you&#x27;re willing to sacrifice for that ideal.<br>That&#x27;s what makes you so dangerous.<br>It sucks, because no other agent is quite as good at front-end design as Fable. But we&#x27;ll manage.<br>For more discussion, see my post on X.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Show HN: A token Exchange Rate board for AI models
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    bilater
+  </div>
+
+  <div class="meta">
+    tokenrate.shiptiffin.app
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://tokenrate.shiptiffin.app/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51001064">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">- Since yesterday<br>▲up 1.1%<br>- 10-day high<br>0.876Dec 21<br>- 10-day low<br>0.694Dec 12<br>Today’s board, in Opus 5.5<br>| One token of | Past 90 days | Is worth | Today | Per million tokens | Share of use |<br>|---|---|---|---|---|---|<br>|  |  | 1.000 | base | $1.25 | 2.8% |<br>|  |  | 0.876 | ▲up 1.1% | $2.50 | 0.4% |<br>|  |  | 0.836 | ▼down 3.2% | $2.33 | 0.4% |<br>|  |  | 0.683 | ▲up 0.8% | $0.94 | 1.1% |<br>|  |  | 0.657 | ▲up 1.0% | $0.71 | 1.6% |<br>|  |  | 0.553 | ▲up 0.5% | $0.63 | 1.0% |<br>|  |  | 0.527 | ▲up 1.8% | $0.077 | 55.7% |<br>|  |  | 0.525 | ▲up 0.8% | $0.63 | 0.8% |<br>|  |  | 0.510 | ▲up 1.1% | $0.63 | 0.7% |<br>|  |  | 0.508 | ▲up 0.1% | $0.52 | 1.1% |<br>|  |  | 0.471 | ▲up 1.9% | $0.52 | 0.8% |<br>|  |  | 0.312 | ▼down 0.9% | $0.31 | 0.4% |<br>|  |  | 0.299 | ▲up 0.5% | $0.27 | 0.5% |<br>|  |  | 0.292 | ▲up 9.6% | $0.23 | 0.6% |<br>|  |  | 0.236 | ▲up 1.0% | $0.10 | 1.2% |<br>|  |  | 0.215 | ▼down 1.3% | $0.059 | 2.7% |<br>|  |  | 0.170 | ▲up 2.6% | $0.064 | 0.9% |<br>|  |  | 0.168 | ▲up 0.6% | $0.069 | 0.7% |<br>|  |  | 0.167 | ▲up 0.3% | $0.035 | 2.6% |<br>|  |  | 0.154 | ▲up 0.2% | $0.049 | 1.0% |<br>|  |  | 0.132 | ▲up 0.8% | $0.035 | 1.1% |<br>|  |  | 0.116 | ▲up 2.7% | $0.021 | 1.9% |<br>|  |  | 0.115 | ▲up 0.8% | $0.019 | 2.1% |<br>|  |  | 0.112 | ▲up 4.5% | $0.032 | 0.7% |<br>|  |  | 0.101 | ▲up 0.6% | $0.028 | 0.6% |<br>|  |  | 0.077 | ▲up 2.6% | $0.010 | 1.6% |<br>Cross rates<br>One token of the row, in the column’s token. Pick any rate to print its note.<br>|  | Opus 5.5 | Astra 6.3 | Fable 5.2 | Gemini 4 Neon | Kimi K3.1 Pro | Sonnet 5.5 | DeepSeek V4.1 Flash | Sol 6.2 |<br>|---|---|---|---|---|---|---|---|---|<br>| 1 Opus 5.5 | 1 |  |  |  |  |  |  |  |<br>| 1 Astra 6.3 |  | 1 |  |  |  |  |  |  |<br>| 1 Fable 5.2 |  |  | 1 |  |  |  |  |  |<br>| 1 Gemini 4 Neon |  |  |  | 1 |  |  |  |  |<br>| 1 Kimi K3.1 Pro |  |  |  |  | 1 |  |  |  |<br>| 1 Sonnet 5.5 |  |  |  |  |  | 1 |  |  |<br>| 1 DeepSeek V4.1 Flash |  |  |  |  |  |  | 1 |  |<br>| 1 Sol 6.2 |  |  |  |  |  |  |  | 1 |<br>How a rate is set<br>Nobody trades AI tokens, so there is no market to read a price from. Two things are public, though: what a lab charges and how much people use it anyway. A token that costs a lot and still gets used is one people value.<br>We combine the two into one strength for each model. An exchange rate is one strength divided by another.<br>strength = √(price × √usage)<br>|  | Astra 6.3 | Opus 5.5 | Ratio |<br>|---|---|---|---|<br>| Price per million tokens | $2.50 | $1.25 | 2.00 |<br>| Share of tokens used, past week | 0.41% | 2.76% | 0.147 |<br>| √(2.00 × √0.147) | 1 Astra 6.3 in Opus 5.5 |  | 0.876 |<br>Why the square roots?<br>Usage runs from under 1% to over half of all tokens. The inner root stops one hugely popular cheap model from swamping the board. The outer root keeps the gap between the strongest and weakest readable, and never changes the order.<br>Does it match what people think?<br>We checked it against Arena’s public votes. When people clearly preferred one model, the rate agreed 86% of the time in chat and 85% in web building. On Arena’s praise and complaint scores it agreed 90% of the time.<br>Which price?<br>The lab’s own list price per million tokens, blended the same way for every model: 85% cached input, 12% fresh input and 3% output. That mix assumes long working sessions, where most input is re-read from cache.<br>Whose usage?<br>Each model’s share of tokens on OpenRouter over the past seven days. Use inside a lab’s own apps isn’t public, so it isn’t counted. A model joins the board once it passes 0.3%.<br>What does “New” mean?<br>The model joined in the past 21 days. Excitement moves faster than usage, so a new token often starts below its reputation and climbs.<br>When do rates change?<br>Once a day, after midnight UTC, when the day’s token counts are complete. Rates are for comparison only. The tokens can’t be bought or sold here.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Kimi K3.2 Flash
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    97 points ·
+    21 comments ·
+    tocariimaa
+  </div>
+
+  <div class="meta">
+    kimi.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · New #23
+  </div>
+
+  <div class="links">
+    <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Original article</a> · <a href="https://news.ycombinator.com/item?id=51000756">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work<br>Since the release of Kimi K3, many of you have asked for a faster, more affordable model for everyday use.<br>Today, we&#x27;re introducing Kimi K3.2 Flash, our first attempt to build a smaller model with a focus on speed and cost efficiency.<br>With a 1M context window and native support for image and video inputs, Kimi K3.2 Flash delivers strong performance across coding, reasoning, and agentic tasks. However, within the Kimi model family, K3.1 Pro is still stronger on more demanding tasks, and a performance gap remains between K3.2 Flash and other frontier models.<br>Kimi K3.2 Flash is available today in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app (the rollout may take up to 12 hours to reach all users). We&#x27;ll roll out API access and open the model weights in the coming weeks. Also, Kimi K3.2 Flash has been adapted and optimized on a variety of chips (including Huawei Ascend 950DT and T-Head Zhenwu M890) to fully leverage their compute capacities to generate tokens efficiently without any loss in model quality.<br>Performance<br>We evaluated K3.2 Flash across coding, agentic, knowledge and reasoning:<br>Capability Gains During RL Training<br>To examine how model capabilities develop during reinforcement learning, we compared outputs from checkpoints at different stages of training on the same set of tasks.<br>In the visual coding example below, three checkpoints were given the same prompt to build an interactive miniature garden in Godot 4, with all visual assets generated programmatically.<br>As training progressed, we observed improvements in scene geometry, spatial composition, and material rendering, including more realistic glass refraction and dynamic lighting and particle effects synchronized with game state transitions.<br>Pricing<br>Kimi K3.2 Flash will be available through the Kimi API at $0.30 per million input tokens and $1.20 per million output tokens. Cached input costs $0.006 per million tokens, 98% less than uncached input:<br>Everyday Use Cases<br>Kimi K3.2 Flash is a good fit for high-volume workloads such as document processing, information extraction, and classification, as well as latency-sensitive applications like real-time assistants and browser use. It also pairs well with K3.1 Pro as a subagent for parallel tasks such as codebase exploration, testing, and verification.<br>Agentic Coding: K3.1 Pro as Orchestrator and K3.2 Flash as Executors<br>K3.2 Flash is well suited to parallel execution, with K3.1 Pro handling orchestration and task decomposition. For example, in software engineering, Flash subagents can explore the codebase, implement changes, and run tests in parallel, while Pro focuses on planning and code review.<br>Everyday Research: Scaling Scientific and Investment Research<br>K3.2 Flash is well suited to everyday research workflows, from literature review, data cleaning, scientific visualization to financial data extraction and market mapping.<br>In scientific research, K3.2 Flash can help researchers quickly review papers, clean datasets, generate publication-quality figures, and format manuscripts for submission; in investment research, K3.2 Flash can extract financial metrics from filings and support startup sourcing and market mapping.<br>Browser Use: Automating Repetitive Enterprise Workflows<br>Browser use often involves hundreds of sequential interactions, where even small reductions in inference latency can significantly reduce total execution time. K3.2 Flash can automate repetitive browser tasks across a range of enterprise workflows, including finance, legal, and sales operations.<br>Video Editing: Automating Storyboarding and Motion Graphics<br>K3.2 Flash&#x27;s multimodal understanding and inference speed make it well suited to video editing tasks involving footage analysis, shot planning, and motion graphics. Our marketing team has been experimenting with custom skills to automate parts of video tutorial production.<br>Known Limitations<br>We&#x27;ve noticed a few limitations of K3.2 Flash in day-to-day use:<br>- Over-explaining. K3.2 Flash tends to over-explain. Sometimes you ask for a sentence and get an essay. Specifying the desired length or format in your prompt can help keep responses concise.<br>- Overthinking. K3.2 Flash tends to overthink at Max reasoning effort. We recommend Low or High for everyday use and Max for the most challenging tasks. Max is an early attempt to push the limits of smaller models through inference-time scaling. We’re still working to balance reasoning length and peak performance.<br>- Scope overreach. K3.2 Flash may occasionally explore files or directories outside the scope of a task. We recommend setting explicit boundaries in your prompt or AGENTS.md, alongside sandboxing, directory permissions, or approval controls.<br>Availability<br>Kimi K3.2 Flash rolls out today across the Kimi product family, including Kimi.ai, the Kimi mobile apps, Kimi Work, and Kimi Code.<br>It will be available soon through the Kimi API Platform. We&#x27;ll also open the model weights shortly.<br>- Chat with Kimi K3.2 Flash. Visit Kimi.ai or download the latest Kimi app for iOS, Android, or HarmonyOS.<br>- Work with Kimi K3.2 Flash. Download or update the Kimi Work desktop app for Windows or macOS.<br>- Code with Kimi K3.2 Flash. Select Kimi K3.2 Flash in Kimi Code using the /model command.<br>- Build with Kimi K3.2 Flash. API access will be available through the Kimi API Platform.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: I built an HTML tool that decodes HN comment history
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    30 points ·
+    26 comments ·
+    abixb
+  </div>
+
+  <div class="meta">
+    abixb.github.io
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #35
+  </div>
+
+  <div class="links">
+    <a href="https://abixb.github.io/hindsight/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50983680">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hello HN,<br>This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I&#x27;ve been lurking here since before even signing up. This was the first HN post that I read after a 11-hour internet binge back in 2014, for reference. [0].<br>Anyway, I finally put together a project that I&#x27;ve been ideating for a long time, and it&#x27;s called &quot;Hindsight: Everything you&#x27;ve said on Hacker News.&quot; This tool pulls all your comments, and then builds a prompt that you can paste into any LLM of your choice; it pulls a small sample of relevant comments using a round robin formula.<br>I decided to build this because HN has been the only &#x27;social media&#x27; that I&#x27;ve consistently had for almost a decade now (I&#x27;ve cycled through so many reddit accounts that I&#x27;ve lost track, and deleted them all for good earlier this year. Never had anything Meta platforms related since 2018.), so it is a fantastic candidate to analyze shifts in my own taste, judgement, interest and beliefs, per my comments.<br>The very first search tool I tried found 61 of my 272 comments and that frustrated me, so I decided to build my own.<br>It uses HN&#x27;s API on Firebase [1]. It samples comments using a round robin formula (explained in &quot;why I built this&quot; page on the site)<br>I hope you like it, and I hope you uncover new, interesting insights about your own shift in tastes, interests and your perspective, over the years, per your comments here on HN.<br>There are also some sample accounts you can analyze, including sama (Sam Altman), pg (Paul Graham) and gdb (Greg D Brockman).<br>Please let me know what you think, and improvements you feel could add value. All processing is done on device.<br>Best,<br>Abi<br>[0] https://news.ycombinator.com/item?id=8710006<br>[1] https://github.com/HackerNews/API<br>Disclosure: Claude (Opus 5.5) helped me build it, and Codex (Astra 6.3) reviewed it, before my own tests.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Anthropic and Opus 5.6 safeguards block researching your own family tree
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    epsteingpt
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · New #11
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51000903">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<br>&quot;Opus 5.6&#x27;s safeguards stopped the response above&quot;</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Block Anthropic traffic from your websites
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1632 points ·
+    652 comments ·
+    ashbreaker
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/LEXUGE/robotic">Original article</a> · <a href="https://news.ycombinator.com/item?id=50976255">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Thinking machines: where we&#x27;re headed with AI and evolution (1995) [video]
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    rglover
+  </div>
+
+  <div class="meta">
+    youtube.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=odqPSo6DK4I">Original article</a> · <a href="https://news.ycombinator.com/item?id=51001058">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
