@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-23 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-23 AM · Generated 2026-12-23 01:01 CST</div><div class="issue-sub">Stories 10 · Full 4</div><div class="issue-sub">Sources: apollo.rokas.dev, claude.ai, developersx3.f-office.org, intechopen.com, mistral.ai, news.ycombinator.com, semblense.ricobeck.de, theautomatedoperator.substack.com, verne.sh</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Ask HN: Any way we could have an additional, non-AI frontpage?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1033 points ·
+    453 comments ·
+    pif
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Best #8 · Top #8
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51004044">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    &quot;I can&#x27;t give you that tokenizer&quot;
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2651 points ·
+    726 comments ·
+    ubutler
+  </div>
+
+  <div class="meta">
+    claude.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #7
+  </div>
+
+  <div class="links">
+    <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Original article</a> · <a href="https://news.ycombinator.com/item?id=50999227">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Show HN: Native macOS Immich App
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    15 points ·
+    1 comments ·
+    ricobecks
+  </div>
+
+  <div class="meta">
+    semblense.ricobeck.de
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #12
+  </div>
+
+  <div class="links">
+    <a href="https://semblense.ricobeck.de">Original article</a> · <a href="https://news.ycombinator.com/item?id=51008514">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Finding your way around<br>Semblense has three main areas. The sidebar is where you choose what to browse, the viewer displays your photos and videos, and the inspector reveals information about the selected item.<br>Connect to your Immich server<br>If you&#x27;re new to Immich, follow the installation guide to set up your own server first.<br>- In Immich, open Account Settings → API Keys and create a key for Semblense.<br>- Enter your Immich server address and API key on the welcome screen, then click Connect.<br>- Once the library has loaded, start browsing. Change the connection later in Settings → Account.<br>To view a photograph<br>- Click Library in the sidebar.<br>- Double-click any thumbnail to open the photo in the viewer.<br>- Click the inspector button at the right of the toolbar to see the photo&#x27;s capture information.<br>Tip · Press the Left or Right Arrow key to move to the previous or next photo. Use two fingers on the trackpad to zoom and pan around your image.<br>Useful keyboard shortcuts<br>| Show or hide the inspector | ⌘ I |<br>| Fit the photo to the viewer | ⌘ 0 |<br>| Zoom in or out | ⌘ + ⌘ − |<br>| Return to the grid | Esc |<br>| Search the library | ⌘ F |<br>| Refresh the library | ⌘ R |<br>Find the photo you are looking for<br>Use the thumbnail slider to change the size of your grid. Switch between square and full-image thumbnails in the View menu, and choose a weekly or monthly grouping, capture-date order, filename or rating.<br>To narrow your search<br>- Press ⌘ F and enter a description, such as mountains.<br>- Click the magnifying glass in the search field to open search options.<br>- Choose how Immich should interpret your search. Add people, date, place, media and camera filters, then click Search.<br>View search results on the map<br>With a search active, click Places in the sidebar or Show Results on Map in the toolbar. All matching photos and videos with capture coordinates appear on the map, including results from additional pages. Click Show Search Results to return to the full result grid. Your search and filters stay active.<br>Tip · Context search uses Immich Smart Search when enabled. Use File Name, Description, Full Path or OCR when you know what text to look for. Filters also work without a search term.<br>Organize your photographs<br>Albums, favorite flags and star ratings live in Immich. Select several items with Command-click, or Shift-click to select a range.<br>Import photos from your Mac<br>Choose File → Import Photos… (⇧ ⌘ I) and select one or more images, or drag image files from Finder into Library. Import while viewing an album, or drop files onto an album in the sidebar, to add them to that album. Semblense uploads the original files and reuses assets that Immich identifies as duplicates.<br>To create an album from the selection<br>- Select the photos and videos you would like to include.<br>- Choose Album → New Album from Selection, or press ⌘ N.<br>- Enter an album name and confirm. Semblense opens your new album.<br>Drag additional items onto an album in the sidebar. To remove an item from an album, select it and press Delete. The media remains in your library. Use the album&#x27;s context menu to rename it, remove duplicates or delete the album.<br>Favorites and ratings<br>Click the heart in the viewer or press . to mark the displayed photo as a favorite.<br>Use star ratings to organize and revisit your best photographs. With ratings enabled in Immich, rate selected photos from one to five stars using the Photo → Rating menu, the inspector or the number keys 1 through 5. Choose View → Show Thumbnail Ratings to display stars in the grid, or View → Sort By → Rating to bring your highest-rated images together.<br>Tip · Right-click a photo within an album and choose Set as Album Cover to personalize its sidebar thumbnail.<br>Explore your memories by location<br>Photos with capture coordinates appear on the Places map. The map uses Apple Maps and groups nearby items together as you zoom out.<br>To browse photos on the map<br>- Click Places in the sidebar. The first visit builds a local index from Immich.<br>- Pan and zoom the map, or search for a place.<br>- Click a cluster or choose Items in View to see the photos in that area.<br>Find people in your photographs<br>Click People and open a person&#x27;s portrait to browse their media. Right-click a portrait to name or rename that person. In the photo inspector, hover over a person&#x27;s row to highlight their face on the photo. The inspector also displays recognized text when OCR results are available.<br>Browse a partner&#x27;s library<br>Open a partner&#x27;s stream in the sidebar. Manage incoming and outgoing sharing in Settings → Partners. Photo Info identifies the owner of a shared photo.<br>Tip · For photos missing a location, select them, choose Photo → Manage Location… and pick a point on the map. This requires the Immich asset.update permission.<br>Crop and rotate your photographs<br>The editor gives you orientation and crop controls in the right-hand inspector. Your edits sync to Immich while the original file remains available for download.<br>To crop a photo<br>- Open a photograph and choose Photo → Edit Photo.<br>- Pick an aspect ratio in the inspector, then drag the crop handles to frame your composition.<br>- Click the checkmark in the toolbar or press ⌘ S to save.<br>Tip · Reset Changes returns to the last saved adjustments. Revert to Original clears the current edits when saved. Export Originals downloads the original asset.<br>Give your photographs the whole screen<br>Open a photo and press ⇧ ⌘ F to enter media fullscreen. Use the window’s green control to make the app itself fullscreen. Open a video to play it with native playback controls.<br>To play a slideshow<br>- Choose an album in the sidebar, then choose Album → Play Slideshow.<br>- While viewing, press Space to pause or resume. Use the arrow keys to browse and press ⌘ I to see capture information.<br>- Press Escape to return to browsing.<br>Ken Burns and slideshow transitions<br>During slideshow playback, the Ken Burns effect uses gentle panning and zooming to fill the screen and frame detected faces. Smooth crossfades blend one photograph into the next. In Settings → Playback, adjust the display and crossfade durations or turn the Ken Burns effect off. By default, photos display for seven seconds with a two-second crossfade.<br>Add music to an album<br>In Settings → Music, connect Jellyfin, Music Assistant, Navidrome or Apple Music. Right-click an album and choose Slideshow Music…; select a connected service, preview a song or playlist and save your selection.<br>Tip · Choose a different soundtrack for each album to suit its mood.<br>Share your photos in the right format<br>Semblense can export the original files individually or as a batch, and create smaller copies for sharing.<br>To export a selection<br>- Select the items in any grid or open a single photo in the viewer.<br>- Choose Photo → Export Originals (⇧ ⌘ E), or choose Export Resized… for JPEG copies at a selected maximum size.<br>- Choose the destination folder.<br>For stacked RAW + JPEG pairs, pick the format when exporting originals. You can drag photos directly from the grid to Finder or other apps.<br>Browse offline<br>Thumbnails, previously viewed photo previews and metadata are cached locally. When your server is unavailable, you can continue browsing that cached content. Open a video and use Download for Offline Playback to save a playable copy. Downloading new originals requires a connection.<br>Tip · Choose Export Resized… and use a 2048-pixel copy for sharing large images over a messaging service.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Mistral Discovery: Frontier AI in the hands of scientists
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    185 points ·
+    35 comments ·
+    notfried
+  </div>
+
+  <div class="meta">
+    mistral.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #1
+  </div>
+
+  <div class="links">
+    <a href="https://mistral.ai/news/mistral-discovery/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51008586">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Thinking<br>Summary<br>Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists.<br>Recent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery.<br>Science is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models.<br>Today, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery. We are bringing together domain scientists, AI researchers, and engineers to work on hard fundamental problems, in the spirit of Bell Labs. Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon.<br>The team has already been operating for a few months, conducting fundamental research in physics and improving the scientific capabilities of our recent models. It numbers a dozen scientists and will grow significantly in the coming year, backed by the full weight of Mistral’s research, engineering and compute resources.<br>How we think differently<br>Tools: new computational instruments beyond plain automation.<br>Many recent announcements focus on automating the narrow, repetitive technical tasks that make up much of scientific work. However, science moves forward when new instruments and tools expand the boundaries of what we can measure, simulate and therefore understand. Machine learning has already shown this, driving the inspiring acceleration of protein folding, molecular dynamics and weather forecasting. In Discovery, we will build novel simulation methods for the physical world, from quantum matter to macroscopic molecules and materials, and use them for applications in clean energy, chemical engineering, and drug discovery.<br>Frontier Reasoning within everyone’s reach.<br>Alongside physical simulations, we work on scientific reasoning and LLM workflows directly with Mistral&#x27;s model teams. The goal is not a proprietary oracle locked behind hyperscaler budgets, but frontier reasoning that is open, fast, and cheap enough to run on academic hardware, even a single laptop. That work is already paying off: Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, ahead of Claude Fable 5.1 on CritPt and RiemannBench. Our models are 7x smaller than our open weights competitor Kimi K3.1, so small that Nano can even brings research-grade mathematical reasoning to a single laptop.<br>Openness is the bedrock of science.<br>True to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods (see for instance full report on how we trained Mistral Large 4). We wish to work with researchers in public institutions to identify what AI tools, workflows and systems would benefit science as a whole.<br>We are also hiring scientists and AI researchers who want to make Mistral their scientific home: people who will not just use our models, but challenge them, improve them and help decide what we build next.<br>New ambitions for the physical world<br>Raising our ambition for science means building new instruments, beyond automating old tasks.<br>Simulating atoms, molecules, materials and proteins is often prohibitively expensive, which limits what scientists can test and understand. Our goal is to give scientists new instruments for the physical world, not only better language models: computational tools that predict the properties of these systems and expand what is computationally accessible through ML-powered simulations, bridging quantum physics to macroscopic behavior.<br>Physics-aware transformers for quantum matter.<br>Predicting the properties of materials with strong quantum effects is challenging, but important in our quest to design new materials. Our team, in a collaborative effort with Ecole Polytechnique, has recently released a pair of preprints (arXiv:2612.08449, arXiv:2612.15105) that introduce new neural-network architectures that can better predict dynamical properties of materials or gases of atoms used to build quantum simulators.<br>Helping scientists play directly with the physics.<br>Frontier models can also compress the distance between a paper and a live scientific instrument. Starting from a paper describing a stochastic hydrodynamics algorithm and a teammate&#x27;s CUDA implementation, a statistical physics PhD student used Mistral 5 Flash through vibe-cli to build an interactive WebGPU visualizer, complete with its own Fast Fourier Transform, simulating hundreds of thousands of particles in real time.<br>Bridging the gap from science to industrial applications.<br>Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung, we lay the groundwork for new research tools across science and industry, while letting their hardest problems feed back into our research. With CERN, Mistral signed a statement of intent to build a specialized physical model trained on billions of simulated LHC collisions to help drive particle physics and the design of the next detector [CERN&#x27;s announcement, Mistral&#x27;s post on X]. With ASML, our Applied Science team recently built a transformer that forecasts behavior of pressure and velocity fields based on material properties while cutting computational cost (arXiv:2610.14687). And our AI for Engineering team recently introduced Crashtral, a physics foundation model which predicts, with millimeter accuracy and at a small cost, how cars deform when crashing.<br>This is only our starting point: as more scientists join us, we will expand the problems we tackle and the disciplines we work in, and put what we learn into tools others can build on.<br>Open, accessible &amp; frontier AI for every researcher<br>Discovery scientists directly shape how our general-purpose models reason about scientific research, and drive the development of smaller, specialised models for specific applications.<br>Frontier intelligence on a budget.<br>Over the last three months, our models’ performances have substantially improved on research-grade questions. We have gone from trailing on research-level physics and mathematics to leading the open-weight field on CritPt, RiemannBench, BrokenArXiv and the general leaderboard MathArena, ahead of Claude Fable 5.1 in CritPt and RiemannBench.<br>But these advances would mean little if researchers could not afford them, and both Mistral 5 models change that. The cheaper it becomes to be wrong, the more adventurous we can afford to be.<br>Our smallest model, Mistral 5 Nano, produced four solutions to Erdős problems on a student laptop for under $3. For this year’s International Mathematical Olympiad (IMO), Mistral 5 Flash and Claude Fable 5 both earned a perfect 42/42, for less than $1 for Flash versus $51 for Claude. Nano comfortably cleared the gold-medal threshold of 29 points for just about $2. For the William Lowell Putnam Mathematical Competition held on December 5, 2026, both models solved 11 of 12 problems (minor errors on C2 for Nano and D3 for Flash). All trials ran in sandboxed environments with no web access and no tools, judged by an independent frontier model, and measures to exclude training-data contamination.<br>Open datasets built with the community.<br>None of this will remain open unless we keep building it in the open, together with the research community. As a concrete first step, we are building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide so that frontier mathematical capabilities remain open to everyone.<br>An open invitation to the scientific community.<br>A scientist’s access to the best AI models should not depend on who signs their paycheck. So whether you’re interested in pursuing your research at Mistral or collaborating with us from your university, research institute, or industrial laboratory, we’d be delighted to hear from you.<br>Beyond our work with existing partners, we’re exploring new research collaborations with universities and research institutes. Members of Mistral Discovery are already teaching at École Polytechnique and École Normale Supérieure in Paris. We are organizing and taking part in workshops, hosting visiting scientists and students, and co-designing and co-conducting flagship frontier projects.<br>We are building toward genuine co-creation between human scientists and artificial co-scientists, expanding how far human knowledge and curiosity can reach. Join us!<br>Join Mistral Discovery<br>We are actively growing the team across seniority levels and looking for deeply curious scientists and builders who want to work on problems beyond the reach of a single group, backed by frontier models and compute:<br>- Domain Experts (chemistry, materials science, physics, mathematics, biology, and medical sciences): Apply here<br>- AI Researchers working on LLM workflows and reasoning for scientific tasks: Apply here<br>- Research Interns (domain experts and LLM experts interested in AI for science; select &quot;Discovery science&quot; as your field of expertise): Apply here<br>- Computational Chemist/Materials Science Lead to guide our efforts in those domains Apply here<br>- Quantum Physicists taking AI-powered simulation workflows to the next level: Apply here<br>Our work is collective, and this video offers one perspective within it. Here, Sophie Marbach gives a glimpse inside Mistral Discovery and walks through the computational tools we are building with the team to help scientists simulate and understand the physical world.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    A Walkthrough of My Most Brand Acquisition with the Help of AI
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    idopmstuff
+  </div>
+
+  <div class="meta">
+    theautomatedoperator.substack.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://theautomatedoperator.substack.com/p/a-walkthrough-of-my-most-brand-acquisition">Original article</a> · <a href="https://news.ycombinator.com/item?id=51009623">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    I&#x27;m canceling my Anthropic Max subscription
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1108 points ·
+    293 comments ·
+    Can_K
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Best #6 · Top #11
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51002983">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Endometriosis: A Cancer-Like Phenomenon
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    263 points ·
+    71 comments ·
+    Topfi
+  </div>
+
+  <div class="meta">
+    intechopen.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #44
+  </div>
+
+  <div class="links">
+    <a href="https://www.intechopen.com/chapters/1241764">Original article</a> · <a href="https://news.ycombinator.com/item?id=51006911">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Abstract<br>Endometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation. Even though endometriosis and its related disease, adenomyosis, are benign tumors, both share several natural characteristics similar to malignant tumors, such as decreased apoptosis, higher proliferative activity, invasiveness, neuroangiogenesis, and the ability to spread to surrounding organs as well as distant sites. The pathophysiology of deep endometriosis cannot be explained solely by the classic Sampson theory of retrograde menstruation because it involves more complex mechanisms. Both endometriosis cells and cancer cells differ from normal cells, both possessing similarities and differences in cellular and genetic characteristics, growth patterns, and the ability to evade apoptosis, as well as their relationship with the immune system. By studying these characteristics profoundly, numerous clinical implications can be derived, and further research can be conducted into the approach and management of these diseases.<br>Keywords<br>- endometriosis<br>- adenomyosis<br>- cancer<br>- benign<br>- malignant<br>1. Introduction<br>Endometriosis is an enigmatic disease that affects around 10% of the population. This disease is often chronic and is characterized by an inflammatory condition in women, where there is tissue that resembles the endometrium (inner uterine lining) outside the uterus, especially in the pelvic area, ranging from superficial peritoneal lesions of various colors to cysts in the ovaries (endometriomas), to nodules with a depth of penetration exceeding 5 mm (deep endometriosis, often accompanied by scar tissue [fibrosis] and adhesions), to extra-pelvic lesions [1–3].<br>Endometriosis and its sister disease, adenomyosis, are related; both are chronic and debilitating disorders characterized by the presence of ectopic endometrial tissue, either in extrauterine locations or within the uterine myometrium [4, 5]. The prevalence of focal and diffuse adenomyosis is 17% and 15%, respectively, while the prevalence of peritoneal endometriosis, ovarian endometriosis, and deep endometriosis is 6%, 13%, and 10%, respectively. Among the infertile population, the prevalence of adenomyosis and endometriosis is 31% and 38%, respectively. Moreover, in patients presenting with gynecological symptoms, the prevalence of adenomyosis is around 45%, while endometriosis occurs in approximately 30% of cases [6].<br>Even though endometriosis is a benign tumor, it shares several characteristics that are somewhat similar to malignant tumors, especially in the form of deep endometriosis. Deep endometriosis was described in the early 1990s as external adenomyosis [7], with endometrial glands and stroma within fibromuscular tissue. According to pathology, endometriosis becomes more active when its depth is more than 5 mm; therefore, deep endometriosis is defined as lesions with penetration &gt; 5 mm into the peritoneum [8]. This definition appears consistent with the concept that deep endometriosis escapes from the high steroid concentrations in peritoneal fluid [9]. Several studies have shown that many factors contribute to the growth and development of endometriosis: genetic, hormonal, and immunological factors play a role, and even intestinal permeability may be involved [10–13]. In the absence of other types of endometriosis, the isolated presence of deep infiltrating endometriosis (DIE) was observed in only 6.5% of cases. Although it may be considered a separate entity, they all may share similar pathogenic pathways [14].<br>Sampson’s theory of retrograde menstruation has some limitations in explaining DIE, such as the fact that endometriosis is found in only 10% of cases, whereas the physiological process of retrograde menstruation occurs in 90% of women. The pathophysiology of DIE may otherwise be explained by the role of endometrial stem/progenitor cells and coelomic epithelial and mesenchymal cells, which could be the origin of premenarcheal pelvic endometriosis. The onset of DIE in adulthood denotes that DIE could be a late stage of endometriosis [15]. On the other hand, there is a hypothesis that the endometriotic cells undergo tumor-like genetic and epigenetic modifications, and these changes influence the progression to DIE [16]. This theory could explain the existence of the three described phenotypes of endometriosis, as they could be based on different genetic mutations [12]. The more intense aggressiveness of DIE compared with the other forms seems to be caused by two main mechanisms: decreased apoptosis of endometrial cells involved in lesion sites and higher proliferation activity of those cells in response to the oxidative stress generated in these lesions [17]. Moreover, DIE is characterized by higher expression of invasive mechanisms (caused by matrix metalloproteinases [MMP] and activins) and of neuroangiogenesis (caused by nerve growth factor and vascular endothelial growth factor [VEGF]) compared with superficial and ovarian endometriosis [18]. Deep infiltrating endometriosis does not only affect pelvic organs; it can also form grafts in areas such as the digestive system, urinary tract, or even the liver, lungs, and brain [19–21]. Several neuropsychiatric comorbidities are also associated with deep endometriosis. Deep infiltrating endometriosis significantly affects mental health and is attributable to neuropsychiatric conditions such as depression, dementia, and migraines [21]. These characteristics, in turn, resemble those that occur in malignant tumors, even though endometriosis is categorized as a benign disease.<br>This chapter mainly discusses the characteristics of endometriosis and adenomyosis related to their invasive nature, similarities and differences with malignant diseases, as well as the clinical applications of these characteristics.<br>2. Endometriosis: A cancer-like phenomenon<br>Endometrial stem cells or progenitor cells, including endometrial mesenchymal stem cells (eMSCs) and endometrial epithelial progenitors (eEPs), are released during retrograde menstruation and can adhere to the peritoneal surface due to altered integrin profiles on endometrial stromal cells (ESCs) and smooth muscle cells (SMCs) from women with endometriosis [22]. Even though retrograde menstruation provides a mechanism for endometrial cells to enter the pelvic cavity, this mechanism alone is not sufficient to cause endometriosis [23]. The presence of abnormal stem cells in the menstrual fluid, with their inherent properties and interactions that facilitate adhesion, proliferation, and differentiation, contributes to the formation of sporadic endometriosis lesions and triggers local inflammatory responses as well as immune dysregulation [23, 24].<br>Endometriosis cells are not exactly the same as eutopic endometrial cells. Although eutopic endometrial cells and tissues are frequently used to represent endometriotic lesions, they have unequivocal differences at both the tissue and cellular levels [25]. Immunohistochemical comparison between eutopic and ectopic endometrium also shows significant alterations in marker expression. The immunohistochemical analysis of normal endometrial tissues and deep endometriosis samples demonstrated that fibroblast growth factors (FGFs), such as FGF-7, FGF-10, and hepatocyte growth factor (HGF), exhibited significantly higher expression levels in the epithelium and stroma of normal controls compared to endometriosis samples. Conversely, FGF-23 and interferon-τ (IFN-τ) showed significantly higher expression in the ectopic endometrial stroma of endometriosis samples relative to eutopic endometrium. The expression level of prolactin receptors (PRL-R) is higher in the epithelium of normal endometrial tissues, while the expression level of growth hormone (GH) is higher in the epithelium of endometriosis samples. Both insulin growth factors (IGF-1 and IGF-2) are more highly expressed in the epithelium and stroma of normal samples compared with endometriosis samples [26].<br>Cancer cells are also different from normal cells in many ways. Cancer development is a complex process requiring many mutations; their cells are genetically unstable, leading to an increase in replication and mutation rates. Some of the specific characteristics of cancer cells include the ability to avoid apoptosis, ignore antigrowth signals, and generate independent internal growth signals. Therefore, uncontrolled growth is the first real hallmark of cancer. Cancer cells also omit boundary signals and become invasive; they can develop their own blood supply (angiogenesis). Telomerase in cancer cells causes these cells to live indefinitely, meaning they live beyond the normal 50–70 reproductive cycles seen in normal cells. Cancer cells can metastasize as they spread to distant parts of the body. Loss of differentiation in cancer cells causes these cells to no longer be able to perform specific functions [27, 28].<br>2.1 Cellular and genetical perspective<br>Endometrial stem cells or progenitor cells, including endometrial mesenchymal and EPs, exuviate during retrograde menstruation and may adhere to peritoneal surfaces due to altered integrin profiles in endometrial stromal and smooth muscle cells from women with endometriosis. These cells differentiate into various cell types and are involved in the initiation and persistence of ectopic endometrial growths. They may originate from the basal layer of the endometrium and can be identified by specific markers such as CD140b +, CD146 +, SUSD2 + eMSCs (Sushi Domain Containing-2 of eMSCs), N-cadherin +, SSEA-1 (Stage-Specific Embryonic Antigen-1), and side population (SP) cells. Endometrial stromal cells and smooth muscle cells have the potential to differentiate into various cell types under the influence of altered peritoneal environments characterized by immune cells and inflammatory mediators. The exact origin and differentiation pathways of these stem/progenitor cells, whether from basal endometrial layers or coelomic epithelial transformation, remain elusive and require further research [29–33].<br>Even though endometriosis is defined as the presence of endometrial glandular and stromal cells, as well as histiocytes that potentially contain hemosiderin, the presence of these two components alone is sufficient to establish the diagnosis. Over time, the histiocytes convert the extravasated red blood cells into glycolipid and hemosiderin, becoming the pseudoxanthoma cells that can replace the endometriotic stroma. Rare cases of endometriosis may consist solely of stromal elements, also known as “stromal endometriosis” [34].<br>There are some differences between normal human endometrium and endometriotic cells. The ectopic glandular epithelium in ovarian endometriosis shows short, sparse microvilli on the free surface of secretory cells. Some microvilli are detached from the surface. Short cilia of ciliated cells are rarely seen. Mitochondria are enlarged. Glandular cells contain small amounts of rough endoplasmic reticulum (RER), numerous free ribosomes, Golgi apparatus, lipofuscin, and myelinosomes. The nuclear membrane shows marked irregularities. Some ectopic epithelial cells have giant nuclei. Cytoplasmic protrusions containing small amounts of organelles are observed in some ectopic epithelial cells. The basement membrane becomes highly convoluted, and decidua-like cells containing numerous short, club-shaped RERs are observed. The number of macrophages is markedly increased as well [35]. In a rat model of endometriosis, transmission electron microscopy showed variable degrees of vacuolation in most epithelial cells. Their nuclei were highly euchromatic with active large nucleoli. Other dark cells with elongated dark nuclei are interspersed between columnar cells. Numerous mitochondria, small glycogen deposits, and vesicles with electron-dense cores are noticed. Well-defined microvilli were observed at the apical cell membrane [36].<br>Mitochondrial structure is associated with oxygen partial pressure, mitochondrial respiration, and energy requirements. It has been reported that mitochondria change their morphology and cristae in response to oxidative stress. When exposed to oxidative damage, mitochondria adapt by shifting to an elongated shape with expanded cristae for more metabolic bioenergetics, glycolysis, and reactive oxygen species (ROS) production [37, 38]. Mitochondria are responsible for regulating ROS production, energy metabolism, and signal transduction in endometriosis. The basal oxygen consumption rate (OCR) of ectopic ESCs is increased by 95% compared to eutopic ESCs, while ectopic ESCs have a greater proton leakage rate. Ectopic ESCs also have a 14% higher glycolysis rate than eutopic ESCs [39]. Ectopic endometrial stromal cells experience more severe hypoxia, causing mitochondria to shift from oxidative phosphorylation to glycolysis. Recent research has found that women with endometriosis have higher levels of lactate and ethanol in their peritoneal fluid [40].<br>Even if there are some distinctions between normal endometrial cells and those with endometriosis, the cell structure of endometriosis remains different from malignant tumor cells, as the latter often have abnormal chromosomes and DNA, making their nuclei larger and darker. They also often have different shapes than normal cells [41]. Genetic instability is also one of the main characteristics of malignant cells. It can manifest as microsatellite instability (MIN), which arises from individual mutations in the DNA chain and causes an increased mutation rate, as well as chromosomal instability (CIN), which refers to an increased rate of loss or gain of entire chromosomes or parts of chromosomes during cell division. Mutation itself includes insertions, deletions, duplications, and other “mistakes” in the genome [27]. Genetic instability also causes malignant tumor cells to avoid terminal differentiation. With further reproduction, they revert to a more undifferentiated appearance of primitive or stem cells rather than maintaining their highly specialized functions and form [27, 28].<br>Benign gynecologic disorders like endometriosis, adenomyosis, and leiomyoma have some key recurrent genetic mutations. The key mutations in endometriosis are KRAS, PIK3CA, PPP2R1A, ARID1A, PTEN, and p53, whereas in adenomyosis, they are KRAS, PIK3CA, PPP2R1A, as well as MED12 in leiomyoma [5, 42]. Several studies show shared genetic mechanisms between endometriosis and cancers in women; there is a well-established association between ovarian endometriosis (or endometrioma) and the development of ovarian endometrioid and clear cell carcinomas [43, 44]. Genetic alterations of KRAS, ARID1A, and PIK3CA also commonly occur in these tumors. The ideal ovarian microenvironmental conditions likely facilitate the transformation of endometriosis into endometriosis-related neoplasms [45]. Nevertheless, based on the currently available evidence, the increase in absolute risk for cancer in women with endometriosis is very small. The absolute risk escalation of ovarian, breast, and thyroid cancer in people with endometriosis relative to people without is + 1.2%, + 0.5%, and + 0.5%, respectively. Therefore, endometriosis patients may be reassured that their cancer risk is low and close to that of people without the disease [46].<br>Epithelial ovarian cancer (EOC) consists of five main histological subtypes: endometrioid carcinoma (10%), clear cell carcinoma (10%), mucinous carcinoma (&lt;5%), and low-grade serous carcinoma (LGSC) (&lt;5%), which are categorized as type I EOC and are thought to develop from the implantation of extra-ovarian tissue, including endometriosis, that undergoes malignant transformation. Meanwhile, high-grade serous ovarian carcinoma (HGSC) (70%), which is categorized as type II EOC, is proposed to develop mostly from the distal end of fallopian tube epithelium and is therefore known as serous tubal intraepithelial carcinoma (STIC) [47, 48]. The genomic alterations of type I EOC include ARID1A, PTEN (endometrioid carcinoma and clear cell carcinoma), CTNNB1, dMMR (endometrioid carcinoma), APOBEC, PIK3CA (clear cell carcinoma), KRAS (LGSC and mucinous carcinoma), BRAF (LGSC), and ERBB2 (mucinous carcinoma), while the genomic alterations of type II EOC (HGSC) include p53, HRD, and CI [48]. A summary of genetic mutations in benign gynecological tumors and epithelial ovarian cancer can be observed in Figure 1.<br>MicroRNAs (miRNAs) are short, highly conserved, approximately 21–25 nucleotides long, noncoding, single-stranded RNA molecules that regulate gene expression at the posttranscriptional level by binding to their complementary mRNA. They influence the basic functions of organisms, including cell division, proliferation, differentiation, cell apoptosis, and blood vessel formation [49, 50]. The dysregulation of miRNAs in solid tumors and hematological malignancies highlights the complicated role of these molecules in cancer growth and progression [51, 52]. These changes in miRNAs are unique; therefore, recent clinical studies have linked their function to biomarkers, prognostic factors, and therapeutic targets. In ovarian cancer, there are miRNAs that experience upregulation and downregulation, where the former are related to oncogenic miRNAs, while the latter are linked with tumor-suppressive miRNAs. The upregulated miRNAs in ovarian cancer are miR-21, miR-200a, miR-200b, let-7, miR-199a, and miR-223, whereas the downregulated miRNAs are miR-100, miR-125b, miR-145, miR-126, miR-134, and miR-377 [53].<br>Regarding endometriosis, there is also dysregulation of miRNAs that play an important role in endometriosis pathological pathways, such as inflammation, proliferation, apoptosis, migration, invasion, estrogen signaling, progesterone resistance, and even altered endometrial receptivity related to decreased HOXA10 expression [54]. The upregulated miRNAs include miR-125b-5p, miR-15b, miR-122, miR-18a-5p, miR-143-3p, miR-145-5p, miR-150-5p, miR-342-3p, miR-451a, miR-500a-3p, miR-185-5p, miR-424-3p, miR-29c, miR-135a, miR-135b, and miR-196a; the last four miRNAs mentioned play a role in progesterone resistance. On the other hand, the downregulated miRNAs include miR-17-5p, miR-20a-5p, miR-9-3p, miR-141-5p, miR-145-3p, miR-542-3p, miR-199a-5p, miR-141-3p, miR-200a-3p, let-7b, let-7d, let-7 f, miR-31, miR-3613-5p, and miR-6755-3p [54, 55]. The overall alterations and functions of specific miRNAs in both endometriosis and malignant diseases still require further research and evaluation.<br>DNA methylation is an epigenetic mechanism involving the transfer of a methyl group onto the C5 position of the cytosine to form 5-methylcytosine. DNA methylation regulates gene expression by recruiting proteins entangled in gene repression or by hindering the binding of transcription factor(s) to DNA [56]. Long interspersed element-1 (LINE-1 or L1) is a non-retroviral-like retrotransposon distributed at multiple loci throughout the human genome, and these elements are typically highly methylated in normal tissues [57]. Reduced LINE-1 methylation is a common key epigenetic alteration in several cancers [58, 59], including ovarian cancer [60, 61]. A stepwise decrease in LINE-1 methylation is observed in the following order: normal endometrium, ovarian endometrioma, endometrioid adenocarcinoma, and ovarian clear cell carcinoma (P &lt; 0.001). This fact denotes that epigenomic changes might precede the development of ovarian cancer; hence, precise measurement of LINE-1 methylation patterns may be useful in distinguishing ovarian endometrioma from endometriosis-associated ovarian cancer [62].<br>Runt-related transcription factor 3 (RUNX3) plays a crucial role in controlling cellular self-renewal, proliferation, and differentiation [63]. RUNX3 hypermethylation is associated with poor prognosis, and the RUNX3 gene is under expressed in EOC tissues and ovarian cancer cell lines [64]. Furthermore, it has been shown that estrogen increases DNA methyltransferase-1 (DNMT-1) expression and RUNX3 methylation levels, thus affecting cellular biology. The estrogen-DNMT1 signaling pathway can stimulate RUNX3 hypermethylation to promote endometriosis tumorigenesis [65].<br>2.2 Growth pattern and avoiding apoptosis<br>Endometriosis and cancer (specifically endometrial or ovarian cancer) share similarities in their reliance on estrogen and inflammatory growth factors, but they differ fundamentally in their growth behavior and potential for malignancy. Endometriosis is a benign, chronic disease involving endometrial-like tissue growing outside the uterus, while cancer involves the uncontrolled, destructive growth of malignant cells. Malignant tumor mass seems to follow exponential growth; therefore, the tumor volume doubling time (TVDT), that is, the time required for a tumor to reach a twofold volume, has been used in clinical practice [66]. In high-grade serous ovarian cancer, growing lesions in the ovaries and the omentum doubled in volume every 2.2 months and 1.8 months, respectively. Moreover, the median interval between disease initiation and the onset of metastasis is 13.1 months [67]. Conversely, endometriosis nodules grow slowly, with an annual growth rate of + 0.09 mm/year [68].<br>Under physiological conditions, cells receive fate-determining signals from their tissue environment, primarily in the form of polypeptide growth factors. Integration of these extracellular signals underlies tissue homeostasis. Although deviation from homeostasis and malignant tumor initiation are triggered by oncogenic mutations rather than growth factors, growth factors are key regulators of all subsequent steps in tumor development, including clonal expansion, invasion across tissue barriers, angiogenesis, and colonization toward distant parts [69]. Based primarily on in vitro models, it appears that TGF-β and other growth factors (e.g., the HGF and FGFs) enhance the invasive potential of cancer cells by upregulating secreted proteases (e.g., the MMP-2 and MMP-9) and downregulating protease inhibitors [69, 70].<br>TGF-β ligands, consisting of TGF-β1, TGF-β2, and TGF-β3, are secreted by numerous cell types, including epithelial cells, fibroblasts, and immune cells. They are known to participate in various cellular processes such as differentiation, proliferation, migration, remodeling, apoptosis, embryogenesis, wound healing, fibrosis, inflammation, and tumor progression [71]. TGF-β is increased in the microenvironment of chronic injury/inflammation and cancer. Furthermore, it is also stimulated by oxidative stress, Toll-like receptor signaling, as well as pro-inflammatory cytokines such as IL-1β, TNF-α, and IL-6 [72]. All of these are characteristic of endometriosis; hence, it is not surprising that several studies have demonstrated significantly higher levels of TGF-β in the serum, peritoneal fluid, peritoneum, and eutopic endometrial tissue of women with endometriosis, suggesting that TGF-β expression and/or signaling may contribute to the pathophysiology of endometriosis, including cell survival, attachment, invasion, proliferation, neoangiogenesis, and immune cell activity [73].<br>The formation and growth of ectopic lesions in endometriosis depend on nutrient support, with neovascularization playing a key role. This mechanism involves VEGF and matrix metalloproteinase (MMP). There are several pathways of VEGF upregulation in endometriosis. One of the most important pathways starts from a hypoxic microenvironment; it prevents proteasomal degradation of hypoxia-inducible factor-1α (HIF-1α), which in turn upregulates VEGF expression and promotes angiogenesis [74]. The same mechanism also occurs in cancer cells, yet cancer cells can also produce angiogenic factors such as VEGF endogenously and then secrete them into the surrounding tissue [75].<br>Apoptosis in endometriosis involves a dysregulated balance between proapoptotic and anti-apoptotic factors. The growth and survival of ectopic endometrial tissues are influenced by hormonal fluctuations; therefore, the signaling imbalance between estrogen as an anti-apoptotic agent and progesterone as a proapoptotic agent is a hallmark of endometriosis. Endometriosis shows decreased expression of 17β‐hydroxysteroid dehydrogenase 2 (17β-HSD2), which converts estradiol to estriol; thus, estradiol levels, which are the most potent form of estrogen, remain high [22]. Progesterone resistance in endometriosis is caused by downregulation of progesterone receptors (PRs), especially PR-B. This is mainly due to environmental toxins, increased expression of various miRNAs, overactive cell signaling pathways, overexpressed KRAS mutations, as well as the effects of cytokines under chronic inflammation [22, 76]. In endometriotic lesions, estrogen receptor β (ERβ) is significantly overexpressed compared to estrogen receptor α (ERα), which contributes to the survival and proliferation of ectopic endometrial cells, increases lesion growth by inhibiting TNF-α, which induces apoptosis, and increases IL-1β levels, which enhance cell adhesion and proliferation [22]. Meis homeobox I (MEIS1), an apoptosis-related gene that induces apoptosis by initiating the TNFR1-mediated caspase pathway, is also downregulated in endometriosis tissue [77].<br>Apoptosis evasion is clearly a hallmark of cancer as well, and it involves more complex processes, starting from modifications of genes such as Bcl-2, p53, and caspase genes; posttranslational modifications; metabolic changes; dormant tumor cells that are found to be resistant to apoptosis; and even the ability of cancer cells to reverse apoptosis [78].<br>Cancer cells are capable of living indefinitely, surpassing the normal 50–70 reproductive cycles seen in normal cells. This is due to the presence of telomerase, which can counteract the loss of telomeres during cellular replication [27]. Telomeres are repeating sequences of TTAGGG, along with shelterin proteins, that are located at the distal ends of chromosomes. They shorten with each cell division, thus limiting the lifespan of normal somatic cells and leading to apoptosis [79]. The human telomerase enzyme consists of three core subunits: (1) the telomerase RNA component (hTERC), (2) the catalytic subunit telomerase reverse transcriptase (hTERT), and (3) the dyskerin protein [80]. Reactivation of telomerase at very short telomeres is a critical step in the development of approximately 85% of human cancers, which can ultimately lead to chromosomal chaos [81, 82]. In the case of endometriosis, it turns out that telomerase also plays a role. Endometriosis is associated with significant increases in hTERC and telomere/telomerase-related gene alterations in eutopic endometrium, which eventually lead to sufficient genomic stability that allows benign clonal expansion of endometriosis cells for years without triggering catastrophic genomic damage [80]. Several pieces of evidence suggest that estrogen controls telomerase activity directly and indirectly in estrogen target tissues. Estrogen deficiency leads to telomere shortening, whereas its overactivity increases telomerase activity and maintains telomere length. Conversely, progesterone and some growth factors, including TGF-β, have an inhibitory effect on telomerase activity and the gene expression of hTERT [83]. Androgens also upregulate telomerase in an ovarian cancer cell line [82].<br>It is reported that endometriotic cysts have a higher concentration of iron than their non-endometrioid counterparts, because of periodic hemorrhage into the cyst with the accumulation of free iron [84]. Ferroptosis was originally discovered as an iron-dependent form of oxidative cell death initiated by a decrease or inhibition of glutathione peroxidase 4 (GPX4), which is a key player in the cellular antioxidant defense. Direct inhibition of GPX4 results in the accumulation of lipid peroxides, which are converted to lipid ROS by the action of reactive iron cations such as Fe2+, resulting in ferroptotic cell death [85, 86]. A significant negative correlation is observed between ferritin and GPX4 levels in ovarian endometrioma [87]. Genomic alteration, inflammation, hyperestrogenism, and oxidative stress, combined with several other factors, are thought to play a role in the transformation of endometriosis from benign to atypical (borderline) and then to hormone-dependent malignant diseases like type-I EOC [84]. Ultimately, dependence on estrogen and its receptors determines the carcinogenesis process in endometriosis-associated ovarian cancer, whether it will become estrogen-dependent endometrial carcinoma or estrogen-independent clear cell carcinoma [42]. A summary of the process can be seen in Figure 2.<br>2.3 Relationship with the immune system<br>A supportive microenvironment populated by various stromal cells and immune cells, including macrophages, plays a critical role in the development of endometriosis and cancer. Macrophages guard the lesions against immunosurveillance while promoting pathological cell growth, invasion, and metastasis in both endometriosis and cancer [88]. Macrophages act as main actors with broad functional plasticity that tune the balance between pro- and anti-inflammatory responses. They are grouped into pro-inflammatory (M1) and anti-inflammatory/prorepair (M2) phenotypes based on the expression of key surface markers and the production of certain cytokines [89].<br>Stimuli from IFN-γ, granulocyte‒macrophage colony-stimulating factor (GM-CSF), and microbial components, including lipopolysaccharide (LPS), cause macrophages to polarize into the classical M1 phenotype, which produces pro-inflammatory factors, including tumor necrosis factor (TNF) and interleukins (ILs) such as IL-1, IL-6, IL-12, and IL-23, chemokines (CXC motif chemokine ligand 10 and 11), and costimulating proteins. On the other side, stimuli from IL-4 or IL-13 cause macrophages to polarize into the M2 phenotype, which produces profibrotic factors, such as transforming growth factor β (TGF-β) and insulin-like growth factor 1 (IGF-1), as well as induces angiogenesis and lymphangiogenesis by producing VEGF-A, epidermal growth factor (EGF), platelet-derived growth factor (PDGF), and IL-8 [89].<br>Macrophages not only support endometriotic cell survival but also stimulate their growth and invasion by secreting numerous factors that promote endometriotic tissue proliferation, including both pro-inflammatory cytokines of M1 (TNF-α, IL-6, IL-8) and growth factors of M2 (EGF, VEGF). While the effect of growth factors on endometriosis progression is clear, the sensitivity of endometriotic cells to the proapoptotic effects of TNF-α turns out to be reduced. On the contrary, endometriotic cells begin utilizing TNF-α as a survival and growth factor by switching from TNFR1 apoptotic signaling to TNFR2/NF-κB proliferative pathways. Additionally, IL-6 secreted by macrophages can enhance endometrial cell proliferation by interacting with the ERα signaling cascade [90].<br>Similar to endometriosis, chronic inflammation is a necessary consequence of cancer development. Various inflammatory conditions can lead to neoplastic transformation. However, regardless of whether inflammation is present at the genesis of carcinogenesis, most tumors develop chronic inflammatory conditions that trigger various aspects of tumor progression, including genomic and epigenomic instability, immune evasion, angiogenesis, and metastatic spread [91].<br>There are two strategies that tumor cells use to avoid immune attacks: avoiding immune recognition and triggering an immunosuppressive response. In the first strategy, mutations and deletions may result in the downregulation of the antigen-presenting mechanism and promote resistance to T-cell effector molecules such as TNF-α and IFN-γ [92]. Downregulation of cell surface NK activators renders cancer cells invisible to natural killer (NK) cell detection as well [93]. In the second strategy, cancer cell-derived factors provoke an immune-tolerant condition by secretion of suppressive molecules such as IL-10, TGF-β, prostaglandin E2, and VEGF [94].<br>Natural killer cell function impairment is also a main factor in the survival of endometriosis cells. Both IL-6 and TGF-β in the peritoneal fluid of women with endometriosis have been demonstrated to reduce the cytolytic activity of NK cells. In addition, IL-15, which is highly expressed on ectopic endometrial stromal cells, has been demonstrated to inhibit NK cell function in vitro. Finally, the interaction of ectopic endometrial cells with macrophages reduces NK cell cytotoxicity as well, probably through increased release of IL-10 and TGF-β [95].<br>As discussed previously, macrophages play a key role in both endometriosis and cancer [88]. Key factors mediating monocyte/macrophage chemotaxis to endometriotic or cancer lesions are chemokines such as monocyte chemoattractant protein-1 (MCP-1), IL-8, regulated on activation, normal T-cell expressed and secreted (RANTES), and fractalkine (CX3CL1) [90, 91]. MCP-1, also known as CCL2, is primarily upregulated by pro-inflammatory cytokines, as well as by cellular stress, oxidative stress, injury, and pathogens. Recent research has also revealed that MCP-1 is upregulated by a 40 kDa glycoprotein called chitinase-3-like protein-1 (CHI3L1), secreted by M2a macrophages [96, 97].<br>Chitinase-3-like protein-1, also known as YKL-40, plays a critical role in the pathogenesis of multiple organ system diseases associated with inflammation. A positive correlation between serum CHI3L1 levels and the stage of endometriosis has been revealed, and the inflammatory process of endometriosis may result in elevated CHI3L1 levels [98, 99]. In adenomyosis, there is a positive correlation between CHI3L1 MCP-1, and MMP-9; therefore, it is possible that it could become a novel biomarker and therapeutic target [97]. Chitinase-3-like protein-1can also aggravate DNA oxidative damage, induce the cancerous phenotype, promote the development of a tumor inflammatory environment, inhibit immune cells, as well as promote cancer cell growth, angiogenesis, invasion, and migration [100]. Further research is still needed to profoundly explore this glycoprotein.<br>2.4 Clinical implications<br>Unlike cancer, endometriosis nodules grow relatively slowly (annual growth rate of +0.09 mm/year); hence, early diagnosis of endometriosis is not easy. Endometriosis has an overall median delay in diagnosis of 7 years [101]. This is one of the reasons why endometriosis is frequently diagnosed in an advanced stage. Another difference between endometriosis and cancer is that cancer is a highly proliferative and catabolic state, whereas endometriosis lacks these characteristics. Clinically, pain in endometriosis is usually cyclic, while pain in ovarian cancer is dull and steady [48]. The infiltrative pattern of deep endometriosis also does not resemble the destructive invasion of cancer cells, which is typically associated with a stromal desmoplastic reaction. The tissue in endometriosis is morphologically normal, yet misplaced [45].<br>The clinical management of endometriosis involves medical, surgical, and adjunctive therapies tailored to individual patient needs. Prostaglandin E2 (PGE2) promotes inflammation, pain, and cell proliferation in endometriosis; therefore, prostaglandin inhibition has been used as a potential therapeutic target for managing inflammation and symptoms of endometriosis [102]. Nonsteroidal anti-inflammatory drugs (NSAIDs) are widely used for managing dysmenorrhea and pelvic pain of endometriosis by inhibiting cyclooxygenase (COX) enzymes and reducing prostaglandin synthesis [103]. Medications such as gabapentin or amitriptyline may be utilized as adjunctive therapies for chronic neuropathic pain [104].<br>Hormonal therapies mainly aim to suppress ovulation and menstruation, thus reducing the ectopic endometrial tissue’s exposure to cyclic hormonal changes. Hormonal therapies that have been employed in endometriosis include combined oral contraceptives (COCs), progestins, gonadotropin-releasing hormone (GnRH) agonists and antagonists, and aromatase inhibitors [22]. Dienogest, a novel progestin, has demonstrated good therapeutic effects in reducing pain associated with endometriosis. However, its antiproliferative effect as a PR agonist is reduced by the epigenetic suppression of the PR in endometriosis and adenomyosis with KRAS mutations [105]. As explained above, KRAS mutations in both endometriosis and adenomyosis carry a risk of malignancy. Selective progesterone receptor modulators (SPRMs), such as ulipristal acetate, modulate progesterone activity selectively and reduce lesion growth while preserving endometrial receptivity; however, they are not used anymore because of the risk of fulminant hepatitis [22].<br>Therapies targeting inflammatory and immune pathways, such as TNF-α inhibitors or IL antagonists, are in early-stage research for treating endometriosis [106]. Given the aforementioned roles and mechanisms of CHI3L1 in chronic inflammation associated with various body systems, an increasing amount of research is verifying CHI3L1 as a promising therapeutic target [107]. Chitinase-3-like protein-1activity has been shown to be reduced by CHI3L1 inhibitors in cases of neuroinflammation [108]; however, further research in endometriosis and malignancy is still needed. Vitamin D has anti-inflammatory, antiproliferative, antioxidative, and immunomodulatory effects. Research shows that endometriosis is inversely correlated with serum 25-hydroxyvitamin D3 levels [109]. Active vitamin D (1,25(OH)2D3) also plays a role in reducing inflammation associated with endometriosis by reducing IL-32 and VEGF [110].<br>Other molecules currently being studied for endometriosis therapy include PKF115‐584/CGP049090, an antagonist of the Wnt/β-catenin signaling pathway; FTY720 (fingolimod), the first FDA-approved oral drug for treating relapsing–remitting multiple sclerosis, which has anti-inflammatory, anti-apoptotic, antioxidative, and anti-fibrotic roles in several pathologies; recombinant P-selectin-Fc, which has demonstrated suppression of platelet aggregation, reduced angiogenesis, and macrophage infiltration; and relaxin (RLX)-2, which may suppress collagen-I, plasminogen activator inhibitor-1 (PAI-1), and IL-8 expression. All these molecules have important roles in fibrosis formation [111].<br>Laparoscopy is the gold standard for diagnosing and treating endometriosis. The procedure involves excision and complete removal of endometriotic lesions, which is preferred over ablation to ensure eradication of disease lesions and prevent recurrence, surgical removal of adhesions to restore pelvic anatomy and improve organ function, and ovarian cystectomy for endometriomas in symptomatic cases to relieve pain and improve fertility outcomes [112]. Yet, ovarian cystectomy overwhelmingly demonstrates a negative impact on ovarian reserve; therefore, several techniques have been developed for patients who still require fertility function, such as drainage and ovarian endometrioma vaporization with a diode laser or CO2 laser, alcohol sclerotherapy, combined approach (three-stage technique), hemostatic techniques, etc. [113–115].<br>In laparoscopic endometriosis surgery, especially for advanced cases, a structured approach is essential. This does not mean rigidly following a predetermined set of steps, but rather a framework that the surgeon can use depending on the surgical scenario. The fundamentals of endometriosis surgery follow the acronym SOSURE (Survey and Sigmoid mobilization – Ovarian mobilization – Suspension of uterus and ovaries – Ureterolysis – Rectovaginal and/or pararectal space entry – Excision of all visible or palpable disease). A complete description of these systematic steps is shown in Figure 3. Having a competent team of surgeons, including urologists, colorectal surgeons, anesthesiologists, as well as a gynecologists, is essential [116].<br>Endometriosis-associated infertility needs a personalized approach based on the extent of the disease and reproductive goals. Controlled ovarian hyperstimulation and intrauterine insemination (IUI) may be effectively utilized for minimal-to-mild endometriosis. In vitro fertilization (IVF) offers higher success rates for moderate-to-severe cases. Early referral to fertility specialists and consideration of oocyte or embryo cryopreservation are crucial for patients at risk of diminished ovarian reserve due to surgical interventions or disease progression [117]. Removal of adenomyosis before starting IVF also requires special attention because adenomyosis increases the risk of second-trimester pregnancy loss [118].<br>Several adjunctive and alternative therapies have also been studied in endometriosis. Lifestyle modifications, such as regular exercise, a low-inflammatory diet (particularly a Mediterranean-diet), cognitive behavioral therapy (CBT), and proper stress management, may complement conventional treatments [119]. Evidence also supports the role of acupuncture in reducing pain and improving the quality of life in endometriosis [120]. Epigallocatechin-3-gallate (EGCG), one of the principal polyphenols present in green tea, has been demonstrated to inhibit cell proliferation and angiogenesis in endometriosis [111].<br>3. Conclusion<br>Endometriosis and its related disease, adenomyosis, are unique diseases because their morphology resembles benign lesions, but they have several characteristics similar to malignancy. This chapter discusses the similarities and differences between endometriosis and malignancy from cellular and genetic perspectives, growth patterns and ability to evade apoptosis, relationship to the immune system, as well as clinical applications built upon these characteristics. Based on the facts that have been described, hopefully, the approach and management for this disease can be more comprehensive, and further research can be conducted, considering that there are still many pathways of this disease that have not been explored.<br>References<br>- 1. Ali O ,Amso NN .Endometriosis: Clinical Manifestation and Differential Diagnosis . In:Amso NN ,Banerjee S , editors. .1st ed.Boca Raton :CRC Press ;2023 . p.7 –26<br>- 2. Zondervan KT ,Becker CM ,Missmer SA .Endometriosis . .2020 ;382 (13 ):1244 –1256 . DOI:10.1056/NEJMra1810764<br>- 3. Zondervan KT ,Becker CM ,Koga K ,Missmer SA ,Taylor RN ,Viganò P .Endometriosis . .2018 ;4 (1 ):9 . DOI:10.1038/s41572-018-0008-5<br>- 4. Taylor HS ,Kotlyar AM ,Flores VA .Endometriosis is a chronic systemic disease: Clinical challenges and novel innovations . .2021 ;397 (10276 ):839 –852<br>- 5. Bulun SE ,Yildiz S ,Adli M ,Wei JJ .Adenomyosis pathogenesis: Insights from next-generation sequencing . .2021 ;27 (6 ):1086 –1097<br>- 6. Wang MH ,Chen JH ,Qi XY ,Li ZX ,Huang Y .Global prevalence of adenomyosis and endometriosis: A systematic review and meta-analysis . .2025 ;23 (1 ):148 . DOI:10.1186/s12958-025-01483-z<br>- 7. Cornillie FJ ,Oosterlynck D ,Lauweryns JM ,Koninckx PR .Deeply infiltrating pelvic endometriosis: Histology and clinical significance . .1990 ;53 :978 –983<br>- 8. Koninckx PR ,Martin DC .Deep endometriosis: A consequence of infiltration or retraction or possibly adenomyosis externa? .1992 ;58 :924 –928<br>- 9. Koninckx PR ,Heyns W ,Verhoeven G ,Van Baelen H ,Lissens WD ,De Moor P ,et al .Biochemical characterization of peritoneal fluid in women during the menstrual cycle . .1980 ;51 :1239 –1244<br>- 10. Deiana D ,Gessa S ,Anardu M ,Daniilidis A ,Nappi L ,D’Alterio MN ,et al .Genetic of endometriosis: A comprehensive review .2019 ;35 :553 –558<br>- 11. Angioni S ,D’Alterio MN ,Coiana A ,Anni F ,Gessa S ,Deiana D .Genetic characterization of endometriosis patients: Review of the literature and a prospective cohort study on a Mediterranean population . .2020 ;21 (5 ):1765<br>- 12. Lagana AS ,Garzon S ,Götte M ,Viganò P ,Franchi M ,Ghezzi F ,et al .The pathogenesis of endometriosis: Molecular and cell biology insights .2019 ;20 :5615<br>- 13. Viganò D ,Zara F ,Pinto S ,Loddo E ,Casula L ,Soru MB ,et al .How is small bowel permeability in endometriosis patients? A case control pilot study .2020 ;36 :1 –5<br>- 14. Tosti C ,Pinzauti S ,Santulli P ,Chapron C ,Petraglia F .Pathogenetic mechanism of deep infiltrating endometriosis . .2015 ;22 (9 ):1053 –1059<br>- 15. Gargett CE ,Schwab KE ,Brosens JJ ,Puttemans P ,Benagiano G ,Brosens I .Potential role of endometrial stem/progenitor cells in the pathogenesis of early-onset endometriosis . .2014 ;20 (7 ):591 –598<br>- 16. Laganà AS ,Salmeri FM ,Vitale SG ,Triolo O ,Götte M .Stem cell trafficking during endometriosis: May epigenetics play a pivotal role? .2018 ;25 (7 ):978 –979<br>- 17. De Pereira LB ,Braga NP ,Mendonca M ,Moro L ,Geber S .Apoptosis of ectopic endometrial cells is impaired in women with endometriosis . .2012 ;4 (1 ):17 –20<br>- 18. Machado DE ,Abrao MS ,Berardo PT ,Takiya CM ,Nasciutti LE .Vascular density and distribution of vascular endothelial growth factor (VEGF) and its receptor VEGFR-2 (Flk-1) are significantly higher in patients with deeply infiltrating endometriosis affecting the rectum . .2008 ;90 (1 ):148 –155<br>- 19. Liu K ,Zhang W ,Liu S ,Dong B ,Liu Y .Hepatic endometriosis: A rare case and review of the literature . .2015 ;20 (1 ):48 . DOI:10.1186/s40001-015-0137-1<br>- 20. Yao J ,Zheng H ,Nie H ,Li CF ,Zhang W ,Wang JJ .Endometriosis of the lung: A case report and review of literature . .2023 ;11 (18 ):4326 –4333 . DOI:10.12998/wjcc.v11.i18.4326<br>- 21. Pszczołowska M ,Walczak K ,Kołodziejczyk W ,Kozłowska M ,Kozłowski G ,Gachowska M ,Leszek J .Understanding deep endometriosis: From molecular to neuropsychiatry dimension . .2025 ;26 (2 ):839 . DOI:10.3390/ijms26020839<br>- 22. Mariadas H ,Chen JH ,Chen KH .The molecular and cellular mechanisms of endometriosis: From basic pathophysiology to clinical implications . .2025 ;26 (6 ):2458 . DOI:10.3390/ijms26062458<br>- 23. Aznaurova YB ,Zhumataev MB ,Roberts TK ,Aliper AM ,Zhavoronkov A .Molecular aspects of development and regulation of endometriosis . .2014 ;12 :50<br>- 24. Thanatsis N ,Peitsidis P ,Kalogiannidis I ,Georgiou D ,Vavilis D .The effect of novel medical nonhormonal treatments on the angiogenesis of endometriotic lesions . .2021 ;76 :281 –291<br>- 25. Gunther K ,Fisher T ,Liu D ,Abbott J ,Ford CE .Endometriosis is not the endometrium: Reviewing the over-representation of eutopic endometrium in endometriosis research . .2025 ;14 :e103825 . DOI:10.7554/eLife.103825<br>- 26. Signorile PG ,Baldi A ,Viceconte R ,Boccellino M .The role of adenogenesis factors in the pathogenesis of endometriosis . .2025 ;26 (5 ):2076 . DOI:10.3390/ijms26052076<br>- 27. Normal and Malignant Cells . In:Kelsey CA ,Heintz PH ,Sandoval DJ ,Chambers GD ,Adolphi NL ,Paffett KS , editors. .1st ed.Hoboken :John Wiley &amp; Sons, Inc ;2014 . p.145 –156 . DOI:10.1002/9781118517154.ch8<br>- 28. Hanahan D .Hallmarks of Cancer: New Dimensions . .2022 ;12 (1 ):31 –46 . DOI:10.1158/2159-8290.CD-21-1059<br>- 29. Cousins FL ,Gargett CE .Endometrial stem/progenitor cells and their role in the pathogenesis of endometriosis . .2018 ;50 :27 –38<br>- 30. Canosa S ,Giannella A ,Gazzola R ,Ceron L ,Younis Y ,Rodriguez A ,et al .Angiogenic properties of endometrial mesenchymal stromal cells in endothelial co-culture: An In Vitro model of endometriosis . .2017 ;23 :187 –198<br>- 31. Kang S ,Zhao X ,Liu Q ,Wang N ,Gao J ,Ding C ,et al Genetic Variation of the E Cadherin gene is associated with primary infertility in patients with ovarian endometriosis . .2014 ;102 :1149–54.e1<br>- 32. Gorsek Sparovec T ,Markert UR ,Reif P ,Schoell W ,Moser G ,Feichtinger J ,et al .The fate of human SUSD2+ endometrial mesenchymal stem cells during decidualization . .2022 ;60 :102671<br>- 33. Maruyama T .A revised stem cell theory for the pathogenesis of endometriosis . .2022 ;12 (2 ):216 . DOI:10.3390/jpm12020216<br>- 34. Barkan GA ,Naylor B ,Gattuso P ,Küllü S ,Galan K ,Wojcik EM .Morphologic features of endometriosis in various types of cytologic specimens . .2013 ;41 (11 ):936 –942 . DOI:10.1002/dc.22979<br>- 35. Jin HY ,Zhou LS .Ultrastructural change of the ectopic endometrium and its significance in endometriosis . .2010 ;30 (6 ):1318 –1320<br>- 36. Elgamal DA ,Othman ER ,Ahmed SF .Ultrastructural Features of eutopic endometrium in A Rat Model of endometriosis . .2016 ;4 (1 ):20 –27 . DOI:10.1016/j.jmau.2015.10.002<br>- 37. Jendrach M ,Mai S ,Pohl S ,Vöth M ,Bereiter-Hahn J .Short- and long-term alterations of mitochondrial morphology, dynamics and mtDNA after transient oxidative stress . .2008 ;8 (4 ):293 –304 . DOI:10.1016/j.mito.2008.06.001<br>- 38. Cogliati S ,Enriquez JA ,Scorrano L .Mitochondrial Cristae: Where beauty meets functionality . .2016 ;41 (3 ):261 –273 . DOI:10.1016/j.tibs.2016.01.001<br>- 39. Liu H ,Tana W .Mitochondria-associated molecular mechanisms in endometriosis-A mini review . .2022 ;7 (4 ):000247<br>- 40. Young VJ ,Brown JK ,Maybin J ,Saunders PT ,Duncan WC ,Horne AW .Transforming growth factor-β induced Warburg-like metabolic reprogramming may underpin the development of peritoneal endometriosis . .2014 ;99 (9 ):3450 –3459 . DOI:10.1210/jc.2014-1026<br>- 41. Sinha T .Tumors: Benign and Malignant . .2018 ;10 (3 ):555790 . DOI:10.19080/CTOIJ.2018.10.555790<br>- 42. Iyshwarya BK ,Mohammed V ,Veerabathiran R .Genetics of endometriosis and its association with ovarian cancer . .2021 ;1 (4 ):177 –185 . DOI:10.1016/j.gocm.2021.09.001<br>- 43. Bhyan SB ,Zhao L ,Wee Y ,Liu Y ,Zhao M .Genetic links between endometriosis and cancers in women . .2019 ;7 :e8135 . DOI:10.7717/peerj.8135<br>- 44. Kurman RJ ,Shih IM .The dualistic model of ovarian carcinogenesis: Revisited, Revised, and Expanded . .2016 ;186 (4 ):733 –747 . DOI:10.1016/j.ajpath.2015.11.011<br>- 45. Chui MH ,Wang TL ,Shih IM .Endometriosis: Benign, malignant, or something in between? .2017 ;8 (45 ):78263 –78264 . DOI:10.18632/oncotarget.21051<br>- 46. Kvaskoff M ,Mahamat-Saleh Y ,Farland LV ,Shigesi N ,Terry KL ,Harris HR ,et al .Endometriosis and cancer: A systematic review and meta-analysis . .2021 ;27 (2 ):393 –420 . DOI:10.1093/humupd/dmaa045<br>- 47. Prat J .Ovarian carcinomas: Five distinct diseases with different origins, genetic alterations, and clinicopathological features . .2012 ;460 (3 ):237 –249 . DOI:10.1007/s00428-012-1203-5<br>- 48. Pejovic T ,Cathcart AM ,Alwaqfi R ,Brooks MN ,Kelsall R ,Nezhat FR .Genetic links between endometriosis and endometriosis-associated ovarian cancer-A narrative review (Endometriosis-Associated Cancer) . .2024 ;14 (6 ):704 . DOI:10.3390/life14060704<br>- 49. Smolarz B ,Durczyński A ,Romanowicz H ,Szyłło K ,Hogendorf P .miRNAs in cancer (Review of Literature) . .2022 ;23 (5 ):2805 . DOI:10.3390/ijms23052805<br>- 50. Bartel DP .MicroRNAs: Genomics, biogenesis, mechanism, and function . .2004 ;116 (2 ):281 –297 . DOI:10.1016/S0092-8674(04)00045-5<br>- 51. Melo SA ,Esteller M .Dysregulation of microRNAs in cancer: Playing with fire . .2011 ;585 (13 ):2087 –2099 . DOI:10.1016/j.febslet.2010.08.009<br>- 52. Chen PS ,Su JL ,Hung MC .Dysregulation of microRNAs in cancer . .2012 ;19 (1 ):90 . DOI:10.1186/1423-0127-19-90<br>- 53. Martino MTD ,Tagliaferri P ,Tassone P .MicroRNA in cancer therapy: Breakthroughs and challenges in early clinical applications . .2025 ;44 (1 ):126 . DOI:10.1186/s13046-025-03391-x<br>- 54. Hon JX ,Wahab NA ,Karim AKA ,Mokhtar NM ,Mokhtar MH .MicroRNAs in Endometriosis: Insights into inflammation and progesterone resistance . .2023 ;24 (19 ):15001 . DOI:10.3390/ijms241915001<br>- 55. Agrawal S ,Tapmeier T ,Rahmioglu N ,Kirtley S ,Zondervan K ,Becker C .The miRNA Mirage: How close are we to finding a non-invasive diagnostic biomarker in Endometriosis? A systematic review . .2018 ;19 (2 ):599 . DOI:10.3390/ijms19020599<br>- 56. Moore LD ,Le T ,Fan G .DNA methylation and its basic function . .2013 ;38 (1 ):23 –38 . DOI:10.1038/npp.2012.112<br>- 57. Feinberg AP ,Tycko B .The history of cancer epigenetics . .2004 ;4 (2 ):143 –153 . DOI:10.1038/nrc1279<br>- 58. Chalitchagorn K ,Shuangshoti S ,Hourpai N ,Kongruttanachok N ,Tangkijvanich P ,Thong-ngam D ,et al .Distinctive pattern of LINE-1 methylation level in normal tissues and the association with carcinogenesis . .2004 ;23 (54 ):8841 –8846 . DOI:10.1038/sj.onc.1208137<br>- 59. Kitkumthorn N ,Mutirangura A .Long interspersed nuclear element-1 hypomethylation in cancer: Biology and clinical applications . .2011 ;2 (2 ):315 –330 . DOI:10.1007/s13148-011-0032-8<br>- 60. Pattamadilok J ,Huapai N ,Rattanatanyong P ,Vasurattana A ,Triratanachat S ,Tresukosol D ,et al .LINE-1 hypomethylation level as a potential prognostic factor for epithelial ovarian cancer . .2008 ;18 (4 ):711 –717 . DOI:10.1136/ijgc-00009577-200807000-00015<br>- 61. Iramaneerat K ,Rattanatunyong P ,Khemapech N ,Triratanachat S ,Mutirangura A .HERV-K hypomethylation in ovarian clear cell carcinoma is associated with a poor prognosis and platinum resistance . .2011 ;21 (1 ):51 –57 . DOI:10.1097/IGC.0b013e3182021c1a<br>- 62. Senthong A ,Kitkumthorn N ,Rattanatanyong P ,Khemapech N ,Triratanachart S ,Mutirangura A .Differences in LINE-1 methylation between endometriotic ovarian cyst and endometriosis-associated ovarian cancer . .2014 ;24 (1 ):36 –42 . DOI:10.1097/IGC.0000000000000021<br>- 63. Mevel R ,Draper JE ,Lie-A-Ling M ,Kouskoff V ,Lacaud G .RUNX transcription factors: Orchestrators of development . .2019 ;146 (17 ):dev148296 . DOI:10.1242/dev.148296<br>- 64. Zhang S ,Wei L ,Zhang A ,Zhang L ,Yu H .RUNX3 gene methylation in epithelial ovarian cancer tissues and ovarian cancer cell lines . .2009 ;13 (4 ):307 –311 . DOI:10.1089/omi.2009.0030<br>- 65. Wang D ,Guo C ,Li Y ,Zhou M ,Wang H ,Liu J ,Chen P .Oestrogen up-regulates DNMT1 and leads to the hypermethylation of RUNX3 in the malignant transformation of ovarian endometriosis . .2022 ;44 (1 ):27 –37 . DOI:10.1016/j.rbmo.2021.06.030<br>- 66. Tosca EM ,Ronchi D ,Rocchetti M ,Magni P .Predicting tumor volume doubling time and progression-free survival in untreated patients from Patient-Derived-Xenograft (PDX) Models: A translational model-based approach . .2024 ;26 (5 ):92 . DOI:10.1208/s12248-024-00960-4<br>- 67. Narayanan B ,Buddenkotte T ,Smith H ,Shah M ,Freeman S ,Hulse D ,et al .Growth kinetics of high-grade serous ovarian cancer: Implications for early detection . .2025 ;133 :533 –538<br>- 68. Knez J ,Bean E ,Nijjar S ,Tellum T ,Chaggar P ,Jurkovic D .Natural progression of deep pelvic endometriosis in women who opt for expectant management . .2023 ;102 (10 ):1298 –1305 . DOI:10.1111/aogs.14491<br>- 69. Witsch E ,Sela M ,Yarden Y .Roles for growth factors in cancer progression . .2010 ;25 (2 ):85 –101 . DOI:10.1152/physiol.00045.2009<br>- 70. Poniatowski ŁA ,Wojdasiewicz P ,Gasik R ,Szukiewicz D .Transforming growth factor Beta family: Insight into the role of growth factors in regulation of fracture healing biology and potential clinical applications . .2015 ;2015 :137823 . DOI:10.1155/2015/137823<br>- 71. Shi X ,Young CD ,Zhou H ,Wang X .Transforming growth factor-β signaling in fibrotic diseases and cancer-associated fibroblasts . .2020 ;10 (12 ):1666 . DOI:10.3390/biom10121666<br>- 72. Frangogiannis N .Transforming growth factor-β in tissue fibrosis . .2020 ;217 (3 ):e20190103 . DOI:10.1084/jem.20190103<br>- 73. Young VJ ,Ahmad SF ,Duncan WC ,Horne AW .The role of TGF-β in the pathophysiology of peritoneal endometriosis . .2017 ;23 (5 ):548 –559 . DOI:10.1093/humupd/dmx016<br>- 74. Bo C ,Wang Y .Angiogenesis signaling in endometriosis: Molecules, diagnosis and treatment (Review) . .2024 ;29 (3 ):43 . DOI:10.3892/mmr.2024.13167<br>- 75. Nishida N ,Yano H ,Nishida T ,Kamura T ,Kojiro M .Angiogenesis in cancer . .2006 ;2 (3 ):213 –219 . DOI:10.2147/vhrm.2006.2.3.213<br>- 76. Tang HC ,Lin TC ,Wu MH ,Tsai SJ .Progesterone resistance in endometriosis: A pathophysiological perspective and potential treatment alternatives . .2024 ;23 (1 ):e12588 . DOI:10.1002/rmb2.12588<br>- 77. Wang W ,Fu F ,Li Y ,Li S ,Yuan M ,Wang T ,et al .MEIS1-mediated Apoptosis via TNFR1 in Endometriosis . .2025 ;32 (3 ):716 –727 . DOI:10.1007/s43032-025-01801-1<br>- 78. Dandoti S .Mechanisms adopted by cancer cells to escape apoptosis–A review . .2021 ;45 (4 ):863 –884 . DOI:10.32604/biocell.2021.013993<br>- 79. Gao J ,Pickett HA .Targeting telomeres: Advances in telomere maintenance mechanism-specific cancer therapies . .2022 ;22 :515 –532 . DOI:10.1038/s41568-022-00490-1<br>- 80. Alnafakh R ,Choi F ,Bradfield A ,Adishesh M ,Saretzki G ,Hapangama DK .Endometriosis is associated with a significant increase in hTERC and altered Telomere/Telomerase associated genes in the eutopic endometrium, an Ex-Vivo and In silico study . .2020 ;8 (12 ):588 . DOI:10.3390/biomedicines8120588<br>- 81. Akincilar SC ,Unal B ,Tergaonkar V .Reactivation of telomerase in cancer . .2016 ;73 (8 ):1659 –1670 . DOI:10.1007/s00018-016-2146-9<br>- 82. Alnafakh RAA ,Adishesh M ,Button L ,Saretzki G ,Hapangama DK .Telomerase and Telomeres in Endometrial Cancer . .2019 ;9 :344 . DOI:10.3389/fonc.2019.00344<br>- 83. Taheri M ,Ghafouri-Fard S ,Najafi S ,Kallenbach J ,Keramatfar E ,Atri Roozbahani G ,et al .Hormonal regulation of telomerase activity and hTERT expression in steroid-regulated tissues and cancer . .2022 ;22 (1 ):258 . DOI:10.1186/s12935-022-02678-9<br>- 84. Giri SK ,Nayak B .Endometriosis and Cancer . In:Gonçalves G , editor. .London :IntechOpen ;2022 . DOI:10.5772/intechopen.102393<br>- 85. Sharma A ,Boise LH ,Shanmugam M .Cancer metabolism and the evasion of apoptotic cell death . .2019 ;11 (8 ):1144 . DOI:10.3390/cancers11081144<br>- 86. Huang E ,Wang X ,Chen L .Regulated Cell Death in Endometriosis . .2024 ;14 (2 ):142 . DOI:10.3390/biom14020142<br>- 87. Nulianti R ,Bayuaji H ,Ritonga MA ,Djuwantono T ,Tjahyadi D ,Rachmawati A ,et al .Correlation of ferritin and glutathione peroxidase 4 (GPX4) level as a marker of ferroptosis process in endometrioma . .2025 ;15 (1 ):4357 . DOI:10.1038/s41598-024-85017-4<br>- 88. Artemova D ,Vishnyakova P ,Khashchenko E ,Elchaninov A ,Sukhikh G ,Fatkhudinov T .Endometriosis and cancer: Exploring the role of macrophages . .2021 ;22 (10 ):5196 . DOI:10.3390/ijms22105196<br>- 89. Park M ,Kim YS ,Song H .Macrophages: A double-edged sword in female reproduction and disorders . .2025 ;57 :285 –297 . DOI:10.1038/s12276-025-01392-6<br>- 90. Shifon S ,Tyrinova T ,Veretelnikova T ,Pasman N ,Chernykh E .Endometriosis as an immune-mediated disease: Pathogenetic mechanisms and therapeutic strategies . .2025 ;16 :1727183 . DOI:10.3389/fimmu.2025.1727183<br>- 91. Gonzalez H ,Hagerling C ,Werb Z .Roles of the immune system in cancer: From tumor initiation to metastatic progression . .2018 ;32 (19-20 ):1267 –1284 . DOI:10.1101/gad.314617.118<br>- 92. Patel SJ ,Sanjana NE ,Kishton RJ ,Eidizadeh A ,Vodnala SK ,Cam M ,et al .Identification of essential genes for cancer immunotherapy . .2017 ;548 (7669 ):537 –542 . DOI:10.1038/nature23477<br>- 93. Malladi S ,Macalinao DG ,Jin X ,He L ,Basnet H ,Zou Y ,et al .Metastatic latency and immune evasion through autocrine inhibition of WNT . .2016 ;165 (1 ):45 –60 . DOI:10.1016/j.cell.2016.02.025<br>- 94. Böttcher JP ,Bonavita E ,Chakravarty P ,Blees H ,Cabeza-Cabrerizo M ,Sammicheli S ,et al .NK cells stimulate recruitment of cDC1 into the tumor microenvironment promoting cancer immune control . .2018 ;172 (5 ):1022–37.e14 . DOI:10.1016/j.cell.2018.01.004<br>- 95. Abramiuk M ,Grywalska E ,Małkowska P ,Sierawska O ,Hrynkiewicz R ,Niedźwiedzka-Rystwej P .The role of the immune system in the development of endometriosis . .2022 ;11 (13 ):2028 . DOI:10.3390/cells11132028<br>- 96. Li L ,Wei K ,Ding Y ,Ahati P ,Xu H ,Fang H ,et al .M2a macrophage-secreted CHI3L1 Promotes extracellular matrix metabolic imbalances via activation of IL-13Rα2/MAPK pathway in rat intervertebral disc degeneration . .2021 ;12 :666361<br>- 97. Setiawan A ,Syam HH ,Permadi W ,Anwar R ,Madjid TH ,Tjahyadi D ,et al .Chitinase-3-like protein 1, matrix metalloproteinase-9, and monocyte chemoattractant protein-1 as potential biomarkers and treatment targets of adenomyosis . .2024 ;67 (4 ):421 –429 . DOI:10.5468/ogs.24021<br>- 98. Tuten A ,Kucur M ,Imamoglu M ,Oncul M ,Acikgoz AS ,Sofiyeva N ,et al .Serum YKL-40 levels are altered in endometriosis . .2014 ;30 (5 ):381 –384 . DOI:10.3109/09513590.2014.887671<br>- 99. Ural UM ,Tekin YB ,Cüre M ,Şahin FK .Serum YKL-40 levels as a novel marker of inflammation in patients with endometriosis . .2015 ;42 (4 ):495 –497<br>- 100. Fan Y ,Meng Y ,Hu X ,Liu J ,Qin X .Uncovering novel mechanisms of chitinase-3-like protein 1 in driving inflammation-associated cancers . .2024 ;24 (1 ):268 . DOI:10.1186/s12935-024-03425-y<br>- 101. Swift B ,Taneri B ,Becker CM ,Basarir H ,Naci H ,Missmer SA ,et al .Prevalence, diagnostic delay and economic burden of endometriosis and its impact on quality of life: Results from an Eastern Mediterranean population . .2024 ;34 (2 ):244 –252 . DOI:10.1093/eurpub/ckad216<br>- 102. Bulun SE .Endometriosis . .2009 ;360 (3 ):268 –279<br>- 103. Brown J ,Crawford TJ ,Allen C ,Hopewell S ,Prentice A .Nonsteroidal anti-inflammatory drugs for pain in women with endometriosis . .2017 ;1 (1 ):CD004753 . DOI:10.1002/14651858.CD004753.pub4<br>- 104. Stratton P ,Berkley KJ .Chronic pelvic pain and endometriosis: Translational evidence of the relationship and implications . .2011 ;17 (3 ):327 –346 . DOI:10.1093/humupd/dmq050<br>- 105. Inoue S ,Hirota Y ,Ueno T ,Fukui Y ,Yoshida E ,Hayashi T ,et al .Uterine adenomyosis is an oligoclonal disorder associated with KRAS mutations . .2019 ;10 (1 ):5785 . DOI:10.1038/s41467-019-13708-y<br>- 106. Liu Y ,Sun L ,Hou Z ,et al .rhTNFR: Fc suppresses the development of endometriosis in a mouse model by downregulating cell proliferation and invasiveness . .2016 ;23 :847 –857<br>- 107. Liu D ,Hu X ,Ding X ,Li M ,Ding L .Inflammatory effects and regulatory mechanisms of Chitinase-3-like-1 in multiple human body systems: A comprehensive review . .2024 ;25 (24 ):13437 . DOI:10.3390/ijms252413437<br>- 108. Choi JY ,Yeo IJ ,Kim KC ,Choi WR ,Jung JK ,Han SB ,et al .K284-6111 prevents the amyloid beta-induced neuroinflammation and impairment of recognition memory through inhibition of NF-κB-mediated CHI3L1 expression . .2018 ;15 (1 ):224 . DOI:10.1186/s12974-018-1269-3<br>- 109. Xie B ,Liao M ,Huang Y ,Hang F ,Ma N ,Hu Q ,et al .Association between Vitamin D and endometriosis among American Women: National Health and Nutrition Examination Survey . .2024 ;19 (1 ):e0296190 . DOI:10.1371/journal.pone.0296190<br>- 110. Ismail M ,Syam HH ,Ritonga MA ,Rachmawati A ,Permadi W ,Anwar R ,et al .The relationship between 1,25(OH)2D3 levels and interleukin-32 and vascular endothelial growth factor levels in endometriosis cyst tissue: An original article . .2025 ;13 :20503121251332405 . DOI:10.1177/20503121251332405<br>- 111. Garcia Garcia JM ,Vannuzzi V ,Donati C ,Bernacchioni C ,Bruni P ,Petraglia F .Endometriosis: Cellular and molecular mechanisms leading to fibrosis . .2023 ;30 (5 ):1453 –1461 . DOI:10.1007/s43032-022-01083-x<br>- 112. Kennedy S ,Bergqvist A ,Chapron C ,D’Hooghe T ,Dunselman G ,Greb R ,et al .ESHRE guideline for the diagnosis and treatment of endometriosis . .2022 ;28 :165 –181<br>- 113. Rangi S ,Hur C ,Richards E ,Falcone T .Fertility Preservation in Women with endometriosis . .2023 ;12 (13 ):4331 . DOI:10.3390/jcm12134331<br>- 114. Grammatis AL ,Lazaridis A ,Becker CM ,Saridogan E .Surgical techniques for ovarian endometriosis . .2024 ;26 :197 –208 . DOI:10.1111/tog.12947<br>- 115. D’Alterio MN ,Nappi L ,Vitale SG ,Agus M ,Fanni D ,Malzoni M ,et al .Evaluation of ovarian reserve and recurrence rate after DWLS Diode Laser Ovarian Endometrioma Vaporization (OMAlaser): A prospective, single-arm, multicenter, clinical trial . .2025 ;32 (3 ):279 –287 . DOI:10.1016/j.jmig.2024.10.021<br>- 116. Fleischer K ,El Gohari A ,Erritty M ,Minas V ,Khazali S .Excision of endometriosis – Optimising surgical techniques . .2021 ;23 :310 –317 . DOI:10.1111/tog.12762<br>- 117. Practice Committee of the American Society for Reproductive Medicine .Endometriosis and infertility . .2006 ,86 (5 Suppl 1 ),S156–60 . DOI:10.1016/j.fertnstert.2006.08.014<br>- 118. Rubin S ,Nussbaum O ,Noruzi K ,Brewer A ,Sashitzky S ,Greene A ,et al .Second-trimester pregnancy loss after in vitro fertilization: Risk factors and risk reduction . .2025 :2666 –3341 . DOI:10.1016/j.xfre.2025.12.003<br>- 119. Boroncsok D ,Filó A ,Török M ,Vágó H ,Ács N ,Sobel G .The role of lifestyle and diet in the treatment of endometriosis: A Review . .2026 ;18 (1 ):142 . DOI:10.3390/nu18010142<br>- 120. Giese N ,Kwon KK ,Armour M .Acupuncture for endometriosis: A systematic review and meta-analysis . .2023 ;12 (4 ):101003 . DOI:10.1016/j.imr.2023.101003</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    22 points ·
+    16 comments ·
+    prototo3
+  </div>
+
+  <div class="meta">
+    apollo.rokas.dev
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #22
+  </div>
+
+  <div class="links">
+    <a href="https://apollo.rokas.dev/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51006898">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.<br>Inspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues. It was an interesting idea that I wanted to revive.<br>It was difficult to find live voice streams that are calm enough not to distract and can also be licensed. I&#x27;m based in the UK where restreaming radio not meant for you can also be a legal offence. I looked at airport, police, marine and taxi radio and tried computer-generated voices before settling on NASA&#x27;s recordings.<br>During Apollo 11 NASA recorded Mission Control&#x27;s internal voice channels on tapes. The University of Texas at Dallas digitised them and they&#x27;re available on the Internet Archive. I took some of these recordings and cut them into short clips, using Silero VAD to find the speech and Whisper to transcribe it, both running locally on my macbook. I also removed some of the hum and buzz, dropped a tape with lots of echo and filtered out clips where someone is named.<br>The music is generated live in your browser with just Javascript and Web Audio API without prerecorded loops and AI. There&#x27;s a default ambient mode which plays long chords with the mood changing every 10-20 minutes and an experimental lofi mode with 3-5 minute tracks.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Goodbye, Anthropic
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1771 points ·
+    909 comments ·
+    v_e_r_n_e
+  </div>
+
+  <div class="meta">
+    verne.sh
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://verne.sh/goodbye-anthropic/">Original article</a> · <a href="https://news.ycombinator.com/item?id=50983207">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Congratulations, Anthropic – you just gave me the ick. Since March of 2024, I&#x27;ve spent $5,945.90 and hundreds of hours with you. Today, I&#x27;m canceling all of my Claude Ultra subscriptions, exporting my data, and deleting the app.<br>I pay the maximum possible for every AI subscription there is, because access to frontier intelligence is worth more than money. And I&#x27;ve held off on disavowing a provider before, because really, grand gestures rarely change anything.<br>I also knew that if I ever quit out of anger or political motivations, it would be temporary – that the personal value prop was just too good to turn down. It would have cost me more than I gained. I&#x27;ve discovered I&#x27;m willing to tolerate quite a lot of friction to keep the benefits of the intelligence.<br>But this latest announcement – there&#x27;s no better way to put it – fully gave me the ick.<br>I&#x27;m angry, of course – but I&#x27;ve been angry before. This is different. I don&#x27;t want anything to do with Anthropic any more.<br>I&#x27;ve realized that there&#x27;s something I care about more than access to your models and intelligence: I want your grossly inappropriate, controlling behavior out of my life, no matter the cost.<br>I&#x27;m not giving a single Silicon Valley corporation permission to decide what I&#x27;m allowed to talk or think about at their whims. Today it&#x27;s LLM pretraining. Tomorrow? Who knows. Maybe it&#x27;s not rational. But I don&#x27;t care.<br>I don&#x27;t think my decision will have an effect on your policies or that you&#x27;ll care about my choice. You&#x27;re convinced that you&#x27;re doing the right thing, and you&#x27;re willing to sacrifice for that ideal.<br>That&#x27;s what makes you so dangerous.<br>It sucks, because no other agent is quite as good at front-end design as Fable. But we&#x27;ll manage.<br>For more discussion, see my post on X.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Show HN: Developers Developers Developers
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    hosolmaz
+  </div>
+
+  <div class="meta">
+    developersx3.f-office.org
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://developersx3.f-office.org/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51009622">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
