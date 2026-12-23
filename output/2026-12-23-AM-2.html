@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-23 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-23 AM · Generated 2026-12-23 09:33 CST</div><div class="issue-sub">Stories 10 · Full 5</div><div class="issue-sub">Sources: arstechnica.com, claude.ai, comentr.com, github.com, libraries.ink, mistral.ai, news.ycombinator.com, space.com, tools.imuxuan.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Tell HN: Upvote interesting stories on /newest
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    454 points ·
+    53 comments ·
+    surprisetalk
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #2 · Best #31
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51008888">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Friendly reminder: You can influence what appears on the HN frontpage.<br>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The /newest page is the best place to catch stories early.<br>[0] https://news.ycombinator.com/newest<br>There are no &quot;downvote&quot; buttons on stories, but you can promote content that you personally prefer.<br>If there are no interesting stories on /newest, consider sharing some on /submit.<br>[1] https://news.ycombinator.com/submit</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    “I can&#x27;t give you that tokenizer”
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2824 points ·
+    779 comments ·
+    ubutler
+  </div>
+
+  <div class="meta">
+    claude.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #48
+  </div>
+
+  <div class="links">
+    <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Original article</a> · <a href="https://news.ycombinator.com/item?id=50999227">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Starship Caught
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    982 points ·
+    553 comments ·
+    iamronaldo
+  </div>
+
+  <div class="meta">
+    space.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #10
+  </div>
+
+  <div class="links">
+    <a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Original article</a> · <a href="https://news.ycombinator.com/item?id=51012156">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">SpaceX achieved the &quot;Holy Grail of rocketry&quot; with a double Starship catch at Starbase, Texas on Dec. 22. The Starship Flight 16 Ship upper stage landing followed the successful landing of Super Heavy after launch a day early. It will make history with the first full recovery of an orbital rocket. SpaceX aborted a launch try on Dec. 20.<br>Starship Flight 16 also deployed 24 Starlink V3 internet satellites into orbit on the 22.5-hour mission. Follow our Starship Flight 16 coverage here.<br>Starship 2nd landing success! | Flight 16 launch video| SpaceX | Starship<br>Starship Die Cast Rocket Model $47.99 on Amazon.<br>Even if you can&#x27;t see SpaceX&#x27;s Starship in person, you can score a model of your own. Standing at 13.77 inches (35 cm), this is a 1:375 ratio of SpaceX&#x27;s Starship as a desktop model. The materials here are alloy steel and it weighs just 225g.<br>SpaceX (and spectators) celebrate Starship double landing success<br>SpaceX&#x27;s successful Starship spacecraft landing has the company and its fans over the moon. You can read our Starship double rocket landing success story with video here.<br>Space.com&#x27;s Josh Dinner has this report from his viewing area at the Rocket Ranch, a public viewing site that is the closest to the pad you can get without being with SpaceX.<br>&quot;Watching Ship land from the Rocket Ranch was a true experience. The windy skies cleared for a picture perfect descent and earlier-than-expected double sonic boom — those are hard to predict due to variables in the atmosphere that change how fast the sound reaches you. An inevitable, “there it is!” was shouted by someone there, as all eyes and cameras pointed nearly straight up. The suspense was high, and everyone let out a loud cheer as Ship came to rest in the towers arms. An absolutely incredible sight to see.&quot;<br>SpaceX CEO Elon Musk hailed the SpaceX Starship team in an X post.<br>&quot;Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown,&quot; Musk wrote.<br>&quot;Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets,&quot; Musk added. &quot;Congratulations to the incredible SpaceX team! Best rocket engineers ever.<br>NASA chief Jared Isaacman also cheered the SpaceX team, and was at Starbase for both the Starship Flight 16 launch on Monday and today&#x27;s Ship upper stage landing.<br>&quot;An extraordinary threshold crossed in space exploration. What a way to end the year,&quot; Isaacman said in an X post. &quot;Congrats again to @elonmusk and the @SpaceX team. You are bringing inspiration and hope for a more exciting future to many.&quot;<br>With Ship 43&#x27;s successful landing, that will bring our Starship Flight 16 coverage to a close.<br>Thank you all for joining us. The Space.com team wishes you all a happy holidays and happy new year!<br>Sincerely,<br>Tariq Malik<br>Space.com Editor-in-Chief<br>TOWER CATCH! Starship landing nails &#x27;holy grail of rocketry&#x27;<br>TOWER CATCH! SpaceX&#x27;s Starship spacecraft has successfully landed at the company&#x27;s Starbase, Texas launch tower, settling into the twin metal arms of the pad.<br>&quot;There it is, the holy grail...&quot;SpaceX&#x27;s Kate Tice says. SpaceX has made the first full recovery of an orbital rocket in the history of spaceflight.<br>Starship nears landing catch attempt in Starbase<br>SpaceX is now just minutes away from attempting its Starbase, Texas landing tower catch.<br>The Ship 43 spacecraft will fire its engines for a short landing burn to approach the tower and be captured by the same arms that captured the Super Heavy booster yesterday after launch.<br>&quot;Doing so would complete the &#x27;holy grail of rocketry,&quot; SpaceX&#x27;s Kate Tice says.<br>Starship flying over northern Mexico on landing approach<br>Ship 43 is now streaking over northern Mexico as it nears its landing catch attempt at Starbase, Texas. Its flight path crosses land in Mexico and South Texas<br>Starship now in peak heating phase of reentry<br>Ship 43 is now in the max heating phase of its reentry, experiencing the hottest temperatures of its descent.<br>Starship&#x27;s heat shield pristine for landing, SpaceX Says<br>As Ship 43&#x27;s heat shield glows during reentry, SpaceX&#x27;s Dan Huot says an early examination hunts that the spacecraft lost just two tiles out of the nearly 19,000 that line its belly.<br>&quot;Every single flight [is] making this thing better and better,&quot; Huot explained.<br>Starship begins reentry through Earth&#x27;s atmosphere<br>SpaceX&#x27;s Ship 43 spacecraft has begun its reentry, with plasma visibly brighting along its heat shield.<br>&quot;Things are getting fiery,&quot; SpaceX&#x27;s Kate Tice said. &quot;This is where it is coming back through the Earth&#x27;s atmosphere.&quot;<br>Starship is slowing from a speed of about 26,000 kilometers per hour for today&#x27;s landing attempt. It is completing its 14th orbit of Earth during its 22.5-hour flight.<br>The landing catch at Starbase, Texas is expectad at about 2:45 pm ET (1945 GMT).<br>Starship aces deorbit burn ahead of landing try<br>Deorbit Burn Complete! SpaceX&#x27;s Ship 43 just aced a 10-second, single Raptor engine burn to leave orbit.<br>We are about 1 hour away from a landing attempt at Starbase.<br>SpaceX &#x27;GO&#x27; for Starship Flight 16 Ship landing<br>We are back live for today&#x27;s planned Starship Flight 16 Ship landing by SpaceX.<br>SpaceX has conducted one final check to see if Ship 43 is ready to attempt its landing try at Starbase. That &quot;Final Hawaii Return Check&quot; was scheduled for 20 hours, 38 minutes into the mission, but it apparently was completed early.<br>&quot;This poll was designed to assess vehicle health and determine if Ship is okay to proceed back here to Starbase Texas, or would need to deorbit early into a predetermined location in the Pacific Ocean,&quot; SpaceX&#x27;s Kate Tice said in livestream update. &quot;But good news! All entry systems teams polled go, and we are proceeding to the final phases of flight for a return to launch site.&quot;<br>The next major milestone will be a deorbit burn, which is scheudled for about 1:49 p.m. EST (1849 GMT).<br>So far, Starship Flight 16 appears to have gone smoothly. Yesterday, SpaceX captured the Super Heavy booster at the launch pad shortly after liftoff. If today&#x27;s planned catch, expected for about 2:45 p.m. EST (1925 GMT) goes well, Starship Flight 16 will become the first orbital rocket to be fully recovered from space.<br>SpaceX engineers worked quickly on Monday to lower the caught Super Heavy booster from the Starbase, Texas launch pad and return it to its hangar. Here&#x27;s a video from Space.com&#x27;s Josh Dinner at Starbase on launch day:<br>It&#x27;s landing day for Starship Flight 16<br>Good morning, Space Fans! It is landing day for Starship Flight 16 Ship spacecraft and SpaceX is hoping to make history with today&#x27;s catch from orbit.<br>Ship 43, the upper stage spacecraft of Starship Flight 16, is currently expected to return to Earth at about 2:45 p.m. EST (1945 GMT) at Starbase, Texas to be caught in the metal &quot;chopstick&quot; arms of its launch pad. If successful, the landing catch will follow a similar one for Starship&#x27;s Super Heavy first stage shortly after the successful launch of Starship Flight 16 yesterday, and mark the first full recovery of an orbital rocket.<br>Space.com Spaceflight writer Josh Dinner is at Starbase for today&#x27;s potentially historic landing catch.<br>&quot;The fog quickly lifted around Starbase this morning, as the sun rose on an empty launch tower,&quot; Dinner just told me. &quot;Super Heavy was rolled back to SpaceX‘s hanger overnight in preparation for Ship&#x27;s arrival, and the launch pad was quiet today as media readied equipment to capture this afternoon’s return.&quot;<br>Our live coverage will begin at 12:30 p.m. EST (1730 GMT) and run through the Starship catch.<br>Starship Ship 43 is currently flying over the Atlantic Ocean on an eastward trajectory in its orbit 165 miles (265 km) above Earth.<br>Check this page regularly for our updates and we&#x27;ll see you for the landing catch!<br>Ship still on track for &#x27;chopsticks&#x27; catch on Dec. 22<br>Starship&#x27;s Ship upper stage remains on track to return to the launch site tomorrow (Dec. 22) for the second leg of an unprecedented rocket-catch doubleheader.<br>Ship passed a key checkpoint tonight (Dec. 21), about seven hours after Starship launched on its 16th test flight from SpaceX&#x27;s Starbase site in South Texas. All systems look good for Ship in Earth orbit, so the mission team polled &quot;go&quot; to continue gearing up for a return to Starbase tomorrow afternoon for a catch by the launch tower&#x27;s &quot;chopstick&quot; arms. If anything had been seriously amiss with Ship, the team could have shunted the vehicle to a splashdown in the Pacific Ocean off the coast of Chile.<br>There&#x27;s one such checkpoint left, which will come at around 12:45 p.m. EST (1745 GMT) tomorrow. If any issues have cropped up by that point, Ship can still be diverted to a splashdown near Hawaii. Otherwise, it will come back to Starbase for a chopsticks catch, which will occur at around 2:45 p.m. EST (1945 GMT).<br>Starship&#x27;s Super Heavy first stage already successfully returned to Starbase on Flight 16, nestling into the chopstick arms about 6.5 minutes after launch today. Success with Ship as well would be historic: An entire rocket has never been recovered during an orbital launch to date. (SpaceX has recovered Super Heavy and Ship on previous Starship test flights, but never both stages on the same mission). So make sure to tune in tomorrow afternoon! You can watch Ship&#x27;s homecoming here at Space.com.<br>Starship Flight 16 coasting in orbit after Starlink satellite deployment<br>SpaceX&#x27;s Ship 43 spacecraft is now in a coast phase after a smooth start to its 22.5-hour mission.<br>The next planned milestone is just past the 7-hour mark, when flight controllers to do another check on whether to proceed towards a Tuesday landing. That check is expected at about about 11:15 p.m. EST (0415 Dec. 22 GMT).<br>We&#x27;ll be pausing our live updates until then and aim to be back with an update later this evening. We&#x27;ll also have live coverage for the return to Earth of Starship on Tuesday, so be sure to come back then!<br>Thanks for joining us!<br>Starship deploys all 24 Starlink V3 satellites, passes orbital check<br>SpaceX&#x27;s Starship Flight 16 spacecraft, Ship 43, as successfully deployed all 24 Starlink V3 internet satellites.<br>&quot;All of our sats are our and payload deploy is complete,&quot; SpaceX spokesperson Dan Huot said.<br>Meanwhile, flight controllers have given the go for Flight 16 to proceed on its mission, skipping an early return opportunity to splashdown in Hawaii since everything is going smoothly.<br>&quot;That&#x27;s going to settle us in for, at minumum, a coast until our next checkpoint,&quot; Huot said.<br>That next checkpoint will be at the 7-hour mark of Starship Flight 16&#x27;s 22.5-hour mission. An early return at that time, about 11:15 p.m. EST (0415 Dec. 22 GMT), would send Ship 43 on a path to splashdown off the coast of Chile.<br>But if everything is going well, SpaceX will continue toward a planned Starship landing catch of Ship 43 back at Starbase on Tuesday, Dec. 22, at about 2:45 p.m. EST (1945 GMT).<br>Starbase engineers have already lowered the Starship Super Heavy booster from the launch mount after its successful catch and landing. If SpaceX does catch Ship 43 on Tuesday, it will be the first time in history an entire orbital rocket has returned to Earth.<br>Starship Flight 16 Starlink satellite deployment going well<br>SpaceX&#x27;s Starlink satellite deployment is going well on the Starship Flight 16 mission, with Ship 43 releasing 19 of of the 24 so far.<br>Meanwhile, cameras on Ship are capturing stunning video of Earth from orbit. Check them out.<br>Starship begins deploying Starlink satellites<br>SpaceX&#x27;s Starship Flight 16 Ship 43 has begun popping out the two dozen Starlink V3 internet satellites for today&#x27;s payload deployment. (Also, you can now read our Starship Flight 16 launch recap with video here from Space.com&#x27;s Josh Dinner at Starbase.)<br>There are 24 Starlink satellites in all, including three that carry cameras and lights to record video and images of the Starship heat shield for review by flight controllers.<br>Here&#x27;s a view of Ship 43 from one of those Starlink satellites.<br>Starship reaches orbit after nominal engine burn<br>It&#x27;s official! SpaceX&#x27;s Starship Ship 43 vehicle is in orbit afte a successful single-engine burn to reach its nominal orbital altitude. The engine burn lasted about 20 seconds.<br>Up next will be the deployment of 24 Starlink V3 internet satellites, which will be ejected out of a thin payload bay door much like a piece of Pez candy.<br>Starlink deployment is scheduled to begin jsut after the 34-minute mark of today&#x27;s flight.<br>Starship Flight 16 Ship preps for orbital burn<br>With SpaceX&#x27;s successful catch of the Starship Flight 16 booster, all eyes are now on Ship 43, the upper stage, which is is preparing for an engine burn to enter orbit.<br>Ship 43&#x27;s six main engines shut down for the first time just over 8 minutes after liftoff. The Ship will perform an orbital burn about 26 minutes after liftoff, but ONLY if SpaceX gives the go-ahead.<br>SpaceX does seem confident, however, as the flight appears to have gone smoothly so far.<br>Booster Catch! Starship nails 1st stage landing<br>SpaceX&#x27;s Starship Flight 16 Super Heavy booster has succesfully returned to Earth and was captured in the landing arms of its launch pad.<br>&quot;And the Booster has landed!&#x27; SpaceX&#x27;s Dan Huot exclaims as Starship&#x27;s 1st stage successfully nails its landing catch.<br>&quot;One down, one to go,&quot; he added. This is the first Starship Booster V3 catch for SpaceX, though the company has caught several earlier versions.<br>Stage Separation for Starship Flight 16<br>Stage Separation! Flight 16&#x27;s Super Heavy has separated from its Ship upper stage and completed its boostback burn for its trip back to Earth. The Ship vehicle continues its ascent.<br>LIFTOFF! SpaceX launches Starship Flight 16 test flight<br>LIFTOFF! SpaceX&#x27;s Starship Flight 16 test mission is underway, with the towering Super Heavy first stage booster firing up 33 Raptor engines to lift off from its Starbase, Texas launch pad.<br>Today&#x27;s ascent should last about 10 minutes or so, with the Super Heavy booster to return to Earth about 6.5 minutes into the flight.<br>SpaceX minutes away from Starship Flight 16 launch<br>SpaceX is now just minutes away from the launch of Starship Flight 16.<br>The company is hoping to catch the Super Heavy booster 6.5 minutes after liftoff with the Mechazilla &quot;chopsticks&quot; arms of its launch pad at Starbase, Texas. The Ship will return to the same site on Tuesday afternoon.<br>&quot;Everything is looking good,&quot; SpaceX&#x27;s Dan Huot says. &quot;The range is currently green..we&#x27;re not tracking any blockers right now.&quot;<br>Starship &quot;looking fantastic&quot; for launch as fueling continues<br>Fueling on the Ship upper stage is 75% complete while Super Heavy fueling is just over 50% for today&#x27;s launch, SpaceX&#x27;s Dan Huot says. Fueling will continue until about 2 minutes before liftoff at 4:10 pm ET (2110 GMT).<br>&quot;We are looking fantastic,&quot; Huot says.<br>SpaceX says &#x27;no leaks&#x27; for Starship Flight 16 launch<br>SpaceX spokesperson Dan Huot reports a smooth fueling process for today&#x27;s launch preparations for Starship Flight 16.<br>&quot;No leaks, we&#x27;re still on track for today,&quot; he said as the launch countdown passes the T-20 minutes mark - the point where SpaceX aborted its 1st Starship Flight 16 launch attempt on Sunday.<br>SpaceX fueling Starship Flight 16 for launch<br>SpaceX should now be fueling its Starship Flight 16 for launch, with liquid oxygen being pumped into both the Ship upper stage and Super Heavy booster first, followed by liquid methane.<br>The towering Starship megarocket requires nearly 12 million pounds of liquid oxygen and liquid methane to power its launch into orbit.<br>SpaceX &#x27;GO&#x27; for fueling for Starship Flight 16 launch<br>SpaceX&#x27;s Starship Flight 16 launch director has given the &quot;go&quot; for fueling as the company counts down for today&#x27;s test launch from Starbase, Texas.<br>The Starship Flight 16 test flight is now scheduled to launch at 4:10 p.m. EST (2110 GMT) on a 22.5-hour orbital flight. SpaceX hopes to deploy 24 Starlink satellites in orbit on this flight and catch both the Super Heavy booster and Ship upper stage.<br>If successful, the double landing catch at the launch pad will mark the first-ever full recovery or an orbital rocket after launch.<br>SpaceX has a 75-minute launch window that closes at 5:15 p.m. EST (2215 GMT) for today&#x27;s Starship Flight 16 launch. An attempt on Sunday was aborted due to a fuel leak in ground equipement at the launch pad. SpaceX has one more backup launch day on Dec. 22 if needed.<br>It&#x27;s launch day (again) for SpaceX Starship Flight 16<br>Good morning, Space Fans!<br>It is launch day once again for SpaceX&#x27;s Starship Flight 16 test flight after a fuel leak at the launch pad prevented a liftoff yesterday afternoon.<br>SpaceX&#x27;s Starship megarocket is on track to launch its Flight 16 test mission today, Dec. 21, at 4 p.m. EST (2100 GMT). Our live launch coverage will begin at 3:30 p.m. EST (2030 GMT), with live views from SpaceX&#x27;s Starsbase, Texas launch site provided by the company&#x27;s livestream.<br>Flight 16 will be SpaceX&#x27;s final Starship launch of 2026 and the second attempt to recover both stages of the 40-story rocket, its Super Heavy booster and Ship upper stage, at their launch pad. The company aims to catch the returning Super Heavy booster in the &quot;Chopstick&quot; arms of the launch pad about 6.5 minutes after liftoff today, place that booster aside, then catch the returning Ship on Tuesday after a 22.5-hour flight.<br>Our Spaceflight writer Josh Dinner at Starbase reports that the &quot;weather is looking beautiful&quot; at Starbase for today&#x27;s launch attempt.<br>It&#x27;s a busy day for SpaceX. The company&#x27;s Crew-13 Dragon spacecraft in orbit at the International Space Station moved to a new docking port this morning. The four Crew-13 astronauts boarded the craft early Monday, then flew it from the forward-facing port on the Harmony module to a space-facing port on Harmony&#x27;s roof to make way for an uncrewed Boeing Starliner spacecraft&#x27;s arrival in January.<br>Check this page throughout the day as we&#x27;ll provide updates as they come in for today&#x27;s Starship Flight 16 launch.<br>SpaceX sets Dec. 21 launch date for Starship Flight 16<br>We did not have to wait long for a new launch date for SpaceX&#x27;s Starship Flight 16. The company has confirmed it will target Monday, Dec. 21, for the next launch attempt. Liftoff would be at 4 p.m. EST (2100 GMT).<br>In a post on X, SpaceX confirmed that a ground-based fuel leak was to blame for Sunday launch abort for Starship Flight 16.<br>&quot;During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation,&quot; the company wrote. &quot;We expect to complete repairs quickly and are targeting our next launch attempt tomorrow.&quot;<br>The weather forecast appears favorable for launch on Monday, the companny added.<br>&quot;Weather is significantly improved for a launch attempt on Monday, Dec. 21 and we will have the same 75-minute launch window that opens at 3:00 p.m. CT,&quot; SpaceX wrote.<br>Read our wrap up of today&#x27;s Starship Flight 16 launch abort from Mike Wall.<br>Thanks for joining us today and we&#x27;ll see you on Monday!<br>Elon Musk hopes for Monday Starship Flight 16 launch<br>SpaceX CEO Elon Musk has weighed in on today&#x27;s Starship Flight 16 launch abort, and appears to be hopeful for a Monday launch attempt.<br>&quot;Postponing Starship launch to tomorrow,&quot; Musk wrote on X after the launch abort. &quot;Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.&quot;<br>If SpaceX is able to solve its pad fuel leak issue at the Starbase, Texas launch pad, the next liftoff opportunity for Starship Flight 16 could come as early as Monday, Dec. 21, at 4 p.m. EST (2100 GMT). A third launch window on Dec. 22 at the same time is also available before the company plans to stand down until Jan. 4.<br>Below is a replay of the Starship Flight 16 launch abort.<br>ABORT! SpaceX calls off Starship Flight 16 due to pad leak<br>ABORT! SpaceX has called off today&#x27;s Starship Flight 16 launch attempt due to an apparent fuel leak in the ground-based systems at the Starbase launch pad.<br>&quot;It looks like we did have a leak in our ground-side prop [propellant] system,&quot; SpaceX Spokesman Dan Huot said after the abort. &quot;We are done for today. But we can essentially now go back and see if this is something we can fix.&quot;<br>SpaceX will stand down for at least 24 hours, Huot said. The next launch attempt could occr as early as Monday, Dec. 21, at 4 p.m. EST (2100 GMT). A third launch window is available on Tuesday at the same time before SpaceX would stand down until Jan. 4.<br>SpaceX &#x27;GO&#x27; for Starship fueling for Fligth 16, New launch time<br>SpaceX is &quot;GO&quot; to begin fueling the Starship Flight 16 Super Heavy and Ship as the company counts down for its final megarocket launch of 2026.<br>After tracking weather concenrs, SpaceX is now targeting a launch time of no earlier than 4:10 p.m. EST (2110 GMT), about 10 minutes later than planned. Today&#x27;s 75-minute launch window runs through 5:15 p.m. EST (2215 GMT).<br>SpaceX will fuel the more than 400-foot-tall Starship with more nearly 12 million pounds of liquid oxygen and liquid methane propellant for today&#x27;s launch.<br>SpaceX watches weather for Starship Flight 16 launch<br>Launch day is here for SpaceX&#x27;s Starship Flight 16 test flight but the company does appear to be watching the weather for the planned liftoff of the world&#x27;s largest rocket today.<br>SpaceX is currently counting down to a planned 4 p.m. EST (2100 GMT) launch of Starship Flight 16 from Starbase, Texas. The test flight aims to launch 24 Starlink V3 satellites into orbit and land both the Starship Super Heavy and Ship stages in back to back landings across the 22.5-hour mission. Our live coverage begins at 3:30 p.m. EST (2030 GMT).<br>However, SpaceX CEO Elon Musk said late Saturday that bad weather could delay the launch to Monday, Dec. 21.<br>&quot;Starship Flight 16 preparing for launch on Monday,&quot; Musk wrote on X. &quot;There is some chance Starship will fly tomorrow if weather trends positive,&quot; he added, referring to a Sunday launch.<br>SpaceX Spaceflight writer Josh Dinner has said that fog around the Starbase area does appear to be lifting, so it does sound like weather conditions for both the launch and Starship landing windows will be key.<br>SpaceX has three opportunities to launch Starship Flight 16, on Dec. 20, Dec. 21, and Dec. 22, before the company would have to stand down until Jan. 4.<br>We&#x27;ll share updates as we hear them from SpaceX and Josh as the day progresses.<br>SpaceX stacks Starship for Flight 16<br>The Starship vehicle that will conduct the megarocket&#x27;s 16th test flight has risen to its full, 408-foot-tall (124 meters) height. SpaceX stacked Starship at Pad 2 at its Starbase site on Saturday (Dec. 19), using the launch tower&#x27;s &quot;chopstick&quot; arms to place the Ship upper stage atop the Super Heavy booster.<br>Flight 16 is scheduled to launch Sunday during a 75-minute window that opens at 4 p.m. EST (2100 GMT). You can watch it live here at Space.com when the time comes.<br>The chopsticks will get a workout during the mission, if all goes to plan. SpaceX aims to catch both Super Heavy and Ship on Flight 16, something it has never done on a single mission. Super Heavy will come back to Starbase about 6.5 minutes after launch, while Ship will stay aloft for about 22.5 hours, finally returning on Monday afternoon (Dec. 21).<br>T-1 day to last Starship launch of 2026<br>Hey, Space Fans! Welcome to Space.com&#x27;s live coverage of SpaceX&#x27;s planned Starship Flight 16 test flight on Dec. 20. Here, you&#x27;ll be able to find launch and landing livestreams alongside photos and stories around SpaceX&#x27;s Flight 16 Starship test flight, which will be the LAST Starship launch of 2026 if everything goes as planned.<br>Currently, SpaceX is on track to launch Starship Flight 16 from a pad at its Starbase, Texas facility no earlier than Sunday, Dec. 20, with liftoff scheduled for 4 p.m. EST (2100 GMT, 3 p.m. local time). Our live coverage will begin 30 minutes before liftoff on this page and our homepage.<br>To help you plan your Starship launch and landing viewings for Flight 16, I put together my standard guide on what time Flight 16 launches and lands. The guide includes a full time chart on major mission events, as well as livestreams from SpaceX, Space.com and others like NASA Spaceflight for the earlier runup to liftoff.<br>Mike Wall, our Spaceflight Editor, has this Starship Flight 16 livestream guide out today in case you&#x27;re only interested in how to watch the Starship launch online.<br>Meanwhile, Space.com Spaceflight Writer Josh Dinner has officially arrived in Brownsville, Texas near Starbase for tomorrow&#x27;s launch. He&#x27;ll be visiting the launch pad later today to see the stacked Starship Flight 16 megarocket. We&#x27;ll share any photos when we can!<br>You must confirm your public display name before commenting<br>Please logout and then login again, you will then be prompted to enter your display name.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: DuoInput – share one keyboard and mouse between Mac and Windows
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    8 points ·
+    1 comments ·
+    Eginn-33
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #22
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/Eginn-33/DuoInput">Original article</a> · <a href="https://news.ycombinator.com/item?id=50991571">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">One keyboard and mouse for your Windows PC and your Mac. Push the cursor off the edge of one screen and it appears on the other. Your keyboard, clipboard and files follow it.<br>中文说明 · Usage guide (Chinese) · Protocol<br>Tools like this already exist. DuoInput was built with a few rules of its own:<br>- Zero dependencies. The Windows side is plain C# 5 compiled with the csc.exe that ships inside Windows. The Mac side is plain Swift. No runtimes, no frameworks, no package managers, no installer. The Windows build is a single ~250 KB .exe.<br>- Every byte is readable. About 8,000 lines in total (≈4,200 C#, ≈3,900 Swift). The wire protocol is written down byte by byte, with test vectors both sides check against.<br>- Works where the others give up.<br>- The Windows lock screen, the password prompt and UAC dialogs, through a small SYSTEM-level helper.<br>- The Mac lock screen: it wakes the display and lets you type the password from the PC keyboard.<br>- Elevated (admin) windows.<br>- End-to-end encrypted. Each machine has an ECDSA P-256 identity. Every connection runs an ECDH key exchange, and you pair once by comparing a 6-digit code on both screens. Traffic is AES-256-CBC + HMAC-SHA256.<br>| Control | Both directions (PC → Mac and Mac → PC), push across the edge, hotkey switch, panic hotkey to pull input back |<br>| Keyboard | Full scan-code mapping, left/right modifiers, Ctrl ↔ ⌘ swap, media keys |<br>| Clipboard | Text, images, files and whole folders, both ways |<br>| Files | Drag a file to the screen edge and drop it on the blue strip. It lands in the other machine&#x27;s Downloads folder. Large transfers resume after a dropped connection and yield bandwidth to your mouse. |<br>| Lock screen | Use the Mac while the PC is locked. Unlock the Mac from the PC keyboard. Operate the PC&#x27;s password prompt and UAC dialogs from the Mac. |<br>| Network | LAN first, Tailscale address as fallback, automatic reconnect |<br>- Windows 10 / 11 (x64) with .NET Framework 4.8, which is built in.<br>- macOS 13 or later (Apple silicon or Intel).<br>- Both machines on the same network, or reachable through Tailscale.<br>- Today: one PC + one Mac. The interface is in Chinese for now; English UI is planned.<br>- Download DuoInput.exe from Releases and run it. The file is not code-signed yet. If SmartScreen appears, click More info → Run anyway.<br>- Right-click the tray icon → 开机自启（装到本机） (start at login / install), then click Yes on the UAC prompt. This installs to C:\Program Files\DuoInput and creates two scheduled tasks: the main app, which runs elevated so it can control admin windows, and a SYSTEM helper for the lock screen and UAC.<br>- On first run the settings window opens. Enter the Mac&#x27;s address, which the Mac menu bar shows under 本机地址.<br>- Download DuoInput-mac.zip from Releases, unzip it and move DuoInput.app to /Applications.<br>- Open it. It lives in the menu bar.<br>- Grant Accessibility and Input Monitoring in System Settings → Privacy &amp; Security.<br>- Optional: menu → 开机自启 (start at login).<br>The first time the two machines connect, both show a 6-digit code. If the codes match, click 一样，配对 (match, pair) on both. You only do this once.<br>- PC → Mac: push the cursor past the screen edge that faces the Mac (the right edge by default). Push back to return.<br>- Panic: Ctrl+Alt+Shift+Esc (Mac: ⌃⌥⇧Esc) pulls keyboard and mouse back to the local machine.<br>- Switch: Ctrl+Alt+Shift+Space.<br>- Copy and paste anything on one side, then paste it on the other.<br>- Drag files: drag to the edge, wait for the blue strip, drop.<br>More in the usage guide.<br>Neither side needs anything you don&#x27;t already have.<br>:: Windows: uses the C# compiler that ships with Windows<br>windows\build.cmd<br>:: → build\DuoInput.exe# macOS: needs the Swift compiler (Xcode or the Command Line Tools)<br>cd mac &amp;&amp; ./build.sh            # ad-hoc signed build/DuoInput.app (arm64 + x86_64)<br>./build.sh --install            # also copies it to /Applications and starts it<br># Sign with your own identity: DUOINPUT_SIGN_IDENTITY=&quot;Developer ID Application: …&quot; ./build.sh<br># Notarized release (uses the Apple ID signed in to Xcode): DUOINPUT_TEAM_ID=XXXXXXXXXX ./notarize.sh<br>- Connection: the Mac listens on TCP 24810 and Windows connects to it, so Windows never opens a port.<br>- Capture: Windows captures input with low-level hooks, plus a SYSTEM helper that hooks the secure desktop. The Mac uses a CGEventTap and injects events with CGEventPost.<br>- Channels: one channel carries input, another carries files. Large transfers pause while you are moving the mouse across machines.<br>- Details: see the protocol spec.<br>MIT © 2026 VIATREE LLC</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    NASA schedules emergency spacewalks for space station due to thermal issue
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    bookmtn
+  </div>
+
+  <div class="meta">
+    arstechnica.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51017000">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Astronauts aboard the International Space Station will conduct two—or possibly even three—emergency spacewalks in orbit over the next week to restore one of the two primary cooling loops that regulate the facility’s temperature.<br>Loop B unexpectedly stopped working on Monday. In an update published on Tuesday afternoon, NASA stressed that the astronauts on the station are safe and that the facility remains operational because the other external ammonia cooling loop, Loop A, is functioning fine. Theoretically, the International Space Station could continue operating in this diminished configuration for weeks or even months, provided the remaining cooling loop and the critical systems it supports continue to function.<br>But historically, NASA has moved quickly to address cooling system issues. Without the ability to remove heat from the station, one of the most immediate problems would be that electrical distribution equipment can start to overheat, leading to cascading power failures, according to a NASA document.<br>“If the other loop failed, or if any of the redundant equipment that it cooled broke, the station would no longer be viable for supporting the crew,” a 2018 book states.<br>Not a quick fix<br>Twice previously in the station’s history, NASA has had to replace a failed pump module on one of its two primary external cooling loops. In 2010, the ammonia pump on Loop A failed, triggering an electrical overcurrent event. In 2013, although the pump could still circulate ammonia for Loop A, an internal valve failure meant the temperature of the ammonia could not be controlled. In both cases, NASA conducted a series of spacewalks within 16 days to replace the pump module.<br>These are fairly large pieces of equipment, similar in size to large refrigerators weighing 780 pounds (354 kg). The pump module contains the pump, a flow control valve, an accumulator, and other equipment. Before the Space Shuttle was retired, NASA used the spacecraft’s large payload bay to pre-position a handful of spare modules outside the station. Ars believes two or three spare pump modules are currently available, but NASA has not yet confirmed this.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    78 points ·
+    6 comments ·
+    brushfoot
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #8 · New #34
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51016411">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">On December 8, the page said:<br>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<br>https://web.archive.org/web/20261208220914/https://www.cloud...<br>By December 15 (the next archive.org snapshot), that sentence had been removed.<br>https://web.archive.org/web/20261215162727/https://www.cloud...<br>Does anyone know what LLMs they&#x27;re now training on customers&#x27; data?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Libraries.ink – a home for the books you own
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    6 points ·
+    1 comments ·
+    samcgraw
+  </div>
+
+  <div class="meta">
+    libraries.ink
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #39 · New #55
+  </div>
+
+  <div class="links">
+    <a href="https://libraries.ink">Original article</a> · <a href="https://news.ycombinator.com/item?id=51016073">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1680 points ·
+    510 comments ·
+    hoodied
+  </div>
+
+  <div class="meta">
+    comentr.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #37
+  </div>
+
+  <div class="links">
+    <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Original article</a> · <a href="https://news.ycombinator.com/item?id=51002442">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    leotyndale
+  </div>
+
+  <div class="meta">
+    tools.imuxuan.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://tools.imuxuan.com/agent-leak-scan/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51016998">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Even when you never paste an API key into a prompt, agent shell commands and MCP tool outputs amplify input by 700x+ and persist GitHub PATs, AWS keys, DB passwords, and Bearer tokens into local JSONL and SQLite transcripts. Audit locally in 10 seconds with zero cloud upload.<br>curl -fsSL https://tools.imuxuan.com/agent-leak-scan/agent-leak-scan.py -o agent-leak-scan.py &amp;&amp; python3 agent-leak-scan.py --html agent-audit.html</div>
+<div class="para">Zero third-party dependencies (Python 3 stdlib only). Auto-discovers Cursor (read-only SQLite Online Backup), Claude Code, Codex, Antigravity &amp; Windsurf. Try safe synthetic mode first: python3 agent-leak-scan.py --demo<br>Finding leaked tokens is step one. Close the local IDE transcript and MCP credential spillover gap permanently with deterministic guardrails matched to your team size.<br>Pure Python 3 stdlib CLI &amp; Rust chat-memory-mcp scan. Exports masked CISO HTML, JSON &amp; SARIF 2.1.0 reports across Cursor, Claude Code, Codex &amp; Antigravity.<br>Checksum-verified PII/secret redactor (Luhn, CN ID, KSA PDPL, IBAN), lock-free SQLite Online Backup cron scripts, 28-item OpenSSF SAFE-MCP printable checklist, and 1x async setup triage.<br>Send your masked scan report and agent stack via Topmate ($29 Priority DM / $99 45-min 1:1) or Mianbaoduo (¥399) for a targeted remediation blueprint. Strict non-compete.<br>For engineering teams (10–200 devs) deploying Cursor, Claude Code, or internal MCP servers. Independent written diagnostic by an OpenSSF SAFE-MCP &amp; OASIS CoSAI contributor. Clearance-first invoice.<br>In real-world multi-agent production telemetry (200 sessions, 1,585 human turns), a median 22-character developer prompt triggers 768.8x larger tool_result outputs returned by shells, git, Docker, and MCP servers. Those outputs—often containing env dumps, PAT-embedded remotes, or DB URIs—are persisted straight into local plaintext .jsonl and SQLite stores, then re-indexed by cross-IDE memory servers. Natural-language prompt rules alone cannot stop this; deterministic runtime redaction and zero-argv credential brokers are required.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Mistral Discovery: Frontier AI in the hands of scientists
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1288 points ·
+    260 comments ·
+    notfried
+  </div>
+
+  <div class="meta">
+    mistral.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #3 · Best #4
+  </div>
+
+  <div class="links">
+    <a href="https://mistral.ai/news/mistral-discovery/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51008586">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Thinking<br>Summary<br>Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models. The team combines domain scientists, AI researchers, and engineers to tackle fundamental challenges, emphasizing reproducibility, open tools, and collaborative breakthroughs with global partners like CNRS, INRIA, and CERN. By integrating AI into scientific workflows—from quantum physics simulations to interactive research tools—Mistral Discovery aims to push the boundaries of what’s computationally possible while empowering the next generation of scientists.<br>Recent months have brought extraordinary advances in mathematics, biology and computer science. Yet the scientists whose work made these advances possible increasingly have no guarantee of access to the models their research helped build. Access, and what one is permitted to ask, is decided by a handful of companies gatekeeping the tools of discovery.<br>Science is how humanity makes the universe intelligible to itself. Discoveries only truly matter when others can understand and build upon them, and the science of tomorrow cannot be built behind closed doors. This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models.<br>Today, we are announcing Mistral Discovery, a new research team and partnership inside Mistral dedicated to scientific discovery. We are bringing together domain scientists, AI researchers, and engineers to work on hard fundamental problems, in the spirit of Bell Labs. Mistral Discovery has two missions: conducting ambitious research with scientists inside and outside Mistral, and leveraging the hardest scientific problems to shape the next generation of open models and AI tools that scientists can build upon.<br>The team has already been operating for a few months, conducting fundamental research in physics and improving the scientific capabilities of our recent models. It numbers a dozen scientists and will grow significantly in the coming year, backed by the full weight of Mistral’s research, engineering and compute resources.<br>How we think differently<br>Tools: new computational instruments beyond plain automation.<br>Many recent announcements focus on automating the narrow, repetitive technical tasks that make up much of scientific work. However, science moves forward when new instruments and tools expand the boundaries of what we can measure, simulate and therefore understand. Machine learning has already shown this, driving the inspiring acceleration of protein folding, molecular dynamics and weather forecasting. In Discovery, we will build novel simulation methods for the physical world, from quantum matter to macroscopic molecules and materials, and use them for applications in clean energy, chemical engineering, and drug discovery.<br>Frontier Reasoning within everyone’s reach.<br>Alongside physical simulations, we work on scientific reasoning and LLM workflows directly with Mistral&#x27;s model teams. The goal is not a proprietary oracle locked behind hyperscaler budgets, but frontier reasoning that is open, fast, and cheap enough to run on academic hardware, even a single laptop. That work is already paying off: Mistral 5 Flash and Nano lead open-weight models on frontier physics and mathematics benchmarks, ahead of Claude Fable 5.1 on CritPt and RiemannBench. Our models are 7x smaller than our open weights competitor Kimi K3.1, so small that Nano can even brings research-grade mathematical reasoning to a single laptop.<br>Openness is the bedrock of science.<br>True to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods (see for instance full report on how we trained Mistral Large 4). We wish to work with researchers in public institutions to identify what AI tools, workflows and systems would benefit science as a whole.<br>We are also hiring scientists and AI researchers who want to make Mistral their scientific home: people who will not just use our models, but challenge them, improve them and help decide what we build next.<br>New ambitions for the physical world<br>Raising our ambition for science means building new instruments, beyond automating old tasks.<br>Simulating atoms, molecules, materials and proteins is often prohibitively expensive, which limits what scientists can test and understand. Our goal is to give scientists new instruments for the physical world, not only better language models: computational tools that predict the properties of these systems and expand what is computationally accessible through ML-powered simulations, bridging quantum physics to macroscopic behavior.<br>Physics-aware transformers for quantum matter.<br>Predicting the properties of materials with strong quantum effects is challenging, but important in our quest to design new materials. Our team, in a collaborative effort with Ecole Polytechnique, has recently released a pair of preprints (arXiv:2612.08449, arXiv:2612.15105) that introduce new neural-network architectures that can better predict dynamical properties of materials or gases of atoms used to build quantum simulators.<br>Helping scientists play directly with the physics.<br>Frontier models can also compress the distance between a paper and a live scientific instrument. Starting from a paper describing a stochastic hydrodynamics algorithm and a teammate&#x27;s CUDA implementation, a statistical physics PhD student used Mistral 5 Flash through vibe-cli to build an interactive WebGPU visualizer, complete with its own Fast Fourier Transform, simulating hundreds of thousands of particles in real time.<br>Bridging the gap from science to industrial applications.<br>Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung, we lay the groundwork for new research tools across science and industry, while letting their hardest problems feed back into our research. With CERN, Mistral signed a statement of intent to build a specialized physical model trained on billions of simulated LHC collisions to help drive particle physics and the design of the next detector [CERN&#x27;s announcement, Mistral&#x27;s post on X]. With ASML, our Applied Science team recently built a transformer that forecasts behavior of pressure and velocity fields based on material properties while cutting computational cost (arXiv:2610.14687). And our AI for Engineering team recently introduced Crashtral, a physics foundation model which predicts, with millimeter accuracy and at a small cost, how cars deform when crashing.<br>This is only our starting point: as more scientists join us, we will expand the problems we tackle and the disciplines we work in, and put what we learn into tools others can build on.<br>Open, accessible &amp; frontier AI for every researcher<br>Discovery scientists directly shape how our general-purpose models reason about scientific research, and drive the development of smaller, specialised models for specific applications.<br>Frontier intelligence on a budget.<br>Over the last three months, our models’ performances have substantially improved on research-grade questions. We have gone from trailing on research-level physics and mathematics to leading the open-weight field on CritPt, RiemannBench, BrokenArXiv and the general leaderboard MathArena, ahead of Claude Fable 5.1 in CritPt and RiemannBench.<br>But these advances would mean little if researchers could not afford them, and both Mistral 5 models change that. The cheaper it becomes to be wrong, the more adventurous we can afford to be.<br>Our smallest model, Mistral 5 Nano, produced four solutions to Erdős problems on a student laptop for under $3. For this year’s International Mathematical Olympiad (IMO), Mistral 5 Flash and Claude Fable 5 both earned a perfect 42/42, for less than $1 for Flash versus $51 for Claude. Nano comfortably cleared the gold-medal threshold of 29 points for just about $2. For the William Lowell Putnam Mathematical Competition held on December 5, 2026, both models solved 11 of 12 problems (minor errors on C2 for Nano and D3 for Flash). All trials ran in sandboxed environments with no web access and no tools, judged by an independent frontier model, and measures to exclude training-data contamination.<br>Open datasets built with the community.<br>None of this will remain open unless we keep building it in the open, together with the research community. As a concrete first step, we are building an open mathematical dataset with CNRS, INRIA, and mathematicians worldwide so that frontier mathematical capabilities remain open to everyone.<br>An open invitation to the scientific community.<br>A scientist’s access to the best AI models should not depend on who signs their paycheck. So whether you’re interested in pursuing your research at Mistral or collaborating with us from your university, research institute, or industrial laboratory, we’d be delighted to hear from you.<br>Beyond our work with existing partners, we’re exploring new research collaborations with universities and research institutes. Members of Mistral Discovery are already teaching at École Polytechnique and École Normale Supérieure in Paris. We are organizing and taking part in workshops, hosting visiting scientists and students, and co-designing and co-conducting flagship frontier projects.<br>We are building toward genuine co-creation between human scientists and artificial co-scientists, expanding how far human knowledge and curiosity can reach. Join us!<br>Join Mistral Discovery<br>We are actively growing the team across seniority levels and looking for deeply curious scientists and builders who want to work on problems beyond the reach of a single group, backed by frontier models and compute:<br>- Domain Experts (chemistry, materials science, physics, mathematics, biology, and medical sciences): Apply here<br>- AI Researchers working on LLM workflows and reasoning for scientific tasks: Apply here<br>- Research Interns (domain experts and LLM experts interested in AI for science; select &quot;Discovery science&quot; as your field of expertise): Apply here<br>- Computational Chemist/Materials Science Lead to guide our efforts in those domains Apply here<br>- Quantum Physicists taking AI-powered simulation workflows to the next level: Apply here<br>Our work is collective, and this video offers one perspective within it. Here, Sophie Marbach gives a glimpse inside Mistral Discovery and walks through the computational tools we are building with the team to help scientists simulate and understand the physical world.</div>
+</div>
+
+</div>
+
+</body>
+</html>
