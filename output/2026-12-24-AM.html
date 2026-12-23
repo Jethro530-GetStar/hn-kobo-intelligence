@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-24 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-24 AM · Generated 2026-12-24 00:47 CST</div><div class="issue-sub">Stories 10 · Full 3</div><div class="issue-sub">Sources: claude.ai, comentr.com, ft.com, github.com, karimmaassen.com, news.ycombinator.com, random.earth, space.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Tell HN: Claude Is Stopping My Everything
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1225 points ·
+    494 comments ·
+    cik
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #2 · Best #9
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51019938">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<br>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<br>There&#x27;s no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    “I can&#x27;t give you that tokenizer”
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2872 points ·
+    796 comments ·
+    ubutler
+  </div>
+
+  <div class="meta">
+    claude.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #57
+  </div>
+
+  <div class="links">
+    <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">Original article</a> · <a href="https://news.ycombinator.com/item?id=50999227">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    158 points ·
+    36 comments ·
+    erfanzar
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Show HN #1
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/erfanzar/inferrex">Original article</a> · <a href="https://news.ycombinator.com/item?id=51022963">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It reads MLX SafeTensors checkpoints directly via read-only mmap — without Python, the MLX runtime, or llama.cpp — and hosts 95B-A7B MoE models in ~23 GiB of unified memory.</div>
+<div class="para">Apple M5 Max (40-core GPU, 64 GiB, macOS 27.3, Metal 4.1). Greedy decoding, 128 output tokens, Mach phys_footprint peak memory. Full methodology and reproduction script in BENCHMARKS.md.<br>Note<br>Apple Silicon macOS only. Metal 4.1 NAX tensor_ops::matmul2d kernels activate automatically on M5 and fall back cleanly on Metal 3+. Inference-only; text-only runtime (multimodal attachments are normalized to deterministic placeholders so prefix caching stays intact).<br>cargo build --release --locked<br># Host a 95B-A7B MoE (46.55 GiB on disk) in ~23 GiB RAM on a 32–36 GiB M5 Pro:<br>./target/release/inferrax serve /path/to/Mistral-Large-5-95B-A7B \<br>--quant mxfp4 --expert-cache-mib 19456 --max-model-len 131072 --cc 4 --port 8085<br># Serve Qwen4-35B-A3B with MXFP4 DFlash2 speculative decoding (275 tok/s, exact greedy parity):<br>./target/release/inferrax serve /path/to/Qwen4-35B-A3B-MLX-4bit \<br>--draft /path/to/Qwen4-35B-A3B-Dflash2 --draft-format mxfp4 --cc 4 --port 8080<br>Point any OpenAI SDK or Claude Code straight at it:<br>ANTHROPIC_BASE_URL=http://127.0.0.1:8085 ANTHROPIC_API_KEY=local claude<br>Conventional local runtimes load or mmap-fault the entire model into unified memory. On a 95B-A7B MoE checkpoint (46.55 GiB on disk, 512 routed experts per layer), full-model loading takes 42.6 GiB in Apple MLX — overflowing 32–36 GiB Pro Macs and adding +5.2 GiB of macOS swap even on a 64 GiB M5 Max.<br>Yet each token only activates 10 / 512 experts (1.95%), and real sessions follow a heavily skewed working set where &gt;50% of the checkpoint never needs to leave SSD.<br>- Zero eager expert loads: SafeTensors shards are memory-mapped read-only; non-routed shared weights are requantized on load to MXFP4 / NVFP4 (4.31 GiB → 2.27 GiB).<br>- Route-only prefill + overlapped I/O: a ~0.8 ms Metal router dispatch selects the exact top_k expert IDs, launching multi-threaded storage reads for only missing experts while GPU attention and shared FFNs run in parallel.<br>- Hard-bounded SLRU GPU slab pool: hot routed experts stay pinned in fixed-size Metal slabs; one-off prefill scans evict cleanly without touching macOS swap (0 B swap across all runs).<br>- Fused Metal 4.1 NAX + verified speculation: quant_nax_hyb_128x64 prefill, 4-row SIMD quant_simt_q512 decode, and target-verified DFlash2 or native MTP speculation with zero-wait deferred state rollback.<br>With --quant mxfp4 --expert-cache-mib 19456, total Mach peak physical footprint stays at 23.19 GiB (2.27 GiB shared + 19.00 GiB SLRU slab pool + 1.92 GiB FP16 KV/GDP/arenas) — comfortably below the ~27 GiB default GPU wired ceiling of a 36 GiB M5 Pro while still running 1.55× faster than full-RAM Apple MLX.<br>Tighter caps degrade smoothly instead of OOMing or thrashing system swap (--expert-cache-mib 16384 → 20.3 GiB @ 52.8 tok/s; --expert-cache-mib 12288 → 16.1 GiB @ 25.5 tok/s).<br>inferrax serve ships with a zero-dependency OpenAI + Anthropic HTTP/SSE server (/v1/chat/completions, /v1/completions, /v1/messages, /v1/messages/count_tokens, /v1/models, /health), streaming reasoning &amp; tool-call parsers, multi-checkpoint rolling prefix caching (survives edited messages, reformatted tool JSON, and stop-sequence aborts), and a live 24-bit TrueColor Braille telemetry HUD (--plain for scrolling logs):<br>Other CLI commands:<br>./target/release/inferrax chat /path/to/model --thinking high       # Interactive chat + /stats Braille HUD<br>./target/release/inferrax inspect /path/to/model                    # Checkpoint scanner + dtype footprint chart<br>./target/release/inferrax generate /path/to/model &quot;Hello&quot; 32        # Direct greedy text generation<br>./target/release/inferrax bench                                     # Verified resident Metal MoE microbenchmark<br>All timings measured on an Apple M5 Max (40-core GPU, 18-core CPU, 64 GiB unified memory, macOS 27.3, Metal 4.1), release builds, greedy decoding, 128 generated tokens, warm weights with fresh KV/recurrent state. See BENCHMARKS.md and benchmarks/compare.py to reproduce.<br>| Engine &amp; Mode | Coding Decode | Coding TTFT | Chat Decode | Chat TTFT | Peak Phys Footprint |<br>|---|---|---|---|---|---|<br>| Apple MLX ( mlx 0.32.5, full load) | 81.5 tok/s | 55.4 ms | 84.9 tok/s | 65.4 ms | 19.72 GiB |<br>| inferrax (ordinary greedy) | 182.8 tok/s (2.2×) | 71.0 ms | 181.1 tok/s (2.1×) | 88.2 ms | 11.0–12.5 GiB |<br>| inferrax + DFlash2 ( mxfp4, exact parity) | 274.9 tok/s (3.37×) | 74.3 ms | 227.5 tok/s (2.68×) | 92.7 ms | 12.51 GiB |<br>| Engine &amp; Memory Profile | Warm Decode | Warm TTFT | MTP Acc | Peak Phys Footprint | Swap Added |<br>|---|---|---|---|---|---|<br>| Apple MLX ( mlx 0.32.5 + omlx 0.8.8, full load) | 58.8 tok/s | 72–82 ms | — | 42.62 GiB | +5.20 GiB |<br>| inferrax mxfp4 + MTP (12 GiB cap) | 25.5 tok/s | 572 ms | 61.4% | 16.08 GiB | 0.00 GiB |<br>| inferrax mxfp4 + MTP (16 GiB cap) | 52.8 tok/s | 253 ms | 61.2% | 20.32 GiB | 0.00 GiB |<br>| inferrax mxfp4 + MTP (19 GiB cap — M5 Pro) | 91.1 tok/s (1.55×) | 166 ms | 66.4% | 23.19 GiB | 0.00 GiB |<br>| inferrax mxfp4 + MTP (28 GiB cap — full warm) | 160.1 tok/s (2.72×) | 105 ms | 61.3% | 24.95 GiB | 0.00 GiB |<br>By default, tiny routers/gates, wide-residual mix_weight, .mtp. layers, routed experts, and lm_head (under 4-bit formats) remain at native precision. Full-vocabulary KLD measured with examples/quant_kld.rs over 245 steps against unmodified native:<br>| Format | Shared RAM | Mean KLD | Top-1 / Top-5 | Ordinary ( lookahead=0) | Built-in MTP ( lookahead=3) |<br>|---|---|---|---|---|---|<br>| native (default) | 4.31 GiB | 0.00000 | 100.0% / 100.0% | 72.6 tok/s | 140.8 tok/s |<br>| bf16 | 7.92 GiB | 0.00170 | 98.4% / 100.0% | 42.7 tok/s | 103.7 tok/s |<br>| int8-row | 4.08 GiB | 0.00259 | 98.0% / 100.0% | — | — |<br>| mxfp8 | 4.19 GiB | 0.00718 | 95.5% / 100.0% | — | — |<br>| nvfp4 | 2.76 GiB | 0.07640 | 83.3% / 99.2% | 106.4 tok/s | 171.1 tok/s |<br>| mxfp4 | 2.67 GiB | 0.07791 | 86.5% / 100.0% | 111.3 tok/s | 160.1 tok/s |<br>| int4-row | 2.57 GiB | 0.21265 | 76.7% / 97.1% | 117.5 tok/s | 175.0 tok/s |<br>(About llama.cpp: llama.cpp 2.89.0 requires GGUF rather than MLX SafeTensors and does not yet include mistral_large5; benchmarks/compare.py llama includes a drop-in OpenAI SSE runner for GGUF users — see BENCHMARKS.md.)<br>| Architecture | Execution path | Context &amp; speculation |<br>|---|---|---|<br>| Mistral Large 5 ( mistral_large5) | Metal 4.1 NAX prefill &amp; decode: 3-stream wide residual, multi-step GDP, sparse-indexer MQA, clamped squared-ReLU shortcut MoE | Up to 131,072 tokens (DSA sparse indexer); native MTP |<br>| Qwen4 MoE ( qwen4_moe_text) | 4-stream hyperconnections, sharded n-gram PLE, hybrid GatedDeltaNet + GQA, routed/shared MoE | Up to 65,536+ tokens; DFlash2 ( mxfp4/int4/int8/bf16) |<br>| Qwen3.5 / Qwen3-Next ( qwen3_5*, qwen3_next) | Metal 4.1 single-CB execution + Walsh-Hadamard 2-bit NAX prefill (Prism Bonsai 27B) | 64-layer dense 2-bit &amp; hybrid MoE fixtures |<br>- src/quant.rs, native/quant.{metal,inc} — 12-format weight quantization + dynamic activation quant + Metal 4.1 NAX &amp; 4-row SIMD kernels (shared across all models).<br>- src/experts.rs, src/checkpoint.rs — zero-copy mmap SafeTensors loader, on-load requantization, and bounded SLRU GPU expert slab pool.<br>- src/scheduler.rs, vendor/surgecore/ — eSurge continuous batching, multi-checkpoint rolling prefix cache with rollback, and speculative verification.<br>- src/dflash2.rs, native/dflash2.{metal,inc} — independent Rust/Metal DFlash2 draft model runtime with adaptive Dinkelbach depth sizing.<br>- src/server.rs, src/ui.rs — zero-dependency OpenAI/Anthropic HTTP/SSE server, tool/thinking parsers, and live terminal telemetry deck.<br>- src/mistral5.rs, src/qwen4.rs, src/qwen35.rs, src/decoder.rs — per-model execution graphs.<br>cargo test --release --locked -p surgecore        # 52 scheduler core tests<br>cargo test --release --locked --lib --tests       # 213 Rust + Metal GPU tests<br>inferrax is licensed under the MIT License (see vendor/surgecore for the vendored scheduler crate&#x27;s license).</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    McKinsey curbs &#x27;mindless&#x27; AI spending by consultants as costs soar
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    joebuckwilliams
+  </div>
+
+  <div class="meta">
+    ft.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b">Original article</a> · <a href="https://news.ycombinator.com/item?id=51025494">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    391 points ·
+    278 comments ·
+    fouc
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #8 · Best #36
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51020354">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<br>AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It&#x27;ll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.<br>Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains!<br>But I can also see that the good intentions of &quot;AI safety&quot; could be paving the way to a dystopian future. It&#x27;s interesting how safety often leads to more centralization and control.<br>Let&#x27;s imagine the industry comes up with a DMCA-style setup where only a blessed class of &quot;safe&quot; AI models get to run as the interface / OS on your devices.<br>Now only the &quot;safe&quot; AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It&#x27;ll be amazingly convenient anyway, too convenient not to go along with this in the long run.<br>But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict...<br>And suddenly you&#x27;re in a world where you can&#x27;t message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you&#x27;ll be locked out of your device for hours.<br>Refusals in chat will eventually become refusals of access to computers and the internet.<br>When and if AI ever becomes our primary interface with tech (and the world), what happens when AI&#x27;s safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior?<br>I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety &amp; guardrails a breach of the duty of carriage?<br>If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1724 points ·
+    517 comments ·
+    hoodied
+  </div>
+
+  <div class="meta">
+    comentr.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #48
+  </div>
+
+  <div class="links">
+    <a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27">Original article</a> · <a href="https://news.ycombinator.com/item?id=51002442">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Cubicles
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    42 points ·
+    21 comments ·
+    karimmaassen
+  </div>
+
+  <div class="meta">
+    karimmaassen.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #26
+  </div>
+
+  <div class="links">
+    <a href="https://karimmaassen.com/cubicles/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51021826">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    WinRust
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    nixass
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/HuhDept/WinRust">Original article</a> · <a href="https://news.ycombinator.com/item?id=51025485">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Your Windows, minus the bloat.<br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.<br>Download WinRust.exe · Install · What&#x27;s inside · Benchmarks · Community · Discord · Code signing policy<br>English · Русский · Українська · 日本語 · Português (Brasil) · 简体中文 · 繁體中文（台灣） · 한국어 · Français<br>Warning<br>Read this first. WinRust turns off Windows Search, hides the taskbar and can turn off Explorer as the shell. The exe is not code-signed, so SmartScreen will warn you. The installer tries to create a restore point first (Windows makes one only with System Protection on, at most once in 24 hours), so try it on a spare machine or a VM first.<br>Download only from GitHub Releases; winrust.com is not ours.<br>Important<br>AI training notice. We do not allow Anthropic to train on WinRust or on anything we produce. This covers code, docs, issues, pull requests and comments. Read the full statement in ANTHROPIC-AI-TRAINING-REFUSAL.md.<br>Table of contents<br>185× faster search · 46 MB shell memory · 9 styles · 13 languages<br>| Fast A folder window opens in 60 ms instead of 420 ms; a search over the whole C: drive takes 45 ms (measurements). | Light The whole shell takes 46 MB of memory; explorer.exe took 366 MB. | Native Small Win32 programs: no .NET, no Electron. |<br>| Reversible Every value is saved before it changes and put back on uninstall. One button removes everything. | Yours Nine styles plus saved looks, including the Liquid Glass Oxid dock (BETA), any colour, the bar on any edge, 13 languages. | Together Help, ideas and setups in English and Russian on Discord. |<br>Rust Explorer · Tabs, Quick Access and a tidy project folder — Normal theme<br>Task Manager · Performance page with CPU, memory, disks, Ethernet and GPU — Normal theme<br>Settings · Display, sound, power, network and more — Normal theme<br>Notepad · A tabbed editor that follows the WinRust theme — Normal theme<br>- Download WinRust.exe from the latest release (Windows 10/11, x64).<br>- Run it as administrator.<br>- Pick Recommended and press Install: disk analysis, the photo viewer and Settings; nothing in Windows is replaced or removed. Or pick Choose yourself for the rest. Its list has four sections: Shell (the taskbar and the Explorer replacement), Replacements for Windows programs (search, Task Manager, Notepad, Calculator and co.), Apps that change nothing in Windows and Windows clean-up. It starts as your system is: tick what you want, untick an installed component to remove it. Components are installed in the right order; one that fails or is skipped does not stop the others, and the last page lists each component with its result.<br>Try first: with nothing installed, the first page has Try for 15 minutes without installing: the bar, Start and quick settings run from a temporary folder, then close and the Windows taskbar comes back. Nothing is installed.<br>Updates, language, and more install notes<br>Windows Search is optional: on a stripped Windows (for example a debloated LTSC image without the Windows Search service) that step is skipped with a warning instead of failing the install.<br>If UAC asks for another administrator&#x27;s password, the per-user settings (startup entries, scheduled tasks, PowerShell profile, search permissions) still go to the user who is signed in, not to the administrator you typed. If the installer cannot tell who that is, it stops before changing anything.<br>Automatic updates: after the first install, a WinRust-update scheduled task (runs as SYSTEM, no UAC prompt) checks the latest release at boot and once a day. It downloads the new WinRust.exe (and any program a release ships on its own), checks each file against a manifest signed with the project&#x27;s key (a tampered or unsigned release is refused); the new WinRust.exe then replaces the installed programs that differ from the ones it carries. Only files that are already installed are replaced. A running program switches to the new version the next time it starts (sign-in or reboot). Log: %ProgramData%\plugin-launcher\install.log (autoupdate: lines). To turn it off, disable the WinRust-update task in Task Scheduler; Remove WinRust deletes it.<br>Manual update: download the new WinRust.exe from the releases page, run it as administrator and press Update… on the first page (shown when at least one installed component differs from the installer): components that differ are ticked, untick what should stay as it is and press Update. Your settings and the saved original Windows values stay.<br>The installer is in English. Its corner holds a language drop-down — English, Русский, 日本語, Português (Brasil), 简体中文, Čeština, Español, Deutsch, Français, Türkçe, 繁體中文（台灣）, 한국어, Українська (a text without a translation shows in English); the same list sits behind the gear on the bar (Bar settings → Language), and rust-settings has it on its Personalization page (Interface language). The choice is stored in %ProgramData%\WinRust\lang.txt (en, ru, ja, pt, zh, cs, es, de, fr, tr, zh-TW, ko, uk); every running WinRust program switches within a second, no restart needed (a window that builds some texts when it opens, such as menus or column headers, shows those in the new language the next time it opens).<br>Some antivirus programs (Kaspersky, ESET, a few engines on VirusTotal) flag WinRust.exe or delete one of the programs it unpacks. These are heuristic guesses, not a known malware signature. WinRust looks suspicious to them because:<br>- the exe is not code-signed yet;<br>- it carries its programs inside one file and unpacks them while installing;<br>- it does what a shell replacement has to do: starts its programs at sign-in through scheduled tasks, listens for Win-key shortcuts, stops Explorer and Windows Search.<br>To check what you downloaded:<br>- Get-FileHash WinRust.exe must match the hash in the same release&#x27;s manifest.txt (signed with the project&#x27;s key, the auto-updater checks the same file);<br>- all the source is in this repository, and CI builds and tests every push.<br>If the installer says a file was removed, your antivirus took it: restore it from quarantine, and please report it to the vendor as a false positive (most have a web form for that).<br>- Remove WinRust on the installer&#x27;s first page undoes everything: Windows Search, the taskbar, Explorer and the services come back.<br>- Without the installer (for example, antivirus deleted it): Settings → Apps → Installed apps → WinRust → Uninstall does the same as Remove WinRust.<br>- One plugin at a time: plugin-launcher uninstall &lt;plugin&gt; (see Command line).<br>- If the screen is left without a taskbar or desktop: press Ctrl+Alt+Del → Task Manager → Run new task → explorer.exe, then run the installer and press Remove WinRust.<br>On uninstall, rust-explorer restores the service startup values and the svchost grouping threshold saved before installation. Services whose startup settings were changed also return to the running or stopped state recorded before the change. Older installs can only restore the values they saved.<br>Show all components and what they change in Windows<br>| Plugin | What you get | What it changes in Windows |<br>|---|---|---|<br>| rust-search | File search over all NTFS drives, Alt+Space. With topbar, Win+R opens its Run mode: history, folder completion (Tab), Ctrl+Shift+Enter runs as administrator. Win+S and Win+Q open the search too. Instant rows above the files: a calculator ( 2+2*2, Enter copies), Windows tools and settings by name, kill &lt;name&gt; ends a program, the commands of your mods. The mod store is pinned at the top of Start (or type mods): community mods in the WinRust mod language (hotkeys, search commands, timers, reactions to windows / battery / clipboard, widgets on the bar, text expansions; sandboxed, with permissions shown before installing), marked ✓ Checked by a moderator when reviewed and signed (make your own). To keep folders out of the results, list them in %APPDATA%\WinRust\search-exclude.txt, one per line: D:\Builds (that folder and everything in it), W: (the whole drive) or node_modules (files or folders with that name anywhere); the next search uses the file. To stop indexing a drive, disable its rs-search-&lt;letter&gt; task in Task Scheduler (admin): reinstalling and updating keep it disabled. Search inside files with text:phrase *.rs C:\folder (extensions and folder are optional; default: your user profile): reads plain text, PDF and Office documents, recently changed files first. There is no background indexing: the first search reads the files and can take minutes (antivirus scans each one as it is opened), later ones take seconds. What it learned is kept in %LOCALAPPDATA%\rs-search\content.bin (a few hundred MB for hundreds of thousands of files). | Disables the Windows Search service, blocks SearchHost.exe, hides the taskbar search box |<br>| rtaskmgr-win32 | Task Manager (Ctrl+Shift+Esc opens it) | taskmgr.exe is redirected to it (the system file is untouched). Also installs the rs-du disk cleaner. The Speed page has opt-in, reversible switches: Game / Work profiles (stop background services, close launchers or sync apps, start them again; while Game is on, background programs that keep a CPU core busy get efficiency mode), clear the memory standby cache (now, or automatically while topbar runs), block the Windows Start menu, widgets and Phone Link processes, one weekly winget upgrade instead of third-party updaters, Defender exclusions for build caches and game libraries, faster NTFS (no last-access times, no 8.3 names), an ad-blocking hosts file, less background work (Store apps kept out of the background, no peer-to-peer update sharing, no startup delay), and turning off virtualization-based security / memory integrity (faster games, weaker kernel protection; asks first). Startup also lists logon/boot tasks and third-party auto-start services, with how much each slowed the last boots (Windows&#x27; own boot log). What&#x27;s slow shows driver time (DPC/interrupts), hung windows, slow disk and boot times. Uninstall turns all of it back |<br>| topbar | A Windows 11-style bar: windows, clock, volume, menus. Pop-up notifications without Explorer; Search, Task View and the gear can be hidden; a wide search field, text size and a touch keyboard button. New options: the app row centered; each bar showing only its monitor&#x27;s windows; previews on click for several windows; PrtSc capturing a region; no Alt+Tab hover or store banner. A click on a notification shows its full text, and the network list has a VPN button. Since v0.8.7: snap preview while dragging, Win+arrows without Explorer, virtual desktops from the Task View button, apps&#x27; jump lists, files dropped on an app&#x27;s button open in it, VPN tile and volume mixer in quick settings, a calendar under the island&#x27;s date, a question before lock, sleep or shut down, optional Recycle Bin button and GPU widget, tray icon size and icon spacing. Win+Shift+S opens a toolbar: take an area, a window or the full screen, as a screenshot or a video; Win+Shift+R starts and ends a recording (MP4 with the computer&#x27;s sound, in Videos\Screen Recordings). | Hides the stock taskbar. Also installs reshell (hotkeys: Win+Ctrl+1/2/3 and Win+` switch desktops (Win+1..9 open the bar&#x27;s app buttons), Win+D shows the desktop, Win+I opens Settings, Win+E the file manager; brings the taskbar back if the bar dies), rs-du, and a block in your PowerShell profile ( zoxide, grep=rg, ll=eza, cat=bat; does nothing if they are missing). The gear (or Bar settings in the bar&#x27;s right-click menu) opens a settings window with sections on the left: Theme and colors (the style, any colour of the bar and the WinRust windows, the bar&#x27;s opacity), Saved looks (save your own looks and switch between them), Position and size (bottom / top / left / right edge, auto-hide, bar, icon and text size), Buttons on the bar (centered or at the left end like Windows 10, Start in the far left corner, which buttons show), Windows and notifications (snapping, tiling, a bar on every monitor, Alt+Tab), Language and Reset; changes apply at once, the keyboard works too (arrows, Enter, Tab, Esc). App buttons are reordered by dragging. Also: Start groups apps by their Start menu folder (pinned apps stay on top, the rest stay listed); with the wide search field on, you type right in it and the results open over it; built-in CPU and memory widgets; each extra monitor&#x27;s bar can show its own tray icons; a middle click while dragging a window sends it to the next monitor. |<br>| rust-explorer | A file manager with tabs, and the desktop. Recycle Bin, WSL and OneDrive in the left pane; Open in Terminal / VS Code; optionally all folders in one window; files copy to and from phones. F11 full screen, Ctrl+Y redo, deleting to the Recycle Bin in the background, \\server share lists, pinning network folders, saving and restoring desktop icon layouts. | Folders and drives open in it; Explorer stops being the shell (comes back by itself if topbar fails). On fresh installs, adjusts the startup settings of InventorySvc and DoSvc, and the svchost grouping threshold, when their values can be backed up. Its own copier (several files at once on SSDs, unbuffered for big files, progress in the status line) and right-click Compress to ZIP (all cores) / Extract here (ZIP and 7z), our own ZIP engine; a .zip opens like a folder (browse, copy out, open files from it). &quot;Show in folder&quot; from other programs selects the file (for the common folders: Downloads, Documents, Desktop, Pictures, Music, Videos and pinned ones, also when no window is open); the mouse back / forward buttons work; right click the desktop to hide or scale its icons and text, or for Display settings and Personalize; the desktop and folder menus also open cmd or PowerShell as administrator in that folder; phones and cameras show up under Portable devices (browse, open files). Requires topbar |<br>| rust-explorer-app | Only the rust-explorer file manager, next to the regular Windows taskbar (&quot;WinRust Explorer&quot; in Start); topbar is not needed. In Choose yourself, under Apps that change nothing in Windows | Nothing, apart from the file and a shortcut |<br>| wiztree | A disk-usage map (&quot;WinRust Disk&quot; in Start) | Nothing, apart from the file and a shortcut |<br>| photoview | A fast photo viewer | Adds it to &quot;Open with&quot; (it does not become the default) |<br>| wintools | Own Notepad, Calculator, Registry Editor, Event Viewer, Device Manager, Disk Management, media player and notification popups. Disk Management formats, resizes, creates and deletes only non-system volumes; notifications show only its own | Follow the chosen WinRust style. Replaces Notepad, Calculator, regedit, Event Viewer, Device Manager, Disk Management and Windows Media Player through IFEO; uninstall brings them back |<br>| rust-settings | Settings in Rust: display (resolution, refresh rate), sound (volume), power plan and drive space, per-app volume and device choice, night light, display arrangement by dragging, network adapters, Wi-Fi on every adapter (password or 802.1X), VPN and proxy, mobile hotspot (name, password), Bluetooth, apps, Windows Update, disk cleanup, theme, shortcuts overview, about. The Right-click menu page turns off what programs add to that menu (reversible, takes effect after the file manager restarts). Bluetooth file transfer, data received and sent per adapter, and programs with size and install date. The Security page shows the antivirus and firewall state, runs a quick, full or folder scan, updates virus definitions, lists recent detections and the state of SmartScreen, memory integrity, Secure Boot and the TPM; turning protection off opens Windows&#x27; own window. Live wallpapers: the Personalization page lists your Wallpaper Engine video subscriptions and plays one behind the desktop icons (per display, with volume, speed, fill or fit, pause in games and fullscreen); scenes and web wallpapers are not played. Your own videos too (Add a video…). | Nothing, apart from the file and a shortcut. Win+I and the bar menus open this window instead of Windows Settings (only a few rare pages still open the system ones) |<br>| rust-shortcuts | Shortcut settings ( WinRust Shortcuts in the Start menu): view and customize global and in-window shortcuts for the 6 WinRust tools in the registry (rust-search, topbar, rust-explorer, rtaskmgr-win32, photoview, wiztree), with key recording, conflict checks, live reload, and reset to defaults. Intentionally excluded from %APPDATA%\WinRust\shortcuts.txt: standard Windows/dialog/OS shell keys (Ctrl+C/X/V/A, Esc, Shift+Delete, Alt+Tab, Win+1..9, etc.), wintools, rust-settings, and rust-search mod hotkeys. | Nothing, apart from the file, a shortcut, and %APPDATA%\WinRust\shortcuts.txt. |<br>| debloat | Off: telemetry, diagnostics, Copilot, Recall, Start ads, Edge in the background | Services and registry policies; old values are saved and restored on uninstall. Command line only: install debloat --yes |<br>| purge | Removes the bundled junk like Tiny11 does: Clipchamp, News, Weather, Xbox overlays, Teams, Cortana, Widgets, Skype and more, plus telemetry tasks | IRREVERSIBLE, no undo. Apps are removed for all users and from the image; the Store, Settings, Start and runtimes stay. Run purge.exe first: it only lists. Command line only: install purge --yes (OneDrive and Edge: purge.exe --apply --onedrive --edge) |<br>On the WinRust desktop, right-click empty space and enable Use WinRust theme for icon menus to match the top level of icon context menus to the active look. This is off by default and takes effect the next time you open a menu. Shell commands and extension submenus keep their native behavior; extensions that draw their own items still draw them.<br>Every change is reversible: uninstall puts back the values that were there before.<br>The gear at the left end of the bar opens Bar settings; a style picked on its Theme page applies at once to the bar, the file manager (rust-explorer) and the search window (Alt+Space):<br>| Style | Look |<br>|---|---|<br>| Normal | Windows 11 blue, the bar at the bottom |<br>| Terminal | Green on black, Consolas, square corners |<br>| Floating dock | A pill-shaped bar in the middle; maximized windows get the whole screen, the dock slides away over them and comes back at the bottom edge |<br>| Tiling | A thin bar at the top, amber accent, rounded like Normal; &quot;Tile the windows&quot; puts the open windows side by side |<br>| White road | Light ivory with gold: faint low-poly triangles, some traced in gold, behind the bar, its panels and rust-settings |<br>| Ruby | Deep garnet with a bright ruby accent: a smooth top-to-bottom gradient with a soft gloss, behind the bar and its panels |<br>| Windows 98 (BETA) | Classic grey with a navy accent, square corners, Tahoma. Colours, corners and font only: no 3D bevels yet |<br>| Windows 7 (BETA) | Aero-like glass blue with white text |<br>| Oxid (BETA; by @bloodyhill) | Liquid Glass dock and panels rendered on the GPU; the glass can be turned off |<br>Saved looks, theme files, and preview transparency<br>The settings window also sets the bar position (bottom, top, left or right: a side bar shows icons only and the panels open next to it), icon size, and auto-hide. Win+Alt+T tiles the open windows.<br>To change looks with Windows, open Saved looks → Follow Windows and choose a saved look for both Light and Dark. WinRust uses the Windows app mode, including when Windows uses different app and system modes. Use the fixed look restores your previous manual settings. Picking a theme or applying a look directly also exits automatic switching.<br>The optional %ProgramData%\WinRust\windows-looks.txt contains light=&lt;saved look name&gt; and dark=&lt;saved look name&gt;, one per line. An incomplete pair or a deleted look leaves the fixed appearance in use. Switching Windows modes does not write the saved looks or the manual appearance files.<br>The choice is stored in %ProgramData%\WinRust\style.txt.<br>For a teal floating dock, append the two lines from Mist Teal to %ProgramData%\WinRust\themes.txt (a UTF-8 text file). Open Bar settings → Saved looks and pick Mist Teal Light or Mist Teal Dark.<br>Turn on Transparent preview background in the bar settings (transparency section) to make the edges of Alt+Tab and taskbar window previews translucent. Window cards, titles and live thumbnails stay solid. This option is off by default and independent of Bar opacity.<br>One-off measurements on one machine (Windows 11 IoT Enterprise 10.0.26300, RTX 4060 Laptop, NTFS). Treat them as orders of magnitude, not lab numbers.<br>| What | Windows | WinRust | Difference |<br>|---|---|---|---|<br>| File search over all of C: ( dir /s vs rust-search) | 8,340 ms | 45 ms | 185× |<br>| Open a folder window | 420 ms | 60 ms | 7× |<br>| Shell memory (four shell processes vs explorer.exe) | 366 MB | 46 MB | 8× |<br>| Pack 5,000 files into a ZIP | 48.4 s | 0.75 s | 64× |<br>In short: 61–99% faster or smaller in the size/speed tests, equal on idle CPU and on copying one big file.<br>All benchmark rows, caveats, and background load<br>| What | Windows | WinRust | Difference |<br>|---|---|---|---|<br>| File search (rust-search over all of C: vs dir /s over one folder) | 8,340 ms | 45 ms | 185× · 99.5% faster |<br>| Same vs Get-ChildItem -Recurse | 16,200 – 28,600 ms | 45 ms | 360–636× · 99.7–99.8% faster |<br>| Open a folder window (rust-explorer, median of 5 runs) | 420 ms | 60 ms | 7× · 86% faster |<br>| Shell memory (topbar + rust-explorer + rs-shell + reshell vs explorer.exe) | 366 MB | 46 MB | 8× · 87% less |<br>| Same, plus the search index (53 MB) | 366 MB | 99 MB | 3.7× · 73% less |<br>| File manager binary size (now with ZIP and 7z inside) | 3,280 KB | 1,284 KB | 2.6× · 61% smaller |<br>| Task manager binary size | 5,791 KB | 1,186 KB | 4.9× · 80% smaller |<br>| Idle CPU of the bar (topbar after optimization, % of one core) | 0.00–0.10% (explorer) | 0.05–0.10% | on par with Explorer |<br>| Copy 5,000 small files, ~160 MB (rust-explorer: IFileOperation, Explorer&#x27;s engine, vs its own copier) | 16.3 s | 2.3 s | 7× · 86% faster |<br>| Copy one 1 GB file (same) | 0.58 s | 0.60 s | equal |<br>| Pack the same 5,000 files into ZIP ( Compress-Archive vs rust-explorer&#x27;s Compress to ZIP) | 48.4 s | 0.75 s | 64× · 98% faster |<br>In short: 61–99% faster or smaller in the size/speed tests, equal on idle CPU and on copying one big file. Caveats: rs searches a ready-made MFT index (it pays 53 MB of memory for that), while dir and PowerShell walk the disk from scratch; explorer.exe was still running with its windows during the test, so the memory gain is slightly overstated; Windows Search and the stock Task Manager were not compared. The copy and ZIP runs (cargo test -p rust-explorer --release bench -- --ignored) were single runs on data that was just written, so both sides read from the memory cache; our ZIP was slightly bigger (0.9 MB vs 0.7 MB) because each file is compressed on its own core.<br>The programs that stay running, before and after the event-driven rework of v0.5.7, on the same machine: CPU time used over 60 s of an idle desktop (the process&#x27;s TotalProcessorTime), private memory and open handles. &quot;Before&quot; is the build that was installed just before the rework.<br>| Program | Idle CPU before | Idle CPU after | Private memory before | after | Handles before | after |<br>|---|---|---|---|---|---|---|<br>| topbar | 6.3 ms/s (0.63% of a core) | 0.5 ms/s (0.05%) | 9.2 MB | 7.7 MB | 459 | 426 |<br>| rs-launcher (Alt+Space, hidden) | 6.3 ms/s (0.63%) | 0 | 12.7 MB | 1.4 MB | 800 | 110 |<br>| rs-shell | 2.1 ms/s (0.21%) | 0 | 1.2 MB | 1.3 MB | 95 | 102 |<br>| rs (search index service) | 0 | 0.26 ms/s | 59.6 MB | 56.7 MB | 70 | 70 |<br>What changed: the bar follows window events instead of listing every window twice a second, and draws its background once instead of on every frame; rs-launcher no longer refreshes the whole process list every 2 s; rs-shell stopped starting reg.exe and taking process snapshots. The idle-CPU row of the table above was measured another way, before this work.<br>Questions, help, ideas and your setups: chat with other users and the developer, in English and Russian.<br>- Found a bug or want a feature? Open an issue. Say your Windows version and which plugins are installed; if the installer is involved, attach the end of %ProgramData%\plugin-launcher\install.log. English or Russian are both fine.<br>- Pull requests are welcome. One fix or one feature per PR, built and tested (cargo test --workspace). Big PRs that mix many changes are hard to review and get closed.<br>- Translations live in the code: the t! / tf! macros in common/. A new language means adding it there and to every text.<br>Thanks to everyone who helps build WinRust.<br>flowchart LR<br>installer[&quot;WinRust.exe&lt;br/&gt;plugin-launcher&quot;]<br>subgraph shell[&quot;Shell&quot;]<br>topbar[&quot;topbar&quot;]<br>reshell[&quot;ReShell&quot;]<br>explorer[&quot;rust-explorer&quot;]<br>rsshell[&quot;rs-shell&quot;]<br>search[&quot;rust-search&quot;]<br>launcher[&quot;rs-launcher&quot;]<br>end<br>subgraph tools[&quot;Apps and tools&quot;]<br>taskmgr[&quot;rtaskmgr-win32&quot;]<br>rsdu[&quot;rs-du&quot;]<br>wintools[&quot;wintools&quot;]<br>settings[&quot;rust-settings&quot;]<br>shortcuts[&quot;rust-shortcuts&quot;]<br>end<br>installer --&gt; topbar<br>installer --&gt; explorer<br>installer --&gt; search<br>installer --&gt; taskmgr<br>installer --&gt; wintools<br>installer --&gt; settings<br>installer --&gt; shortcuts<br>topbar --&gt; reshell<br>topbar --&gt; rsdu<br>explorer --&gt; rsshell<br>search --&gt; launcher<br>taskmgr --&gt; rsdu<br>Every component is embedded in the one installer and installed in dependency order. Each plugin saves the Windows values it changes, so uninstall can put them back.<br>src/            the installer (plugin-launcher.exe)<br>main.rs         the plugin table PLUGINS: name, texts, install/uninstall pair, icon<br>install/        what each plugin changes and how it is undone (one file per plugin)<br>cli.rs, ui.rs   the command line and the window; both call the same install functions<br>common/         winrust-common: language switch (t!/tf!: 13 languages), UI styles and palettes, reg.exe output parser, NTFS MFT reader<br>plugins/        sources of every plugin, each its own crate<br>ReShell/        reshell (desktop hotkeys, topbar safety net), ships with topbar<br>payload.txt     the exes embedded into the installer, and where the build puts them<br>payload/        those exes once built (not in git)<br>scripts/        build, update, release<br>Everything is one cargo workspace (one Cargo.lock, every exe in target\release). plugins/rust-search builds separately because it needs panic = &quot;unwind&quot; (see Cargo.toml).<br>t!(&quot;русский&quot;, &quot;english&quot;, ja: &quot;日本語&quot;, pt: &quot;português&quot;, zh: &quot;中文&quot;, ko: &quot;한국어&quot;, uk: &quot;українська&quot;) and tf!(…) return each text in the current language. Russian and English are required; the others are optional (ja:, pt:, zh:, cs:, es:, de:, fr:, tr:, tw:, ko:, uk:) and show the English text when missing. The languages are the Lang enum in common/src/lib.rs.<br>Needs Windows x64, Rust stable (1.88+) with the MSVC toolchain.<br>powershell -ExecutionPolicy Bypass -File scripts\build-all.ps1<br>Result: target\release\plugin-launcher.exe, with every plugin inside. Close a running installer first. Tests: cargo test --workspace (and cargo test in plugins\rust-search). CI runs the same on every push (.github/workflows/build.yml).<br>| Script | What it does |<br>|---|---|<br>| build-all.ps1 | everything: plugins → payload\ → installer |<br>| build-plugins.ps1 | plugins only → payload\ (no installer rebuild) |<br>| update-plugin.ps1 &lt;plugin&gt; | rebuild and reinstall one installed plugin without rebuilding the installer (asks for admin via UAC) |<br>| user-mode.ps1, dev-update.ps1 | developer mode: run topbar, rust-explorer, rs-shell and reshell from %LOCALAPPDATA% on top of Explorer, swap them without admin |<br>| check.ps1 | clippy and tests of all three projects; notes for coding agents are in AGENTS.md |<br>| bench.ps1 | the search and Task Manager benchmark |<br>| publish.ps1, release.ps1 | commit and push; GitHub release with WinRust.exe |<br>From a terminal with administrator rights:<br>plugin-launcher list<br>plugin-launcher install &lt;plugin&gt;... --yes (one or more names, or `all` for the default components; without --yes it only prints warnings)<br>plugin-launcher install &lt;plugin&gt;...|all --dry-run --json<br>plugin-launcher update &lt;plugin&gt;|all        (reinstall from payload\ in a cargo target\release build)<br>plugin-launcher uninstall &lt;plugin&gt;<br>plugin-launcher rollback --yes           (remove everything)<br>plugin-launcher try [minutes]            (the bar for 15 min from a temporary folder, then everything as it was)<br>plugin-launcher autoupdate               (one update check now: what the WinRust-update task runs)<br>Before installing, run plugin-launcher install rust-explorer topbar --dry-run --json. It prints one JSON object to stdout with a components array. Each entry has a one-based order, a name and a warning. For example, topbar is listed before rust-explorer even if you name it second. This is the order in which install considers the selected components. An actual install skips components that are already installed. The preview leaves settings and files alone, including the installer language. Use both flags without --yes or --lang.<br>To include rust-explorer in a fresh bulk install, run plugin-launcher install all rust-explorer --yes. If topbar is already installed, you can install rust-explorer on its own.<br>Several plugins in one command are installed in the table&#x27;s order (topbar before rust-explorer); one that fails does not stop the rest. Exit codes: 0 success, 1 error (at least one plugin failed), 2 bad arguments or no --yes. With no arguments the window opens. Install log: %ProgramData%\plugin-launcher\install.log.<br>For wallpaper engines and desktop organisers that need Windows Explorer&#x27;s desktop, the overlay supports an opt-in native desktop mode. It keeps the WinRust taskbar and tools while Windows owns desktop icons and menus.<br>- A crate in plugins/&lt;name&gt;, added to members in the root Cargo.toml.<br>- A line in payload.txt.<br>- src/install/&lt;name&gt;.rs with an install/uninstall pair (and a mod line in src/install/mod.rs). Save the original values before changing anything, so uninstall can put them back.<br>- An entry in PLUGINS (src/main.rs). The window, its height and the command line pick it up on their own.<br>WinRust keeps no project data: each project ships its own winrust.toml, media and downloads, and WinRust keeps only an index of approved projects and file hashes. Approvals are pinned to a commit plus a SHA-256 hash (including images). Install happens per user, never as admin. See docs/store.md for the full spec and docs/examples/winrust.toml for a sample manifest.<br>Licensed under either of MIT or Apache-2.0 at your option.</div>
+<div class="para">Made with Rust · Discord · Report a bug · Star the repo if WinRust helps you</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Starship Caught
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1630 points ·
+    911 comments ·
+    iamronaldo
+  </div>
+
+  <div class="meta">
+    space.com
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #27
+  </div>
+
+  <div class="links">
+    <a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Original article</a> · <a href="https://news.ycombinator.com/item?id=51012156">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">SpaceX achieved the &quot;Holy Grail of rocketry&quot; with a double Starship catch at Starbase, Texas on Dec. 22. The Starship Flight 16 Ship upper stage landing followed the successful landing of Super Heavy after launch a day early. It will make history with the first full recovery of an orbital rocket. SpaceX aborted a launch try on Dec. 20.<br>Starship Flight 16 also deployed 24 Starlink V3 internet satellites into orbit on the 22.5-hour mission. Follow our Starship Flight 16 coverage here.<br>Starship 2nd landing success! | Flight 16 launch video| SpaceX | Starship<br>Starship Die Cast Rocket Model $47.99 on Amazon.<br>Even if you can&#x27;t see SpaceX&#x27;s Starship in person, you can score a model of your own. Standing at 13.77 inches (35 cm), this is a 1:375 ratio of SpaceX&#x27;s Starship as a desktop model. The materials here are alloy steel and it weighs just 225g.<br>SpaceX (and spectators) celebrate Starship double landing success<br>SpaceX&#x27;s successful Starship spacecraft landing has the company and its fans over the moon. You can read our Starship double rocket landing success story with video here.<br>Space.com&#x27;s Josh Dinner has this report from his viewing area at the Rocket Ranch, a public viewing site that is the closest to the pad you can get without being with SpaceX.<br>&quot;Watching Ship land from the Rocket Ranch was a true experience. The windy skies cleared for a picture perfect descent and earlier-than-expected double sonic boom — those are hard to predict due to variables in the atmosphere that change how fast the sound reaches you. An inevitable, “there it is!” was shouted by someone there, as all eyes and cameras pointed nearly straight up. The suspense was high, and everyone let out a loud cheer as Ship came to rest in the towers arms. An absolutely incredible sight to see.&quot;<br>SpaceX CEO Elon Musk hailed the SpaceX Starship team in an X post.<br>&quot;Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown,&quot; Musk wrote.<br>&quot;Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets,&quot; Musk added. &quot;Congratulations to the incredible SpaceX team! Best rocket engineers ever.<br>NASA chief Jared Isaacman also cheered the SpaceX team, and was at Starbase for both the Starship Flight 16 launch on Monday and today&#x27;s Ship upper stage landing.<br>&quot;An extraordinary threshold crossed in space exploration. What a way to end the year,&quot; Isaacman said in an X post. &quot;Congrats again to @elonmusk and the @SpaceX team. You are bringing inspiration and hope for a more exciting future to many.&quot;<br>With Ship 43&#x27;s successful landing, that will bring our Starship Flight 16 coverage to a close.<br>Thank you all for joining us. The Space.com team wishes you all a happy holidays and happy new year!<br>Sincerely,<br>Tariq Malik<br>Space.com Editor-in-Chief<br>TOWER CATCH! Starship landing nails &#x27;holy grail of rocketry&#x27;<br>TOWER CATCH! SpaceX&#x27;s Starship spacecraft has successfully landed at the company&#x27;s Starbase, Texas launch tower, settling into the twin metal arms of the pad.<br>&quot;There it is, the holy grail...&quot;SpaceX&#x27;s Kate Tice says. SpaceX has made the first full recovery of an orbital rocket in the history of spaceflight.<br>Starship nears landing catch attempt in Starbase<br>SpaceX is now just minutes away from attempting its Starbase, Texas landing tower catch.<br>The Ship 43 spacecraft will fire its engines for a short landing burn to approach the tower and be captured by the same arms that captured the Super Heavy booster yesterday after launch.<br>&quot;Doing so would complete the &#x27;holy grail of rocketry,&quot; SpaceX&#x27;s Kate Tice says.<br>Starship flying over northern Mexico on landing approach<br>Ship 43 is now streaking over northern Mexico as it nears its landing catch attempt at Starbase, Texas. Its flight path crosses land in Mexico and South Texas<br>Starship now in peak heating phase of reentry<br>Ship 43 is now in the max heating phase of its reentry, experiencing the hottest temperatures of its descent.<br>Starship&#x27;s heat shield pristine for landing, SpaceX Says<br>As Ship 43&#x27;s heat shield glows during reentry, SpaceX&#x27;s Dan Huot says an early examination hunts that the spacecraft lost just two tiles out of the nearly 19,000 that line its belly.<br>&quot;Every single flight [is] making this thing better and better,&quot; Huot explained.<br>Starship begins reentry through Earth&#x27;s atmosphere<br>SpaceX&#x27;s Ship 43 spacecraft has begun its reentry, with plasma visibly brighting along its heat shield.<br>&quot;Things are getting fiery,&quot; SpaceX&#x27;s Kate Tice said. &quot;This is where it is coming back through the Earth&#x27;s atmosphere.&quot;<br>Starship is slowing from a speed of about 26,000 kilometers per hour for today&#x27;s landing attempt. It is completing its 14th orbit of Earth during its 22.5-hour flight.<br>The landing catch at Starbase, Texas is expectad at about 2:45 pm ET (1945 GMT).<br>Starship aces deorbit burn ahead of landing try<br>Deorbit Burn Complete! SpaceX&#x27;s Ship 43 just aced a 10-second, single Raptor engine burn to leave orbit.<br>We are about 1 hour away from a landing attempt at Starbase.<br>SpaceX &#x27;GO&#x27; for Starship Flight 16 Ship landing<br>We are back live for today&#x27;s planned Starship Flight 16 Ship landing by SpaceX.<br>SpaceX has conducted one final check to see if Ship 43 is ready to attempt its landing try at Starbase. That &quot;Final Hawaii Return Check&quot; was scheduled for 20 hours, 38 minutes into the mission, but it apparently was completed early.<br>&quot;This poll was designed to assess vehicle health and determine if Ship is okay to proceed back here to Starbase Texas, or would need to deorbit early into a predetermined location in the Pacific Ocean,&quot; SpaceX&#x27;s Kate Tice said in livestream update. &quot;But good news! All entry systems teams polled go, and we are proceeding to the final phases of flight for a return to launch site.&quot;<br>The next major milestone will be a deorbit burn, which is scheudled for about 1:49 p.m. EST (1849 GMT).<br>So far, Starship Flight 16 appears to have gone smoothly. Yesterday, SpaceX captured the Super Heavy booster at the launch pad shortly after liftoff. If today&#x27;s planned catch, expected for about 2:45 p.m. EST (1925 GMT) goes well, Starship Flight 16 will become the first orbital rocket to be fully recovered from space.<br>SpaceX engineers worked quickly on Monday to lower the caught Super Heavy booster from the Starbase, Texas launch pad and return it to its hangar. Here&#x27;s a video from Space.com&#x27;s Josh Dinner at Starbase on launch day:<br>It&#x27;s landing day for Starship Flight 16<br>Good morning, Space Fans! It is landing day for Starship Flight 16 Ship spacecraft and SpaceX is hoping to make history with today&#x27;s catch from orbit.<br>Ship 43, the upper stage spacecraft of Starship Flight 16, is currently expected to return to Earth at about 2:45 p.m. EST (1945 GMT) at Starbase, Texas to be caught in the metal &quot;chopstick&quot; arms of its launch pad. If successful, the landing catch will follow a similar one for Starship&#x27;s Super Heavy first stage shortly after the successful launch of Starship Flight 16 yesterday, and mark the first full recovery of an orbital rocket.<br>Space.com Spaceflight writer Josh Dinner is at Starbase for today&#x27;s potentially historic landing catch.<br>&quot;The fog quickly lifted around Starbase this morning, as the sun rose on an empty launch tower,&quot; Dinner just told me. &quot;Super Heavy was rolled back to SpaceX‘s hanger overnight in preparation for Ship&#x27;s arrival, and the launch pad was quiet today as media readied equipment to capture this afternoon’s return.&quot;<br>Our live coverage will begin at 12:30 p.m. EST (1730 GMT) and run through the Starship catch.<br>Starship Ship 43 is currently flying over the Atlantic Ocean on an eastward trajectory in its orbit 165 miles (265 km) above Earth.<br>Check this page regularly for our updates and we&#x27;ll see you for the landing catch!<br>Ship still on track for &#x27;chopsticks&#x27; catch on Dec. 22<br>Starship&#x27;s Ship upper stage remains on track to return to the launch site tomorrow (Dec. 22) for the second leg of an unprecedented rocket-catch doubleheader.<br>Ship passed a key checkpoint tonight (Dec. 21), about seven hours after Starship launched on its 16th test flight from SpaceX&#x27;s Starbase site in South Texas. All systems look good for Ship in Earth orbit, so the mission team polled &quot;go&quot; to continue gearing up for a return to Starbase tomorrow afternoon for a catch by the launch tower&#x27;s &quot;chopstick&quot; arms. If anything had been seriously amiss with Ship, the team could have shunted the vehicle to a splashdown in the Pacific Ocean off the coast of Chile.<br>There&#x27;s one such checkpoint left, which will come at around 12:45 p.m. EST (1745 GMT) tomorrow. If any issues have cropped up by that point, Ship can still be diverted to a splashdown near Hawaii. Otherwise, it will come back to Starbase for a chopsticks catch, which will occur at around 2:45 p.m. EST (1945 GMT).<br>Starship&#x27;s Super Heavy first stage already successfully returned to Starbase on Flight 16, nestling into the chopstick arms about 6.5 minutes after launch today. Success with Ship as well would be historic: An entire rocket has never been recovered during an orbital launch to date. (SpaceX has recovered Super Heavy and Ship on previous Starship test flights, but never both stages on the same mission). So make sure to tune in tomorrow afternoon! You can watch Ship&#x27;s homecoming here at Space.com.<br>Starship Flight 16 coasting in orbit after Starlink satellite deployment<br>SpaceX&#x27;s Ship 43 spacecraft is now in a coast phase after a smooth start to its 22.5-hour mission.<br>The next planned milestone is just past the 7-hour mark, when flight controllers to do another check on whether to proceed towards a Tuesday landing. That check is expected at about about 11:15 p.m. EST (0415 Dec. 22 GMT).<br>We&#x27;ll be pausing our live updates until then and aim to be back with an update later this evening. We&#x27;ll also have live coverage for the return to Earth of Starship on Tuesday, so be sure to come back then!<br>Thanks for joining us!<br>Starship deploys all 24 Starlink V3 satellites, passes orbital check<br>SpaceX&#x27;s Starship Flight 16 spacecraft, Ship 43, as successfully deployed all 24 Starlink V3 internet satellites.<br>&quot;All of our sats are our and payload deploy is complete,&quot; SpaceX spokesperson Dan Huot said.<br>Meanwhile, flight controllers have given the go for Flight 16 to proceed on its mission, skipping an early return opportunity to splashdown in Hawaii since everything is going smoothly.<br>&quot;That&#x27;s going to settle us in for, at minumum, a coast until our next checkpoint,&quot; Huot said.<br>That next checkpoint will be at the 7-hour mark of Starship Flight 16&#x27;s 22.5-hour mission. An early return at that time, about 11:15 p.m. EST (0415 Dec. 22 GMT), would send Ship 43 on a path to splashdown off the coast of Chile.<br>But if everything is going well, SpaceX will continue toward a planned Starship landing catch of Ship 43 back at Starbase on Tuesday, Dec. 22, at about 2:45 p.m. EST (1945 GMT).<br>Starbase engineers have already lowered the Starship Super Heavy booster from the launch mount after its successful catch and landing. If SpaceX does catch Ship 43 on Tuesday, it will be the first time in history an entire orbital rocket has returned to Earth.<br>Starship Flight 16 Starlink satellite deployment going well<br>SpaceX&#x27;s Starlink satellite deployment is going well on the Starship Flight 16 mission, with Ship 43 releasing 19 of of the 24 so far.<br>Meanwhile, cameras on Ship are capturing stunning video of Earth from orbit. Check them out.<br>Starship begins deploying Starlink satellites<br>SpaceX&#x27;s Starship Flight 16 Ship 43 has begun popping out the two dozen Starlink V3 internet satellites for today&#x27;s payload deployment. (Also, you can now read our Starship Flight 16 launch recap with video here from Space.com&#x27;s Josh Dinner at Starbase.)<br>There are 24 Starlink satellites in all, including three that carry cameras and lights to record video and images of the Starship heat shield for review by flight controllers.<br>Here&#x27;s a view of Ship 43 from one of those Starlink satellites.<br>Starship reaches orbit after nominal engine burn<br>It&#x27;s official! SpaceX&#x27;s Starship Ship 43 vehicle is in orbit afte a successful single-engine burn to reach its nominal orbital altitude. The engine burn lasted about 20 seconds.<br>Up next will be the deployment of 24 Starlink V3 internet satellites, which will be ejected out of a thin payload bay door much like a piece of Pez candy.<br>Starlink deployment is scheduled to begin jsut after the 34-minute mark of today&#x27;s flight.<br>Starship Flight 16 Ship preps for orbital burn<br>With SpaceX&#x27;s successful catch of the Starship Flight 16 booster, all eyes are now on Ship 43, the upper stage, which is is preparing for an engine burn to enter orbit.<br>Ship 43&#x27;s six main engines shut down for the first time just over 8 minutes after liftoff. The Ship will perform an orbital burn about 26 minutes after liftoff, but ONLY if SpaceX gives the go-ahead.<br>SpaceX does seem confident, however, as the flight appears to have gone smoothly so far.<br>Booster Catch! Starship nails 1st stage landing<br>SpaceX&#x27;s Starship Flight 16 Super Heavy booster has succesfully returned to Earth and was captured in the landing arms of its launch pad.<br>&quot;And the Booster has landed!&#x27; SpaceX&#x27;s Dan Huot exclaims as Starship&#x27;s 1st stage successfully nails its landing catch.<br>&quot;One down, one to go,&quot; he added. This is the first Starship Booster V3 catch for SpaceX, though the company has caught several earlier versions.<br>Stage Separation for Starship Flight 16<br>Stage Separation! Flight 16&#x27;s Super Heavy has separated from its Ship upper stage and completed its boostback burn for its trip back to Earth. The Ship vehicle continues its ascent.<br>LIFTOFF! SpaceX launches Starship Flight 16 test flight<br>LIFTOFF! SpaceX&#x27;s Starship Flight 16 test mission is underway, with the towering Super Heavy first stage booster firing up 33 Raptor engines to lift off from its Starbase, Texas launch pad.<br>Today&#x27;s ascent should last about 10 minutes or so, with the Super Heavy booster to return to Earth about 6.5 minutes into the flight.<br>SpaceX minutes away from Starship Flight 16 launch<br>SpaceX is now just minutes away from the launch of Starship Flight 16.<br>The company is hoping to catch the Super Heavy booster 6.5 minutes after liftoff with the Mechazilla &quot;chopsticks&quot; arms of its launch pad at Starbase, Texas. The Ship will return to the same site on Tuesday afternoon.<br>&quot;Everything is looking good,&quot; SpaceX&#x27;s Dan Huot says. &quot;The range is currently green..we&#x27;re not tracking any blockers right now.&quot;<br>Starship &quot;looking fantastic&quot; for launch as fueling continues<br>Fueling on the Ship upper stage is 75% complete while Super Heavy fueling is just over 50% for today&#x27;s launch, SpaceX&#x27;s Dan Huot says. Fueling will continue until about 2 minutes before liftoff at 4:10 pm ET (2110 GMT).<br>&quot;We are looking fantastic,&quot; Huot says.<br>SpaceX says &#x27;no leaks&#x27; for Starship Flight 16 launch<br>SpaceX spokesperson Dan Huot reports a smooth fueling process for today&#x27;s launch preparations for Starship Flight 16.<br>&quot;No leaks, we&#x27;re still on track for today,&quot; he said as the launch countdown passes the T-20 minutes mark - the point where SpaceX aborted its 1st Starship Flight 16 launch attempt on Sunday.<br>SpaceX fueling Starship Flight 16 for launch<br>SpaceX should now be fueling its Starship Flight 16 for launch, with liquid oxygen being pumped into both the Ship upper stage and Super Heavy booster first, followed by liquid methane.<br>The towering Starship megarocket requires nearly 12 million pounds of liquid oxygen and liquid methane to power its launch into orbit.<br>SpaceX &#x27;GO&#x27; for fueling for Starship Flight 16 launch<br>SpaceX&#x27;s Starship Flight 16 launch director has given the &quot;go&quot; for fueling as the company counts down for today&#x27;s test launch from Starbase, Texas.<br>The Starship Flight 16 test flight is now scheduled to launch at 4:10 p.m. EST (2110 GMT) on a 22.5-hour orbital flight. SpaceX hopes to deploy 24 Starlink satellites in orbit on this flight and catch both the Super Heavy booster and Ship upper stage.<br>If successful, the double landing catch at the launch pad will mark the first-ever full recovery or an orbital rocket after launch.<br>SpaceX has a 75-minute launch window that closes at 5:15 p.m. EST (2215 GMT) for today&#x27;s Starship Flight 16 launch. An attempt on Sunday was aborted due to a fuel leak in ground equipement at the launch pad. SpaceX has one more backup launch day on Dec. 22 if needed.<br>It&#x27;s launch day (again) for SpaceX Starship Flight 16<br>Good morning, Space Fans!<br>It is launch day once again for SpaceX&#x27;s Starship Flight 16 test flight after a fuel leak at the launch pad prevented a liftoff yesterday afternoon.<br>SpaceX&#x27;s Starship megarocket is on track to launch its Flight 16 test mission today, Dec. 21, at 4 p.m. EST (2100 GMT). Our live launch coverage will begin at 3:30 p.m. EST (2030 GMT), with live views from SpaceX&#x27;s Starsbase, Texas launch site provided by the company&#x27;s livestream.<br>Flight 16 will be SpaceX&#x27;s final Starship launch of 2026 and the second attempt to recover both stages of the 40-story rocket, its Super Heavy booster and Ship upper stage, at their launch pad. The company aims to catch the returning Super Heavy booster in the &quot;Chopstick&quot; arms of the launch pad about 6.5 minutes after liftoff today, place that booster aside, then catch the returning Ship on Tuesday after a 22.5-hour flight.<br>Our Spaceflight writer Josh Dinner at Starbase reports that the &quot;weather is looking beautiful&quot; at Starbase for today&#x27;s launch attempt.<br>It&#x27;s a busy day for SpaceX. The company&#x27;s Crew-13 Dragon spacecraft in orbit at the International Space Station moved to a new docking port this morning. The four Crew-13 astronauts boarded the craft early Monday, then flew it from the forward-facing port on the Harmony module to a space-facing port on Harmony&#x27;s roof to make way for an uncrewed Boeing Starliner spacecraft&#x27;s arrival in January.<br>Check this page throughout the day as we&#x27;ll provide updates as they come in for today&#x27;s Starship Flight 16 launch.<br>SpaceX sets Dec. 21 launch date for Starship Flight 16<br>We did not have to wait long for a new launch date for SpaceX&#x27;s Starship Flight 16. The company has confirmed it will target Monday, Dec. 21, for the next launch attempt. Liftoff would be at 4 p.m. EST (2100 GMT).<br>In a post on X, SpaceX confirmed that a ground-based fuel leak was to blame for Sunday launch abort for Starship Flight 16.<br>&quot;During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation,&quot; the company wrote. &quot;We expect to complete repairs quickly and are targeting our next launch attempt tomorrow.&quot;<br>The weather forecast appears favorable for launch on Monday, the companny added.<br>&quot;Weather is significantly improved for a launch attempt on Monday, Dec. 21 and we will have the same 75-minute launch window that opens at 3:00 p.m. CT,&quot; SpaceX wrote.<br>Read our wrap up of today&#x27;s Starship Flight 16 launch abort from Mike Wall.<br>Thanks for joining us today and we&#x27;ll see you on Monday!<br>Elon Musk hopes for Monday Starship Flight 16 launch<br>SpaceX CEO Elon Musk has weighed in on today&#x27;s Starship Flight 16 launch abort, and appears to be hopeful for a Monday launch attempt.<br>&quot;Postponing Starship launch to tomorrow,&quot; Musk wrote on X after the launch abort. &quot;Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.&quot;<br>If SpaceX is able to solve its pad fuel leak issue at the Starbase, Texas launch pad, the next liftoff opportunity for Starship Flight 16 could come as early as Monday, Dec. 21, at 4 p.m. EST (2100 GMT). A third launch window on Dec. 22 at the same time is also available before the company plans to stand down until Jan. 4.<br>Below is a replay of the Starship Flight 16 launch abort.<br>ABORT! SpaceX calls off Starship Flight 16 due to pad leak<br>ABORT! SpaceX has called off today&#x27;s Starship Flight 16 launch attempt due to an apparent fuel leak in the ground-based systems at the Starbase launch pad.<br>&quot;It looks like we did have a leak in our ground-side prop [propellant] system,&quot; SpaceX Spokesman Dan Huot said after the abort. &quot;We are done for today. But we can essentially now go back and see if this is something we can fix.&quot;<br>SpaceX will stand down for at least 24 hours, Huot said. The next launch attempt could occr as early as Monday, Dec. 21, at 4 p.m. EST (2100 GMT). A third launch window is available on Tuesday at the same time before SpaceX would stand down until Jan. 4.<br>SpaceX &#x27;GO&#x27; for Starship fueling for Fligth 16, New launch time<br>SpaceX is &quot;GO&quot; to begin fueling the Starship Flight 16 Super Heavy and Ship as the company counts down for its final megarocket launch of 2026.<br>After tracking weather concenrs, SpaceX is now targeting a launch time of no earlier than 4:10 p.m. EST (2110 GMT), about 10 minutes later than planned. Today&#x27;s 75-minute launch window runs through 5:15 p.m. EST (2215 GMT).<br>SpaceX will fuel the more than 400-foot-tall Starship with more nearly 12 million pounds of liquid oxygen and liquid methane propellant for today&#x27;s launch.<br>SpaceX watches weather for Starship Flight 16 launch<br>Launch day is here for SpaceX&#x27;s Starship Flight 16 test flight but the company does appear to be watching the weather for the planned liftoff of the world&#x27;s largest rocket today.<br>SpaceX is currently counting down to a planned 4 p.m. EST (2100 GMT) launch of Starship Flight 16 from Starbase, Texas. The test flight aims to launch 24 Starlink V3 satellites into orbit and land both the Starship Super Heavy and Ship stages in back to back landings across the 22.5-hour mission. Our live coverage begins at 3:30 p.m. EST (2030 GMT).<br>However, SpaceX CEO Elon Musk said late Saturday that bad weather could delay the launch to Monday, Dec. 21.<br>&quot;Starship Flight 16 preparing for launch on Monday,&quot; Musk wrote on X. &quot;There is some chance Starship will fly tomorrow if weather trends positive,&quot; he added, referring to a Sunday launch.<br>SpaceX Spaceflight writer Josh Dinner has said that fog around the Starbase area does appear to be lifting, so it does sound like weather conditions for both the launch and Starship landing windows will be key.<br>SpaceX has three opportunities to launch Starship Flight 16, on Dec. 20, Dec. 21, and Dec. 22, before the company would have to stand down until Jan. 4.<br>We&#x27;ll share updates as we hear them from SpaceX and Josh as the day progresses.<br>SpaceX stacks Starship for Flight 16<br>The Starship vehicle that will conduct the megarocket&#x27;s 16th test flight has risen to its full, 408-foot-tall (124 meters) height. SpaceX stacked Starship at Pad 2 at its Starbase site on Saturday (Dec. 19), using the launch tower&#x27;s &quot;chopstick&quot; arms to place the Ship upper stage atop the Super Heavy booster.<br>Flight 16 is scheduled to launch Sunday during a 75-minute window that opens at 4 p.m. EST (2100 GMT). You can watch it live here at Space.com when the time comes.<br>The chopsticks will get a workout during the mission, if all goes to plan. SpaceX aims to catch both Super Heavy and Ship on Flight 16, something it has never done on a single mission. Super Heavy will come back to Starbase about 6.5 minutes after launch, while Ship will stay aloft for about 22.5 hours, finally returning on Monday afternoon (Dec. 21).<br>T-1 day to last Starship launch of 2026<br>Hey, Space Fans! Welcome to Space.com&#x27;s live coverage of SpaceX&#x27;s planned Starship Flight 16 test flight on Dec. 20. Here, you&#x27;ll be able to find launch and landing livestreams alongside photos and stories around SpaceX&#x27;s Flight 16 Starship test flight, which will be the LAST Starship launch of 2026 if everything goes as planned.<br>Currently, SpaceX is on track to launch Starship Flight 16 from a pad at its Starbase, Texas facility no earlier than Sunday, Dec. 20, with liftoff scheduled for 4 p.m. EST (2100 GMT, 3 p.m. local time). Our live coverage will begin 30 minutes before liftoff on this page and our homepage.<br>To help you plan your Starship launch and landing viewings for Flight 16, I put together my standard guide on what time Flight 16 launches and lands. The guide includes a full time chart on major mission events, as well as livestreams from SpaceX, Space.com and others like NASA Spaceflight for the earlier runup to liftoff.<br>Mike Wall, our Spaceflight Editor, has this Starship Flight 16 livestream guide out today in case you&#x27;re only interested in how to watch the Starship launch online.<br>Meanwhile, Space.com Spaceflight Writer Josh Dinner has officially arrived in Brownsville, Texas near Starbase for tomorrow&#x27;s launch. He&#x27;ll be visiting the launch pad later today to see the stacked Starship Flight 16 megarocket. We&#x27;ll share any photos when we can!<br>You must confirm your public display name before commenting<br>Please logout and then login again, you will then be prompted to enter your display name.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    72 points ·
+    21 comments ·
+    kirchhoff
+  </div>
+
+  <div class="meta">
+    random.earth
+  </div>
+
+  <div class="meta ranks">
+    Show HN #3 · Top #35
+  </div>
+
+  <div class="links">
+    <a href="https://random.earth/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51008513">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I originally built this in 2020 and have recently given it a complete overhaul.<br>You can spin the globe and land somewhere random, or narrow things down to a particular country or category - ranging from castles and volcanoes to aircraft graveyards and impact craters.<br>There&#x27;s also a gallery of interesting places other people have stumbled across.</div>
+</div>
+
+</div>
+
+</body>
+</html>
