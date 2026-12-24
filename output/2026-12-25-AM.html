@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-25 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-25 AM · Generated 2026-12-25 00:41 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: adriankrebs.ch, github.com, mackgrenfell.com, news.ycombinator.com, pypi.org, robertwiche.com, space.com, thefirewall.eu, vectorwire.ai</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Merry Christmas!
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    111 points ·
+    20 comments ·
+    Bluestein
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #4 · New #44
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51039205">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Virtual UM66T -- melody ROM dump (reconstruction)<br>Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;<br>Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)</div>
+<div class="para">w00: 000100 START/loop code<br>w01: 011100 E5 eighth Jingle Bells<br>w02: 011100 E5 eighth<br>w03: 011101 E5 quarter<br>w04: 011100 E5 eighth<br>w05: 011100 E5 eighth<br>w06: 011101 E5 quarter<br>w07: 011100 E5 eighth<br>w08: 100100 G5 eighth<br>w09: 010100 C5 eighth<br>w10: 011000 D5 eighth<br>w11: 011110 E5 half<br>w12: 100000 F5 eighth<br>w13: 100000 F5 eighth<br>w14: 100000 F5 eighth<br>w15: 100001 F5 quarter<br>w16: 100000 F5 eighth<br>w17: 011100 E5 eighth<br>w18: 011101 E5 quarter<br>w19: 011100 E5 eighth<br>w20: 011000 D5 eighth<br>w21: 011001 D5 quarter<br>w22: 011100 E5 eighth<br>w23: 011001 D5 quarter<br>w24: 100110 G5 half</div>
+<div class="para">w25: 001000 G4 eighth Santa Claus Is Coming to Town<br>w26: 001000 G4 eighth<br>w27: 011100 E5 eighth<br>w28: 100000 F5 eighth<br>w29: 100101 G5 quarter<br>w30: 001100 A4 eighth<br>w31: 001100 A4 eighth<br>w32: 100000 F5 eighth<br>w33: 100100 G5 eighth<br>w34: 101001 A5 quarter<br>w35: 010000 B4 eighth<br>w36: 010000 B4 eighth<br>w37: 100100 G5 eighth<br>w38: 101000 A5 eighth<br>w39: 101101 B5 quarter<br>w40: 110010 C6 half</div>
+<div class="para">w41: 010101 C5 quarter We Wish You a Merry Christmas<br>w42: 100000 F5 eighth<br>w43: 100000 F5 eighth<br>w44: 100100 G5 eighth<br>w45: 100000 F5 eighth<br>w46: 011100 E5 eighth<br>w47: 011001 D5 quarter<br>w48: 011001 D5 quarter<br>w49: 010101 C5 quarter<br>w50: 100000 F5 eighth<br>w51: 100000 F5 eighth<br>w52: 100100 G5 eighth<br>w53: 100000 F5 eighth<br>w54: 011100 E5 eighth<br>w55: 011101 E5 quarter<br>w56: 011101 E5 quarter<br>w57: 100100 G5 eighth<br>w58: 100100 G5 eighth<br>w59: 101000 A5 eighth<br>w60: 100100 G5 eighth<br>w61: 100000 F5 eighth<br>w62: 011110 E5 half<br>w63: 000100 START/loop code (loop back)</div>
+<div class="para">Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):<br>code note start N f_out cents off<br>000010 G4 1001010 84 390.1 -8.4<br>000011 A4 0000101 74 442.8 +11.0<br>000100 B4 0100011 66 496.5 +9.1<br>000101 C5 0100100 63 520.1 -10.4<br>000110 D5 0110110 56 585.1 -6.5<br>000111 E5 1011010 50 655.4 -10.3<br>001000 F5 1111011 47 697.2 -3.1<br>001001 G5 0011011 42 780.2 -8.4<br>001010 A5 1011000 37 885.6 +11.0<br>001011 B5 0100101 33 993.0 +9.1<br>001100 C6 1101001 31 1057.0 +17.3</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Judge bans Meta glasses in the Netherlands
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1063 points ·
+    539 comments ·
+    Vinnl
+  </div>
+
+  <div class="meta">
+    thefirewall.eu
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #5
+  </div>
+
+  <div class="links">
+    <a href="https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct">Original article</a> · <a href="https://news.ycombinator.com/item?id=51036197">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Offlimits and The Firewall Win: Judge Bans Meta Glasses Effective Immediately<br>The much-discussed Meta glasses are banned in the Netherlands effective immediately. This was the ruling of the Amsterdam District Court in the preliminary injunction proceedings filed by Offlimits and The Firewall against Meta and EssilorLuxottica. Furthermore, the video and audio material recorded with the glasses and stored on Meta’s servers may not be processed any further. With this ruling, the court has ruled in favor of Offlimits and The Firewall on the most important points.<br>On December 24, the ruling was handed down in the case brought by Offlimits and The Firewall against Meta and EssilorLuxottica. On September 29, the Offlimits Foundation and the Firewall Foundation demanded that the social media company Meta and the eyewear company EssilorLuxottica stop selling Meta glasses in the Netherlands. The Dutch Consumers’ Association also demanded that Meta make changes to the design of the glasses. The parties argued that the glasses do not comply with European privacy laws. The companies failed to comply with any of the demands, after which the foundations and the Dutch Consumers’ Association proceeded to file a lawsuit. The hearing took place on November 26.<br>The Amsterdam District Court ruled in favor of the foundations. According to the judge, the design of the glasses violates the General Data Protection Regulation (GDPR), the European privacy legislation. By sending unsolicited personal data from bystanders to Meta’s servers, there is a significant risk of violating privacy laws. Meta was unable to demonstrate that it is taking sufficient measures to comply with this legislation, and did not provide any explanation regarding the purposes for which it processes personal data or how it limits such processing to what is necessary. The judge included this in the ruling: “In these preliminary relief proceedings, Meta has failed entirely to account for the manner in which it processes personal data (captured with Meta glasses and uploaded by users).”<br>The judge also pointed to the design of the glasses, which means that people “must henceforth take into account that any ‘normal-looking glasses’ could potentially be Meta glasses.” The result is that “the sense of security, which is central to the respect for privacy, is fundamentally undermined. It is easy to imagine situations in which people can no longer be themselves with a sense of security—because their legitimate expectation of being free and unobserved is undermined by the (possible) presence of Meta glasses.” Accordingly, the judge states, it is to be expected that “the use of Meta glasses will lead to large-scale and structural unlawful infringements of privacy.”<br>The judge’s ban is a global first. While lawmakers in Europe are still debating whether additional legislation is needed to protect our democracy from AI glasses and other spyware that do not sufficiently respect our privacy, the ruling shows that the glasses are already prohibited under current legislation. This could set a precedent for rulings in other European Union member states.<br>Robbert Hoving, CEO of Offlimits, welcomes the ruling: “This ruling is fantastic news for all of us. The judge makes it very clear that tech companies are not above the law. The Meta glasses created the risk of being filmed anywhere and at any time. Meta tried to shift that risk onto users. The judge puts it back where it belongs: with Meta. Laws and fundamental rights are there to protect people—including from Big Tech.”<br>Eric Smit, chairman of The Firewall, is moved: “This ruling is of fundamental importance to our democratic constitutional state. The judge ruled that the features of the Meta glasses pose a major threat to citizens’ fundamental rights and thus appears to align with our position that private companies like Meta should not be allowed to insidiously introduce a surveillance state. It is now up to policymakers to take decisive action and ensure that all spy wearables are banned. The Netherlands can now set an example in this regard at the European level.”<br>Violation of Privacy Laws<br>One of the biggest problems with the Meta glasses is that they can record video without being noticed and share that data with Meta. The glasses are equipped with a camera and an AI feature. They are designed so that the camera is inconspicuous, allowing you to record people without them realizing it. The AI feature lets you ask questions about your surroundings. When you ask a question, the glasses send recorded footage to Meta’s servers, where one of their models analyzes the footage and formulates an answer based on the question. You then hear this answer through a small microphone in the glasses.<br>The plaintiffs argued that the glasses’ functionality violates the GDPR, for example, by recording faces without consent and sending the footage to Meta’s servers. Meta’s defense against this claim was that it blurs faces with “gray ovals” before sending them to Meta’s servers. Research by the plaintiffs shows that this is not true. Even after the hearing, tests conducted by The Firewall revealed that the glasses can recognize several well-known individuals and answer questions about people’s facial features. Furthermore, not only are faces considered personal data, but so are, for example, license plate numbers, tattoos, and other physical characteristics. Meta has not disclosed what measures it is taking to safeguard the privacy of this data.<br>Apart from the claim regarding the gray ovals, the companies did not submit any documents regarding the technical functioning of the glasses. Meta’s defense was based primarily on formal objections. For example, the company argued that it is not responsible for how the product is used by customers. According to Meta, the case is also too complex to be addressed in summary proceedings. EssilorLuxottica’s attorneys also cited the complexity of the case in their defense and argued that the plaintiffs’ claims primarily concern Meta.<br>Sales Ban<br>The Amsterdam District Court ruled today in favor of the foundations and has imposed a ban on the sale of Meta glasses with a camera function. The judge ruled that the plaintiffs’ claims do indeed primarily concern Meta and therefore dismissed the claims against EssilorLuxottica.<br>Meta must comply with the judgment immediately upon serving. Notice of service of a judgment is a formal procedure in which the court officer delivers the judgment to the parties involved. If Meta fails to do so, the company must pay a daily penalty of 100,000 euros for each day it remains in noncompliance, up to a maximum of 10 million euros. This money will go to the foundations. The judgment is enforceable provisionally, meaning it remains in effect even if Meta files an appeal. Because the judge ruled that the responsibility for halting sales lies with Meta, the headset manufacturer does not have to pay a penalty if it fails to comply on time.<br>The Consumer Association’s main claims were also granted. For example, the judge ruled that video and audio material recorded with the glasses and stored on Meta’s servers may not be used. The material may not, for instance, be used to train AI models. If Meta does so anyway, it must pay a penalty of 100,000 euros per day. “The judge is clear,” says Nienke de Bruijn, the attorney for The Firewall. “Justice has prevailed and democracy has been protected. It is now up to the regulator to ban all AI glasses.”<br>The ruling is an important step in civil society organizations’ fight against Big Tech companies. The motto of Silicon Valley—and Meta in particular—is “Move fast and break things.” The court’s ruling shows that they cannot get away with this here in Europe.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    118 points ·
+    60 comments ·
+    mektrik
+  </div>
+
+  <div class="meta">
+    mackgrenfell.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #12
+  </div>
+
+  <div class="links">
+    <a href="https://mackgrenfell.com/berlin-wall">Original article</a> · <a href="https://news.ycombinator.com/item?id=51035998">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Starship Caught
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1691 points ·
+    1047 comments ·
+    iamronaldo
+  </div>
+
+  <div class="meta">
+    space.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Original article</a> · <a href="https://news.ycombinator.com/item?id=51012156">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">SpaceX achieved the &quot;Holy Grail of rocketry&quot; with a double Starship catch at Starbase, Texas on Dec. 22. The Starship Flight 16 Ship upper stage landing followed the successful landing of Super Heavy after launch a day early. It will make history with the first full recovery of an orbital rocket. SpaceX aborted a launch try on Dec. 20.<br>Starship Flight 16 also deployed 24 Starlink V3 internet satellites into orbit on the 22.5-hour mission. Follow our Starship Flight 16 coverage here.<br>Starship 2nd landing success! | Flight 16 launch video| SpaceX | Starship<br>Starship Die Cast Rocket Model $47.99 on Amazon.<br>Even if you can&#x27;t see SpaceX&#x27;s Starship in person, you can score a model of your own. Standing at 13.77 inches (35 cm), this is a 1:375 ratio of SpaceX&#x27;s Starship as a desktop model. The materials here are alloy steel and it weighs just 225g.<br>T-1 day to last Starship launch of 2026<br>Hey, Space Fans! Welcome to Space.com&#x27;s live coverage of SpaceX&#x27;s planned Starship Flight 16 test flight on Dec. 20. Here, you&#x27;ll be able to find launch and landing livestreams alongside photos and stories around SpaceX&#x27;s Flight 16 Starship test flight, which will be the LAST Starship launch of 2026 if everything goes as planned.<br>Currently, SpaceX is on track to launch Starship Flight 16 from a pad at its Starbase, Texas facility no earlier than Sunday, Dec. 20, with liftoff scheduled for 4 p.m. EST (2100 GMT, 3 p.m. local time). Our live coverage will begin 30 minutes before liftoff on this page and our homepage.<br>To help you plan your Starship launch and landing viewings for Flight 16, I put together my standard guide on what time Flight 16 launches and lands. The guide includes a full time chart on major mission events, as well as livestreams from SpaceX, Space.com and others like NASA Spaceflight for the earlier runup to liftoff.<br>Mike Wall, our Spaceflight Editor, has this Starship Flight 16 livestream guide out today in case you&#x27;re only interested in how to watch the Starship launch online.<br>Meanwhile, Space.com Spaceflight Writer Josh Dinner has officially arrived in Brownsville, Texas near Starbase for tomorrow&#x27;s launch. He&#x27;ll be visiting the launch pad later today to see the stacked Starship Flight 16 megarocket. We&#x27;ll share any photos when we can!<br>SpaceX stacks Starship for Flight 16<br>The Starship vehicle that will conduct the megarocket&#x27;s 16th test flight has risen to its full, 408-foot-tall (124 meters) height. SpaceX stacked Starship at Pad 2 at its Starbase site on Saturday (Dec. 19), using the launch tower&#x27;s &quot;chopstick&quot; arms to place the Ship upper stage atop the Super Heavy booster.<br>Flight 16 is scheduled to launch Sunday during a 75-minute window that opens at 4 p.m. EST (2100 GMT). You can watch it live here at Space.com when the time comes.<br>The chopsticks will get a workout during the mission, if all goes to plan. SpaceX aims to catch both Super Heavy and Ship on Flight 16, something it has never done on a single mission. Super Heavy will come back to Starbase about 6.5 minutes after launch, while Ship will stay aloft for about 22.5 hours, finally returning on Monday afternoon (Dec. 21).<br>SpaceX watches weather for Starship Flight 16 launch<br>Launch day is here for SpaceX&#x27;s Starship Flight 16 test flight but the company does appear to be watching the weather for the planned liftoff of the world&#x27;s largest rocket today.<br>SpaceX is currently counting down to a planned 4 p.m. EST (2100 GMT) launch of Starship Flight 16 from Starbase, Texas. The test flight aims to launch 24 Starlink V3 satellites into orbit and land both the Starship Super Heavy and Ship stages in back to back landings across the 22.5-hour mission. Our live coverage begins at 3:30 p.m. EST (2030 GMT).<br>However, SpaceX CEO Elon Musk said late Saturday that bad weather could delay the launch to Monday, Dec. 21.<br>&quot;Starship Flight 16 preparing for launch on Monday,&quot; Musk wrote on X. &quot;There is some chance Starship will fly tomorrow if weather trends positive,&quot; he added, referring to a Sunday launch.<br>SpaceX Spaceflight writer Josh Dinner has said that fog around the Starbase area does appear to be lifting, so it does sound like weather conditions for both the launch and Starship landing windows will be key.<br>SpaceX has three opportunities to launch Starship Flight 16, on Dec. 20, Dec. 21, and Dec. 22, before the company would have to stand down until Jan. 4.<br>We&#x27;ll share updates as we hear them from SpaceX and Josh as the day progresses.<br>SpaceX &#x27;GO&#x27; for Starship fueling for Fligth 16, New launch time<br>SpaceX is &quot;GO&quot; to begin fueling the Starship Flight 16 Super Heavy and Ship as the company counts down for its final megarocket launch of 2026.<br>After tracking weather concenrs, SpaceX is now targeting a launch time of no earlier than 4:10 p.m. EST (2110 GMT), about 10 minutes later than planned. Today&#x27;s 75-minute launch window runs through 5:15 p.m. EST (2215 GMT).<br>SpaceX will fuel the more than 400-foot-tall Starship with more nearly 12 million pounds of liquid oxygen and liquid methane propellant for today&#x27;s launch.<br>ABORT! SpaceX calls off Starship Flight 16 due to pad leak<br>ABORT! SpaceX has called off today&#x27;s Starship Flight 16 launch attempt due to an apparent fuel leak in the ground-based systems at the Starbase launch pad.<br>&quot;It looks like we did have a leak in our ground-side prop [propellant] system,&quot; SpaceX Spokesman Dan Huot said after the abort. &quot;We are done for today. But we can essentially now go back and see if this is something we can fix.&quot;<br>SpaceX will stand down for at least 24 hours, Huot said. The next launch attempt could occr as early as Monday, Dec. 21, at 4 p.m. EST (2100 GMT). A third launch window is available on Tuesday at the same time before SpaceX would stand down until Jan. 4.<br>Elon Musk hopes for Monday Starship Flight 16 launch<br>SpaceX CEO Elon Musk has weighed in on today&#x27;s Starship Flight 16 launch abort, and appears to be hopeful for a Monday launch attempt.<br>&quot;Postponing Starship launch to tomorrow,&quot; Musk wrote on X after the launch abort. &quot;Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.&quot;<br>If SpaceX is able to solve its pad fuel leak issue at the Starbase, Texas launch pad, the next liftoff opportunity for Starship Flight 16 could come as early as Monday, Dec. 21, at 4 p.m. EST (2100 GMT). A third launch window on Dec. 22 at the same time is also available before the company plans to stand down until Jan. 4.<br>Below is a replay of the Starship Flight 16 launch abort.<br>SpaceX sets Dec. 21 launch date for Starship Flight 16<br>We did not have to wait long for a new launch date for SpaceX&#x27;s Starship Flight 16. The company has confirmed it will target Monday, Dec. 21, for the next launch attempt. Liftoff would be at 4 p.m. EST (2100 GMT).<br>In a post on X, SpaceX confirmed that a ground-based fuel leak was to blame for Sunday launch abort for Starship Flight 16.<br>&quot;During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation,&quot; the company wrote. &quot;We expect to complete repairs quickly and are targeting our next launch attempt tomorrow.&quot;<br>The weather forecast appears favorable for launch on Monday, the companny added.<br>&quot;Weather is significantly improved for a launch attempt on Monday, Dec. 21 and we will have the same 75-minute launch window that opens at 3:00 p.m. CT,&quot; SpaceX wrote.<br>Read our wrap up of today&#x27;s Starship Flight 16 launch abort from Mike Wall.<br>Thanks for joining us today and we&#x27;ll see you on Monday!<br>It&#x27;s launch day (again) for SpaceX Starship Flight 16<br>Good morning, Space Fans!<br>It is launch day once again for SpaceX&#x27;s Starship Flight 16 test flight after a fuel leak at the launch pad prevented a liftoff yesterday afternoon.<br>SpaceX&#x27;s Starship megarocket is on track to launch its Flight 16 test mission today, Dec. 21, at 4 p.m. EST (2100 GMT). Our live launch coverage will begin at 3:30 p.m. EST (2030 GMT), with live views from SpaceX&#x27;s Starsbase, Texas launch site provided by the company&#x27;s livestream.<br>Flight 16 will be SpaceX&#x27;s final Starship launch of 2026 and the second attempt to recover both stages of the 40-story rocket, its Super Heavy booster and Ship upper stage, at their launch pad. The company aims to catch the returning Super Heavy booster in the &quot;Chopstick&quot; arms of the launch pad about 6.5 minutes after liftoff today, place that booster aside, then catch the returning Ship on Tuesday after a 22.5-hour flight.<br>Our Spaceflight writer Josh Dinner at Starbase reports that the &quot;weather is looking beautiful&quot; at Starbase for today&#x27;s launch attempt.<br>It&#x27;s a busy day for SpaceX. The company&#x27;s Crew-13 Dragon spacecraft in orbit at the International Space Station moved to a new docking port this morning. The four Crew-13 astronauts boarded the craft early Monday, then flew it from the forward-facing port on the Harmony module to a space-facing port on Harmony&#x27;s roof to make way for an uncrewed Boeing Starliner spacecraft&#x27;s arrival in January.<br>Check this page throughout the day as we&#x27;ll provide updates as they come in for today&#x27;s Starship Flight 16 launch.<br>SpaceX &#x27;GO&#x27; for fueling for Starship Flight 16 launch<br>SpaceX&#x27;s Starship Flight 16 launch director has given the &quot;go&quot; for fueling as the company counts down for today&#x27;s test launch from Starbase, Texas.<br>The Starship Flight 16 test flight is now scheduled to launch at 4:10 p.m. EST (2110 GMT) on a 22.5-hour orbital flight. SpaceX hopes to deploy 24 Starlink satellites in orbit on this flight and catch both the Super Heavy booster and Ship upper stage.<br>If successful, the double landing catch at the launch pad will mark the first-ever full recovery or an orbital rocket after launch.<br>SpaceX has a 75-minute launch window that closes at 5:15 p.m. EST (2215 GMT) for today&#x27;s Starship Flight 16 launch. An attempt on Sunday was aborted due to a fuel leak in ground equipement at the launch pad. SpaceX has one more backup launch day on Dec. 22 if needed.<br>SpaceX fueling Starship Flight 16 for launch<br>SpaceX should now be fueling its Starship Flight 16 for launch, with liquid oxygen being pumped into both the Ship upper stage and Super Heavy booster first, followed by liquid methane.<br>The towering Starship megarocket requires nearly 12 million pounds of liquid oxygen and liquid methane to power its launch into orbit.<br>SpaceX says &#x27;no leaks&#x27; for Starship Flight 16 launch<br>SpaceX spokesperson Dan Huot reports a smooth fueling process for today&#x27;s launch preparations for Starship Flight 16.<br>&quot;No leaks, we&#x27;re still on track for today,&quot; he said as the launch countdown passes the T-20 minutes mark - the point where SpaceX aborted its 1st Starship Flight 16 launch attempt on Sunday.<br>Starship &quot;looking fantastic&quot; for launch as fueling continues<br>Fueling on the Ship upper stage is 75% complete while Super Heavy fueling is just over 50% for today&#x27;s launch, SpaceX&#x27;s Dan Huot says. Fueling will continue until about 2 minutes before liftoff at 4:10 pm ET (2110 GMT).<br>&quot;We are looking fantastic,&quot; Huot says.<br>SpaceX minutes away from Starship Flight 16 launch<br>SpaceX is now just minutes away from the launch of Starship Flight 16.<br>The company is hoping to catch the Super Heavy booster 6.5 minutes after liftoff with the Mechazilla &quot;chopsticks&quot; arms of its launch pad at Starbase, Texas. The Ship will return to the same site on Tuesday afternoon.<br>&quot;Everything is looking good,&quot; SpaceX&#x27;s Dan Huot says. &quot;The range is currently green..we&#x27;re not tracking any blockers right now.&quot;<br>LIFTOFF! SpaceX launches Starship Flight 16 test flight<br>LIFTOFF! SpaceX&#x27;s Starship Flight 16 test mission is underway, with the towering Super Heavy first stage booster firing up 33 Raptor engines to lift off from its Starbase, Texas launch pad.<br>Today&#x27;s ascent should last about 10 minutes or so, with the Super Heavy booster to return to Earth about 6.5 minutes into the flight.<br>Stage Separation for Starship Flight 16<br>Stage Separation! Flight 16&#x27;s Super Heavy has separated from its Ship upper stage and completed its boostback burn for its trip back to Earth. The Ship vehicle continues its ascent.<br>Booster Catch! Starship nails 1st stage landing<br>SpaceX&#x27;s Starship Flight 16 Super Heavy booster has succesfully returned to Earth and was captured in the landing arms of its launch pad.<br>&quot;And the Booster has landed!&#x27; SpaceX&#x27;s Dan Huot exclaims as Starship&#x27;s 1st stage successfully nails its landing catch.<br>&quot;One down, one to go,&quot; he added. This is the first Starship Booster V3 catch for SpaceX, though the company has caught several earlier versions.<br>Starship Flight 16 Ship preps for orbital burn<br>With SpaceX&#x27;s successful catch of the Starship Flight 16 booster, all eyes are now on Ship 43, the upper stage, which is is preparing for an engine burn to enter orbit.<br>Ship 43&#x27;s six main engines shut down for the first time just over 8 minutes after liftoff. The Ship will perform an orbital burn about 26 minutes after liftoff, but ONLY if SpaceX gives the go-ahead.<br>SpaceX does seem confident, however, as the flight appears to have gone smoothly so far.<br>Starship reaches orbit after nominal engine burn<br>It&#x27;s official! SpaceX&#x27;s Starship Ship 43 vehicle is in orbit afte a successful single-engine burn to reach its nominal orbital altitude. The engine burn lasted about 20 seconds.<br>Up next will be the deployment of 24 Starlink V3 internet satellites, which will be ejected out of a thin payload bay door much like a piece of Pez candy.<br>Starlink deployment is scheduled to begin jsut after the 34-minute mark of today&#x27;s flight.<br>Starship begins deploying Starlink satellites<br>SpaceX&#x27;s Starship Flight 16 Ship 43 has begun popping out the two dozen Starlink V3 internet satellites for today&#x27;s payload deployment. (Also, you can now read our Starship Flight 16 launch recap with video here from Space.com&#x27;s Josh Dinner at Starbase.)<br>There are 24 Starlink satellites in all, including three that carry cameras and lights to record video and images of the Starship heat shield for review by flight controllers.<br>Here&#x27;s a view of Ship 43 from one of those Starlink satellites.<br>Starship Flight 16 Starlink satellite deployment going well<br>SpaceX&#x27;s Starlink satellite deployment is going well on the Starship Flight 16 mission, with Ship 43 releasing 19 of of the 24 so far.<br>Meanwhile, cameras on Ship are capturing stunning video of Earth from orbit. Check them out.<br>Starship deploys all 24 Starlink V3 satellites, passes orbital check<br>SpaceX&#x27;s Starship Flight 16 spacecraft, Ship 43, as successfully deployed all 24 Starlink V3 internet satellites.<br>&quot;All of our sats are our and payload deploy is complete,&quot; SpaceX spokesperson Dan Huot said.<br>Meanwhile, flight controllers have given the go for Flight 16 to proceed on its mission, skipping an early return opportunity to splashdown in Hawaii since everything is going smoothly.<br>&quot;That&#x27;s going to settle us in for, at minumum, a coast until our next checkpoint,&quot; Huot said.<br>That next checkpoint will be at the 7-hour mark of Starship Flight 16&#x27;s 22.5-hour mission. An early return at that time, about 11:15 p.m. EST (0415 Dec. 22 GMT), would send Ship 43 on a path to splashdown off the coast of Chile.<br>But if everything is going well, SpaceX will continue toward a planned Starship landing catch of Ship 43 back at Starbase on Tuesday, Dec. 22, at about 2:45 p.m. EST (1945 GMT).<br>Starbase engineers have already lowered the Starship Super Heavy booster from the launch mount after its successful catch and landing. If SpaceX does catch Ship 43 on Tuesday, it will be the first time in history an entire orbital rocket has returned to Earth.<br>Starship Flight 16 coasting in orbit after Starlink satellite deployment<br>SpaceX&#x27;s Ship 43 spacecraft is now in a coast phase after a smooth start to its 22.5-hour mission.<br>The next planned milestone is just past the 7-hour mark, when flight controllers to do another check on whether to proceed towards a Tuesday landing. That check is expected at about about 11:15 p.m. EST (0415 Dec. 22 GMT).<br>We&#x27;ll be pausing our live updates until then and aim to be back with an update later this evening. We&#x27;ll also have live coverage for the return to Earth of Starship on Tuesday, so be sure to come back then!<br>Thanks for joining us!<br>Ship still on track for &#x27;chopsticks&#x27; catch on Dec. 22<br>Starship&#x27;s Ship upper stage remains on track to return to the launch site tomorrow (Dec. 22) for the second leg of an unprecedented rocket-catch doubleheader.<br>Ship passed a key checkpoint tonight (Dec. 21), about seven hours after Starship launched on its 16th test flight from SpaceX&#x27;s Starbase site in South Texas. All systems look good for Ship in Earth orbit, so the mission team polled &quot;go&quot; to continue gearing up for a return to Starbase tomorrow afternoon for a catch by the launch tower&#x27;s &quot;chopstick&quot; arms. If anything had been seriously amiss with Ship, the team could have shunted the vehicle to a splashdown in the Pacific Ocean off the coast of Chile.<br>There&#x27;s one such checkpoint left, which will come at around 12:45 p.m. EST (1745 GMT) tomorrow. If any issues have cropped up by that point, Ship can still be diverted to a splashdown near Hawaii. Otherwise, it will come back to Starbase for a chopsticks catch, which will occur at around 2:45 p.m. EST (1945 GMT).<br>Starship&#x27;s Super Heavy first stage already successfully returned to Starbase on Flight 16, nestling into the chopstick arms about 6.5 minutes after launch today. Success with Ship as well would be historic: An entire rocket has never been recovered during an orbital launch to date. (SpaceX has recovered Super Heavy and Ship on previous Starship test flights, but never both stages on the same mission). So make sure to tune in tomorrow afternoon! You can watch Ship&#x27;s homecoming here at Space.com.<br>It&#x27;s landing day for Starship Flight 16<br>Good morning, Space Fans! It is landing day for Starship Flight 16 Ship spacecraft and SpaceX is hoping to make history with today&#x27;s catch from orbit.<br>Ship 43, the upper stage spacecraft of Starship Flight 16, is currently expected to return to Earth at about 2:45 p.m. EST (1945 GMT) at Starbase, Texas to be caught in the metal &quot;chopstick&quot; arms of its launch pad. If successful, the landing catch will follow a similar one for Starship&#x27;s Super Heavy first stage shortly after the successful launch of Starship Flight 16 yesterday, and mark the first full recovery of an orbital rocket.<br>Space.com Spaceflight writer Josh Dinner is at Starbase for today&#x27;s potentially historic landing catch.<br>&quot;The fog quickly lifted around Starbase this morning, as the sun rose on an empty launch tower,&quot; Dinner just told me. &quot;Super Heavy was rolled back to SpaceX‘s hanger overnight in preparation for Ship&#x27;s arrival, and the launch pad was quiet today as media readied equipment to capture this afternoon’s return.&quot;<br>Our live coverage will begin at 12:30 p.m. EST (1730 GMT) and run through the Starship catch.<br>Starship Ship 43 is currently flying over the Atlantic Ocean on an eastward trajectory in its orbit 165 miles (265 km) above Earth.<br>Check this page regularly for our updates and we&#x27;ll see you for the landing catch!<br>SpaceX &#x27;GO&#x27; for Starship Flight 16 Ship landing<br>We are back live for today&#x27;s planned Starship Flight 16 Ship landing by SpaceX.<br>SpaceX has conducted one final check to see if Ship 43 is ready to attempt its landing try at Starbase. That &quot;Final Hawaii Return Check&quot; was scheduled for 20 hours, 38 minutes into the mission, but it apparently was completed early.<br>&quot;This poll was designed to assess vehicle health and determine if Ship is okay to proceed back here to Starbase Texas, or would need to deorbit early into a predetermined location in the Pacific Ocean,&quot; SpaceX&#x27;s Kate Tice said in livestream update. &quot;But good news! All entry systems teams polled go, and we are proceeding to the final phases of flight for a return to launch site.&quot;<br>The next major milestone will be a deorbit burn, which is scheudled for about 1:49 p.m. EST (1849 GMT).<br>So far, Starship Flight 16 appears to have gone smoothly. Yesterday, SpaceX captured the Super Heavy booster at the launch pad shortly after liftoff. If today&#x27;s planned catch, expected for about 2:45 p.m. EST (1925 GMT) goes well, Starship Flight 16 will become the first orbital rocket to be fully recovered from space.<br>SpaceX engineers worked quickly on Monday to lower the caught Super Heavy booster from the Starbase, Texas launch pad and return it to its hangar. Here&#x27;s a video from Space.com&#x27;s Josh Dinner at Starbase on launch day:<br>Starship aces deorbit burn ahead of landing try<br>Deorbit Burn Complete! SpaceX&#x27;s Ship 43 just aced a 10-second, single Raptor engine burn to leave orbit.<br>We are about 1 hour away from a landing attempt at Starbase.<br>Starship begins reentry through Earth&#x27;s atmosphere<br>SpaceX&#x27;s Ship 43 spacecraft has begun its reentry, with plasma visibly brighting along its heat shield.<br>&quot;Things are getting fiery,&quot; SpaceX&#x27;s Kate Tice said. &quot;This is where it is coming back through the Earth&#x27;s atmosphere.&quot;<br>Starship is slowing from a speed of about 26,000 kilometers per hour for today&#x27;s landing attempt. It is completing its 14th orbit of Earth during its 22.5-hour flight.<br>The landing catch at Starbase, Texas is expectad at about 2:45 pm ET (1945 GMT).<br>Starship&#x27;s heat shield pristine for landing, SpaceX Says<br>As Ship 43&#x27;s heat shield glows during reentry, SpaceX&#x27;s Dan Huot says an early examination hunts that the spacecraft lost just two tiles out of the nearly 19,000 that line its belly.<br>&quot;Every single flight [is] making this thing better and better,&quot; Huot explained.<br>Starship now in peak heating phase of reentry<br>Ship 43 is now in the max heating phase of its reentry, experiencing the hottest temperatures of its descent.<br>Starship flying over northern Mexico on landing approach<br>Ship 43 is now streaking over northern Mexico as it nears its landing catch attempt at Starbase, Texas. Its flight path crosses land in Mexico and South Texas<br>Starship nears landing catch attempt in Starbase<br>SpaceX is now just minutes away from attempting its Starbase, Texas landing tower catch.<br>The Ship 43 spacecraft will fire its engines for a short landing burn to approach the tower and be captured by the same arms that captured the Super Heavy booster yesterday after launch.<br>&quot;Doing so would complete the &#x27;holy grail of rocketry,&quot; SpaceX&#x27;s Kate Tice says.<br>TOWER CATCH! Starship landing nails &#x27;holy grail of rocketry&#x27;<br>TOWER CATCH! SpaceX&#x27;s Starship spacecraft has successfully landed at the company&#x27;s Starbase, Texas launch tower, settling into the twin metal arms of the pad.<br>&quot;There it is, the holy grail...&quot;SpaceX&#x27;s Kate Tice says. SpaceX has made the first full recovery of an orbital rocket in the history of spaceflight.<br>SpaceX (and spectators) celebrate Starship double landing success<br>SpaceX&#x27;s successful Starship spacecraft landing has the company and its fans over the moon. You can read our Starship double rocket landing success story with video here.<br>Space.com&#x27;s Josh Dinner has this report from his viewing area at the Rocket Ranch, a public viewing site that is the closest to the pad you can get without being with SpaceX.<br>&quot;Watching Ship land from the Rocket Ranch was a true experience. The windy skies cleared for a picture perfect descent and earlier-than-expected double sonic boom — those are hard to predict due to variables in the atmosphere that change how fast the sound reaches you. An inevitable, “there it is!” was shouted by someone there, as all eyes and cameras pointed nearly straight up. The suspense was high, and everyone let out a loud cheer as Ship came to rest in the towers arms. An absolutely incredible sight to see.&quot;<br>SpaceX CEO Elon Musk hailed the SpaceX Starship team in an X post.<br>&quot;Today marks the first time in history that an orbital rocket has been recovered in its entirety!! Both ship and booster are in good shape and will be reflown,&quot; Musk wrote.<br>&quot;Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets,&quot; Musk added. &quot;Congratulations to the incredible SpaceX team! Best rocket engineers ever.<br>NASA chief Jared Isaacman also cheered the SpaceX team, and was at Starbase for both the Starship Flight 16 launch on Monday and today&#x27;s Ship upper stage landing.<br>&quot;An extraordinary threshold crossed in space exploration. What a way to end the year,&quot; Isaacman said in an X post. &quot;Congrats again to @elonmusk and the @SpaceX team. You are bringing inspiration and hope for a more exciting future to many.&quot;<br>With Ship 43&#x27;s successful landing, that will bring our Starship Flight 16 coverage to a close.<br>Thank you all for joining us. The Space.com team wishes you all a happy holidays and happy new year!<br>Sincerely,<br>Tariq Malik<br>Space.com Editor-in-Chief<br>You must confirm your public display name before commenting<br>Please logout and then login again, you will then be prompted to enter your display name.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Show HN: ErgoForge PyPI package – Replace if-then-else with self-explaning rules
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    edwardchalk
+  </div>
+
+  <div class="meta">
+    pypi.org
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://pypi.org/project/ergoforge/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51039678">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">You can use this package to replace if-then-else.<br>You can also use it to compile a set of logical rules into an AI-queryable form, so AI handles the natural-language and ErgoForge provides the answer.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    35 points ·
+    34 comments ·
+    tabs_and_coffee
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #6 · New #42
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51039208">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Forgive my Grug-brained question here but I&#x27;ve been stuck on this the last few days so I&#x27;m hoping someone will talk me out of making a foolish spending decision.<br>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it&#x27;s 36 month 0% financing.<br>Recently there&#x27;s been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud infra for agentic tasks. If this trend continues alongside the chip shortages it&#x27;s likely that these high power machines will depreciate in value at a much slower rate.<br>The setup is capable of running 4-7 1M context Muse Spark Glimmer models concurrently, so comfortably powering a swarm of agents. It also has enough processing and memory for fine tuning experimentation with smaller models. I get that it&#x27;s not frontier intelligence but the models its capable of running will only get more powerful over the 3 years.<br>So for $224.16 a month I get plenty of compute for open weight tokenmaxxing, enough power to fine tune some of the models to my own tasks, and at the end of 36 months I can spend ~$3000 more to own the hardware. Then I&#x27;m free to resell it if I want to further reduce my effective monthly costs. What am I missing? Please talk me out of getting this lease!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Jensen Huang says Nvidia will now be a frontier AI model company
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    652 points ·
+    406 comments ·
+    theanonymousone
+  </div>
+
+  <div class="meta">
+    vectorwire.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #10
+  </div>
+
+  <div class="links">
+    <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Original article</a> · <a href="https://news.ycombinator.com/item?id=51036170">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him — staking its next act on open models partners post-train into specialized systems1,2.<br>“There’s a whole new area that, you know, Nvidia’s gonna be a frontier AI model company,” Huang said on the No Priors podcast, alongside investor Gavin Baker. “We’re frontier not just in language, we’re frontier in physical AI, robotics technology, biology, transportation”.<br>He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — and claimed the lead in four: “With the exception of language, we are the frontier. We define the frontier on every other sector. We are going to be now pushing ourselves to be at the frontier”.<br>The language push runs through a coalition, not a consumer chatbot. “We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying Nemotron-4 “is going to put us very close to the frontier”. The receipt is public: “Mistral might be dropping Mistral 5, and it is right there… built on a foundation of Nemotron-4,” he said. Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching the latest DeepSeek, GLM and Qwen models3[1].<br>It “doesn’t need to be a frontier general purpose model,” Huang said — OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there — because Nvidia’s “goal is to be close, but through that post-training to be super,” where “the general purpose model can’t compete”. Baker argued a near-frontier run lets firms like Walmart, ExxonMobil and Ford post-train their own models — “every American company can be an intelligence company” — and Huang agreed: “Nemotron’s gotta stay close to it”. On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.<br>The same thesis anchors his cybersecurity doctrine: “ninety-nine percent of the cybersecurity work that every company needs to do really ought to be done with open models and free models,” Huang argued — “One model attacking us should be defended by swarms of free models… you can’t have asymmetry unless one side of it is practically free”. He named CrowdStrike, Palo Alto Networks and Cisco as partners.<br>The declaration comes amid a security rebuild. Nvidia will have a chief compliance officer whose organization “reports directly to the board,” Huang said, and has hired veterans of the intelligence community as employees “for the very first time” — “a small team that’s gonna grow” — to share information with the US government on end-use concerns. Business Insider reported this month that Nvidia is building an intelligence team for chip tracking5. Physical security escalates too: Nvidia now holds “assets that we will have to keep an eye on for decades, including all the way through its disposition”.<br>On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product” — monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world”[2].<br>The interview opened with the scandal. “I’ve made deep mistakes, deep personal mistakes in my life. I was unfaithful to my wife,” Huang said, adding that “because of who Nvidia is, my personal mistakes didn’t stay personal”; he later declared himself “100% back”. In a year-end letter to employees seen by the South China Morning Post, he apologized for “personal failings,” pledged tighter technology safeguards and called recent weeks “incredibly difficult” and “humbling”. On Monday, Congress sent three chip export-control bills to the president’s desk on a 331-0 House vote after unanimous Senate passage, The Verge reported6[3].<br>Succession got machinery too: Huang said he worked with the board to create an “interim chief operating team” — the sales force, the supply chain across chips and systems, and the chief financial officer — set in advance “in the event I’m hit by a bus, and recently it felt like I was”.<br>ANALYSIS The declaration turns Nvidia’s open-model work from a sideline into a stated ambition: define the frontier everywhere but language, and sit close enough in language that specialized post-training wins anyway. If it holds, the near-frontier becomes a commodity layer Nvidia supplies — partially competing with the frontier labs that are also its biggest customers.<br>“The pace of innovation at Nvidia is actually accelerating,” Huang said.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: BUSE – Block Devices in Userspace
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    28 points ·
+    16 comments ·
+    vkaku
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #18
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/guilt/buse">Original article</a> · <a href="https://news.ycombinator.com/item?id=51037202">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">buse is a cross-platform userspace block device framework — think &quot;FUSE for block devices&quot;. It turns files, memory, disk images, RAID sets, and encrypted volumes into real OS block devices on Linux, macOS, Windows, BSDs, and illumos/Solaris, or serves any of them over NBD.<br>User guide · CLI reference · Library API · Developing · Changelog<br># Create a 64 MiB sparse raw image and inspect it<br>buse create disk.raw --size 64M<br>buse info disk.raw<br># Serve it over NBD (default: 127.0.0.1:10809)<br>buse nbd disk.raw --export data<br>Attach it as an OS block device:<br># Linux (requires ublk_drv and the ublk tool)<br>sudo buse attach disk.raw        # prints /dev/ublkbN; Ctrl-C detaches<br>sudo mkfs.ext4 /dev/ublkb0<br>sudo mount /dev/ublkb0 /mnt<br>sudo buse detach 0# macOS (prints /dev/diskN)<br>buse attach disk.raw<br>buse detach /dev/disk4# Windows (Administrator prompt; prints \\.\PhysicalDriveN)<br>buse create disk.raw --size 64M<br>buse attach disk.raw<br>buse detach disk.raw<br>Standard packages include the crypto, iscsi and tls features, so any backend works (TLS NBD included); .vhd/.vhdx files use the native Virtual Disk API instead.<br>No image file is required for inspection or NBD — try a RAM disk:<br>buse info mem:64M<br>Scripts can read single-line JSON and check which optional features were compiled in:<br>buse info --json mem:64M<br>buse parts --json disk.raw<br>buse ciphers --json<br>buse list --json<br>buse features --json<br>Every layer is a BlockDevice, so layers compose and you only add the ones you<br>need. file:disk.img is already a usable backend.<br>flowchart LR<br>SRC[&quot;byte sources&lt;br/&gt;file: · mem: · nbd: · nbds:&quot;] --&gt; FMT[&quot;image formats&lt;br/&gt;VHD · VHDX · qcow2 · VMDK&quot;]<br>FMT --&gt; XFORM[&quot;transforms&lt;br/&gt;RAID · escrow · multipath · cache · enc · aead · split&quot;]<br>XFORM --&gt; PARTS[&quot;volumes / partitions&lt;br/&gt;GPT · MBR · APM · disklabel · disklabel64 · VTOC · LVM · md · unlock · slice&quot;]<br>PARTS --&gt; USE[&quot;info / parts / nbd / iscsi / attach&quot;]<br>flowchart TB<br>DEV[&quot;any backend spec&quot;] --&gt; NBD[&quot;buse nbd&lt;br/&gt;TCP or Unix socket&quot;]<br>DEV --&gt; LINUX[&quot;buse attach on Linux&lt;br/&gt;ublk → /dev/ublkbN&quot;]<br>DEV --&gt; MAC[&quot;buse attach on macOS&lt;br/&gt;DiskImages → /dev/diskN&quot;]<br>DEV --&gt; WIN[&quot;buse attach on Windows&lt;br/&gt;Virtual Disk API / iSCSI → PhysicalDriveN&quot;]<br>| Platform | Attach mechanism | Good to know |<br>|---|---|---|<br>| Linux | ublk via buse&#x27;s in-process NBD server | Any backend works live, including mem: and RAID. Runs in the foreground; Ctrl-C or buse detach detaches. |<br>| macOS | DiskImages ( diskutil image attach, hdiutil fallback); buse iscsi/buse nbd targets for other topologies | Host attach supports a single raw/sparse image file and prints a /dev/diskN device. For other topologies use buse iscsi with an installed iSCSI initiator or buse nbd with an NBD client; VMs can use Apple Virtualization.framework&#x27;s VZNetworkBlockDeviceStorageDeviceAttachment (macOS 14+). |<br>| Windows | Virtual Disk API ( virtdisk.dll) for VHD/VHDX; local iSCSI target + built-in Initiator for any other backend | Run from an Administrator prompt. VHD needs Windows 7+; VHDX needs Windows 8+. Any backend works with the iscsi feature (included in standard release packages) and the MSiSCSI service. |<br>| FreeBSD / DragonFly / NetBSD / OpenBSD | Native vnode disks via mdconfig (FreeBSD), vnconfig (DragonFly, OpenBSD) or vndconfig (NetBSD) | Host attach takes a single raw/sparse image file and prints the /dev/mdN, /dev/vnN, /dev/vndNd or /dev/vndNc device. FreeBSD (mdconfig -o readonly) and NetBSD (vndconfig -r) support --read-only; DragonFly and OpenBSD point at buse nbd --read-only. Composed topologies use buse nbd (or buse iscsi with a host initiator). Release packages include FreeBSD amd64/arm64 and NetBSD amd64; DragonFly and OpenBSD build from source. |<br>| illumos / Solaris | Native lofi loopback devices via lofiadm | Host attach takes a single raw/sparse image file and prints /dev/lofi/N; --read-only uses lofiadm -r -a on illumos or lofiadm -r FILE on Solaris 11.4, and detach accepts /dev/lofi/N, lofiN, lofi/N or a unit number. Requires root; lofi mappings are not persistent across reboots. Composed topologies use buse nbd or buse iscsi. Release packages include illumos amd64 and Solaris 11.4 amd64. |<br>| Any | NBD server | Serve any backend over TCP or a Unix socket for VMs (including Apple Virtualization.framework guests via VZNetworkBlockDeviceStorageDeviceAttachment) and other NBD clients. |<br>| Command | What it does |<br>|---|---|<br>| buse create &lt;path&gt; --size &lt;size&gt; [--vhd] | Create a raw sparse image (default) or a fixed VHD. |<br>| buse make-vhd &lt;raw&gt; [out.vhd] | Wrap a raw image in a fixed VHD for Windows attach. |<br>| buse info &lt;backend&gt; [--json] | Show size, block size, and read-only state. |<br>| buse nbd &lt;backend&gt; [options] | Serve a backend over NBD (TLS/STARTTLS with the tls feature, included in standard packages). |<br>| buse iscsi &lt;backend&gt; [options] | Serve a backend over iSCSI ( iscsi feature). |<br>| buse attach &lt;backend&gt; [options] | Attach a backend as an OS block volume. |<br>| buse detach &lt;target&gt; | Detach a volume. |<br>| buse list [--json] | List attached volumes using OS tooling ( ls alias); --json wraps the raw tool output as {&quot;output&quot;: &quot;...&quot;}. |<br>| buse parts &lt;backend&gt; [--json] | Probe GPT/MBR/APM/BSD disklabel/disklabel64/Sun VTOC and list partitions (including raw flags). |<br>| buse init &lt;backend&gt; | Initialize driver-owned metadata/authenticated records (e.g. AEAD zero sectors or split share headers). |<br>| buse vault add-slot &lt;backend&gt; &lt;kind&gt; &lt;key-spec&gt; / vault remove-slot &lt;backend&gt; | Add/remove vault@ key slots (pass, mlkem768, x25519-mlkem768; never removes the last slot). |<br>| buse vault sign &lt;backend&gt; &lt;seed-spec&gt; / vault verify &lt;backend&gt; &lt;key-spec&gt; | Attach/verify an ML-DSA-65 signature over the vault@ header and key-slot area. |<br>| buse vault backup-header &lt;vault-backend&gt; &lt;out-file&gt; / vault restore-header &lt;backing-backend&gt; &lt;header-file&gt; | Export/restore the 8 KiB vault header offline for recovery without touching data records. |<br>| buse shares split &lt;key-spec&gt; --threshold &lt;t&gt; &lt;out1&gt; &lt;out2&gt; ... | Split a key into threshold share files; reconstruct with key spec shares@&lt;t&gt;:&lt;share1&gt;,&lt;share2&gt;,.... |<br>| buse ciphers [--json] | List encryption ciphers, key sizes, modes, audit/hardware status, availability, and aliases. |<br>| buse features [--json] | Report compiled optional features ( crypto, iscsi, tls). |<br>| buse --version / buse --help | Version, compiled features ( --version), and built-in usage. |<br>Common options:<br>| Option | Commands | Meaning |<br>|---|---|---|<br>| --size SIZE | create | Image size, e.g. 64M, 1G, 4096, 10MiB. K/M/G/T are binary multiples (1024^n). |<br>| --vhd | create | Create a fixed VHD instead of a raw sparse file. |<br>| --listen ADDR | nbd, iscsi | TCP listen address (NBD default 127.0.0.1:10809; iSCSI default 127.0.0.1:3260). iscsi also accepts --bind. |<br>| --unix PATH | nbd | Listen on a Unix domain socket instead of TCP (Unix only). |<br>| --export NAME | nbd, attach | NBD export name (default buse). |<br>| --target IQN | iscsi | iSCSI target IQN (default iqn.2026-12.buse:disk). |<br>| --log-file PATH | iscsi | Append debug logs to a file ( BUSE_ISCSI_LOG=1 enables logging to stderr when omitted). |<br>| --quiet, -q | iscsi | Suppress the startup line. |<br>| --read-only, --readonly | nbd, iscsi, attach | Open the backend and export/attach it read-only. |<br>| --tls-cert PEM, --tls-key PEM | nbd | Require NBD TLS ( NBD_OPT_STARTTLS) using the PEM certificate chain and key; requires the tls feature. |<br>| --tls-client-ca PEM | nbd | Require mutual TLS: verify client certificates against the PEM CA bundle (with --tls-cert/--tls-key). |<br>| --json | info, parts, ciphers, list, features | Emit one line of JSON instead of the text table/fields. |<br>| -- | all | End option parsing; remaining arguments are positional. |<br>Run buse --help or see the generated CLI reference for every<br>command and option.<br>| Spec | Purpose |<br>|---|---|<br>| file:&lt;path&gt; or a bare path | Raw image file |<br>| mem:&lt;size&gt; | In-memory RAM disk, e.g. mem:64M |<br>| nbd://host[:port]/export | NBD client backend (default port 10809) |<br>| nbds://host[:port]/export[?ca=PEM&amp;name=NAME&amp;cert=PEM&amp;key=PEM] | TLS NBD client backend ( tls feature; verified against system roots or ca; cert/key present a mutual-TLS client identity) |<br>| vhd:&lt;image&gt; / vhdx:&lt;image&gt; | VHD / VHDX disk image |<br>| qcow2[@snapshot]:&lt;image&gt; / vmdk:&lt;image&gt; | qcow2 (optionally a read-only internal snapshot) / VMware sparse image |<br>| qcow2@key:&quot;&lt;key-spec&gt;&quot;:&lt;image&gt; | AES- or LUKS-encrypted qcow2 ( crypto feature) |<br>| gpt@N:(disk) / mbr@N:(disk) / apm@N:(disk) | Partition N from a partition table |<br>| disklabel@N:(disk) / disklabel64@N:(disk) / vtoc@N:(disk) | BSD disklabel / DragonFly disklabel64 / Sun VTOC partition N |<br>| lvm@VG/LV:(pv1),(pv2) | Linux LVM2 linear, striped, mirrored, RAID1, RAID5/6 or thin/snapshot logical volume across physical volumes (thin/snapshot LVs allocate/COW on write) |<br>| slice@OFFSET+LEN:(disk) | Arbitrary byte-range slice |<br>| raid0, raid1[@quorum=N], raid4, raid5, raidz, escrow[@quorum=N] | Software RAID, mirroring, and escrow transforms (default write quorum: raid1 = all members, escrow = strict majority; explicit @quorum=N overrides) |<br>| multipath:&lt;path&gt;,&lt;path&gt;,... | Failover across multiple paths to the same block device |<br>| cache[@SIZE]:&lt;member&gt; | Bounded LRU read cache (write-through; default 16M) |<br>| md:&lt;m&gt;,&lt;m&gt;,... | Assemble a Linux md RAID array from its member devices (linear, RAID-0/1/4/5/6/10 near/far/offset/far-sets; active reshape; write-intent journal replay; degraded assembly where reconstructable) |<br>| enc@CIPHER:&quot;KEY-SPEC&quot;:(member) | Sector encryption ( crypto feature); raw XTS/stream ciphers are deterministic and unauthenticated, while aes-256-gcm / chacha20-poly1305 automatically use the authenticated record layout |<br>| aead@CIPHER:&quot;KEY-SPEC&quot;:(member) | Explicit alias for authenticated per-sector encryption ( aes-256-gcm or chacha20-poly1305; 540-byte record per 512-byte logical sector) |<br>| split@T:&lt;m&gt;,&lt;m&gt;,... | Threshold secret sharing ( crypto feature; Shamir over GF(2^8), per-chunk generation + double-buffered slots, share headers, and repair(); any T readable members reconstruct) |<br>| vault@CIPHER:&lt;pass\|mlkem768\|x25519-mlkem768&gt;:&quot;&lt;key-spec&gt;&quot;:(image) | Native authenticated volume ( crypto feature; 8 KiB header + up to 3 key slots + ML-DSA-65 signature slot, Argon2id passphrase, ML-KEM-768 PQC or hybrid X25519+ML-KEM-768 slot, AEAD data records) |<br>| luks:&quot;KEY-SPEC&quot;[+&quot;KEY-SPEC&quot;]:(image) | Unlock a LUKS1/LUKS2 volume ( crypto feature; XTS/CBC ciphers, dm-integrity HMAC/AEAD/CMAC/ChaCha20-Poly1305, re-encryption metadata; multiple quoted passphrases cover active re-encryption segments with different keyslots) |<br>| bitlocker:&quot;KEY-SPEC&quot;:(image) | Unlock a BitLocker volume: password/recovery, clear key, startup key ( .bek/32-byte), AES-CBC/XTS and Elephant diffuser (crypto feature) |<br>| filevault:&quot;KEY-SPEC&quot;:(image) | Unlock a CoreStorage/FileVault 2 volume ( crypto feature) |<br>| veracrypt[@options]:&quot;KEY-SPEC&quot;:(image) | Unlock a VeraCrypt standard/hidden/system-encrypted/hidden-system volume ( crypto feature; options pim=, kdf=, hidden=, backup=, protect=, keyfile=; system/hidden-system writable) |<br>Wrap a nested driver in parentheses:<br>buse info &#x27;raid0:(raid1:mem:64K,mem:64K),(raid1:mem:64K,mem:64K)&#x27;<br>Sizes accept K/M/G/T (binary, 1024^n), optional B/iB, or plain bytes.<br>Quote paths containing commas, parentheses, or spaces.<br># List partitions inside a raw image, qcow2, or VHDX<br>buse parts file:disk.img<br>buse parts qcow2:vm.qcow2<br>buse parts vhdx:hyperv.vhdx<br># Inspect partition 1 of a qcow2 disk<br>buse info &#x27;gpt@1:(qcow2:vm.qcow2)&#x27;<br># Serve partition 2 over NBD<br>buse nbd &#x27;gpt@2:(qcow2:vm.qcow2)&#x27; --export data<br>| Format | Support |<br>|---|---|<br>| VHD | Fixed, dynamic and differencing read/write ( W2ru/W2ku/MacX parent locators, Max Mac alias/bookmark blobs); dynamic allocates 2 MiB blocks |<br>| VHDX | Dynamic and differencing read/write, state-7 partial blocks, and validated log replay (writable opens apply logs and clear the log GUID; read-only opens overlay the replayed state in memory) |<br>| qcow2 | v2/v3 standard and deflate-compressed clusters, 1–64-bit refcounts, COW, internal snapshots and read-only snapshot selection ( qcow2@&lt;name-or-id&gt;:), external data files, read-only backing-file chains, legacy internal AES encryption and embedded LUKS encryption (qcow2@key:&quot;&lt;key-spec&gt;&quot;:) |<br>| VMDK | Monolithic/hosted sparse v1, flat/split/VMFS descriptors, stream-optimized and SESPARSE extents (read-only), and differencing read/write |<br>| Partition tables / volumes | GPT, MBR (including extended/logical partitions), APM, BSD disklabel/disklabel64, Sun VTOC (SPARC VTOC_8 and x86/illumos VTOC_16), Linux LVM2 linear/striped/mirrored/RAID1/RAID5/RAID6/thin/snapshot LVs (thin/snapshot writable with allocation and COW), md RAID, and arbitrary slice |<br>The optional crypto feature (included in standard release packages) adds<br>sector encryption, authenticated encryption and threshold sharing:<br>buse ciphers<br># Prefer env:/file: key specs so keys do not appear in shell history or ps<br>export BUSE_KEY=&quot;hex:$(openssl rand -hex 64)&quot;<br>buse info &#x27;enc@aes-256-xts:env:BUSE_KEY:(file:disk.img)&#x27;<br># Authenticated per-sector encryption is just enc@ with an AEAD cipher<br>export AEAD_KEY=&quot;hex:$(openssl rand -hex 32)&quot;<br>buse init &#x27;enc@aes-256-gcm:env:AEAD_KEY:(file:disk.img)&#x27;   # initialize blank backing<br>buse info &#x27;enc@aes-256-gcm:env:AEAD_KEY:(file:disk.img)&#x27;   # aead@aes-256-gcm also works<br># Threshold shares: any 2 of 3 members reconstruct; `buse init` writes share headers<br>buse init &#x27;split@2:file:share1.img,file:share2.img,file:share3.img&#x27;<br>buse info &#x27;split@2:file:share1.img,file:share2.img,file:share3.img&#x27;<br># Native vault: self-contained header + Argon2id passphrase slot<br>buse init &#x27;vault@aes-256-gcm:pass:&quot;utf8:my passphrase&quot;:(file:vault.img)&#x27;<br>buse info &#x27;vault@aes-256-gcm:pass:&quot;utf8:my passphrase&quot;:(file:vault.img)&#x27;<br># Mixed/hybrid slots: 64-byte ML-KEM seed or 96-byte X25519+ML-KEM seed<br>buse init &#x27;vault@chacha20-poly1305:x25519-mlkem768:file:hybrid.seed:(file:pq.img)&#x27;<br>buse vault add-slot &#x27;vault@aes-256-gcm:pass:&quot;utf8:old&quot;:(file:vault.img)&#x27; mlkem768 file:mlkem.seed<br>buse vault remove-slot &#x27;vault@aes-256-gcm:pass:&quot;utf8:old&quot;:(file:vault.img)&#x27;<br># ML-DSA-65 header signature and threshold key shares<br>buse vault sign &#x27;vault@aes-256-gcm:pass:&quot;utf8:pw&quot;:(file:vault.img)&#x27; file:ml-dsa.seed<br>buse vault verify &#x27;vault@aes-256-gcm:pass:&quot;utf8:pw&quot;:(file:vault.img)&#x27; file:ml-dsa.seed<br>buse vault backup-header &#x27;vault@aes-256-gcm:pass:&quot;utf8:pw&quot;:(file:vault.img)&#x27; vault.hdr<br>buse vault restore-header file:vault.img vault.hdr<br>buse shares split &#x27;hex:&lt;key&gt;&#x27; --threshold 2 share1.key share2.key share3.key<br>buse info &#x27;enc@aes-256-gcm:&quot;shares@2:share1.key,share2.key&quot;:(file:disk.img)&#x27;<br>Key specs: hex:, base64: / b64:, env:, file:, utf8: / text:,<br>shares@&lt;t&gt;:&lt;path&gt;,&lt;path&gt;,... (threshold share reconstruction), or plain<br>hex/base64. AES-XTS and (X)ChaCha20 are the recommended raw ciphers;<br>aes-256-gcm and chacha20-poly1305 add integrity and bind each sector to<br>its offset, whether written as enc@aes-256-gcm (preferred) or<br>aead@aes-256-gcm. Run buse init &lt;backend&gt; once on a blank AEAD backing<br>store (or call Aead::initialize) to write authenticated zero sectors. See the<br>user guide for record/layout<br>details.<br>The crypto feature also unlocks existing encrypted volumes, including<br>partitions inside them:<br># LUKS1/LUKS2<br>export LUKS_KEY=&quot;my passphrase&quot;<br>buse info &#x27;luks:env:LUKS_KEY:(file:disk.img)&#x27;<br>buse parts &#x27;luks:env:LUKS_KEY:(file:disk.img)&#x27;<br># LUKS2 active re-encryption using different passphrases per active segment<br>buse info &#x27;luks:&quot;utf8:old&quot;+&quot;utf8:new&quot;:(file:disk.img)&#x27;<br># BitLocker (password/recovery, clear key, startup key or Elephant diffuser)<br>buse info &#x27;bitlocker:&quot;utf8:123456-...&quot;:(file:windows.img)&#x27;<br>buse info &#x27;bitlocker:hex:&lt;64-hex-char-startup-key&gt;:(file:windows.img)&#x27;<br># Apple CoreStorage / FileVault 2<br>buse info &#x27;filevault:&quot;utf8:my password&quot;:(file:mac.img)&#x27;<br># VeraCrypt standard/hidden/system/hidden-system volume (PBKDF2 or Argon2id, PIM, keyfiles, cascades)<br>buse info &#x27;veracrypt:env:VC_KEY:(file:volume.hc)&#x27;<br>buse info &#x27;veracrypt@pim=123;kdf=argon2:&quot;utf8:my password&quot;:(file:volume.hc)&#x27;<br>buse info &#x27;veracrypt@backup=backup:&quot;utf8:my password&quot;:(file:volume.hc)&#x27;<br>buse info &#x27;veracrypt@hidden=normal;protect=&quot;utf8:hidden password&quot;:&quot;utf8:outer password&quot;:(file:volume.hc)&#x27;<br>buse info &#x27;veracrypt@hidden=hidden;pim=1:&quot;utf8:system password&quot;:(file:system-disk.img)&#x27;<br>Linux md arrays can be assembled directly from their members:<br>buse info &#x27;md:file:disk1.img,file:disk2.img,file:disk3.img&#x27;<br>buse is also a library. Open the same backend specs from Rust with<br>buse::open, compose drivers over Arc&lt;dyn BlockDevice&gt;, or serve a device<br>in-process with NbdServer:<br>use buse::BlockDevice;<br>let dev = buse::open(&quot;raid1:file:a.img,file:b.img&quot;, true)?; // read-only<br>println!(&quot;{} bytes, block size {}&quot;, dev.size(), dev.block_size());<br>The default crate is dependency-free; enable crypto, iscsi and/or tls<br>for the optional layers. See Embedding buse in Rust,<br>examples/embed.rs, examples/nbd_serve.rs and the custom driver examples<br>(examples/byte_sequence.rs, examples/chaos.rs, examples/data_loss.rs,<br>examples/s3_block.rs) for the full guide.<br>The library and CLI are published on crates.io as<br>buse-rs (the Rust library target and<br>installed binary are both named buse):<br>cargo add buse-rs --features crypto,iscsi,tls<br>cargo install buse-rs --features crypto,iscsi,tls<br>Prebuilt packages are on the Releases page:<br>| Platform | Assets |<br>|---|---|<br>| Linux x64 / arm64 | buse-linux-amd64.tar.gz, buse-linux-arm64.tar.gz (static musl) |<br>| macOS Intel / Apple Silicon | buse-darwin-amd64.tar.gz, buse-darwin-arm64.tar.gz |<br>| Windows 10+ x64 | buse-windows-amd64.zip |<br>| FreeBSD amd64 / arm64 | buse-freebsd-amd64.tar.gz, buse-freebsd-arm64.tar.gz |<br>| NetBSD amd64 | buse-netbsd-amd64.tar.gz |<br>| illumos amd64 | buse-illumos-amd64.tar.gz |<br>| Solaris 11.4 amd64 | buse-solaris-amd64.tar.gz |<br>| Other / legacy | Experimental 386/armv7/Windows Arm64 builds, Windows Vista+ packages, and source builds for DragonFly BSD/OpenBSD |<br>| Checksums | checksums.txt |<br>Each archive contains the buse binary (or buse.exe), README.md, and<br>LICENSE.md. On Unix:<br>tar -xzf buse-darwin-arm64.tar.gz<br>./buse --help<br>Build from source:<br>cargo build --release                          # core (no external dependencies)<br>cargo build --release --features crypto        # adds encryption<br>cargo build --release --features crypto,iscsi,tls  # standard build (TLS NBD + Windows iSCSI attach)<br>cargo build --release --features crypto,iscsi      # without TLS NBD<br>./target/release/buse --help<br>Release packages are provided for Linux, macOS, Windows, FreeBSD (amd64/arm64),<br>NetBSD (amd64), illumos and Solaris 11.4 (amd64). DragonFly BSD and OpenBSD<br>build from source with the same Cargo commands (standard features fit too:<br>cargo build --release --locked --features crypto,iscsi,tls).<br>Convenience targets: make build, make test, make check, make docs, and<br>make fuzz-smoke. See docs/DEVELOP.md for the full workflow.<br>| Document | Contents |<br>|---|---|<br>| User guide | Quick start, command/option reference, backend grammar, recipes, platform setup, troubleshooting |<br>| CLI reference | Generated buse --help, buse features and buse ciphers output |<br>| Library API | Embedding buse in Rust: buse::open, BlockDevice, composing layers, NBD server/client, feature flags |<br>| Developing | Architecture, repository layout, supported capabilities and limits, tests, fuzzing, CI, release process, credits |<br>| Changelog | Release history |<br>buse is released under the MIT License.<br>Copyright (c) 2026 Karthik Kumar Viswanathan.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    &quot;Christmas on Mars&quot; (a science fiction short story)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    position_light
+  </div>
+
+  <div class="meta">
+    robertwiche.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://robertwiche.com/christmas-on-mars">Original article</a> · <a href="https://news.ycombinator.com/item?id=51039674">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">“We can’t have a Christmas tree,” said Henry.<br>“Of course we can,” I insisted.<br>“There isn’t a single tree on the whole planet.”<br>As if that were an argument.<br>“I am from Los Angeles,” I said. “No chance of white Christmas. And still, we have Christmas.”<br>“We have a lot of sand.”<br>“We don’t need green Christmas, either,” I said.<br>“You want to do red Christmas.”<br>“No reason not to have Christmas on the red planet.”<br>Then I told him my idea.<br>He knocked twice on my space helmet to make clear he took the idea as the outburst of a nutcase, but then we walked over to the crash site of Ship 9 and the small cemetery.<br>Henry peered up at the wreck, which looked stripped down after we took everything we could use:<br>“You may have a point.”<br>So I knocked twice on his space helmet, not because I thought he was crazy. I just thought he was slow sometimes.<br>We worked on it for two days.<br>Then we had the upper spine of the ship out and even several branching metal bars. Five days to Christmas we put the spine up, and if you were desperate for Christmas you could indeed take it for a Christmas tree.<br>We were indeed.<br>Lance, George, and Rigor, Henry and I, all the survivors of ships 7 and 8, worked together. If we couldn’t see Earth again, we had, in a way, prepared for that. No reason not to have a proper Christmas night.<br>We raised the tree between the wrecks of ship 7 and ship 8.<br>“We are some miserable astronauts,” said Henry.<br>“No way,” I said. “We are pioneers.”<br>“He’s right,” said Lance. “Henry, you are depressive today. Pioneers can make any mistake. That’s because we are pioneers.”<br>“Even mess up the landing?”<br>“It’s Christmas time,” said George.<br>He was usually silent. Very silent. Mars silent.<br>When he spoke, everybody listened.<br>“We don’t have any flowers for the graves,” said Henry. “But we need that Christmas tree to be a bit more Christmas-like.”<br>So we put together a few of the position lamps we got out of the ship 9 wreck, and cleared it up.<br>“Tinsel,” said Lance.<br>“Leave me alone with Hollywood,” moaned Henry. “Nobody sent us a supply ship, but they had the money to make three movies about us dying here. And they made money with it. And still no supply ship.”<br>“We’ll die anyway,” said George. “Why supply us?”<br>“That’s cynical,” I said.<br>“So there is a secret ray on Mars that makes you immortal?”<br>We had individual habitats each. As only the five of us had survived from the three crashed ships, we had plenty of material. Otherwise we’d likely have killed each other already. Humans cannot stand crowding. It renders them crazy.<br>My habitat was all the way out, near the bow of ship 7, which gave good cover in those nasty Mars sandstorms. How could sand get through the seals into my spacesuit? Or the airlock of my habitat. And always aiming for my underwear, where it seemed to want to collect.<br>“We can do tinsel,” said Lance. “We can cut up some of the insulation of the crew quarters of ship 9. It’s messed up anyway.”<br>So we had position lamps that shone like candles and the silver rain of tinsel of the crew section of ship 9 which had had no survivors.<br>I walked out into the desert with Henry.<br>“Three hours,” I said. “At sundown.”<br>“Why do you think we all crashed?” Henry said.<br>“I don’t think aliens had anything to do with it.”<br>“Everything worked perfectly with ships 1 to 6. As soon as we showed up…”<br>“Too bad we can’t find a single one of these ships that worked so well. Maybe they didn’t even exist.”<br>Henry looked at me with regret:<br>“The aliens ate our ships? Again? I thought we had talked this over.”<br>“I know,” I said. “I am stubborn. My father said it, my wife said it, and now that I am on Mars and can’t get back I even believe it.”<br>“I think you have a point.”<br>“There are no aliens here,” I said. “There are no aliens, period. We are alone in the universe. And we have to die alone.”<br>“You disappoint me,” said Henry. “You are getting soft. And that terrible melodramatic tilt you need to get rid of.”<br>With a friend like Henry, Mars was a good place to be.<br>Later we sat around the Christmas tree, lit like a ship that had not crashed. We sang “Silent Night, Holy Night.”<br>It sounded a bit hollow. I turned down the suggestion to take off the helmets for a few seconds and just sing “Holy Night.” Taking off the helmet on Mars was one of those games. Who could leave it off the longest. Joss had been the champ. We buried him two days ago.<br>So we sang “Silent Night, Holy Night” over the radio.<br>We sang it on Mars under a sky full of stars with the spacesuit heating making us feel warm.<br>We had all survived Christmas and felt incredibly lifted.<br>A light shone high in the sky.<br>It moved across the sky at a regular speed. Then it moved faster.<br>Henry looked at me.<br>“I am changing my opinion too often,” I said. “But it’s worth it.”<br>Henry looked at the moving light and said:<br>“The Star of Bethlehem.”</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Show HN: Tracking HN sentiment on AI labs and their models
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    475 points ·
+    222 comments ·
+    hubraumhugo
+  </div>
+
+  <div class="meta">
+    adriankrebs.ch
+  </div>
+
+  <div class="meta ranks">
+    Show HN #3 · Best #24 · Top #29
+  </div>
+
+  <div class="links">
+    <a href="https://www.adriankrebs.ch/hn-lab-sentiment/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51026332">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Share of the comments naming a lab that praise or criticize the company. The net score is positive minus negative.<br>OpenAI, Anthropic, Google<br>Discussion volume<br>Tabular data<br>| Month (net) | OpenAI | Anthropic |  | DeepSeek | Qwen | Kimi, GLM, MiniMax | Meta | xAI | Mistral |<br>|---|---|---|---|---|---|---|---|---|---|<br>| 2022-11 | — | — | — | — | — | — | — | — | — |<br>| 2022-12 | — | — | — | — | — | — | — | — | — |<br>| 2023-01 | -8 | — | — | — | — | — | — | — | — |<br>| 2023-02 | -9 | — | -26 | — | — | — | — | — | — |<br>| 2023-03 | -13 | — | -17 | — | — | — | — | — | — |<br>| 2023-04 | -10 | — | -25 | — | — | — | -6 | — | — |<br>| 2023-05 | -15 | — | -20 | — | — | — | -4 | — | — |<br>| 2023-06 | -12 | -7 | -16 | — | — | — | -3 | — | — |<br>| 2023-07 | -18 | -5 | -9 | — | — | — | -6 | — | — |<br>| 2023-08 | -13 | -5 | -10 | — | — | — | -3 | — | — |<br>| 2023-09 | -12 | -4 | -11 | — | — | — | -1 | — | — |<br>| 2023-10 | -12 | -1 | -14 | — | — | — | -6 | — | — |<br>| 2023-11 | -33 | -5 | -13 | — | — | — | -2 | — | — |<br>| 2023-12 | -17 | -6 | -17 | — | — | — | -1 | — | 3 |<br>| 2024-01 | -18 | -8 | -19 | — | — | — | -3 | — | 2 |<br>| 2024-02 | -13 | -6 | -24 | — | — | — | -2 | — | -5 |<br>| 2024-03 | -23 | -4 | -22 | — | — | — | -4 | -10 | -1 |<br>| 2024-04 | -14 | -8 | -11 | — | — | — | -4 | -8 | -1 |<br>| 2024-05 | -31 | -6 | -18 | — | — | — | -2 | -5 | -1 |<br>| 2024-06 | -18 | -4 | -11 | — | — | — | -6 | -5 | -1 |<br>| 2024-07 | -14 | -6 | -17 | — | — | — | -10 | -6 | -2 |<br>| 2024-08 | -14 | -3 | -18 | — | — | — | -5 | -9 | -5 |<br>| 2024-09 | -26 | -6 | -7 | — | — | — | -9 | -9 | -4 |<br>| 2024-10 | -14 | -2 | -5 | — | — | — | -6 | -7 | -6 |<br>| 2024-11 | -13 | -5 | -9 | — | — | — | -3 | -7 | — |<br>| 2024-12 | -17 | -4 | -6 | — | — | — | -1 | -6 | — |<br>| 2025-01 | -26 | -7 | -14 | -1 | — | — | -12 | -7 | — |<br>| 2025-02 | -20 | -8 | -8 | 0 | — | — | -9 | -19 | — |<br>| 2025-03 | -17 | -5 | -9 | 3 | — | — | -5 | -17 | — |<br>| 2025-04 | -17 | -5 | -6 | -1 | — | — | -15 | -9 | — |<br>| 2025-05 | -19 | -8 | -7 | 1 | — | — | -11 | -25 | — |<br>| 2025-06 | -17 | -7 | -11 | -5 | — | — | -18 | -13 | -3 |<br>| 2025-07 | -16 | -8 | -7 | -2 | — | — | -18 | -28 | -3 |<br>| 2025-08 | -19 | -10 | -7 | 1 | — | — | -16 | -15 | -1 |<br>| 2025-09 | -17 | -10 | -10 | 0 | — | — | -10 | -16 | 3 |<br>| 2025-10 | -23 | -7 | -7 | 3 | — | — | -18 | -15 | 2 |<br>| 2025-11 | -25 | -9 | -10 | 2 | — | — | -20 | -15 | 2 |<br>| 2025-12 | -22 | -5 | -8 | -1 | — | — | -11 | -17 | 1 |<br>| 2026-01 | -21 | -10 | -6 | -4 | — | 2 | -8 | -34 | -2 |<br>| 2026-02 | -27 | -9 | -11 | 1 | — | 3 | -12 | -28 | 1 |<br>| 2026-03 | -26 | -7 | -7 | 2 | — | -1 | -16 | -26 | 4 |<br>| 2026-04 | -29 | -20 | -7 | 4 | -2 | -1 | -11 | -29 | 0 |<br>| 2026-05 | -24 | -16 | -16 | 6 | 0 | 1 | -16 | -29 | -6 |<br>| 2026-06 | -28 | -22 | -10 | 6 | -1 | -2 | -16 | -32 | -3 |<br>| 2026-07 | -32 | -22 | -11 | 5 | -3 | -7 | -18 | -28 | 1 |<br>| 2026-08 | -27 | -17 | -13 | 0 | -2 | -4 | -12 | -23 | -4 |<br>| 2026-09 | -40 | -22 | -11 | -1 | -2 | -7 | -16 | -16 | -11 |<br>| 2026-10 | -31 | -20 | -16 | 2 | -3 | -8 | -19 | -13 | -6 |<br>| 2026-11 | -29 | -23 | -17 | 2 | -2 | -7 | -9 | -18 | -6 |<br>| 2026-12 | -34 | -34 | -14 | 4 | -2 | -6 | -9 | -16 | 0 |<br>How good people say each model is, not what they think of the company behind it. That&#x27;s why most models score positive even though most labs score negative. Net is the positive share minus the negative share, and it can still change during a model&#x27;s first 45 days. Ratings are comments that say how good the model is, so there are fewer of them than mentions. Models need 40 to get a score.<br>Filters<br>| Model | NegativeNeg.PositivePos. |  |  |  |  |  |  |<br>|---|---|---|---|---|---|---|---|<br>| Kimi K3.2 Flash |  | Few ratings | 4 | 2026-12-22 | — | $0.3 | $1.2 |<br>| Search HN comments about Kimi K3.2 Flash ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 5.6 | 48%40% | −8 | 177 | 2026-12-21 | −63 | $4 | $20 |<br>| Search HN comments about Opus 5.6 ↗ |  |  |  |  |  |  |  |<br>| Claude Sonnet 5.6 |  | Few ratings | 18 | 2026-12-21 | — | $2 | $10 |<br>| Search HN comments about Sonnet 5.6 ↗ |  |  |  |  |  |  |  |<br>| Gemini Helium | 13%79% | +66 | 47 | 2026-12-18 | +24 | $1.5 | $7.5 |<br>| Search HN comments about Gemini Helium ↗ |  |  |  |  |  |  |  |<br>| Meta Muse Glimmer 1.5Open | 12%68% | +56 | 59 | 2026-12-18 | −12 | $0.3 | $1.2 |<br>| Search HN comments about Muse Glimmer 1.5 ↗ |  |  |  |  |  |  |  |<br>| Mistral 5Open | 12%77% | +65 | 95 | 2026-12-17 | — | $0.105–0.21 | $0.3–0.6 |<br>| Search HN comments about Mistral 5 ↗ |  |  |  |  |  |  |  |<br>| DeepSeek V4.1 Flash 1214Open | 8%80% | +73 | 171 | 2026-12-14 | +21 | $0.15–0.3 | $0.6–1.2 |<br>| Search HN comments about DeepSeek V4.1 Flash 1214 ↗ |  |  |  |  |  |  |  |<br>| GPT-6.3 Astra | 21%67% | +46 | 393 | 2026-12-11 | +49 | $8 | $40 |<br>| Search HN comments about GPT-6.3 Astra ↗ |  |  |  |  |  |  |  |<br>| Meta Muse Ember 1.1 |  | Few ratings | 30 | 2026-12-08 | — | $0.07 | $0.35 |<br>| Search HN comments about Muse Ember 1.1 ↗ |  |  |  |  |  |  |  |<br>| MiniMax M4Open |  | Few ratings | 36 | 2026-12-03 | — | $0.8 | $3.1 |<br>| Search HN comments about MiniMax M4 ↗ |  |  |  |  |  |  |  |<br>| Amazon ErgoOpen | 28%53% | +25 | 40 | 2026-12-01 | — | $1 | $3 |<br>| Search HN comments about Ergo ↗ |  |  |  |  |  |  |  |<br>| GLM-5.4Open |  | Few ratings | 32 | 2026-11-23 | — | $1.4 | $4.4 |<br>| Search HN comments about GLM-5.4 ↗ |  |  |  |  |  |  |  |<br>| Gemini 4 Neon | 11%78% | +66 | 556 | 2026-11-18 | — | $3 | $15 |<br>| Search HN comments about Gemini 4 Neon ↗ |  |  |  |  |  |  |  |<br>| GPT-6.2 | 42%39% | −3 | 218 | 2026-11-17 | −37 | $2–8 | $10–40 |<br>| Search HN comments about GPT-6.2 ↗ |  |  |  |  |  |  |  |<br>| Qwen4Open | 17%70% | +52 | 442 | 2026-11-16 | — | — | — |<br>| Search HN comments about Qwen4 ↗ |  |  |  |  |  |  |  |<br>| Gemini 4 Hydrogen | 19%61% | +42 | 126 | 2026-11-12 | +14 | $1.5 | $7.5 |<br>| Search HN comments about Gemini 4 Hydrogen ↗ |  |  |  |  |  |  |  |<br>| Claude Mythos 5.2 | 24%46% | +22 | 123 | 2026-11-09 | — | — | — |<br>| Search HN comments about Mythos 5.2 ↗ |  |  |  |  |  |  |  |<br>| Claude Fable 5.2 | 41%43% | +2 | 1,082 | 2026-11-09 | −7 | $8 | $40 |<br>| Search HN comments about Fable 5.2 ↗ |  |  |  |  |  |  |  |<br>| Kimi K3.1 ProOpen | 27%55% | +28 | 89 | 2026-11-04 | — | $2 | $10 |<br>| Search HN comments about Kimi K3.1 Pro ↗ |  |  |  |  |  |  |  |<br>| Gemini 4 Carbon | 31%55% | +24 | 202 | 2026-10-28 | — | $2 | $10 |<br>| Search HN comments about Gemini 4 Carbon ↗ |  |  |  |  |  |  |  |<br>| Claude Haiku 5.5 | 17%65% | +48 | 79 | 2026-10-07 | — | $0.1 | $0.5 |<br>| Search HN comments about Haiku 5.5 ↗ |  |  |  |  |  |  |  |<br>| Gemini 4 Argon | 31%55% | +24 | 287 | 2026-09-30 | −5 | $2 | $10 |<br>| Search HN comments about Gemini 4 Argon ↗ |  |  |  |  |  |  |  |<br>| GPT-6.1 Sol | 27%61% | +34 | 223 | 2026-09-29 | +55 | $2 | $10 |<br>| Search HN comments about GPT-6.1 Sol ↗ |  |  |  |  |  |  |  |<br>| Claude Sonnet 5.5 | 22%59% | +37 | 137 | 2026-09-28 | +50 | $2 | $10 |<br>| Search HN comments about Sonnet 5.5 ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 5.5 | 18%72% | +55 | 1,408 | 2026-09-22 | +81 | $4 | $20 |<br>| Search HN comments about Opus 5.5 ↗ |  |  |  |  |  |  |  |<br>| GPT-6 Luna | 28%54% | +26 | 267 | 2026-09-22 | −25 | $0.1 | $0.5 |<br>| Search HN comments about GPT-6 Luna ↗ |  |  |  |  |  |  |  |<br>| GPT-6 Sol | 51%30% | −21 | 92 | 2026-09-22 | −56 | $2 | $10 |<br>| Search HN comments about GPT-6 Sol ↗ |  |  |  |  |  |  |  |<br>| DeepSeek V4.1 FlashOpen | 17%69% | +52 | 164 | 2026-09-10 | −4 | $0.051 | $0.567 |<br>| Search HN comments about DeepSeek V4.1 Flash ↗ |  |  |  |  |  |  |  |<br>| GPT-6 Astra | 29%56% | +26 | 788 | 2026-09-03 | — | $10 | $50 |<br>| Search HN comments about GPT-6 Astra ↗ |  |  |  |  |  |  |  |<br>| Meta Muse Spark 1.3 | 17%60% | +44 | 78 | 2026-09-02 | — | $1.25 | $4.25 |<br>| Search HN comments about Muse Spark 1.3 ↗ |  |  |  |  |  |  |  |<br>| Gemini 3.8 Flash | 29%57% | +28 | 120 | 2026-09-02 | +7 | $0.825 | $4.125 |<br>| Search HN comments about Gemini 3.8 Flash ↗ |  |  |  |  |  |  |  |<br>| Claude Fable 5.1 | 37%46% | +9 | 841 | 2026-09-01 | — | $10 | $50 |<br>| Search HN comments about Fable 5.1 ↗ |  |  |  |  |  |  |  |<br>| Claude Mythos 5.1 | 31%35% | +4 | 94 | 2026-09-01 | −19 | — | — |<br>| Search HN comments about Mythos 5.1 ↗ |  |  |  |  |  |  |  |<br>| GLM-5.3Open | 13%72% | +59 | 363 | 2026-08-14 | +8 | $1.4 | $4.4 |<br>| Search HN comments about GLM-5.3 ↗ |  |  |  |  |  |  |  |<br>| Gemini 3.7 Flash | 31%55% | +24 | 55 | 2026-08-13 | — | — | — |<br>| Search HN comments about Gemini 3.7 Flash ↗ |  |  |  |  |  |  |  |<br>| Grok 4.6 | 19%68% | +49 | 98 | 2026-08-12 | −4 | $2 | $6 |<br>| Search HN comments about Grok 4.6 ↗ |  |  |  |  |  |  |  |<br>| Meta Muse GlimmerOpen | 10%78% | +68 | 60 | 2026-08-10 | — | $0.3 | $1.2 |<br>| Search HN comments about Muse Glimmer ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 5 | 56%30% | −26 | 888 | 2026-07-24 | −40 | $5 | $25 |<br>| Search HN comments about Opus 5 ↗ |  |  |  |  |  |  |  |<br>| Qwen 3.8Open | 21%62% | +41 | 347 | 2026-07-19 | −16 | $2 | $6 |<br>| Search HN comments about Qwen 3.8 ↗ |  |  |  |  |  |  |  |<br>| Kimi K3Open | 19%68% | +49 | 398 | 2026-07-16 | −24 | $3 | $15 |<br>| Search HN comments about Kimi K3 ↗ |  |  |  |  |  |  |  |<br>| GPT-5.6 Luna | 20%71% | +51 | 207 | 2026-07-09 | — | $0.2 | $1.2 |<br>| Search HN comments about GPT-5.6 Luna ↗ |  |  |  |  |  |  |  |<br>| GPT-5.6 Terra | 41%43% | +3 | 81 | 2026-07-09 | — | $2 | $12 |<br>| Search HN comments about GPT-5.6 Terra ↗ |  |  |  |  |  |  |  |<br>| Grok 4.5 | 15%68% | +53 | 108 | 2026-07-08 | +31 | $2 | $6 |<br>| Search HN comments about Grok 4.5 ↗ |  |  |  |  |  |  |  |<br>| Claude Sonnet 5 | 50%37% | −13 | 172 | 2026-06-30 | −42 | $2 | $10 |<br>| Search HN comments about Sonnet 5 ↗ |  |  |  |  |  |  |  |<br>| GPT-5.6 Sol | 24%59% | +35 | 392 | 2026-06-26 | −12 | $4 | $20 |<br>| Search HN comments about GPT-5.6 Sol ↗ |  |  |  |  |  |  |  |<br>| GLM-5.2Open | 18%69% | +51 | 546 | 2026-06-22 | −20 | $1.4 | $4.4 |<br>| Search HN comments about GLM-5.2 ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 4.8 | 36%50% | +14 | 717 | 2026-05-28 | +25 | $5 | $25 |<br>| Search HN comments about Opus 4.8 ↗ |  |  |  |  |  |  |  |<br>| Gemini 3.5 Flash | 30%51% | +21 | 77 | 2026-05-19 | −37 | $1.5 | $9 |<br>| Search HN comments about Gemini 3.5 Flash ↗ |  |  |  |  |  |  |  |<br>| Qwen3.7Open | 8%74% | +66 | 50 | 2026-05-18 | — | — | — |<br>| Search HN comments about Qwen3.7 ↗ |  |  |  |  |  |  |  |<br>| DeepSeek V4Open | 15%71% | +56 | 338 | 2026-04-24 | +21 | $0.79 | $1.57 |<br>| Search HN comments about DeepSeek V4 ↗ |  |  |  |  |  |  |  |<br>| GPT-5.5 | 19%66% | +47 | 440 | 2026-04-23 | +9 | $5 | $30 |<br>| Search HN comments about GPT-5.5 ↗ |  |  |  |  |  |  |  |<br>| Kimi K2.6Open | 7%80% | +73 | 95 | 2026-04-20 | +15 | $0.65 | $3.41 |<br>| Search HN comments about Kimi K2.6 ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 4.7 | 48%37% | −11 | 617 | 2026-04-16 | −37 | $5 | $25 |<br>| Search HN comments about Opus 4.7 ↗ |  |  |  |  |  |  |  |<br>| GLM-5.1Open | 11%82% | +71 | 178 | 2026-04-07 | +18 | $1.4 | $4.4 |<br>| Search HN comments about GLM-5.1 ↗ |  |  |  |  |  |  |  |<br>| Claude Mythos Preview | 25%48% | +23 | 583 | 2026-04-07 | — | — | — |<br>| Search HN comments about Mythos Preview ↗ |  |  |  |  |  |  |  |<br>| Qwen3.6Open | 15%71% | +57 | 318 | 2026-04-02 | +8 | $0.325 | $1.95 |<br>| Search HN comments about Qwen3.6 ↗ |  |  |  |  |  |  |  |<br>| Gemma 4Open | 23%62% | +39 | 397 | 2026-04-02 | +8 | — | — |<br>| Search HN comments about Gemma 4 ↗ |  |  |  |  |  |  |  |<br>| GPT-5.4 | 24%62% | +38 | 311 | 2026-03-05 | −15 | $2.5 | $15 |<br>| Search HN comments about GPT-5.4 ↗ |  |  |  |  |  |  |  |<br>| Gemini 3.1 Pro | 31%60% | +29 | 70 | 2026-02-19 | −3 | $2 | $12 |<br>| Search HN comments about Gemini 3.1 Pro ↗ |  |  |  |  |  |  |  |<br>| Claude Sonnet 4.6 | 28%58% | +29 | 116 | 2026-02-17 | +6 | $3 | $15 |<br>| Search HN comments about Sonnet 4.6 ↗ |  |  |  |  |  |  |  |<br>| Qwen3.5Open | 17%66% | +49 | 271 | 2026-02-16 | −3 | $0.26 | $1.56 |<br>| Search HN comments about Qwen3.5 ↗ |  |  |  |  |  |  |  |<br>| GLM-5Open | 20%73% | +53 | 96 | 2026-02-11 | −1 | $1 | $3.2 |<br>| Search HN comments about GLM-5 ↗ |  |  |  |  |  |  |  |<br>| GPT-5.3 Codex | 18%71% | +53 | 99 | 2026-02-05 | +7 | $1.75 | $14 |<br>| Search HN comments about GPT-5.3 Codex ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 4.6 | 30%56% | +26 | 692 | 2026-02-05 | −29 | $5 | $25 |<br>| Search HN comments about Opus 4.6 ↗ |  |  |  |  |  |  |  |<br>| Kimi K2.5Open | 16%74% | +58 | 107 | 2026-01-27 | −4 | $0.6 | $3 |<br>| Search HN comments about Kimi K2.5 ↗ |  |  |  |  |  |  |  |<br>| GLM-4.7Open | 17%71% | +54 | 115 | 2025-12-22 | −25 | $0.4 | $1.75 |<br>| Search HN comments about GLM-4.7 ↗ |  |  |  |  |  |  |  |<br>| Gemini 3 Flash | 16%73% | +58 | 71 | 2025-12-17 | — | $0.5 | $3 |<br>| Search HN comments about Gemini 3 Flash ↗ |  |  |  |  |  |  |  |<br>| GPT-5.2 | 22%68% | +46 | 254 | 2025-12-11 | +39 | $1.75 | $14 |<br>| Search HN comments about GPT-5.2 ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 4.5 | 16%71% | +55 | 520 | 2025-11-24 | +38 | $5 | $25 |<br>| Search HN comments about Opus 4.5 ↗ |  |  |  |  |  |  |  |<br>| Gemini 3 | 28%60% | +32 | 504 | 2025-11-18 | −19 | $2 | $12 |<br>| Search HN comments about Gemini 3 ↗ |  |  |  |  |  |  |  |<br>| GPT-5.1 | 38%45% | +7 | 162 | 2025-11-12 | +9 | $1.25 | $10 |<br>| Search HN comments about GPT-5.1 ↗ |  |  |  |  |  |  |  |<br>| Claude Sonnet 4.5 | 33%56% | +23 | 219 | 2025-09-29 | −12 | $3 | $15 |<br>| Search HN comments about Sonnet 4.5 ↗ |  |  |  |  |  |  |  |<br>| GPT-5 | 43%41% | −2 | 1,191 | 2025-08-07 | −27 | $1.25 | $10 |<br>| Search HN comments about GPT-5 ↗ |  |  |  |  |  |  |  |<br>| OpenAI gpt-ossOpen | 30%55% | +25 | 181 | 2025-08-05 | — | — | — |<br>| Search HN comments about gpt-oss ↗ |  |  |  |  |  |  |  |<br>| Claude Opus 4.1 | 33%50% | +17 | 95 | 2025-08-05 | −18 | $15 | $75 |<br>| Search HN comments about Opus 4.1 ↗ |  |  |  |  |  |  |  |<br>| GLM-4.5Open | 6%85% | +79 | 82 | 2025-07-28 | — | $0.6 | $2.2 |<br>| Search HN comments about GLM-4.5 ↗ |  |  |  |  |  |  |  |<br>| Kimi K2Open | 11%73% | +62 | 71 | 2025-07-11 | — | $0.6 | $2.5 |<br>| Search HN comments about Kimi K2 ↗ |  |  |  |  |  |  |  |<br>| Grok 4 | 31%53% | +22 | 95 | 2025-07-10 | −16 | $3 | $15 |<br>| Search HN comments about Grok 4 ↗ |  |  |  |  |  |  |  |<br>| Claude 4 | 26%61% | +35 | 336 | 2025-05-22 | +14 | $3–15 | $15–75 |<br>| Search HN comments about Claude 4 ↗ |  |  |  |  |  |  |  |<br>| Qwen3Open | 20%72% | +52 | 121 | 2025-04-28 | — | — | — |<br>| Search HN comments about Qwen3 ↗ |  |  |  |  |  |  |  |<br>| OpenAI o3 | 32%57% | +25 | 209 | 2025-04-16 | — | $10 | $40 |<br>| Search HN comments about o3 ↗ |  |  |  |  |  |  |  |<br>| GPT-4.1 | 28%57% | +29 | 83 | 2025-04-14 | — | $2 | $8 |<br>| Search HN comments about GPT-4.1 ↗ |  |  |  |  |  |  |  |<br>| Meta Llama 4Open | 53%31% | −22 | 72 | 2025-04-05 | — | — | — |<br>| Search HN comments about Llama 4 ↗ |  |  |  |  |  |  |  |<br>| Gemini 2.5 Pro | 20%71% | +51 | 349 | 2025-03-25 | +4 | $1.25 | $10 |<br>| Search HN comments about Gemini 2.5 Pro ↗ |  |  |  |  |  |  |  |<br>| Gemma 3Open | 24%55% | +31 | 105 | 2025-03-12 | — | — | — |<br>| Search HN comments about Gemma 3 ↗ |  |  |  |  |  |  |  |<br>| QwQ-32BOpen | 21%55% | +34 | 47 | 2025-03-05 | — | — | — |<br>| Search HN comments about QwQ-32B ↗ |  |  |  |  |  |  |  |<br>| GPT-4.5 | 49%37% | −12 | 148 | 2025-02-27 | — | $75 | $150 |<br>| Search HN comments about GPT-4.5 ↗ |  |  |  |  |  |  |  |<br>| Claude 3.7 Sonnet | 35%55% | +21 | 332 | 2025-02-24 | — | $3 | $15 |<br>| Search HN comments about Claude 3.7 Sonnet ↗ |  |  |  |  |  |  |  |<br>| Grok 3 | 23%60% | +38 | 88 | 2025-02-18 | — | $3 | $15 |<br>| Search HN comments about Grok 3 ↗ |  |  |  |  |  |  |  |<br>| Gemini 2.0 | 18%64% | +47 | 90 | 2025-02-05 | — | — | — |<br>| Search HN comments about Gemini 2.0 ↗ |  |  |  |  |  |  |  |<br>| OpenAI o3-mini | 32%52% | +20 | 233 | 2025-01-31 | — | $1.1 | $4.4 |<br>| Search HN comments about o3-mini ↗ |  |  |  |  |  |  |  |<br>| DeepSeek R1Open | 23%58% | +35 | 525 | 2025-01-20 | — | $0.55 | $2.19 |<br>| Search HN comments about DeepSeek R1 ↗ |  |  |  |  |  |  |  |<br>21,361 comments rated models. Larger dots mean more ratings. Hollow dots mark early scores and dashed lines show lab averages.<br>Tabular data<br>| Model | Release | Ratings | Negative (%) | Positive (%) | Net (pp) | Change (pp) | Input ($/M) | Output ($/M) |<br>|---|---|---|---|---|---|---|---|---|<br>| Claude Opus 5.6 | 2026-12-21 | 177 | 48 | 40 | -8 | -63 | $4 | $20 |<br>| Gemini Helium | 2026-12-18 | 47 | 13 | 79 | 66 | 24 | $1.5 | $7.5 |<br>| Meta Muse Glimmer 1.5 | 2026-12-18 | 59 | 12 | 68 | 56 | -12 | $0.3 | $1.2 |<br>| Mistral 5 | 2026-12-17 | 95 | 12 | 77 | 65 | — | $0.105–0.21 | $0.3–0.6 |<br>| DeepSeek V4.1 Flash 1214 | 2026-12-14 | 171 | 8 | 80 | 73 | 21 | $0.15–0.3 | $0.6–1.2 |<br>| GPT-6.3 Astra | 2026-12-11 | 393 | 21 | 67 | 46 | 49 | $8 | $40 |<br>| Amazon Ergo | 2026-12-01 | 40 | 28 | 53 | 25 | — | $1 | $3 |<br>| Gemini 4 Neon | 2026-11-18 | 556 | 11 | 78 | 66 | — | $3 | $15 |<br>| GPT-6.2 | 2026-11-17 | 218 | 42 | 39 | -3 | -37 | $2–8 | $10–40 |<br>| Qwen4 | 2026-11-16 | 442 | 17 | 70 | 52 | — | — | — |<br>| Gemini 4 Hydrogen | 2026-11-12 | 126 | 19 | 61 | 42 | 14 | $1.5 | $7.5 |<br>| Claude Mythos 5.2 | 2026-11-09 | 123 | 24 | 46 | 22 | — | — | — |<br>| Claude Fable 5.2 | 2026-11-09 | 1082 | 41 | 43 | 2 | -7 | $8 | $40 |<br>| Kimi K3.1 Pro | 2026-11-04 | 89 | 27 | 55 | 28 | — | $2 | $10 |<br>| Gemini 4 Carbon | 2026-10-28 | 202 | 31 | 55 | 24 | — | $2 | $10 |<br>| Claude Haiku 5.5 | 2026-10-07 | 79 | 17 | 65 | 48 | — | $0.1 | $0.5 |<br>| Gemini 4 Argon | 2026-09-30 | 287 | 31 | 55 | 24 | -5 | $2 | $10 |<br>| GPT-6.1 Sol | 2026-09-29 | 223 | 27 | 61 | 34 | 55 | $2 | $10 |<br>| Claude Sonnet 5.5 | 2026-09-28 | 137 | 22 | 59 | 37 | 50 | $2 | $10 |<br>| Claude Opus 5.5 | 2026-09-22 | 1408 | 18 | 72 | 55 | 81 | $4 | $20 |<br>| GPT-6 Luna | 2026-09-22 | 267 | 28 | 54 | 26 | -25 | $0.1 | $0.5 |<br>| GPT-6 Sol | 2026-09-22 | 92 | 51 | 30 | -21 | -56 | $2 | $10 |<br>| DeepSeek V4.1 Flash | 2026-09-10 | 164 | 17 | 69 | 52 | -4 | $0.051 | $0.567 |<br>| GPT-6 Astra | 2026-09-03 | 788 | 29 | 56 | 26 | — | $10 | $50 |<br>| Meta Muse Spark 1.3 | 2026-09-02 | 78 | 17 | 60 | 44 | — | $1.25 | $4.25 |<br>| Gemini 3.8 Flash | 2026-09-02 | 120 | 29 | 57 | 28 | 7 | $0.825 | $4.125 |<br>| Claude Fable 5.1 | 2026-09-01 | 841 | 37 | 46 | 9 | — | $10 | $50 |<br>| Claude Mythos 5.1 | 2026-09-01 | 94 | 31 | 35 | 4 | -19 | — | — |<br>| GLM-5.3 | 2026-08-14 | 363 | 13 | 72 | 59 | 8 | $1.4 | $4.4 |<br>| Gemini 3.7 Flash | 2026-08-13 | 55 | 31 | 55 | 24 | — | — | — |<br>| Grok 4.6 | 2026-08-12 | 98 | 19 | 68 | 49 | -4 | $2 | $6 |<br>| Meta Muse Glimmer | 2026-08-10 | 60 | 10 | 78 | 68 | — | $0.3 | $1.2 |<br>| Claude Opus 5 | 2026-07-24 | 888 | 56 | 30 | -26 | -40 | $5 | $25 |<br>| Qwen 3.8 | 2026-07-19 | 347 | 21 | 62 | 41 | -16 | $2 | $6 |<br>| Kimi K3 | 2026-07-16 | 398 | 19 | 68 | 49 | -24 | $3 | $15 |<br>| GPT-5.6 Luna | 2026-07-09 | 207 | 20 | 71 | 51 | — | $0.2 | $1.2 |<br>| GPT-5.6 Terra | 2026-07-09 | 81 | 41 | 43 | 3 | — | $2 | $12 |<br>| Grok 4.5 | 2026-07-08 | 108 | 15 | 68 | 53 | 31 | $2 | $6 |<br>| Claude Sonnet 5 | 2026-06-30 | 172 | 50 | 37 | -13 | -42 | $2 | $10 |<br>| GPT-5.6 Sol | 2026-06-26 | 392 | 24 | 59 | 35 | -12 | $4 | $20 |<br>| GLM-5.2 | 2026-06-22 | 546 | 18 | 69 | 51 | -20 | $1.4 | $4.4 |<br>| Claude Opus 4.8 | 2026-05-28 | 717 | 36 | 50 | 14 | 25 | $5 | $25 |<br>| Gemini 3.5 Flash | 2026-05-19 | 77 | 30 | 51 | 21 | -37 | $1.5 | $9 |<br>| Qwen3.7 | 2026-05-18 | 50 | 8 | 74 | 66 | — | — | — |<br>| DeepSeek V4 | 2026-04-24 | 338 | 15 | 71 | 56 | 21 | $0.79 | $1.57 |<br>| GPT-5.5 | 2026-04-23 | 440 | 19 | 66 | 47 | 9 | $5 | $30 |<br>| Kimi K2.6 | 2026-04-20 | 95 | 7 | 80 | 73 | 15 | $0.65 | $3.41 |<br>| Claude Opus 4.7 | 2026-04-16 | 617 | 48 | 37 | -11 | -37 | $5 | $25 |<br>| GLM-5.1 | 2026-04-07 | 178 | 11 | 82 | 71 | 18 | $1.4 | $4.4 |<br>| Claude Mythos Preview | 2026-04-07 | 583 | 25 | 48 | 23 | — | — | — |<br>| Qwen3.6 | 2026-04-02 | 318 | 15 | 71 | 57 | 8 | $0.325 | $1.95 |<br>| Gemma 4 | 2026-04-02 | 397 | 23 | 62 | 39 | 8 | — | — |<br>| GPT-5.4 | 2026-03-05 | 311 | 24 | 62 | 38 | -15 | $2.5 | $15 |<br>| Gemini 3.1 Pro | 2026-02-19 | 70 | 31 | 60 | 29 | -3 | $2 | $12 |<br>| Claude Sonnet 4.6 | 2026-02-17 | 116 | 28 | 58 | 29 | 6 | $3 | $15 |<br>| Qwen3.5 | 2026-02-16 | 271 | 17 | 66 | 49 | -3 | $0.26 | $1.56 |<br>| GLM-5 | 2026-02-11 | 96 | 20 | 73 | 53 | -1 | $1 | $3.2 |<br>| GPT-5.3 Codex | 2026-02-05 | 99 | 18 | 71 | 53 | 7 | $1.75 | $14 |<br>| Claude Opus 4.6 | 2026-02-05 | 692 | 30 | 56 | 26 | -29 | $5 | $25 |<br>| Kimi K2.5 | 2026-01-27 | 107 | 16 | 74 | 58 | -4 | $0.6 | $3 |<br>| GLM-4.7 | 2025-12-22 | 115 | 17 | 71 | 54 | -25 | $0.4 | $1.75 |<br>| Gemini 3 Flash | 2025-12-17 | 71 | 16 | 73 | 58 | — | $0.5 | $3 |<br>| GPT-5.2 | 2025-12-11 | 254 | 22 | 68 | 46 | 39 | $1.75 | $14 |<br>| Claude Opus 4.5 | 2025-11-24 | 520 | 16 | 71 | 55 | 38 | $5 | $25 |<br>| Gemini 3 | 2025-11-18 | 504 | 28 | 60 | 32 | -19 | $2 | $12 |<br>| GPT-5.1 | 2025-11-12 | 162 | 38 | 45 | 7 | 9 | $1.25 | $10 |<br>| Claude Sonnet 4.5 | 2025-09-29 | 219 | 33 | 56 | 23 | -12 | $3 | $15 |<br>| GPT-5 | 2025-08-07 | 1191 | 43 | 41 | -2 | -27 | $1.25 | $10 |<br>| OpenAI gpt-oss | 2025-08-05 | 181 | 30 | 55 | 25 | — | — | — |<br>| Claude Opus 4.1 | 2025-08-05 | 95 | 33 | 50 | 17 | -18 | $15 | $75 |<br>| GLM-4.5 | 2025-07-28 | 82 | 6 | 85 | 79 | — | $0.6 | $2.2 |<br>| Kimi K2 | 2025-07-11 | 71 | 11 | 73 | 62 | — | $0.6 | $2.5 |<br>| Grok 4 | 2025-07-10 | 95 | 31 | 53 | 22 | -16 | $3 | $15 |<br>| Claude 4 | 2025-05-22 | 336 | 26 | 61 | 35 | 14 | $3–15 | $15–75 |<br>| Qwen3 | 2025-04-28 | 121 | 20 | 72 | 52 | — | — | — |<br>| OpenAI o3 | 2025-04-16 | 209 | 32 | 57 | 25 | — | $10 | $40 |<br>| GPT-4.1 | 2025-04-14 | 83 | 28 | 57 | 29 | — | $2 | $8 |<br>| Meta Llama 4 | 2025-04-05 | 72 | 53 | 31 | -22 | — | — | — |<br>| Gemini 2.5 Pro | 2025-03-25 | 349 | 20 | 71 | 51 | 4 | $1.25 | $10 |<br>| Gemma 3 | 2025-03-12 | 105 | 24 | 55 | 31 | — | — | — |<br>| QwQ-32B | 2025-03-05 | 47 | 21 | 55 | 34 | — | — | — |<br>| GPT-4.5 | 2025-02-27 | 148 | 49 | 37 | -12 | — | $75 | $150 |<br>| Claude 3.7 Sonnet | 2025-02-24 | 332 | 35 | 55 | 21 | — | $3 | $15 |<br>| Grok 3 | 2025-02-18 | 88 | 23 | 60 | 38 | — | $3 | $15 |<br>| Gemini 2.0 | 2025-02-05 | 90 | 18 | 64 | 47 | — | — | — |<br>| OpenAI o3-mini | 2025-01-31 | 233 | 32 | 52 | 20 | — | $1.1 | $4.4 |<br>| DeepSeek R1 | 2025-01-20 | 525 | 23 | 58 | 35 | — | $0.55 | $2.19 |<br>The latest models of each lab that have been out for at least a month. 20 of 32 score lower in their latest reading than at launch; arrows mark the clear changes.<br>Net score over the first six months after release<br>OpenAI<br>GPT-6.2<br>+3 → +5<br>GPT-6.1 Sol<br>+30 → −15▼<br>GPT-6 Luna<br>+34 → +9<br>GPT-6 Astra<br>+35 → +9<br>GPT-5.6 Luna<br>+46 → +44<br>GPT-5.6 Sol<br>+35 → +10<br>Anthropic<br>Fable 5.2<br>+14 → −12▼<br>Haiku 5.5<br>+47 → +45<br>Sonnet 5.5<br>+31 → +34<br>Opus 5.5<br>+49 → +23▼<br>Fable 5.1<br>0 → −1<br>Opus 5<br>−1 → −7<br>4 Neon<br>+63 → +72<br>4 Hydrogen<br>+39 → +45<br>4 Carbon<br>+16 → +44<br>4 Argon<br>+34 → +18<br>3.8 Flash<br>+22 → +36<br>3.5 Flash<br>+8 → +10<br>DeepSeek<br>V4.1 Flash<br>+60 → +53<br>V4<br>+51 → +45<br>Qwen<br>Qwen4<br>+59 → +45<br>Qwen 3.8<br>+44 → +45<br>Qwen3.6<br>+54 → +39<br>Kimi<br>K3.1 Pro<br>+25 → +80▲<br>K3<br>+44 → +80▲<br>K2.6<br>+77 → +47▼<br>GLM<br>GLM-5.3<br>+57 → +54<br>GLM-5.2<br>+50 → +28<br>GLM-5.1<br>+68 → +35▼<br>xAI<br>Grok 4.6<br>+43 → +54<br>Grok 4.5<br>+58 → +47<br>Meta<br>Muse Glimmer<br>+70 → +71<br>Tabular data<br>| Model | Release | Net at launch | Latest net | Change | Ratings |<br>|---|---|---|---|---|---|<br>| GPT-6.2 | 2026-11-17 | 3 | 5 | 2 | 126 |<br>| GPT-6.1 Sol | 2026-09-29 | 30 | -15 | -45 | 156 |<br>| GPT-6 Luna | 2026-09-22 | 34 | 9 | -25 | 366 |<br>| GPT-6 Astra | 2026-09-03 | 35 | 9 | -26 | 777 |<br>| GPT-5.6 Luna | 2026-07-09 | 46 | 44 | -2 | 348 |<br>| GPT-5.6 Sol | 2026-06-26 | 35 | 10 | -25 | 738 |<br>| Fable 5.2 | 2026-11-09 | 14 | -12 | -26 | 750 |<br>| Haiku 5.5 | 2026-10-07 | 47 | 45 | -2 | 100 |<br>| Sonnet 5.5 | 2026-09-28 | 31 | 34 | 3 | 179 |<br>| Opus 5.5 | 2026-09-22 | 49 | 23 | -26 | 1832 |<br>| Fable 5.1 | 2026-09-01 | 0 | -1 | -1 | 793 |<br>| Opus 5 | 2026-07-24 | -1 | -7 | -6 | 1362 |<br>| Gemini 4 Neon | 2026-11-18 | 63 | 72 | 9 | 553 |<br>| Gemini 4 Hydrogen | 2026-11-12 | 39 | 45 | 6 | 126 |<br>| Gemini 4 Carbon | 2026-10-28 | 16 | 44 | 28 | 270 |<br>| Gemini 4 Argon | 2026-09-30 | 34 | 18 | -16 | 343 |<br>| Gemini 3.8 Flash | 2026-09-02 | 22 | 36 | 14 | 168 |<br>| Gemini 3.5 Flash | 2026-05-19 | 8 | 10 | 2 | 142 |<br>| DeepSeek V4.1 Flash | 2026-09-10 | 60 | 53 | -7 | 279 |<br>| DeepSeek V4 | 2026-04-24 | 51 | 45 | -6 | 1154 |<br>| Qwen4 | 2026-11-16 | 59 | 45 | -14 | 442 |<br>| Qwen 3.8 | 2026-07-19 | 44 | 45 | 1 | 1532 |<br>| Qwen3.6 | 2026-04-02 | 54 | 39 | -15 | 1282 |<br>| Kimi K3.1 Pro | 2026-11-04 | 25 | 80 | 55 | 136 |<br>| Kimi K3 | 2026-07-16 | 44 | 80 | 36 | 502 |<br>| Kimi K2.6 | 2026-04-20 | 77 | 47 | -30 | 129 |<br>| GLM-5.3 | 2026-08-14 | 57 | 54 | -3 | 872 |<br>| GLM-5.2 | 2026-06-22 | 50 | 28 | -22 | 617 |<br>| GLM-5.1 | 2026-04-07 | 68 | 35 | -33 | 267 |<br>| Grok 4.6 | 2026-08-12 | 43 | 54 | 11 | 98 |<br>| Grok 4.5 | 2026-07-08 | 58 | 47 | -11 | 108 |<br>| Muse Glimmer | 2026-08-10 | 70 | 71 | 1 | 95 |<br>About the data<br>- I used Kadoa (my own startup) to extract, classify, and aggregate the HN data. Under the hood it uses Jev for the classification. Jev agreed with Claude’s labels on 86% of 125 comments for the lab scores and 81% of 210 for the model scores. They almost never disagreed on positive versus negative.<br>- Lab scores are about the company, e.g. how it behaves, what it charges, who runs it. Model scores are about how positively people talk about the model. People can love Claude and be angry at Anthropic, so we can’t really compare the two.<br>- Lab scores use a random sample of up to 1,500 comments a month per lab (400 before 2025), or 700 a week in the weekly view. Most mentions are neutral, and they count too. Months or weeks with fewer than 200 comments are averaged with earlier ones.<br>- New accounts barely affect the scores. Over the last 12 weeks, about 4% of the comments came from accounts under two weeks old. Counting only accounts older than a year changes a lab’s weekly score by less than 3 points. Leaving out the five biggest threads each week usually changes it by about 2 points, but by up to 10 for Google.<br>- “Google” and “Meta” alone don’t count as mentions, because people bring them up for all kinds of reasons. The comment has to name something like Gemini or Llama, or mention Meta together with AI.<br>- Model scores cover the first 45 days after release. Models with fewer than 40 ratings don’t get a score, because it could easily be off by 25 points.<br>- The after-launch chart shows each lab’s latest models that have been out for at least a month. It uses up to 400 comments per model for every 15 days, and longer stretches when a model gets few ratings.<br>- Discussion volume is mentions per 1,000 stories and comments.<br>- In the lab charts, a dashed line end marks the current, unfinished month.</div>
+</div>
+
+</div>
+
+</body>
+</html>
