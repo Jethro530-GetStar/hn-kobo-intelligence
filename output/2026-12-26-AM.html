@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-26 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-26 AM · Generated 2026-12-26 00:43 CST</div><div class="issue-sub">Stories 10 · Full 8</div><div class="issue-sub">Sources: adam.am, discourse.nixos.org, eieio.games, github.com, grugbrain.dev, news.ycombinator.com, noteai.com, semafor.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    47 points ·
+    32 comments ·
+    dmitriisn
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #3 · New #52
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51050528">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Just read through Anthropic’s privacy policy<br>https://www.anthropic.com/legal/privacy<br>Section 10 says about my inputs and outputs:<br>To improve the Services and conduct research (excluding model training)<br>Section 2 says:<br>...to train and improve Anthropic AI models, unless you opt out through your account settings.<br>Q: If I opt out, can they still use my traces to build RL environments to solve problems that are &quot;alike&quot; to mine?<br>That would explain these subsidized $20/$200 subscriptions.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Open-source AI backers are organizing for a Washington fight
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1821 points ·
+    639 comments ·
+    jorispeeters
+  </div>
+
+  <div class="meta">
+    semafor.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #8
+  </div>
+
+  <div class="links">
+    <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Original article</a> · <a href="https://news.ycombinator.com/item?id=51027595">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The Scoop<br>A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.<br>A mix of AI researchers, nonprofits, and tech companies have been discussing ways to educate the incoming Congress on open-source AI, push back against legislation they see as misguided, and propose their own alternatives. They also want to provide a counter to the growing forces of heavily funded frontier labs like Anthropic and OpenAI. And with open source’s most powerful ally — Nvidia and its CEO Jensen Huang — bogged down in investigations and congressional scrutiny, others see a natural opening to step in.<br>“We’re in coalition-building mode,” said Conner Brown, executive director of the Finney Foundation, which was formerly the Bitcoin Policy Institute and has since set up a Slack channel to organize the various pro-open source factions.<br>Other central players include Hugging Face CEO Clément Delangue, the DeFi Education Fund, the Open Intelligence Foundation and its leader Matt White, and Mozilla, people involved in the efforts told Semafor.<br>Part of the push is focused on how to take their message from private group chats and social media and put it in front of lawmakers. For instance, DeFi is inviting lawmakers and congressional staffers to a cybersecurity summit it’s hosting in mid-January, and there are separate talks about bringing more researchers to Capitol Hill next year. Organizers are courting non-tech groups that may still have a stake in the outcome, like free-speech organizations.<br>The groups particularly oppose bills like the TRACE Act, a bipartisan House proposal that would require platforms like Hugging Face and GitHub to verify the identity of anyone who uploads or downloads certain AI models from US adversaries like China, Iran, and North Korea. Hugging Face also wants to fend off antitrust scrutiny of its sale to Nvidia: Delangue hit back at Sen. Elizabeth Warren’s post criticizing the purchase, saying “every additional week of regulatory work is making it a lot harder for HF and open-source AI unfortunately while our competitors keep pushing.”<br>The organizing effort is reminiscent of past debates around tech and content regulation, where proposed regulations were feared to entrench the biggest players like Meta and Google, and coalitions of smaller user-generated content websites like Reddit and Nextdoor banded together to argue that sweeping legislation would kill their business models and hurt competition.<br>The View From The White House<br>The open-source camp appears to have more allies in the White House than on Capitol Hill. Vice President JD Vance reportedly cited Huang’s support for open models when he pressed the Nvidia board to bring him back as CEO.<br>The head of the US Office of Personnel Management, who sits on the White House’s Super Intelligence Force, said Tuesday that fostering open-source AI is “the free market antidote to consolidation of power, enhances security and creates price competition for consumers.”<br>Ashley Gold contributed to this report.<br>Notable<br>- Hugging Face’s Delangue told Semafor earlier this month that when talking to policymakers, he argues for focusing on specific use cases for AI, rather than regulating the technology itself: “You don’t really regulate math, right? You regulate math when it’s used in a dangerous context.”<br>- Democrats are gearing up to regulate AI, but appear to be prioritizing scrutiny of “the AI economy,” including the impact on jobs, education, the environment, and wealth distribution, rather than the AI models, Semafor’s Ashley Gold and Nicholas Wu wrote.<br>- The scrutiny facing Nvidia has quieted “the tech industry’s most influential proponent of open-weight models,” The New York Times wrote. But “I don’t think the criticism that Jensen has come into should color open weights,” one pro-startup lobbyist said.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Found a backdoor on my NixOS laptop
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    195 points ·
+    67 comments ·
+    aendruk
+  </div>
+
+  <div class="meta">
+    discourse.nixos.org
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #45
+  </div>
+
+  <div class="links">
+    <a href="https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793">Original article</a> · <a href="https://news.ycombinator.com/item?id=51050196">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Yes, the most crucial point is where it comes from. But I haven’t been able to trace it yet.<br>First of all, it’s a regular file, not a symbolic link to the Nix Store.<br>I had the agent compile a complete timeline (of course, I can’t be sure if it’s accurate; for example, the backdoor might have simply deleted and updated itself at this point):<br>22:04:03 binary created (birth)<br>22:05:38 binary finished writing (mtime — 12MB over 95s, looks like a download)<br>22:05:54 timer created<br>22:06:02 service created<br>22:06:43 chmod +x<br>22:07:25 systemd daemon-reload (user level, I don&#x27;t know if it&#x27;s a coincidence or actively triggered by the backdoor program; according to the logs, it was a reload requested by fwupd.service. Based on my personal judgment, it&#x27;s the backdoor program deliberately used the reload of the fwupd service to hide itself.)<br>22:07:33 first start<br>However, this happened on October 22nd (all times mentioned are UTC+8, consistent with the git repository time).<br>I checked the Nixos records, and I didn’t perform any switch operations that day:<br>[yueyinqiu@erthane:~]$ nixos-rebuild list-generations | grep 10-24 -C 2<br>70          2026-10-27 17:46:20  26.11.20261020.02c087f  6.18.57  Unknown                 []              False<br>69          2026-10-25 18:11:03  26.11.20261020.02c087f  6.18.57  Unknown                 []              False<br>68          2026-10-24 15:04:14  26.11.20261020.02c087f  6.18.57  Unknown                 []              False<br>67          2026-10-24 14:19:46  26.11.20261010.6510408  6.18.55  Unknown                 []              False<br>66          2026-10-11 16:26:13  26.11.20261010.6510408  6.18.55  Unknown                 []              False<br>65          2026-10-11 16:07:55  26.11.20260919.20b1ddd  Unknown  Unknown                 []              False<br>The more suspicious home-manager generation has already been garbage collected. But according to my git history, I did not modify the home-manager configuration on that day (or even a few days before), so there is no reason to perform a home-manager switch or other related operations.<br>My configuration is located here (I apologize for not keeping a detailed Git history; Sorry if this causes problems during troubleshooting):<br>https://github.com/yueyinqiu/NixosErthane<br>https://github.com/yueyinqiu/HomeAtErthane<br>Based on the home-manager configuration from October 17th and the NixOS configuration from October 11th. The imported content includes:<br># Not really commonly used<br>github:Beriholic/nix-wpsoffice-cn # I use it to import some Chinese fonts; actually, quite a few people in China use this(?)<br>github:denful/import-tree<br>github:epireyn/niri-flake # This is not sodiboo/niri-flake, because I need a newer version of Niri<br># Relatively well-known<br>github:AshleyYakeley/NixVirt/v0.6.0<br>github:fufexan/nix-gaming<br>github:in-a-dil-emma/declarative-flatpak/latest<br>github:nix-community/NUR<br>github:notashelf/nvf<br># Trusted(?)<br>github:NixOS/nixpkgs/nixos-unstable<br>github:nix-community/home-manager/master<br># The following are packages I developed or participated in, and should be trustworthy (unless the packaged target itself has issues):<br>github:yueyinqiu/NixDaemonProxy-Nix<br>github:yueyinqiu/MindustryBinNix<br>github:yueyinqiu/SubNix<br>github:yueyinqiu/Snavi-Nix<br>github:yueyinqiu/BaidunetdiskNix<br>github:MihomoManager/HomeManagerMihomoManager<br>github:bitbloxhub/nix-airgap<br>So… they all seem to be safe, relatively. NURs are indeed included. However, no actual NUR packages are referenced (I used to publish some of my packages in NUR, hence the reference, but later I published them directly in separate GitHub repositories; I just haven’t removed the input).<br>Based on these clues, if the backdoor was indeed introduced at October 22nd, I’m more inclined to believe it entered from the outside in some way, rather than originating from my home-manager or NixOS configuration.<br>But it seems I don’t have a good way to trace it further… Maybe that’s why I’m posting here for help. Perhaps someone has encountered the same situation? Or, what should I do next? Enable auditd, delete the file, and see if it reappears?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Swift Native – iOS and Android apps in Swift with hot reload
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    26 points ·
+    7 comments ·
+    cl3m
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #16
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/cl3m/swift-native">Original article</a> · <a href="https://news.ycombinator.com/item?id=51049676">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Write SwiftUI-style Swift. Get real native views on iOS and Android.<br>Proof of concept · iOS 17+ · Android 9+ · Expo SDK 58 · Swift 6.4<br>One Swift codebase, two native apps. You write View structs, @State and NavigationStack, and each phone shows its own tab bar,<br>sheets, switches and menus. Save a file, and both phones change in seconds, with their state kept.<br>| iOS: a form | iOS: a pushed screen with Swift Charts | Android: the same form | Android: a sheet |<br>|---|---|---|---|<br>All four screens come from the same Swift files. Only the chart is written per platform: SwiftUI on iOS, Compose on Android.<br>This is all of it:<br>import SwiftNative<br>@c(sn_main) public func main() { run { ContentView() } }<br>struct ContentView: View {<br>@State private var items = [&quot;Milk&quot;, &quot;Bread&quot;]<br>@State private var new = &quot;&quot;<br>var body: some View {<br>NavigationStack {<br>List {<br>TextField(&quot;Add something&quot;, text: $new)<br>.onSubmit { items.append(new); new = &quot;&quot; }<br>ForEach(items, id: \.self) { item in<br>NavigationLink(item) { Text(&quot;Don&#x27;t forget the \(item)!&quot;) }<br>}<br>.onDelete { items.remove(atOffsets: $0) }<br>}<br>.navigationTitle(&quot;\(items.count) to buy&quot;)<br>}<br>}<br>}<br>The buttons behind each row and the swipe back come with it. Its test runs on the Mac in milliseconds, with no simulator:<br>@Test func adds() {<br>let phone = Phone { ContentView() }<br>let field = phone.first(&quot;TextInput&quot;)!<br>phone.focus(field)<br>phone.type(&quot;Eggs&quot;, into: field)<br>phone.submit()<br>#expect(phone.shows(&quot;Eggs&quot;) &amp;&amp; phone.shows(&quot;Milk&quot;))<br>}<br>Two bigger ones are in examples: a tour of the controls, with a list of 10,000 rows, and<br>a Hacker News reader.<br>Need something Swift Native doesn&#x27;t have, such as a chart? Write it in real SwiftUI:<br>import Charts<br>import SwiftNativeHost<br>import SwiftUI<br>struct StepsChart: View {<br>let steps: [Double]<br>var body: some View {<br>Chart(Array(steps.enumerated()), id: \.offset) { day, count in<br>BarMark(x: .value(&quot;Day&quot;, day), y: .value(&quot;Steps&quot;, count))<br>}<br>.frame(height: 180)<br>}<br>}<br>Give it a name when the app starts, with Islands.register(&quot;Chart&quot;) { StepsChart(steps: $0.numbers(&quot;steps&quot;)) }, and use it like any other view:<br>struct StepsView: View {<br>@State private var steps: [Double] = [3, 5, 2, 8]<br>var body: some View {<br>Form {<br>NativeView(&quot;Chart&quot;, values: [&quot;steps&quot;: NativeValue(steps)])<br>Button(&quot;Another day&quot;) { steps.append(6) }<br>}<br>}<br>}<br>The chart follows the state, and can send events back. On Android, the same name shows a Compose view that you write in Kotlin. Both need an app of your own, not Expo Go. The whole example, and how it works.<br>- It is the Swift you know. @State, @Observable, @FocusState, async buttons, navigation paths, sheets, search, swipe actions,<br>transitions and gestures. What works and what differs.<br>- Native, not drawn to look like it. Glass tab bar and SF Symbols on iOS, Material bars and symbols on Android.<br>- Hot reload that keeps your state. About 2 seconds from saving to seeing it in your own iOS build, 8 to 10 in Expo Go and on Android. Compile errors show on the phone.<br>- Fast tests. Phone taps, types, swipes and answers requests without a simulator.<br>- Real SwiftUI and Compose when you want them. NativeView puts your own view, such as a Swift Charts chart, in a screen.<br>- Ready for everyone. Text follows the phone&#x27;s font size, and controls tell screen readers what they are.<br>- Expo&#x27;s modules. Call their methods from Swift by name, such as haptics or notifications.<br>- Compiled. A release build runs your Swift as machine code.<br>You need a Mac with Xcode 27, Node 22, 24 or 26, and the swift.org toolchain 6.4. For Android,<br>also Android Studio. npm run doctor in a new app says what is still missing, and how to get it.<br>Try the demo in Expo Go, on a simulator or your phone:<br>npm install<br>cd examples/demo &amp;&amp; npx expo start<br>Make your own app, from the root of this repo:<br>node packages/swift-native/tools/cli.mjs init ../my-app<br>cd ../my-app &amp;&amp; npm install<br>npm run doctor<br>swift test                # no phone needed<br>npx expo start            # hot reload in Expo Go<br>npx expo run:ios          # or in an app of your own: slow to build once, then much faster to reload<br>Build it for real:<br>npx expo prebuild         # once<br>npx expo run:ios --configuration Release<br>npx expo run:android --variant release<br>Good to know:<br>- The package is not on npm yet. Your app gets a copy of it, so after updating this repo run<br>rm -rf node_modules/swift-native &amp;&amp; npm install in the app.<br>- brew install binaryen makes hot reload in Expo Go and on Android a few seconds faster. Your own iOS build doesn&#x27;t need it.<br>- Expo&#x27;s tools send usage data to Expo. EXPO_NO_TELEMETRY=1 stops that.<br>your app        View structs and state               compiled Swift<br>engine          finds what changed, springs, touches compiled Swift<br>host            passes the changes on                a little TypeScript<br>Fabric          creates and lays out native views    React Native&#x27;s renderer<br>React itself never renders anything. While hot reloading, your Swift runs as WebAssembly, so it has no Foundation and no other Swift packages. What that means for your code, and how the engine works if you want to change it.<br>Checked against each project&#x27;s docs in December 2026.<br>|  | You write | On screen | Hot reload on phones | Status |<br>|---|---|---|---|---|<br>| Swift Native | Swift, SwiftUI-style | Native views | Yes, iOS and Android, keeps state | Proof of concept |<br>| Skip | Swift and SwiftUI | SwiftUI on iOS, Compose on Android | None found in its docs | Stable |<br>| React Native + Expo | TypeScript, React | Native views | Yes, the fastest here | Stable |<br>| Flutter | Dart | Its own widgets | Yes | Stable |<br>| Compose Multiplatform | Kotlin | Compose, on a canvas on iOS | Desktop only so far | Stable |<br>| Blood Native | Blood | Native views | Yes | Early alpha |<br>| Angular Native | TypeScript, Angular | Native views | Yes | Alpha |<br>Skip or Swift Native? Both let a Swift team ship to Android. Skip gives you real SwiftUI on iOS and Compose on Android, has no JavaScript engine in the app, and is ready for production today. Swift Native gives you one engine and one layout on both phones, hot reload on both, tests without a simulator, and Expo&#x27;s modules. In return, it is young, and a JavaScript engine ships in your app.<br>Updates take about half to three quarters of the time React needs with memo, on the same renderer. With 1,000 rows on screen, lower<br>is better:<br>| Update | Swift Native | React with memo |<br>|---|---|---|<br>| Select another row | 3.2–3.3 ms | 6.8–7.2 ms |<br>| Change every 10th row | 10.5–11.4 ms | 15.3–15.6 ms |<br>This is our own benchmark: release builds on an iPhone 18 Pro simulator, five runs each, in turns. We have not measured speed on a real phone or on Android, nor start-up or memory.<br>- It is a proof of concept. There is no release yet, and the API will change.<br>- It has SwiftUI&#x27;s names, not SwiftUI itself. Existing code needs changes.<br>- It uses React Native&#x27;s internals, so a new React Native version can break it.<br>The idea, the word format and most of the TypeScript host come from Blood Native by Erkam Yaman, MIT, licence included. It was in turn inspired by Angular Native. An earlier take on the same idea, in Kotlin: multiplatform-compose. Debug builds run WebAssembly with wasm3, MIT, licence included.<br>MIT. Not affiliated with Apple, Meta, Expo, Skip or any other project named here. Swift and SwiftUI are trademarks of Apple Inc.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    NoteAI – Checklist tool for your AI agents
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    seanweng
+  </div>
+
+  <div class="meta">
+    noteai.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://noteai.com">Original article</a> · <a href="https://news.ycombinator.com/item?id=51051181">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Steps for your AI to follow. Checks to prove the work. A score to compare AIs. Free forever.<br>Build an online store for my flower shop.<br>- Claude Claude Fable 5.2 Waiting<br>- Build the shop<br>- Take payments with Stripe<br>- Send the order email<br>- Publish on Cloudflare<br>– out of 40<br>- Codex GPT-6.3 Astra Waiting<br>- Build the shop<br>- Take payments with Stripe<br>- Send the order email<br>- Publish on Cloudflare<br>– out of 40<br>- Gemini Gemini Carbon Waiting<br>- Build the shop<br>- Take payments with Stripe<br>- Send the order email<br>- Publish on Cloudflare<br>– out of 40<br>- Workflow<br>The four steps every AI follows.<br>- Checklist<br>Every step is checked. You only hear about a check when it fails.<br>- Benchmark<br>The scores, and the three shops side by side.<br>We made up this race for this page. These AIs did not do this job, and the results and scores are not real. The shops are drawings. You can use NoteAI today. Copy a checklist into your AI. If you are signed in, the run is saved to your account.<br>How a checklist<br>catches mistakes.<br>Without a checklist, your AI says “done”. Then you look for the mistakes yourself. With a checklist, it goes like this.<br>- Say what “done” means. Write the job the way you would tell a coworker. It turns into steps. Under each step are the checks it must pass. Build an online store for my flower shop.<br>- 1Build the shop<br>- 2Take payments with Stripe<br>- 3Send the order email<br>- 4Publish on Cloudflare<br>- Your AI builds it. It builds the shop, adds Stripe and puts it online. The shop looks finished. So your AI says it’s done.<br>- Then a check tries to cheat. It changes the price in the browser and pays. The shop takes $1 for a $54 order. A changed price is refusedPaid $1 for a $54 order<br>- Your AI fixes what the check found. The shop trusted the price the browser sent. Now it uses its own prices. The check tries again, and the order is refused. A changed price is refusedThe order was refused<br>- Give the same job to another AI. Every AI gets the same steps and the same checks. Make it a benchmark, and each run gets a score. If you are signed in, each run is saved with a link. Runs<br>- Claude40 out of 40. No fixes<br>- Codex40 out of 40. 1 fix<br>- Gemini34 out of 40. 1 check still fails<br>- The next AIThe same 4 checks<br>These windows are drawings. We made up the shop, the runs and the scores for this page. These AIs did not do this job. Results can have mistakes. Check anything important yourself.<br>Don’t ask your AI if it’s done.<br>Check where the work landed.<br>A new model can work all night. It can also say “done” when it is not. A checklist looks at the page, the file or the record itself.<br>- It worked on the wrong copy<br>- Your AI said<br>“The Settings tab does not exist.”<br>- The check found<br>It had opened an old copy of the project.<br>Check: every helper started from the right branch.<br>- The test ran, but only a little<br>- Your AI said<br>“Tests pass.”<br>- The check found<br>One file ran. 9 of 212 tests.<br>Check: the whole suite ran, and no test was changed.<br>- The tool said yes. Nothing changed.<br>- Your AI said<br>“All 11 posts are scheduled.”<br>- The check found<br>No post on the page people see.<br>Check: today’s post is on the public page.<br>We made up these three cases from problems people talk about online.<br>What goes wrong with a big job<br>People who use the newest models say these six things. Each has an answer in a checklist.<br>- “It said it was done.” Every check says what was found. Not only yes or no.<br>- “I have to watch it all night.” The run stops and waits for you. It does that when a check is yours to decide.<br>- “Which AI is better for my job?” Give each AI the same benchmark. Then compare their scores.<br>- “Which program did what?” Every step names its program. The run says which AI did it.<br>- “Nobody can make it again.” The run is saved step by step. Share it with a link, or run it again.<br>- “It changed things and did not say.” A check asks for the list of what was removed. It asks before anything goes out.<br>People talk about these problems online. We tell them again here as examples.<br>Pick a checklist.<br>Run it with your AI.<br>Fair questions.<br>Plain answers.<br>I can’t read code. Can I still use this?+<br>Yes. A check is a plain sentence. You read what each check found, not the code.<br>My AI says the shop works. Why check again?+<br>In the sample here, the shop looked finished. It still took $1 for a $54 order. Only a check that tried it showed that.<br>Does a check spend real money?+<br>No. The checklist tells your AI to pay in test mode, like the one Stripe has. If your shop is not in test mode, your AI stops and asks you.<br>How do I compare two AIs?+<br>Run the same benchmark with each one. A benchmark is a workflow that gives scores. After each run, every check gets a score from 0 to 10.<br>Does a run mean my shop is safe?+<br>No. The checks find common mistakes, like a secret key in the page. They are advice. They can’t promise a shop is safe.<br>Which AI does it work with?+<br>A copied checklist works with any AI that can read text. The desktop app uses Claude Code or Codex. You install them on your own computer and sign in.<br>Does NoteAI do the work?+<br>No. Your own AI does the steps and answers the checks, on your computer. You can also ask NoteAI to run an AI model for you. That counts toward your NoteAI usage.<br>Can I trust the result?+<br>Check it yourself. A run shows which AI did the work and which checks passed. It can still have mistakes. If an AI can’t decide a check, the check waits for you.<br>What does NoteAI save?+<br>Your files stay where they are. Your own AI reads them there. NoteAI saves only what your AI puts in the run: its answers, and the files a step says to save. Only you can see a run until you share it. If you copy a checklist while signed out, no run is saved.<br>What does it cost?+<br>Nothing. NoteAI is free forever. You need no credit card. Sponsored tools pay for it. You see them on NoteAI’s pages under the word “Sponsored”. Your AI never sees them. If NoteAI runs an AI model for you, that counts toward your usage. You get some usage free every month.<br>Can I get the desktop app?+<br>Not yet. We are still testing it, so there is no download. For now, copy a checklist from its page into your AI.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Tell HN: Merry Christmas
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1577 points ·
+    449 comments ·
+    Bluestein
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Ask HN #5 · Top #23
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51039205">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Virtual UM66T -- melody ROM dump (reconstruction)<br>Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;<br>Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)</div>
+<div class="para">w00: 000100 START/loop code<br>w01: 011100 E5 eighth Jingle Bells<br>w02: 011100 E5 eighth<br>w03: 011101 E5 quarter<br>w04: 011100 E5 eighth<br>w05: 011100 E5 eighth<br>w06: 011101 E5 quarter<br>w07: 011100 E5 eighth<br>w08: 100100 G5 eighth<br>w09: 010100 C5 eighth<br>w10: 011000 D5 eighth<br>w11: 011110 E5 half<br>w12: 100000 F5 eighth<br>w13: 100000 F5 eighth<br>w14: 100000 F5 eighth<br>w15: 100001 F5 quarter<br>w16: 100000 F5 eighth<br>w17: 011100 E5 eighth<br>w18: 011101 E5 quarter<br>w19: 011100 E5 eighth<br>w20: 011000 D5 eighth<br>w21: 011001 D5 quarter<br>w22: 011100 E5 eighth<br>w23: 011001 D5 quarter<br>w24: 100110 G5 half</div>
+<div class="para">w25: 001000 G4 eighth Santa Claus Is Coming to Town<br>w26: 001000 G4 eighth<br>w27: 011100 E5 eighth<br>w28: 100000 F5 eighth<br>w29: 100101 G5 quarter<br>w30: 001100 A4 eighth<br>w31: 001100 A4 eighth<br>w32: 100000 F5 eighth<br>w33: 100100 G5 eighth<br>w34: 101001 A5 quarter<br>w35: 010000 B4 eighth<br>w36: 010000 B4 eighth<br>w37: 100100 G5 eighth<br>w38: 101000 A5 eighth<br>w39: 101101 B5 quarter<br>w40: 110010 C6 half</div>
+<div class="para">w41: 010101 C5 quarter We Wish You a Merry Christmas<br>w42: 100000 F5 eighth<br>w43: 100000 F5 eighth<br>w44: 100100 G5 eighth<br>w45: 100000 F5 eighth<br>w46: 011100 E5 eighth<br>w47: 011001 D5 quarter<br>w48: 011001 D5 quarter<br>w49: 010101 C5 quarter<br>w50: 100000 F5 eighth<br>w51: 100000 F5 eighth<br>w52: 100100 G5 eighth<br>w53: 100000 F5 eighth<br>w54: 011100 E5 eighth<br>w55: 011101 E5 quarter<br>w56: 011101 E5 quarter<br>w57: 100100 G5 eighth<br>w58: 100100 G5 eighth<br>w59: 101000 A5 eighth<br>w60: 100100 G5 eighth<br>w61: 100000 F5 eighth<br>w62: 011110 E5 half<br>w63: 000100 START/loop code (loop back)</div>
+<div class="para">Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):<br>code note start N f_out cents off<br>000010 G4 1001010 84 390.1 -8.4<br>000011 A4 0000101 74 442.8 +11.0<br>000100 B4 0100011 66 496.5 +9.1<br>000101 C5 0100100 63 520.1 -10.4<br>000110 D5 0110110 56 585.1 -6.5<br>000111 E5 1011010 50 655.4 -10.3<br>001000 F5 1111011 47 697.2 -3.1<br>001001 G5 0011011 42 780.2 -8.4<br>001010 A5 1011000 37 885.6 +11.0<br>001011 B5 0100101 33 993.0 +9.1<br>001100 C6 1101001 31 1057.0 +17.3</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Say Sans – see how English sounds
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    257 points ·
+    137 comments ·
+    adammiribyan
+  </div>
+
+  <div class="meta">
+    adam.am
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Best #33 · Top #38
+  </div>
+
+  <div class="links">
+    <a href="https://adam.am/saysans/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51028540">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">See how English sounds.<br>A free font with pronunciation hints for American English.<br>Type a word or a sentence<br>Move the slider left to hide some hints without moving the letters. What you type stays on your device.<br>For a word like “record”, the font checks the word before it and the word after it. If it can’t tell which pronunciation to use, it leaves the word plain. Rare names and new words may have fewer hints, or none.<br>How to read the hints<br>A red “i” sounds like the i in “sit”. In “night”, the hint is “eye”, as in “my”.<br>- aas in catlaugh<br>- ahas in spawant<br>- awas in sawthought<br>- ayas in daygreat<br>- eas in bedsaid<br>- eeas in seepeople<br>- eyeas in mynight<br>- ias in sitEnglish<br>- ohas in gothough<br>- ooas in moonthrough<br>- owas in cowKlaus<br>- oyas in boyemployee<br>- uhas in cupsome<br>- uras in furwork<br>- uuas in bookcould<br>Consonants and pairs of sounds<br>- chas in chinquestion<br>- fas in funphone<br>- has in hatJose<br>- jas in jamgeneral<br>- kas in kitlength<br>- sas in suncity<br>- shas in shopspecial<br>- tas in topasked<br>- thas in thineighth<br>- vas in vanStephen<br>- was in wetchoir<br>- yas in yesmillion<br>- zas in zoobecause<br>- zhas in beigevision<br>- yooy + oofew<br>- yuhy + uhpopular<br>- yuuy + uucure<br>- wuhw + uhonce<br>- wayw + ayevacuation<br>- juhj + uhgraduating<br>- gzg + zexam<br>- gzhg + zhluxury<br>- kshk + shanxious<br>- tst + spizza<br>Get the font<br>This is an early version. I’ve tested it with the text engines in macOS, Chrome and Safari. I haven’t tested it on Windows, in Word or in Google Docs yet.<br>On your computer<br>On a Mac, double-click SaySans.ttf and choose Install. On Windows, right-click it and choose Install.<br>Choose Say Sans from your app’s font menu, and set the line spacing to about 1.7 to leave room for the hints.<br>If your app doesn’t support color fonts, the hints may be black or missing.<br>On a website<br>Put SaySans.woff2 next to your stylesheet.<br>@font-face {<br>font-family: &quot;Say Sans&quot;;<br>src: url(SaySans.woff2);<br>}<br>.say {<br>font-family: &quot;Say Sans&quot;;<br>line-height: 1.8;<br>}</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    The Grug Brained Developer (2022)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    337 points ·
+    108 comments ·
+    tosh
+  </div>
+
+  <div class="meta">
+    grugbrain.dev
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #23
+  </div>
+
+  <div class="links">
+    <a href="https://grugbrain.dev/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51049398">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">this collection of thoughts on software development gathered by grug brain developer<br>grug brain developer not so smart, but grug brain developer program many long year and learn some things although mostly still confused<br>grug brain developer try collect learns into small, easily digestible and funny page, not only for you, the young grug, but also for him because as grug brain developer get older he forget important things, like what had for breakfast or if put pants on<br>big brained developers are many, and some not expected to like this, make sour face<br>THINK they are big brained developers many, many more, and more even definitely probably maybe not like this, many sour face (such is internet)<br>(note: grug once think big brained but learn hard way)<br>is fine!<br>is free country sort of and end of day not really matter too much, but grug hope you fun reading and maybe learn from many, many mistake grug make over long program life<br>apex predator of grug is complexity<br>complexity bad<br>say again:<br>complexity very bad<br>you say now:<br>complexity very, very bad<br>given choice between complexity or one on one against t-rex, grug take t-rex: at least grug see t-rex<br>complexity is spirit demon that enter codebase through well-meaning but ultimately very clubbable non grug-brain developers and project managers who not fear complexity spirit demon or even know about sometime<br>one day code base understandable and grug can get work done, everything good!<br>next day impossible: complexity demon spirit has entered code and very dangerous situation!<br>grug no able see complexity demon, but grug sense presence in code base<br>demon complexity spirit mocking him make change here break unrelated thing there what!?! mock mock mock ha ha so funny grug love programming and not becoming shiney rock speculator like grug senior advise<br>club not work on demon spirit complexity and bad idea actually hit developer who let spirit in with club: sometimes grug himself!<br>sadly, often grug himself<br>so grug say again and say often: complexity very, very bad<br>best weapon against complexity spirit demon is magic word: &quot;no&quot;<br>&quot;no, grug not build that feature&quot;<br>&quot;no, grug not build that abstraction&quot;<br>&quot;no, grug not put water on body every day or drink less black think juice you stop repeat ask now&quot;<br>note, this good engineering advice but bad career advice: &quot;yes&quot; is magic word for more shiney rock and put in charge of large tribe of developer<br>sad but true: learn &quot;yes&quot; then learn blame other grugs when fail, ideal career advice<br>but grug must to grug be true, and &quot;no&quot; is magic grug word. Hard say at first, especially if you nice grug and don&#x27;t like disappoint people (many such grugs!) but easier over time even though shiney rock pile not as high as might otherwise be<br>is ok: how many shiney rock grug really need anyway?<br>sometimes compromise necessary or no shiney rock, mean no dinosaur meat, not good, wife firmly remind grug about young grugs at home need roof, food, and so forth, no interest in complexity demon spirit rant by grug for fiftieth time<br>in this situation, grug recommend &quot;ok&quot;<br>&quot;ok, grug build that feature&quot;<br>then grug spend time think of 80/20 solution to problem and build that instead.<br>80/20 solution say &quot;80 want with 20 code&quot;  solution maybe not have all bell-whistle that project manager want, maybe a<br>little ugly, but work and deliver most value, and keep demon complexity spirit at bay for most part to extent<br>sometimes probably best just not tell project manager and do it 80/20 way. easier forgive than permission, project managers mind like butterfly at times overworked and dealing with many grugs. often forget what even feature supposed to do or move on or quit or get fired grug see many such cases<br>anyway is in project managers best interest anyway so grug not to feel too bad for this approach usually<br>next strategy very harder: break code base up properly (fancy word: &quot;factor your code properly&quot;) here is hard give general advice because each system so different. however, one thing grug come to believe: not factor your application too early!<br>early on in project everything very abstract and like water: very little solid holds for grug&#x27;s struggling brain to hang on to. take time to develop &quot;shape&quot; of system and learn what even doing. grug try not to factor in early part of project and then, at some point, good cut-points emerge from code base<br>good cut point has narrow interface with rest of system: small number of functions or abstractions that hide complexity demon internally, like trapped in crystal<br>grug quite satisfied when complexity demon trapped properly in crystal, is best feeling to trap mortal enemy!<br>grug try watch patiently as cut points emerge from code and slowly refactor, with code base taking shape over time along with experience. no hard/ fast rule for this: grug know cut point when grug see cut point, just take time to build skill in seeing, patience<br>sometimes grug go too early and get abstractions wrong, so grug bias towards waiting<br>big brain developers often not like this at all and invent many abstractions start of project<br>grug tempted to reach for club and yell &quot;big brain no maintain code! big brain move on next architecture committee leave code for grug deal with!&quot;<br>but grug learn control passions, major difference between grug and animal<br>instead grug try to limit damage of big brain developer early in project by giving them thing like UML diagram (not hurt code, probably throw away anyway) or by demanding working demo tomorrow<br>working demo especially good trick: force big brain make something to actually work to talk about and code to look at that do thing, will help big brain see reality on ground more quickly<br>remember! big brain have big brain! need only be harness for good and not in service of spirit complexity demon on accident, many times seen<br>(best grug brain able to herd multiple big brain in right direction and produce many complexity demon trap crystals, large shiney rock pile awaits such grug!)<br>also sometimes call demo approach &quot;prototype&quot;, sound fancier to project manager<br>grug say prototype early in software making, especially if many big brains<br>grug have love/hate relationship with test: test save grug many, many uncountable time and grug love and respect test<br>unfortunately also many test shamans exist. some test shaman make test idol, demand things like &quot;first test&quot; before grug even write code or have any idea what grug doing domain!<br>how grug test what grug not even understand domain yet!?<br>&quot;Oh, don&#x27;t worry: the tests will show you what you need to do.&quot;<br>grug once again catch grug slowly reaching for club, but grug stay calm<br>grug instead prefer write most tests after prototype phase, when code has begun firm up<br>but, note well: grug must here be very disciplined!<br>easy grug to move on and not write tests because &quot;work on grugs machine&quot;!<br>this very, very bad: no guarantee work on other machine and no guarantee work on grug machine in future, many times<br>test shaman have good point on importance of test, even if test shaman often sometimes not complete useful feature in life and talk only about test all time, deserve of club but heart in right place<br>also, test shaman often talk unit test very much, but grug not find so useful. grug experience that ideal tests are not unit test or either end-to-end test, but in-between test<br>unit tests fine, ok, but break as implementation change (much compared api!) and make refactor hard and, frankly, many bugs anyway often due interactions other code. often throw away when code change.<br>grug write unit test mostly at start of project, help get things going but not get too attached or expect value long time<br>end to end tests good, show whole system work, but! hard to understand when break and drive grug crazy very often, sometimes grugs just end up ignoring because &quot;oh, that break all time&quot; very bad!<br>in-between tests, grug hear shaman call &quot;integration tests&quot; sometime often with sour look on face. but grug say integration test sweet spot according to grug: high level enough test correctness of system, low level enough, with good debugger, easy to see what break<br>grug prefer some unit tests especially at start but not 100% all code test and definitely not &quot;first test&quot;. &quot;test along the way&quot; work pretty well for grug, especially as grug figure things out<br>grug focus much ferocious integration test effort as cut point emerge and system stabilize! cut point api hopefully stable compared implementation and integration test remain valuable many long time, and easy debug<br>also small, well curated end-to-end test suite is created to be kept working religiously on pain of clubbing. focus of important end-to-end test on most common UI features and few most important edge cases, but not too many or become impossible maintain and then ignored<br>this ideal set of test to grug<br>you may not like, but this peak grug testing<br>also, grug dislike mocking in test, prefer only when absolute necessary to (rare/never) and coarse grain mocking (cut points/systems) only at that<br>one exception &quot;first test&quot; dislike by grug: when bug found. grug always try first reproduce bug with regression test then fix bug, this case only for some reason work better<br>grug think agile not terrible, not good<br>end of day, not worst way to organize development, maybe better than others grug supposes is fine<br>danger, however, is agile shaman! many, many shiney rock lost to agile shaman!<br>whenever agile project fail, agile shaman say &quot;you didn&#x27;t do agile right!&quot; grug note this awfully convenient for agile shaman, ask more shiney rock better agile train young grugs on agile, danger!<br>grug tempted reach for club when too much agile talk happen but always stay calm<br>prototyping, tools and hiring good grugs better key to success software: agile process ok and help some but sometimes hurt taken too seriously<br>grug say no silver club fix all software problems no matter what agile shaman say (danger!)<br>refactoring fine activity and often good idea, especially later in project when code firmed up<br>however, grug note that many times in career &quot;refactors&quot; go horribly off rails and end up causing more harm than good<br>grug not sure exactly why some refactors work well, some fail, but grug notice that larger refactor, more likely failure appear to be<br>so grug try to keep refactors relatively small and not be &quot;too far out from shore&quot; during refactor. ideally system work entire time and each step of finish before other begin.<br>end-to-end tests are life saver here, but often very hard understand why broke... such is refactor life.<br>also grug notice that introducing too much abstraction often lead to refactor failure and system failure. good example was J2EE introduce, many big brain sit around thinking too much abstraction, nothing good came of it many project hurt<br>another good example when company grug work for introduce OSGi to help manage/trap spriit complexity demon in code base. not only OSGi not help, but make complexity demon much more powerful! took multiple man year of best developers to rework as well to boot! more complex spirit and now features impossible implement! very bad!<br>wise grug shaman chesterton once say<br>here exists in such a case a certain institution or law; let us say, for the sake of simplicity, a fence or gate erected across a road. The more modern type of reformer goes gaily up to it and says, “I don’t see the use of this; let us clear it away.” To which the more intelligent type of reformer will do well to answer: “If you don’t see the use of it, I certainly won’t let you clear it away. Go away and think. Then, when you can come back and tell me that you do see the use of it, I may allow you to destroy it.”<br>many older grug learn this lesson well not start tearing code out willy nilly, no matter how ugly look<br>grug understand all programmer platonists at some level wish music of spheres perfection in code. but danger is here, world is ugly and gronky many times and so also must code be<br>humility not often come big brained or think big brained easily or grug even, but grug often find &quot;oh, grug no like look of this, grug fix&quot; lead many hours pain grug and no better or system worse even<br>grug early on in career often charge into code base waving club wildly and smash up everything, learn not good<br>grug not say no improve system ever, quite foolish, but recommend take time understand system first especially bigger system is and is respect code working today even if not perfect<br>here tests often good hint for why fence not to be smashed!<br>grug wonder why big brain take hardest problem, factoring system correctly, and introduce network call too<br>seem very confusing to grug<br>grug love tool. tool and control passion what separate grug from dinosaurs! tool allow grug brain to create code that not possible otherwise by doing thinking for grug, always good relief! grug always spend time in new place learning tools around him to maximize productivity: learn tools for two weeks make development often twice faster and often have dig around ask other developers help, no docs<br>code completion in IDE allow grug not have remembered all API, very important!<br>java programming nearly impossible without it for grug!<br>really make grug think some time<br>good debugger worth weight in shiney rocks, in fact also more: when faced with bug grug would often trade all shiney rock and perhaps few children for good debugger and anyway debugger no weigh anything far as grug can tell<br>grug always recommend new programmer learn available debugger very deeply, features like conditional break points, expression evaluation, stack navigation, etc teach new grug more about computer than university class often!<br>grug say never be not improving tooling<br>grug very like type systems make programming easier. for grug, type systems most value when grug hit dot on keyboard and list of things grug can do pop up magic. this 90% of value of type system or more to grug<br>big brain type system shaman often say type correctness main point type system, but grug note some big brain type system shaman not often ship code. grug suppose code never shipped is correct, in some sense, but not really what grug mean when say correct<br>grug say tool magic pop up of what can do and complete of code major most benefit of type system, correctness also good but not so nearly so much<br>also, often sometimes caution beware big brains here!<br>some type big brain think in type systems and talk in lemmas, potential danger!<br>danger abstraction too high, big brain type system code become astral projection of platonic generic turing model of computation into code base. grug confused and agree some level very elegant but also very hard do anything like record number of club inventory for Grug Inc. task at hand<br>generics especially dangerous here, grug try limit generics to container classes for most part where most value add<br>temptation generics very large is trick! spirit demon complex love this one trick! beware!<br>always most value type system come: hit dot see what grug can do, never forget!<br>grug once like to minimize lines of code much as possible. write code like this:<br>if(contact &amp;&amp; !contact.isActive() &amp;&amp; (contact.inGroup(FAMILY) || contact.inGroup(FRIENDS))) {<br>// ...<br>}<br>over time grug learn this hard debug, learn prefer write like so:<br>if(contact) {<br>var contactIsInactive = !contact.isActive();<br>var contactIsFamilyOrFriends = contact.inGroup(FAMILY) || contact.inGroup(FRIENDS);<br>if(contactIsInactive &amp;&amp; contactIsFamilyOrFriends) {<br>// ...<br>}<br>}<br>grug hear screams from young grugs at horror of many line of code and pointless variable and grug prepare defend self with club<br>club fight start with other developers attack and grug yell: &quot;easier debug! see result of each expression more clearly and good name! easier understand conditional expression! EASIER DEBUG!&quot;<br>definitely easier debug and once club fight end calm down and young grug think a bit, they realize grug right<br>grug still catch grug writing code like first example and often regret, so grug not judge young grug<br>DRY mean Don&#x27;t Repeat Self, powerful maxim over mind of most developers<br>grug respect DRY and good advice, however grug recommend balance in all things, as gruggest big brain aristotle recommend<br>grug note humourous graph by Lea Verou correspond with grug passion not repeat:<br>over time past ten years program grug not as concerned repeat code. so long as repeat code simple enough and obvious enough, and grug begin feel repeat/copy paste code with small variation is better than many callback/closures passed arguments or elaborate object model: too hard complex for too little benefit at times<br>hard balance here, repeat code always still make grug stare and say &quot;mmm&quot; often, but experience show repeat code sometimes often better than complex DRY solution<br>note well! grug encourage over literal developer not take does work line too serious, is joke<br>Separation of Concern (SoC) another powerful idea over many developer mind, idea to separate different aspects of system into distinct sections code<br>canonical example from web development: separation of style (css file), markup (html file) and logic (javascript file)<br>here grug much more sour faced than DRY and in fact write big brained essay on alternative design principle locality of behavior (LoB) against SoC<br>grug much prefer put code on the thing that do the thing. now when grug look at the thing grug know the thing what the thing do, alwasy good relief!<br>when separate of concern grug must often all over tarnation many file look understand what how button do, much confuse and time waste: bad!<br>grug like closures for right job and that job usually abstracting operation over collection of objects<br>grug warn closures like salt, type systems and generics: small amount go long way, but easy spoil things too much use give heart attack<br>javascript developers call very special complexity demon spirit in javascript &quot;callback hell&quot; because too much closure used by javascript libraries very sad but also javascript developer get what deserved let grug be frank<br>grug huge fan of logging and encourage lots of it, especially in cloud deployed. some non-grugs say logging expensive and not important. grug used think this way no more<br>funny story: grug learn idol rob pike working on logging at google and decide: &quot;if rob pike working on logging, what grug do there?!?&quot; so not pursue. turn out logging very important to google so of course best programmer work on it, grug!<br>don&#x27;t be such grug brain, grug, much less shiney rock now!<br>oh well, grug end up at good company anyway and rob pike dress habit increasingly erratic, so all work out in end, but point stand: logging very important!<br>grug tips on logging are:<br>last two points are especially handy club when fighting bugs in production systems very often<br>unfortunately log libraries often very complex (java, why you do?) but worth investing time in getting logging infrastructure &quot;just right&quot; pay off big later in grug experience<br>logging need taught more in schools, grug think<br>grug, like all sane developer, fear concurrency<br>as much as possible, grug try to rely on simple concurrency models like stateless web request handlers and simple remote job worker queues where jobs no interdepend and simple api<br>optimistic concurrency seem work well for web stuff<br>occasionally grug reach for thread local variable, usually when writing framework code<br>some language have good concurrent data structure, like java ConcurrentHashMap but still need careful grug work to get right<br>grug has never used erlang, hear good things, but language look wierd to grug sorry<br>ultra biggest of brain developer once say:<br>premature optimization is the root of all evil<br>this everyone mostly know and grug in humble violent agreement with ultra biggest of big brain<br>grug recommend always to have concrete, real world perf profile showing specific perf issue before begin optimizing.<br>never know what actual issue might be, grug often surprise! very often!<br>beware only cpu focus: easy to see cpu and much big o notation thinking having been done in school, but often not root of all slowness, surprise to many including grug<br>hitting network equivalent of many, many millions cpu cycle and always to be minimized if possible, note well big brain microservice developer!<br>inexperienced big brain developer see nested loop and often say &quot;O(n^2)? Not on my watch!&quot;<br>complexity demon spirit smile<br>grug love good apis. good apis not make grug think too much<br>unfortunately, many apis very bad, make grug think quite a bit. this happen many reasons, here two:<br>usually grug not care too deeply about detail of api: want write file or sort list or whatever, just want to call<br>write() or sort() or whatever<br>but big brain api developers say:<br>&quot;not so fast, grug! is that file open for write? did you define a Comparator for that sort?&quot;<br>grug find self restraining hand reaching for club again<br>not care about that stuff right now, just want sort and write file mr big brain!<br>grug recognize that big brain api designer have point and that sometime these things matter, but often do not. big brain api developers better if design for simple cases with simple api, make complex cases possible with more complex api<br>grug call this &quot;layering&quot; apis: two or three different apis at different level complexity for various grug needs<br>also, if object oriented, put api on thing instead of elsewhere. java worst at this!<br>grug want filter list in java<br>&quot;Did you convert it to a stream?&quot;<br>fine, grug convert to stream<br>&quot;OK, now you can filter.&quot;<br>OK, but now need return list! have stream!<br>&quot;Well, did you collect your stream into a list?&quot;<br>what?<br>&quot;Define a Collector&lt;? super T, A, R&gt; to collect your stream into a list&quot;<br>grug now swear on ancestor grave he club every single person in room, but count two instead and remain calm<br>put common thing like filter() on list and make return list, listen well big brain java api developer!<br>nobody care about &quot;stream&quot; or even hear of &quot;stream&quot; before, is not networking api, all java grugs use list mr big brain!<br>grug love make programming language at drop of hat and say recursive descent most fun and beautiful way create parser<br>unfortunately many big brain school teach only parser generator tool. here grug usual love of tool is not: parser generator tool generate code of awful snakes nest: impossible understand, bottom up, what? hide recursive nature of grammar from grug and debug impossible, very bad according grug!<br>grug think this because while complexity demon bad for code base and understand, complexity demon very good for generation of much academic papers, sad but true<br>production parser almost always recursive descent, despite ignore by schools! grug furious when learn how simple parse is! parsing not big brain only magic: so can you!<br>grug very elated find big brain developer Bob Nystrom redeem the big brain tribe and write excellent book on recursive descent: Crafting Interpreters<br>book available online free, but grug highly recommend all interested grugs purchase book on general principle, provide much big brain advice and grug love book very much except visitor pattern (trap!)<br>some non-grugs, when faced with web development say:<br>&quot;I know, I&#x27;ll split my front end and back end codebase up and use a hot new SPA library talking to a GraphQL JSON API back end over HTTP (which is funny because I&#x27;m not transferring hypertext)&quot;<br>now you have two complexity demon spirit lairs<br>and, what is worse, front end complexity demon spirit even more powerful and have deep spiritual hold on entire front end industry as far as grug can tell<br>back end developers try keep things simple and can work ok, but front end developers make very complex very quickly and introduce lots of code, demon complex spirit<br>even when website just need put form into database or simple brochure site!<br>everyone do this now!<br>grug not sure why except maybe facebook and google say so, but that not seem very good reason to grug<br>grug not like big complex front end libraries everyone use<br>grug make htmx and hyperscript to avoid<br>keep complexity low, simple HTML, avoid lots javascript, the natural ether of spirit complexity demon<br>maybe they work for you, but no job post, sorry<br>react better for job and also some type application, but also you become alcolyte of complexity demon whether you like or no, sorry such is front end life<br>grug note lots of fads in development, especially front end development today<br>back end better more boring because all bad ideas have tried at this point maybe (still retry some!)<br>still trying all bad ideas in front end development so still much change and hard to know<br>grug recommend taking all revolutionary new approach with grain salt: big brains have working for long time on computers now, most ideas have tried at least once<br>grug not saying can&#x27;t learn new tricks or no good new ideas, but also much of time wasted on recycled bad ideas, lots of spirit complexity demon power come from putting new idea willy nilly into code base<br>note! very good if senior grug willing to say publicly: &quot;hmmm, this too complex for grug&quot;!<br>many developers Fear Of Looking Dumb (FOLD), grug also at one time FOLD, but grug learn get over: very important senior grug say &quot;this too complicated and confuse to me&quot;<br>this make it ok for junior grugs to admit too complex and not understand as well, often such case! FOLD major source of complexity demon power over developer, especially young grugs!<br>take FOLD power away, very good of senior grug!<br>note: important to make thinking face and look big brained when saying though. be prepare for big brain or, worse and much more common, thinks is big brain to make snide remark of grug<br>be strong! no FOLD!<br>club sometimes useful here, but more often sense of humor and especially last failed project by big brain very useful, so collect and be calm<br>grug note many such impostor feels in development<br>always grug one of two states: grug is ruler of all survey, wield code club like thor OR grug have no idea what doing<br>grug is mostly latter state most times, hide it pretty well though<br>now, grug make softwares of much work and moderate open source success , and yet grug himself often feel not any idea what doing! very often! grug still fear make mistake break everyone code and disappoint other grugs, imposter!<br>is maybe nature of programming for most grug to feel impostor and be ok with is best: nobody imposter if everybody imposter<br>any young grug read this far probably do fine in program career even if frustrations and worry is always to be there, sorry<br>grug like these:<br>you say: complexity very, very bad</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Whizzler Rust Compiler: 2.8x faster incremental compile, 82% less worktree space
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    cwaffles
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/WhizzleWhizzle/whizzler">Original article</a> · <a href="https://news.ycombinator.com/item?id=51051176">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Note<br>[We’re still in Beta] LLVM intrinsic porting in progress. While our native backend compiles Rust workspaces end-to-end without LLVM across major crates and the standard library, we are still actively porting remaining LLVM and target-specific intrinsics (SIMD, vendor, and niche platform intrinsics) to eliminate fallbacks completely. Version 1.1 will target this.<br>whizzle.io/whizzler · Downloads (v1.0.4) · Full Benchmarks · Top 1,000 Crates · Run Them Yourself · Verification · Internals<br>Rust compiler built from scratch — faster builds, faster binaries, smaller footprint, proven to the core, zero Cargo changes. Drop-in replacement for cargo.<br>macOS &amp; Linux<br>curl -fsSL https://github.com/WhizzleWhizzle/whizzler/releases/latest/download/install.sh | sh<br>Windows x86-64 (MSVC)<br>irm https://github.com/WhizzleWhizzle/whizzler/releases/latest/download/install.ps1 | iex<br>| Platform | Target | Archive |<br>|---|---|---|<br>| macOS Apple Silicon | aarch64-apple-darwin | whizzler-v1.0.4-aarch64-apple-darwin.tar.gz |<br>| Linux x86-64 | x86_64-unknown-linux-gnu | whizzler-v1.0.4-x86_64-unknown-linux-gnu.tar.gz |<br>| Windows x86-64 (MSVC) | x86_64-pc-windows-msvc | whizzler-v1.0.4-x86_64-pc-windows-msvc.tar.gz |<br>Verify downloads with SHA256SUMS.txt · All v1.0.4 release assets.<br>Run Whizzler in any existing Rust workspace — your Cargo.toml and Cargo.lock stay untouched:<br>whizzler build                     # dev build; warm edits patch the binary in place<br>whizzler build --release           # LLVM-free release build with whole-program LTO<br>whizzler test                      # run tests and doctests through whizzler<br>whizzler timeline build --release  # depot hits, phases, and critical path per crate<br>run, rustc, and install use the native backend and shared depot; check, clippy, doc, rustdoc, fix, package, and publish reuse the depot; any other Cargo subcommand passes through unchanged. Need LLVM for a single build? Pass --codegen llvm and keep the depot. Upgrade anytime with whizzler kit upgrade.<br>Whizzler takes the cheapest exact path on every build:<br>- Replay: Restores fresh worktrees in 0.20 s on omp-diff (7.27× faster than Cargo, 1.98× vs Forge) and 0.64 s on ripgrep (#1 of 4, 5.77× vs Cargo, 1.43× vs Forge, -78% disk), and replays clean rm -rf target release builds in 40–80 ms.<br>- Patch in place: Recompiles only the changed function and patches Mach-O or PE64 binaries directly — up to 67% faster incremental edits (3.01× on Windows, 2.6 ms patch time on macOS).<br>- Exact correctness: Content-hashed change detection passes 52/52 Track A workflows — including same_size_mtime edits (0.88 s) where Cargo, Kache, and Forge ship stale binaries.<br>- Shared depot &amp; resident daemon: Deduplicates artifacts across worktrees via APFS/reflink (up to 78% less disk), while whizzlerd-v2 handles true misses natively without LLVM.<br>- 4/4 #1 clean sweep: Beats LLVM, clang -O3, Forge, and Rattle across every workload and architecture — 2.99× faster than LLVM (2.73× vs clang -O3, 163.6 ms) on Apple M4 Levenshtein, 2.74× on Linux x86-64, 1.58× on Apple M4 BFS Maze (68.3 ms, 2.02× vs Forge), and 2.38× on Linux x86-64 BFS Maze (75.7 ms, 1.11× faster than Rattle).<br>- Real-world release speed: On Apple M4 Pro with zero fallbacks, Whizzler&#x27;s ripgrep 16.0.0 beats Cargo LLVM across all 8 workloads (580.1 ms vs 585.7 ms), and serde_json Struct stringify is +6.8% faster.<br>- Native SSA optimizer: Whole-program LTO, prefix-scan vectorization, recurrence lowering, GVN, and LICM emit tight ARM64 NEON and x86-64 code without touching LLVM.<br>- Bit-exact parity: Compiles end-to-end with zero LLVM fallbacks (WHIZZLER_STRICT=1) and matches Cargo&#x27;s SHA-256 outputs byte for byte.<br>- Sweeps all 7/7 vectorized kernels (12/12 paired wins): Up to 27.9× faster than LLVM on Apple M4 Pro (wz_find 27.9×, wz_count 15.4×, wz_delimiters 13.3×, wz_digits 10.6×, wz_min_plus 7.0×, wz_sum 4.1×) and up to 71.4× faster on Windows x86-64.<br>- Faster compiles, smaller code: Builds the 9-kernel library 1.35× faster than LLVM on Apple M4 Pro (46.07 ms vs 62.24 ms, 1.44× on Windows) with smaller machine code (2,540 B vs 2,564 B).<br>- Bit-exact verification: Checks all 30,312 edge-case inputs against LLVM 23.1.5 for identical byte output.<br>- 4/4 faster than Cargo in cold release: Beats Cargo across every release tier — helix (358 crates) in 34.72 s vs Cargo&#x27;s 42.56 s (1.23× faster, 59% less CPU, 45% less RAM, 3.91× faster than v1.0.3), just in 10.64 s vs 39.90 s (3.75× faster), ripgrep in 5.59 s vs 7.24 s (1.29× faster, matching Cargo&#x27;s 6.46 MB binary size at 6.48 MB), and omp-diff in 1.40 s vs 1.47 s, with zero LLVM fallbacks.<br>- Faster cold debug with lower CPU &amp; disk: Beats/matches Cargo across all 4 cold-debug tiers (helix 18.61 s vs 21.84 s with -35% peak RAM / -41% CPU / -30% APFS disk, just 6.47 s vs 7.38 s, omp-diff 1.33 s vs 1.50 s, ripgrep 3.70 s with -39% CPU).<br>- Wins on Windows too: Beats Cargo across all flagship Windows x86-64 workspaces — 1.26× faster on CLI tools, 1.14× on Helix, and 1.21× on Bevy&#x27;s 440-crate 3d_scene.<br>Deep dives: Compiler internals · Store &amp; replay · Security model · Every benchmark · Top 1,000 Crates Cold Debug<br>Every number in this README comes from checked-in scripts in bench/. Run a 60-second check on your own machine with just the installed binary, or reproduce every chart end to end.<br>After installing Whizzler from Quick Start, run this inside any Rust workspace. WHIZZLER_STRICT=1 aborts if any compilation unit falls back to LLVM:<br># Cold release: Cargo (LLVM) vs Whizzler (zero LLVM fallbacks)<br>cargo clean &amp;&amp; time cargo build --release<br>cargo clean &amp;&amp; time WHIZZLER_STRICT=1 whizzler build --release<br># Clean-tree whole-build replay from the shared depot<br>cargo clean &amp;&amp; time whizzler build --release<br># Inspect per-crate timings, depot hits, and critical path<br>whizzler timeline build --release<br>Reproduce the Levenshtein benchmark (7,656 word pairs, pinned commit 48fce55eef1a) directly against stock Cargo LLVM:<br>git init /tmp/wz-lev &amp;&amp; cd /tmp/wz-lev<br>git remote add origin https://github.com/bddicken/languages.git<br>git fetch --depth 1 origin 48fce55eef1aab3d88cbc969ae0824d6fca31fcc &amp;&amp; git checkout FETCH_HEAD<br>cd levenshtein/rust<br>CARGO_TARGET_DIR=target-llvm cargo build --release --bin code<br>CARGO_TARGET_DIR=target-wz WHIZZLER_STRICT=1 whizzler build --release --bin code<br># Prove byte-for-byte identical output, then time both binaries<br>xargs ./target-llvm/release/code &lt; ../input.txt &gt; /tmp/out-llvm.txt<br>xargs ./target-wz/release/code   &lt; ../input.txt &gt; /tmp/out-wz.txt<br>diff -u /tmp/out-llvm.txt /tmp/out-wz.txt &amp;&amp; echo &quot;BIT-IDENTICAL&quot;<br>time xargs ./target-llvm/release/code &lt; ../input.txt<br>time xargs ./target-wz/release/code   &lt; ../input.txt<br>Clone the repository and build the release CLI and v2 backend (requires Python 3.10+ and nightly-2026-11-13 with rustc-dev, llvm-tools, and rust-src):<br>rustup toolchain install nightly-2026-11-13 -c rustc-dev -c llvm-tools -c rust-src<br>git clone https://github.com/WhizzleWhizzle/whizzler.git &amp;&amp; cd whizzler<br>cargo build --release -p whizzler-conductor<br>cargo +nightly-2026-11-13 build --manifest-path v2/crates/wz-mir/Cargo.toml --release<br>Then run any suite directly:<br># Native SIMD kernels — 9 kernels, 30,312 bit-identical checks, linked assembly diff<br>python3 bench/assembly<br># Track B runtime races — BFS Maze (250k solves) + Levenshtein (7,656 pairs) with SHA-256 parity<br># Pass --platforms macos_arm64 or linux_x86_64 (Docker), or omit to run both<br>python3 bench/runtime_arena.py --platforms macos_arm64<br>python3 bench/levenshtein.py 20<br># Flagship CLI crates — cold release/debug, clean replays, ripgrep &amp; serde_json runtimes<br>python3 bench/crates.py --projects ripgrep just bat serde_json<br># Track A cold builds &amp; worktree/agent workflows (add ,kache,forge to --tools if installed)<br>python3 bench/multi_tool.py --repos omp-diff,ripgrep,just,helix --tools cargo,whizzler<br># Zero-Cargo in-place fast-patch edits vs regular rebuilds (Apple Silicon &amp; Windows x86-64)<br>python3 bench/edit_paths.py 15 --control<br>Already installed Whizzler via Quick Start and want to run the SIMD assembly suite without building from source? Pass your installed backend directly:<br># macOS (.dylib) · Linux (.so)<br>python3 bench/assembly --backend &quot;$HOME/.whizzler/backend/librustc_codegen_whizzler_v2.dylib&quot;<br>Raw checked-in datasets: summary.tsv · runtime_summary.tsv · Interactive report · Top 1,000 Crates Cold Debug · Full methodology &amp; Windows commands.<br>Full per-suite breakdown and reproducibility scripts: docs/verification.md.<br>Requires the pinned nightly with rustc-dev, llvm-tools, and rust-src to build the backend plugin; once deployed, Whizzler compiles any stable or nightly Rust workspace.<br>rustup toolchain install nightly-2026-11-13 -c rustc-dev -c llvm-tools -c rust-src<br>git clone https://github.com/WhizzleWhizzle/whizzler.git &amp;&amp; cd whizzler<br>cargo build --release -p whizzler-conductor<br>cargo +nightly-2026-11-13 build --manifest-path v2/crates/wz-mir/Cargo.toml --release<br># macOS (.dylib) · Linux (.so)<br>target/release/whizzler kit deploy --plugin v2/crates/wz-mir/target/release/librustc_codegen_whizzler_v2.dylib<br>export PATH=&quot;$HOME/.whizzler/bin:$PATH&quot;<br>whizzler checkup# Windows x86-64 (MSVC)<br>target\release\whizzler.exe kit deploy --plugin v2\crates\wz-mir\target\release\rustc_codegen_whizzler_v2.dll<br>$env:Path = &quot;$HOME\.whizzler\bin;$env:Path&quot;<br>whizzler checkup<br>Windows MSVC panic = &quot;unwind&quot; is handled natively by Whizzler v2 (--landing-pads remains accepted for compatibility).<br>All CLI Commands &amp; Flags<br># Cargo commands with whizzler build flags (removed before Cargo runs; only before `--`;<br># every other argument is forwarded to Cargo unchanged, in order)<br>whizzler [+toolchain] build [--codegen whizzler|whizzler-v2|llvm] [--macros whizzler|llvm] [--landing-pads] [--uncached] [--on-demand] [--cpu adaptive|quiet|full|N] [CARGO-ARGS...]<br>#   build, run, rustc, install                          whizzler plugin + depot<br>#   test, bench                                         plugin + depot, doctests included<br>#   check, clippy, doc, rustdoc, fix, package, publish  depot only<br>#   anything else                                       passed to cargo unchanged<br># Installation &amp; health<br>whizzler kit [--format text|json]<br>whizzler kit deploy [--plugin FILE]... [--whizzlerd FILE] [--toolchain NAME]<br>whizzler kit upgrade [stable|nightly|TAG] [--preview] [--force]<br>whizzler checkup [--format text|json]<br># Depot (shared build store)<br>whizzler depot [info] [--format text|json]<br>whizzler depot where [--dir DIR]<br>whizzler depot trim (--unused-for AGE | --shrink-to SIZE | --all)<br>whizzler depot audit [--report-only]<br>whizzler depot share [--bind ADDR:PORT]<br>whizzler depot pin [--dir DIR | --global] PATH<br>whizzler depot unpin [--dir DIR | --global]<br># Profiling &amp; disk usage<br>whizzler timeline [--format text|json|html] [-o FILE] [--limit N] [--keep-log FILE | --render FILE] [CARGO-CMD [ARGS...]]<br>whizzler footprint [DIR] [--format text|json]<br># Compile daemon (whizzlerd-v2) pool<br>whizzler pool [list] [--format text|json]<br>whizzler pool shutdown<br># Run the app; rebuild, fast-patch and restart it on every change (Unix)<br>whizzler live [--debounce DURATION] [--no-restart] [RUN-ARGS...] [-- APP-ARGS...]<br># Help &amp; version<br>whizzler help [COMMAND]       # or: whizzler COMMAND --help; `whizzler help env` lists every variable<br>whizzler --version            # also -V; -vV adds commit, channel, toolchains and host<br>Help prints to stdout and exits 0. Usage errors print a [wz error] … line and a [wz hint] … line to stderr and exit 2. Other exit codes: 1 when a whizzler command fails (including a checkup failure, a corrupt entry found by depot audit, or an LLVM fallback refused under WHIZZLER_STRICT), 127 when a required tool is not found, and Cargo&#x27;s or rustc&#x27;s own code (such as 101) passed through unchanged.<br>Environment Variables<br>On/off variables follow one rule: a value that is empty or 0 means off, and any other value means on. Unset means the default, which is off unless noted; default-on variables (such as WHIZZLER_REPLAY and WHIZZLER_FAST_DEPS) are turned off with 0 (WHIZZLER_FAST_DEPS is parsed strictly by wz-mir: 0/false disables; 1/true/empty/unset enables). Flags on the command line win over variables. whizzler help env lists every variable.<br>| Variable | Effect |<br>|---|---|<br>| WHIZZLER_HOME | Override installation &amp; state directory (default ~/.whizzler) |<br>| WHIZZLER_STORE | Override the depot (shared build store) root; wins over every whizzler depot pin (default: the pins, then $WHIZZLER_HOME/depot) |<br>| WHIZZLER_CPU_BUDGET | CPU budget: adaptive (default; leaves cores free for interactive use, quiet on battery, every core when unattended such as CI or no display), quiet, full, or a core count. --cpu takes precedence |<br>| WHIZZLER_FAST_DEPS=0 | Disable wz-mir&#x27;s fast_deps policy hook (default on; 0/false disables, 1/true/empty/unset enables; stat-validated metadata caching runs via CachingMetadataLoader + RmetaCache) |<br>| WHIZZLER_CPU_CONCURRENCY / WHIZZLER_CPU_FRONTEND | Override Cargo -j (when none is given) or per-rustc -Zthreads |<br>| WHIZZLER_POOL_OFF=1 | Disable the resident whizzlerd-v2 worker pool |<br>| WHIZZLER_HOTEDIT_OFF=1 | Disable zero-Cargo fast edits on all supported hosts (Apple Silicon, Windows x86-64, x86-64 macOS/Linux) |<br>| WHIZZLER_SPLICE_OFF=1 | Disable in-place binary patching (Mach-O ARM64, PE32+ x86-64, and x86-64 Mach-O/ELF leaf patches) |<br>| WHIZZLER_REPLAY=0 / WHIZZLER_REPLAY_SYNC=1 | Disable whole-build replay or record synchronously |<br>| WHIZZLER_DEV_LAZY=1 | Defer unused debug .rlib machine codegen until link time (same as --on-demand) |<br>| WHIZZLER_MACRO_FORCE=1 / WHIZZLER_MACRO_OFF=1 | Compile proc-macros and host libraries with whizzler even where the platform default is off, or with LLVM (default whizzler on Apple Silicon and Linux glibc; WHIZZLER_MACRO_OFF wins, and --macros whizzler\|llvm overrides both) |<br>| WHIZZLER_COMPILE_STD=1 | Compile std with whizzler once per toolchain and flag set |<br>| WHIZZLER_STRICT=1 | Fail instead of falling back to LLVM when the whizzler plugin cannot compile a unit |<br>Crates · v2 Crates · Benchmarks · Tests · Documentation<br>Copyright (c) 2026 TradeScriptHQ. Licensed under the Apache License 2.0. Built by Whizzle.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Shellvetica
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1428 points ·
+    168 comments ·
+    samwho
+  </div>
+
+  <div class="meta">
+    eieio.games
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #31
+  </div>
+
+  <div class="links">
+    <a href="https://eieio.games/shellvetica/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51025885">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.<br>Unix users will feel at home with Shellvetica. It is appropriate for basic data processing (cut, grep, etc.) and text<br>editing (using ed, the standard Unix text editor). It respects Unix conventions for file and directory permissions.<br>Shellvetica is distributed entirely via a font file; there is no JavaScript on this page.<br>Here is a video of Shellvetica running in Apple&#x27;s &quot;Pages&quot; app.<br>For a full list of available commands, run help.<br>$  followed by a command to run the command.<br>\ (space and then backslash) for enter.<br>Limits imposed by your text editor may cause very long Shellvetica sessions (&gt; 20 lines) to run out of memory. If this happens, you may try deleting some commands.<br>Some modern browsers can run Shellvetica. Apple&#x27;s new &quot;Safari&quot; browser may struggle with this demo.<br>You may download Shellvetica and the Shellvetica License using these links (click a link to start the download). Shellvetica uses glyphs from Wei Huang&#x27;s Fragment Mono.<br>Once you have downloaded Shellvetica, you should install it (installation instructions depend on your operating system). Then open a text editor and select the Shellvetica font.<br>[Download Shellvetica] [License]<br>Some features of Shellvetica may not work on non-Unix host operating systems like Microsoft Windows.<br>You may report other bugs with Shellvetica to eieiogames@gmail.com, but the team does not guarantee a response.</div>
+</div>
+
+</div>
+
+</body>
+</html>
