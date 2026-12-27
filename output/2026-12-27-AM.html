@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-27 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-27 AM · Generated 2026-12-27 08:58 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: epoch.ai, freenet.org, github.com, lesswrong.com, news.ycombinator.com, pldb.io, robotgirlgang.com, twitter.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Tell HN: Everyone is building something and no one is using anything
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1244 points ·
+    916 comments ·
+    thelamer
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Best #3 · Top #4
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51061881">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<br>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<br>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Show HN: Touch screens for Home Assistant – esphome / lvgl
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    223 points ·
+    63 comments ·
+    tuct
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #24 · Best #29
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/MaxGramser/homeassistant_espscreen">Original article</a> · <a href="https://news.ycombinator.com/item?id=51059526">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Important<br>I have a day job that pays the bills, and it comes first. Tessera keeps getting bigger, and I simply don&#x27;t have the time it needs. To keep it alive, I need funding: so I can give it the time it deserves, or hire someone to help. Help now with a donation, or mail me an offer or an idea.<br>Sponsor on GitHub · Buy me a coffee · Mail an offer or idea<br>Max, maker of Tessera<br>Touch screens for Home Assistant. A screen for every room, one simple editor.<br>Website · Quick start · Supported screens · Community · My screen works<br>Tessera is not in the standard App store. This button adds its repository to your Home Assistant. After that, Tessera Screen Manager is in the store like any other app.<br>Tessera is the new name for ESP Screens. In Home Assistant the app is called Tessera Screen Manager and its panel Tessera (app 0.3.18); the repository, the add-on and your screens stay exactly as they are.<br>Looking for e-ink? Tessera is for colour LCD touch screens. For calm dashboards on e-ink panels, have a look at Tesserae (tesserae.ink), a separate open-source project for Home Assistant with a similar name.<br>Thank you! I work on this project with a lot of love, and every bit of support helps. I truly love the Home Assistant community.<br>I lead Tessera&#x27;s development and maintenance, with contributions from the community. Your support gives me more time to build, review and test improvements. A small monthly contribution or a one-time coffee is welcome.<br>A touch screen for every room that you lay out yourself, and manage from Home Assistant. Incredibly easy to set up and to use.<br>Why. Your phone is in the other room and a tablet on the wall is expensive. A small ESP32 touch panel costs a fraction of that, sits on a table or in a wall box, and is always at hand for the lights, the heating or the vacuum.<br>What. Firmware for affordable panels, five of them today, from the 2.8-inch CYD to the 10.1-inch Guition, with tiles over up to eight pages, or more on the boards with the memory for them, as many per page as the glass holds: lights, climate, humidifiers, blinds and curtains, the vacuum, media, the weather, history graphs, the energy of your house live, clocks and timers, your alarm with its keypad, and your cameras and a map of where everyone is on every screen with room for pictures. A tile can take the whole page, one big switch you push without looking, and a tile can go to another page. An automation can put an alert on every screen when someone rings the bell, and a screen with room for pictures shows who is there with the doorbell camera&#x27;s picture. A tap can run any action Home Assistant has for a tile, and Dark mode suits a screen beside the bed.<br>How. Tessera Screen Manager is an app inside Home Assistant. It flashes a new screen over USB, updates it over Wi-Fi and sends it your tiles. Changing a screen is pick, drag and Save &amp; send: no reflash, no YAML to write, no blueprint, MQTT or token. Brightness, night hours and Dark mode can also be changed on the screen or by an automation, and your own YAML for one screen survives every update.<br>Install it · The manual · Pages · Screen settings · Troubleshooting · What&#x27;s new<br>The manual is on the Tessera website: from the quick start to every tile, every screen setting, every supported screen and troubleshooting, with search. Anyone with a GitHub account can improve a page with Edit this page. This README is the overview; the files under docs/ are the reference for contributors.<br>GitHub Issues are for bugs only. Feature requests, improvements and new board requests posted on GitHub will not be reviewed. Submit and discuss them on the Tessera wishlist. Questions and general discussions are handled in Community, not GitHub Discussions.<br>- Features and improvements: search the wishlist. Upvote an existing wish or add your own.<br>- New ESP boards and displays: use the New boards category. Include the exact model, a product link and whether you can test it. Votes show how many people would use it and help set priorities. They do not guarantee support or a release date.<br>- Questions and examples: post in Community, where the earlier GitHub conversations and replies have moved.<br>- Bugs: use GitHub Issues for something that is broken in existing functionality. Include reproducible steps and version information.<br>- Code changes: open a pull request and link the bug or website wish it implements.<br>Sign in on the website with GitHub to vote, post or reply. Search before posting so the conversation and votes stay together.<br>A Guition in the living room, 37 seconds in one take: tapping tiles, swiping through the pages, opening cards and a history graph, while the lamp behind it goes from purple to orange.<br>esp-screens-in-use.mp4<br>Real photos, not renders: the 4-inch Guition next to the lamp it controls.<br>A screen looks best on a stand that was made for it. These are free to download and print on MakerWorld, each with a ready Bambu Studio print profile and no supports needed.<br>- Home Assistant tablet base, 10.1 inch for the Guition 10.1&quot; JC8012P4A1 (every version, V3 included): a round base tilted 30 degrees, one part, no supports. Set the screen in, no screws. Live cameras, music and Assist on the ESP32-P4, with 25 tiles on a page.<br>- Home Assistant tablet base for the Seeed reTerminal D1001 (8 inch): a round base with a dock, tilted 30 degrees. Two printed rails hold the screen by its VESA holes, with four M4 x 8 mm screws. The ESP32-P4 inside plays your cameras live and talks to Assist.<br>- Wedge stand for the Guition 4&quot; ESP32-S3-4848S040: a calm wedge that holds the square screen at a comfortable angle. Take the small back plate off the screen first (two tiny screws on its back), then push it in.<br>- Upright stand for the same Guition 4&quot;: the first Tessera stand, with a small heart in its speaker grille. Push the screen in, no screws.<br>Printed one? A like or a Boost on MakerWorld costs you nothing and helps keep Tessera free, and a photo of your make with your own layout is always welcome.<br>One home, five panels. A screen is built for the glass it runs on: it measures its own canvas at boot and gives a page the cells that board has, six tiles on the 2.8-inch CYD and twenty-five on the 10.1-inch Guition, while a tile stays about the same size in millimetres. The same tiles, the same cards, the same editor; the bigger the glass, the more of your home fits on one page. Each board starts on the grid that suits its glass, and the editor changes the columns and rows beside the pages, without a new build: the 10.1-inch Guition holds up to forty tiles on a page with eight rows.<br>To scale, each with the page it fills: the same home on the 2.8-inch CYD, the 4-inch Guition, the 4.3-inch and 7-inch Waveshare, and the 10.1-inch Guition. Rendered from the firmware&#x27;s own code, one board at a time.<br>The same home standing up. Every board that is not square hangs either way, chosen when the screen is set up and changed later in the editor without a new build, with a grid of its own: the 7-inch Waveshare 2 × 7 instead of 4 × 4, while the 10.1-inch Guition keeps its 5 × 5 in tall cells. Which board is which, and what to look for when you buy one: Which screen.<br>Six, seven and eight rows on the 10.1-inch Guition, from thirty to forty tiles on a page, and eight rows in Dark mode. Rendered from the firmware&#x27;s own code. The editor changes the rows beside the pages, and the layout moves along by itself: what no longer fits on a page moves on to a new page after it. Thanks to Jeroen Peters for the rows.<br>The energy card shows the power of your house right now, the way Home Assistant&#x27;s own live Energy view and power-flow-card-plus show it: solar, the grid and the battery around the house, dots that run faster as more power flows, and the devices that draw the most. It reads the Energy settings you already have in Home Assistant, so there is nothing to set up, and a tap on a circle opens that sensor&#x27;s history. It fits every screen, upright on one standing up (how). Rendered from the firmware&#x27;s own LVGL code with a made-up house.<br>Any sensor whose state is a number can show where its value stands: as a ring with the tile&#x27;s icon inside, as a tape with a pointer on a ruler, or as a bar of LCD cells that fills the tile. Every look fills the tile it gets, from one cell to the whole page, and grows with it. The range comes from Home Assistant (0 to 100 for a percentage) or is the tile&#x27;s own, and the colour is the sensor&#x27;s own, one you choose, or two or three segments, green, orange and red by default, that change at thresholds in the sensor&#x27;s own unit, such as 800 and 1200 ppm. Choose Meter under Display. New in the next release; already on the dev channel. Rendered from the firmware&#x27;s own LVGL code with made-up sensors.<br>A tile can be 1 × 2 or 2 × 2 cells as well as one cell, double width or the whole page, and the card follows the room it gets: a player shows its album cover behind the track (every screen but the CYD), the heating shows its setpoint and the modes Home Assistant lists for it (the last key opens the card when they do not all fit), a blind shows its position, and its slats where there is room, and a lamp, a switch, a script or a scene two cells high is one big key. Every board works out the same card from its own glass. Each page has its own title and top bar, any page can be Home, and a page can stay out of the page dots and be opened from a tile, with a Back key to return. Rendered from the firmware&#x27;s own LVGL code with a demo home.<br>The weather with the coming days, and on a bigger tile the whole week with a bar from each day&#x27;s low to its high. A thermostat has its − / + and a bar with a key per mode; an airco shows heat and cool first and the rest behind &quot;…&quot;. A live camera on a taller tile fills the card with its picture and its name, or shows the whole picture. Your alarm is a tile in Home Assistant&#x27;s colours, with a key for every mode and Home Assistant&#x27;s keypad when the panel asks for a code; someone coming in wakes every screen with the keypad to disarm. A lock locks with one tap and asks for a second one before it unlocks; its card has Open door where the lock can open its latch, and Home Assistant&#x27;s keypad when the lock asks for a code. A select, such as a washing machine&#x27;s programme, opens a list with a check at the one it is on. On every screen with the memory for it, every page is built ahead and kept, so the next one is there the moment you turn to it. Rendered from the firmware&#x27;s own LVGL code with a demo home.<br>A media player&#x27;s card sits on the colours of the cover that plays, and the speaker it plays on is at the top: tap it to move the music to another one. Shuffle, repeat and a bar you drag through the track sit under the title. The library key opens what Home Assistant can browse on that player, folder by folder down to a page of covers, and a tap on a cover plays it. A favourite is a tile that plays one playlist, album or artist on the speaker you choose, with its cover behind it, and a player at rest keeps its card, so you pick a speaker and start from there. Nothing here is made for one service: it is the player and its library as Home Assistant reports them, so Spotify works like any other player that can browse. The covers and the library need a screen with the memory for pictures (how); the CYD keeps the card, the speakers and the favourites, drawn with icons. Rendered from the firmware&#x27;s own LVGL code with made-up records.<br>A person tile can be a map of where they and the people with them are, and the map tile follows everyone Home Assistant knows the place of, or only whom you choose. Photos in the markers and the same colours as Home Assistant&#x27;s own maps; a tap opens the map over the whole screen. Tessera draws it in the screen&#x27;s own colours, light or dark, from Home Assistant&#x27;s own map tiles, and draws it again only when someone moves; the screen gets a picture, never a location (how). Rendered from the firmware&#x27;s own LVGL code with a made-up household; map data © OpenStreetMap contributors.<br>The bedside clock takes a whole page: the time as large as the glass allows, with up to three round keys under it for what you reach for at night. A key is a tile in its round form and does what its tile does: the lamp switches with a tap, the front door asks for a second tap before it unlocks, and the alarm shows how it is armed. With Dark mode and the screen&#x27;s night hours the page is black and the backlight dims. Rendered from the firmware&#x27;s own LVGL code with a demo home.<br>Tap a tile to switch it, hold it for the full card. Keys and sliders right on the tile, pastel colors, a clock, the weather and history you can read with a finger. A lamp with modes (a WLED) gets an effects page with a drum picker, named and filled from what Home Assistant lists for it. Rendered from the firmware&#x27;s own LVGL code with a demo home.<br>Cameras are tiles too, not only part of an alert: any camera or snapshot in Home Assistant (a doorbell&#x27;s last ring, for example) goes on a screen like any other tile. Tap it for the picture full screen, refreshed every four seconds, or let the tile itself show its live picture (Display → Live picture, every 5 to 30 s) over the whole tile, on every size up to a full page, filled or whole, with or without its name; an alert can carry the same picture. Every screen but the CYD and the Hosyond 4-inch, which have no room for pictures, and the Waveshare 3.5-inch, the SenseCAP Indicator and the Freenove FNK0104S, which have no camera package yet (how it works).<br>The same cards on the 2.8-inch CYD, 320 × 240. The CYD has no memory for pictures: its media card shows the player&#x27;s icon in the cover&#x27;s place.<br>Dark mode, for a screen beside the bed: the same pages, darker. It is a switch on the screen, in Tessera and in Home Assistant, so an automation can turn it on at bedtime.<br>Settings on the screen itself: hold the top bar. The same brightness, Dark mode, standby, night hours, clock and rotation as in Tessera, and every one of them is an entity in Home Assistant.<br>Tessera, a page in Home Assistant: every screen at a glance, then the pages of the chosen one side by side with the values Home Assistant reports right now, and the library of your home under them.<br>Search your home, drop a tile on the preview, tap it for its name, width, control and color, and for what a tap does: open its card, switch it, or run any action Home Assistant has for it, such as the curtains to 50 %. Save, and the screen has it. ⌘K searches screens, entities and actions; Identify blinks a screen so you know which one it is.<br>A top bar built from your own home, firmware updates over Wi-Fi (every night if you like), and a skill so Claude can rearrange your screens.<br>On a phone, Tessera is the editor of everyday changes: your screens, a page as the screen shows it, a tap on a tile for its icon and colour, and Add tile. Everything else is in the screen&#x27;s ··· menu, and Full editor there opens the whole editor.<br>Screen settings apply at once, and a change made on the screen or by an automation shows up here too.<br>Other hardware on your board? A CYD with the other display controller is a choice in New screen, and for anything else every screen has an Override YAML of its own, checked by ESPHome before a build and kept through every update.<br>The same home in German, French and Polish, its rooms and tiles named in each. The screens follow your Home Assistant: its language, its words for a light or a robot, and how your country writes a date, a time and a number: 75 % in German and French, 75% in Polish and English.<br>The screens, the editor and its messages speak English (US and UK), Nederlands, Deutsch, Français, Italiano, Español, Português, Polski and Magyar. Nothing to set up: Tessera takes the language of your Home Assistant.<br>Settings → Language &amp; region, when you want something else than Home Assistant&#x27;s own.<br>- The editor follows the language of your Home Assistant profile, so two people in one house each read their own.<br>- A screen carries one language, built into its firmware: change it and press Update on the screen (or let the nightly round do it). The clock (24 hours or 12 with AM/PM) and the number format change straight away, on every screen at once.<br>- Words from Home Assistant stay Home Assistant&#x27;s: what a door, an airco or a robot says on a tile and in its card is the word its own dashboard shows, in your language.<br>Most languages still need someone who speaks them to read the texts through, and a new language is one file. Translating Tessera walks through both; a language without a file falls back to English while it keeps your country&#x27;s clock and numbers.<br>Someone at the door? One event in an automation wakes every screen and shows it. Add the doorbell camera and a Guition shows who is there; tap the picture, or a camera tile, for the camera full screen, refreshed every few seconds. Camera images.<br>Any alert, on one screen or all of them, in a pastel color of your choice, with one button or two to choose from, each in a color of its own and with its own action. How alerts work. An automation can also put a page in front, such as the page with the full-page player when the music starts: Open a page from an automation.<br>| Screen | Resolution | Display / touch |<br>|---|---|---|<br>| CYD ESP32-2432S028 | 320 × 240, 2 × 3 tiles | ILI9341 / resistive XPT2046 |<br>| CYD ESP32-2432S028 with ILI9342 (experimental) | 320 × 240, 2 × 3 tiles | ILI9342 / resistive XPT2046; hardware acceptance pending |<br>| Guition ESP32-S3-4848S040, 4 inch | 480 × 480, 2 × 3 tiles | ST7701S RGB / capacitive GT911 |<br>| Waveshare ESP32-S3-Touch-LCD-4.3 | 800 × 480, 3 × 3 tiles | ST7262 RGB / capacitive GT911 (backlight always on: no standby, no night) |<br>| Waveshare ESP32-S3-Touch-LCD-4.3C (experimental) | 800 × 480, 3 × 3 tiles | ST7262 RGB / capacitive GT911, CH32V003 expander (not the 4.3&#x27;s CH422G); dimmable backlight, hardware acceptance pending (details) |<br>| Waveshare ESP32-S3-Touch-LCD-5 (new) | 800 × 480, 3 × 3 tiles | RGB / capacitive GT911, the 4.3-inch&#x27;s board with 5-inch glass (backlight always on: no standby, no night; details) |<br>| Guition JC8048W550C_I, 5 inch (experimental) | 800 × 480, 3 × 3 tiles | ST7262 RGB / capacitive GT911; dimmable backlight, the capacitive variant only (details) |<br>| Waveshare ESP32-S3-Touch-LCD-7 (experimental) | 800 × 480, 4 × 4 tiles | RGB / capacitive GT911; backlight always on, hardware acceptance pending (details) |<br>| Waveshare ESP32-S3-Touch-LCD-7B (experimental) | 1024 × 600, 4 × 4 tiles | RGB / capacitive GT911; dimmable backlight, hardware acceptance pending (details) |<br>| Waveshare ESP32-P4-WIFI6-Touch-LCD-7B (experimental) | 1024 × 600, 4 × 4 tiles | MIPI-DSI EK79007 / capacitive GT911, rev3 ESP32-P4; dimmable backlight, speaker and microphones (experimental), hardware acceptance pending (details) |<br>| Waveshare ESP32-P4-WIFI6-Touch-LCD-7 (experimental) | 1280 × 720, 4 × 4 tiles | MIPI-DSI ILI9881C / capacitive GT911, pre-v3 ESP32-P4; dimmable backlight, speaker and microphones (experimental), hardware acceptance pending (details) |<br>| Sunton ESP32-8048S070, 7 inch (experimental) | 800 × 480, 4 × 4 tiles | RGB / capacitive GT911; dimmable backlight, hardware acceptance pending (details) |<br>| Waveshare ESP32-S3-Touch-LCD-4B, 4 inch (experimental) | 480 × 480, 2 × 3 tiles | ST7701S RGB / capacitive GT911; dimmable backlight, hardware acceptance pending (details) |<br>| Waveshare ESP32-S3-Touch-LCD-4 V4.0, 4 inch (experimental) | 480 × 480, 2 × 3 tiles | ST7701S RGB / capacitive GT911, CH32V003 expander, revision 4.0 only; dimmable backlight, hardware acceptance pending (details) |<br>| Seeed SenseCAP Indicator D1, D1S, D1L or D1Pro, GX panel, 4 inch | 480 × 480, 2 × 3 tiles | ST7701S RGB / capacitive FT6336U; dimmable backlight, the buzzer as its speaker, no camera pictures, LoRa and sensors unused (details) |<br>| Waveshare ESP32-S3-Touch-LCD-3.5 (new) | 480 × 320, 2 × 2 tiles | ST7796 SPI / capacitive FT6336; dimmable backlight, no camera pictures (details) |<br>| Freenove FNK0104S, 4 inch (experimental) | 480 × 320, 2 × 2 tiles | ST7796 SPI / capacitive FT6336; dimmable backlight, no camera pictures, hardware acceptance pending (details) |<br>| Hosyond ESP32-32E, 4 inch (experimental) | 480 × 320, 2 × 3 tiles | ST7796 SPI / resistive XPT2046; dimmable backlight, no camera pictures, hardware acceptance pending (details) |<br>| Guition JC3248W535, 3.5 inch (new) | 480 × 320, 2 × 2 tiles | AXS15231B QSPI / capacitive AXS15231B; dimmable backlight, camera pictures |<br>| Wireless-Tag WT32-SC01 Plus, 3.5 inch (experimental) | 480 × 320, 2 × 2 tiles | ST7796UI 8-bit / capacitive FT6336U; dimmable backlight, camera pictures, hardware acceptance pending (details) |<br>| Guition JC8012P4A1, 10.1 inch | 1280 × 800, 5 × 5 tiles | MIPI-DSI JD9365 / capacitive GSL3680, ESP32-P4 (new); speaker and microphone (experimental) (details) |<br>| Guition JC8012P4A1 V2, 10.1 inch (experimental) | 1280 × 800, 5 × 5 tiles | MIPI-DSI JD9365 / capacitive GSL3680, early ESP32-P4 with the newer LCD; speaker and microphone (experimental), hardware acceptance pending (details) |<br>| Waveshare ESP32-P4-WIFI6-Touch-LCD-10.1 (experimental) | 1280 × 800, 5 × 5 tiles | MIPI-DSI JD9365 / capacitive GT911, pre-v3 ESP32-P4; dimmable backlight, speaker and microphones (experimental), hardware acceptance pending (details) |<br>| Waveshare ESP32-P4-WIFI6-Touch-LCD-10.1 V3 (new) | 1280 × 800, 5 × 5 tiles | The same board with rev3 ESP32-P4 silicon, which Waveshare ships now; picture, touch and pages seen on one board, speaker and microphones not yet tried (details) |<br>| Guition JC8012P4A1 V3, 10.1 inch (experimental) | 1280 × 800, 5 × 5 tiles | MIPI-DSI JD9365 / capacitive GSL3680, rev3 ESP32-P4; speaker and microphone (experimental), hardware acceptance pending (details) |<br>| Waveshare ESP32-P4-86-Panel-ETH-2RO, 4 inch (experimental) | 720 × 720, 2 × 3 tiles | MIPI-DSI ST7703 / capacitive GT911, ESP32-P4; dimmable backlight, speaker and microphones, Wi-Fi only (details) |<br>| Guition JC1060P470 and JC1060P470 V2, 7 inch (experimental) | 1024 × 600, 4 × 4 tiles | MIPI-DSI JD9165 / capacitive GT911, ESP32-P4; speaker and microphone (experimental), hardware acceptance pending (details) |<br>| Guition JC4880P443, 4.3 inch | 800 × 480, 3 × 3 tiles | MIPI-DSI ST7701 / capacitive GT911, ESP32-P4 (pre-v3 and rev3); dimmable backlight, microphone, speaker connector (details) |<br>| Elecrow CrowPanel Advanced 10.1 inch, ESP32-P4 (experimental) | 1024 × 600, 5 × 5 tiles | MIPI-DSI EK79007 / capacitive GT911, pre-v3 ESP32-P4, V1.1 or V1.2; dimmable backlight, speaker and microphone (details) |<br>| M5Stack Tab5 (new) | 1280 × 720, 3 × 3 tiles | MIPI-DSI ST7121, ST7123 or ILI9881C (New screen asks which) / capacitive, ESP32-P4; ST7121 and ST7123 hardware tested (details) |<br>Each screen links to its page on the Tessera website, with what owners report about it.<br>Got your screen working? Tell the next person. Whether a board is worth buying is something only owners can tell. On the website, My screen works records your exact board, its firmware version and whether the display, touch and connection work, one report per account and board. It takes a minute (you sign in with GitHub), and it is how an experimental board becomes one people can buy with confidence. Something not right? Report a problem there, or open an issue here.<br>Use these exact board variants: similar-looking product names can have different controllers or connectors. Wallbox relays are not controlled by default; a 4-inch Guition with relays can switch them through its Override YAML (docs/GUITION.md).<br>The one we use ourselves is the 4-inch Guition, and it has been good to us: bright, responsive touch, and it has been on the wall for months without a hiccup. We buy it here: Guition ESP32-S3-4848S040 on AliExpress. AliExpress being AliExpress, that link may go dead at some point. If it does, search for &quot;ESP32-S3-4848S040&quot; and check the listing says 480 x 480, ST7701S and a capacitive GT911 touch panel before you order.<br>Tessera builds with its own ESPHome 2026.11.1. The firmware also builds in your own ESPHome Device Builder with ESPHome 2026.11 (2026.11.1 or a later 2026.11 release). A newer ESPHome stops before it builds, with a message to install or update the screen from Tessera: a screen is only built with the ESPHome it was tested with.<br>The 10.1-inch Guition is new in this release and has not yet been through our own acceptance test: its<br>hardware was worked out and flashed on a real panel, and the screens&#x27; own software is the same on every board,<br>but the two have not stood on one desk together. Tell us how it goes. It needs a panel with pre-v3 silicon<br>(the boot log says chip revision: v1.3 or another below v3.0), which is what these panels have shipped with<br>so far; rev3 silicon needs a firmware of its own.<br>You don&#x27;t need to install the separate ESPHome Device Builder app. Tessera Screen Manager already includes the ESPHome CLI and can build firmware itself, install it via USB, put it on a screen plugged into your own computer from the browser, or give you the file, and later update it wirelessly over OTA.<br>Nothing to set up in Home Assistant. As soon as a flashed screen is on your Wi-Fi, Tessera adds it to Home Assistant&#x27;s ESPHome integration with the screen&#x27;s own key and allows it to perform Home Assistant actions, which a tile needs to control anything.<br>| Component | Needed? | What for? |<br>|---|---|---|<br>| Tessera Screen Manager app | Yes, for this installation route | Installing firmware, managing tiles, and sending current data to the screen |<br>| ESPHome Device Builder app | No, optional | Alternative editor and firmware installer; the same CLI is already in Tessera |<br>| ESPHome integration in HA | Yes, Tessera adds every screen to it by itself | The connection between Home Assistant and the physical screen |<br>So a fresh installation without ESPHome Device Builder also works. If there&#x27;s<br>no ESPHome secrets.yaml yet, our wizard asks for Wi-Fi once and<br>stores it locally. Existing Wi-Fi secrets are reused. API and OTA keys<br>are generated per new screen and stay in that device&#x27;s own profile.<br>For Home Assistant Container (Docker) without the App store, follow Install with Docker.<br>For Home Assistant OS with Apps/Add-ons on aarch64 or amd64:<br>- Tessera is not in the standard App store, so add its repository first. One click does it: Or add it by hand: open the App store, choose Repositories in the menu in the top right, and add<br>https://github.com/MaxGramser/homeassistant_espscreen.<br>- Install Tessera Screen Manager from the store, start the app, and open Tessera in the sidebar. ESPHome Device Builder is optional: the ESPHome CLI is already in this app.<br>- Connect the screen with a USB data cable to the Home Assistant machine<br>and click + beside Screens in the sidebar. New screen takes three steps: Screen (pick your board),<br>Set up (name it and choose which way it hangs) and Install (choose USB on Home Assistant and click<br>Install). If Wi-Fi is missing from the ESPHome secrets.yaml, Set up<br>asks for it once and Tessera only adds the missing lines. The profile<br>with unique API and OTA keys goes into the ESPHome folder; the build<br>and flash run in the same window (a first build takes a few minutes on a<br>Raspberry Pi). Each screen gets its own profile.<br>Is Home Assistant on a server or in a virtual machine, out of reach of the screen?<br>Plug the screen into your own computer and choose From this computer in the Install step:<br>Tessera builds the firmware and the page puts it on the screen, in Chrome or Edge with<br>Home Assistant opened over https. Or choose Download the file and put it on the screen with<br>ESPHome Web. After that, updates go over Wi-Fi as usual.<br>- CYD: go through the calibration on the screen. Guition: uses GT911 without resistive calibration. The screen joins your Wi-Fi and shows up in Tessera by itself.<br>- Select the screen in Tessera, choose your tiles, and click Save &amp; send. Then test the physical controls.<br>New screen, its first step (step 3 above), and choosing your tiles (step 5).<br>New firmware goes on over Wi-Fi with the Update button of a screen in Tessera, or by itself every night if you turn that on under Settings; Firmware &amp; USB → Wi-Fi / OTA in the sidebar installs it by hand. For an existing screen, always use the existing profile; creating a new installation profile generates new keys.<br>The manual on the website walks through every step in more detail.<br>- The manual on the Tessera website: installing, pages, tiles, screen settings, cameras, Docker and troubleshooting.<br>- Full reference: every card and setting, alerts and wake/sleep from an automation, the top bar, the settings page on the screen, and how updates keep your settings.<br>- Guition hardware, mounting, and rotation · CYD calibration and USB diagnostics · Release history<br>ESP Screens was inspired by Adrian Kuehlewind&#x27;s ESPHome-touch-display-mount, and its very first version started from his code. The project has gone its own way since, but his repository is still the place to go to give a CYD a proper home. It has beautiful 3D-printable desk, under-desk, wall and flush mounts.<br>Not to be confused with Tesserae (tesserae.ink), a separate open-source project that makes calm dashboards for e-ink panels in Home Assistant. Same word, different screens: Tessera is for colour LCD touch screens, Tesserae for e-ink. A question meant for the other project is gladly passed on.<br>The front door in the camera pictures is a photo by Virginia Marinova on Unsplash.<br>Tessera (formerly ESP Screens) is licensed under the GNU Affero General Public License v3.0, see LICENSE and NOTICE. Releases up to and including 0.4.38 were MIT licensed and stay so.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Opus had silently removed full protein sequences from our mutation SFT data
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1515 points ·
+    480 comments ·
+    pr337h4m
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #56
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/wufang40615703/status/2136311263143874671">Original article</a> · <a href="https://news.ycombinator.com/item?id=51046440">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Frontier AI arrives in laptop-sized open models approximately 11 months later
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    753 points ·
+    319 comments ·
+    ksec
+  </div>
+
+  <div class="meta">
+    epoch.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #6
+  </div>
+
+  <div class="links">
+    <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Original article</a> · <a href="https://news.ycombinator.com/item?id=51062875">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Epoch&#x27;s work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.<br>Learn more about this graph<br>Open-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-2027. Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).<br>Since January 2024, record-setting open-weight models under 40 billion parameters have improved at an annual rate below that of the overall frontier (about 13.5 ECI points per year, against 17.2 for the frontier, as of the December 21, 2026 ECI refit), reaching the frontier trend’s level an average of 11.2 months later (90% CI: 9.8 to 12.2 months), but they still trend reliably upward.<br>While ECI captures overall capability, individual benchmarks diverge sharply from this trend. Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).<br>Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI. To verify that these models are practical to run, we coded with the three top-scoring ones on a 48GB MacBook Pro with room for at least a 256,000-token context window.<br>Several architectural and training innovations have driven this progress:<br>- Multi-token prediction: Predicting multiple tokens at once to speed up text generation<br>- Offloaded n-gram lookup tables: Offloading lookup tables for common token sequences to SSD or system RAM, leaving VRAM for weights and context<br>- Sparse and linear attention: Lowering memory and compute costs for long prompts, making 256,000-token context windows practical on a laptop<br>- Layer looping: Reusing layers to scale inference-time compute without requiring more memory<br>- Mixture-of-experts (MoE): Activating only a fraction of parameters per token to cut compute requirements<br>Our analysis uses benchmark data from the Epoch Capabilities Index (ECI) as of December 21, 2026. (ECI scores are re-estimated as new results are added, so the scores and points-per-year rates reported here are as of that refit and are not directly comparable with figures from earlier ECI snapshots.) We compare the overall frontier across all evaluated models against Epoch-tested open-weight models with fewer than 40 billion parameters (excluding privately hosted variants such as “Qwen Flash” models). The frontier includes limited-access models, such as GPT-Ada; excluding it changes the average gap from 11.2 to 11.1 months.<br>For the secondary benchmark breakdown in the Analysis section, we use Epoch AI’s CritPt v2 and SimpleQA Verified datasets, alongside Artificial Analysis’s Terminal-Bench 4.1 and FrontierCode 2.0 leaderboards (snapshot dated December 21, 2026).<br>To estimate the headline ECI gap, we fit linear trends through the record-setting models since January 2024 for all models and for under-40-billion open-weight models, yielding an average lag of 11.2 months (90% CI: 9.8 to 12.2 months). For each day since January 1, 2024, we take how much later the under-40-billion trend reaches the frontier trend’s level.<br>The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9). For the individual benchmarks, we compute a point-in-time frontier lag as of December 21, 2026:<br>- Identify the highest-scoring available open-weight model with fewer than 40 billion parameters.<br>- Consider it to have caught up with a historical frontier model if it matches or exceeds that model’s score.<br>- Find the last day on which a qualifying frontier model was still the best available, and count the time elapsed to December 21, 2026 (the last-crossing convention of Epoch’s May 2026 open versus closed comparison).<br>| Benchmark | Best &lt;40 billion model | Age of matched record | Lag (by last qualifying day) | Matched frontier model |<br>|---|---|---|---|---|<br>| Terminal-Bench 4.1 | Muse Glimmer 1.5 | 6.8 mo | 6.4 mo | Claude Opus 4.8 (May 2026) |<br>| FrontierCode 2.0 | Muse Glimmer 1.5 | 5.4 mo | 5.0 mo | GPT-5.6 Terra (July 2026)* |<br>| CritPt v2 | Qwen4 35B-A3B | 16.5 mo | 6.7 mo | GPT-5 (August 2025)* |<br>| SimpleQA Verified | Qwen4 35B-A3B | 33.7 mo | 28.5 mo | Claude 3 Opus (February 2024) |<br>“Age of matched record” counts from the matched frontier model’s release date rather than its last day on top, shown for comparison. FrontierCode 2.0 and CritPt v2 have no published scores for several frontier models of the period (for example, there is no GPT-5.6 Sol or Claude Fable 5 score on the FrontierCode 2.0 leaderboard), so the matched model is the best one tested at that date, and the lag is a lower bound. Muse Glimmer 1.5 has outscored Qwen4 35B-A3B on CritPt v2 (62.0%) as of December 22, 2026, but no frontier model from the matching period has a published score to compare it with.<br>Unlike coding and technical reasoning, offline factual recall on SimpleQA Verified scales tightly with parameter count rather than release date. The best small open model (Qwen4 35B-A3B) today scores 12.9%, just above the February 2024 frontier of 12.6% (Claude 3 Opus) and well below the August 2024 jump to 26.0% (GPT-4o). Across 29 published open-weight models in Epoch’s SimpleQA Verified dataset, \(\log(\text{total parameters})\) explains roughly 73% of score variance (\(r = 0.86, R^2 = 0.73\)), whereas release date explains virtually none (\(r = -0.13, R^2 = 0.02\)). (This result holds whether we consider n-gram tables as part of the parameter count or not.)<br>To verify that the top-scoring under-40-billion models are practical on a developer laptop, we ran a short (~1-hour) coding agent task on a 48GB MacBook Pro (M5 Pro) using first- and third-party weights across several quantization and file-format schemes. Testing with OhMyPi confirmed at least 256,000 tokens of usable context for Muse Glimmer 1.5, Inkling 2 Mini, and Qwen4 35B-A3B, and all three models completed the coding portion within the allotted hour.<br>We ran the task end-to-end with each model in its own OhMyPi session: Inkling 2 Mini and Qwen4 35B-A3B on Inco.AI’s Splash 1.8.2 (an AI inference engine for Apple Silicon) and Muse Glimmer 1.5 on Meta’s muse-inference, out of the box. For Qwen4 35B-A3B, we used a third-party QAT build optimized for Splash, for speed benchmarking only. Inkling 2 Mini’s native weights and Meta’s own INT4 weights for Muse Glimmer 1.5 were used directly.<br>| Model | Inference engine | Wall clock | Generated tokens | Generation TPS |<br>|---|---|---|---|---|<br>| Qwen4 35B QAT | Splash | 3m 56s | 33,531 | 157.4 |<br>| Inkling 2 Mini native | Splash | 16m 16s | 60,417 | 71.9 |<br>| Muse Glimmer 1.5 INT4 (QAD) | muse-inference | 6m 40s | 15,024 | 38.3 |<br>Across these runs, generation throughput ranged from 38.3 (Muse Glimmer 1.5) to 157.4 (Qwen4) tok/s. These measurements come from a single task and are not representative of every workload. For reference, in a December 5, 2026 snapshot, the median provider served GPT-6.2 Astra at 45 tok/s and Claude Fable 5.2 at 75 tok/s (OpenRouter endpoint statistics; reported by i10x). To check whether using third-party quantized weights degrades benchmark performance, we also compared full-precision and llama.cpp’s 4-bit GGUF weights for Qwen3.8 27B across five benchmarks and saw no consistent penalty.<br>| Benchmark | Qwen3.8 27B FP16 (vLLM) | Qwen3.8 27B GGUF Q4_K_M (llama.cpp) |<br>|---|---|---|<br>| GPQA Diamond | 89.2% | 91.9% |<br>| SimpleQA Verified | 9.7% | 7.7% |<br>| Mock AIME | 88.3% | 97.8% |<br>| Chess Puzzles | 18.0% | 15.0% |<br>| Mystery Game | 17.0% | 17.0% |<br>We report benchmark scores for the full-precision (“native”) versions of each model at their best-scoring settings in the Epoch Capabilities Index, using first-party provider weights directly for independent evaluation whenever possible. Throughout this analysis, we consider only downloadable open-weight models and exclude privately hosted variants such as “Qwen Flash” models. Third-party leaderboards computed outside Epoch may be evaluated under different conditions or rely on undisclosed weight files.<br>To check whether quantization needed to fit models on a laptop introduces a capability penalty, we benchmarked Google’s first-party 4-bit QAT weights for Gemma 4 31B IT and the llama.cpp team’s 4-bit PTQ weights for Qwen3.8 27B (the Qwen team does not release quantized checkpoints below 8-bit precision).<br>On ECI, Gemma 4 31B IT scores 145.9 at full precision and 145.4 at 4-bit QAT. Meta’s first-party INT4 weights for Muse Glimmer 1.5, made by quantization-aware distillation rather than QAT, score 154.7 against 156.3 at full precision, a 1.6-point gap that is within the uncertainty of the two scores. The Qwen3.8 4-bit GGUF build shows no consistent penalty across the five sampled benchmarks above (no ECI is reported for third-party quantizations).<br>Our quantization penalty results are limited to just these three head-to-head comparisons, but overall they suggest that the full-precision model is the absolute ceiling for quantized model performance, though it is not always possible to reach in practice. Isolating the effect of quantization is difficult when different weight formats target different inference engines, platforms, or hardware.<br>Where possible, we evaluated models on the same platform (vLLM on Linux); because GGUF files are not designed for vLLM, we ran our Qwen3.8 4-bit test using llama.cpp on Linux. Given the wide variety of laptops, chipsets, quantization algorithms, providers, and bitrates, systematically evaluating individual quantization schemes, weight compression bitrates, third-party re-quants, and local setups is out of scope for our benchmarking program.<br>While laptop users can plausibly run models near 4-bit precision with little or no performance loss in practice, we do not have data on other precisions or schemes.<br>Mac prices are as of December 21, 2026. We do not extrapolate the compute requirement of small LLMs in this report, so we assume the same hardware will still run an under-40-billion open model in mid-2027. Changes in open-weight compute requirements, model sizes, faster or higher-capacity developer laptops, or other innovations could bring more AI capability to specific hardware and platforms sooner than others. The same 48GB M5 Pro chip configuration we tested is also available as a $2,499 Mac Mini, which we did not test.<br>Download this data<br>Explore this data<br>The performance of leading AI models on challenging tasks.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Field Notes on Amazon&#x27;s Writing Culture, Six-Month Update
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    theahura
+  </div>
+
+  <div class="meta">
+    robotgirlgang.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51068879">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Given some renewed interest in Amazon’s Writing Culture Is Eating Itself, I thought I’d revisit the topic with a half year of hindsight on what else I’m seeing and its effects.<br>To start off, I continue to break with the West Coast cultists and consider myself a Luddite in the truest sense1: I use tools, including LLMs, to amplify human work rather than displace it. LLMs may accelerate some forms of work but they will not ultimately save the world or bring about fully automated luxury gay space communism even if it’s voiced by Majel Barrett. And, as C-suites everywhere are quickly finding out, fucking around with AI adoption has not resulted in the production cornucopia they’d bet billions on2.<br>As it turns out, speed doesn’t substitute for quality in decision-making outcomes. While we discussed this peripherally in my series on skills and specialization regarding physical labor, we’re finding that it applies even more so in the knowledge labor space. Furthermore, the sheer volume saturates the zone, not just eliminating gains but harming our judgment in a way that reduces our strategic capacity for years to come.<br>Effectively, workplace slop and its cognitive effects on us all put us into decision debt. Poorly informed and insufficiently thought-through decisions compound until they barrel over everyone in their path.<br>So, to loop back to the original thesis, let’s talk about how the volume and tempo of AI-generated docs muck up our mental landscapes.<br>State of the Union<br>The intent and structure of an Amazon white paper culture haven’t changed since my initial post in July 2026. We still get together to review white papers, Page Zero metrics still abound, and there’re still some instances of noticeable slop. However, I am seeing further drift in the general white paper zeitgeist. Note that these are trending observations rather than a universal rule.<br>In the days of yore, we used white paper length as shorthand for the depth of thinking and time spent that we expected from the author. A one-pager might be an overview of a current problem and a couple of next steps (one of which might be a longer follow-up paper). A two- or three-pager could describe a significant direction update for a program or a post-mortem report. We reserved six-pagers for in-depth analysis that required considerable deep thinking and exploration.<br>While these days we may adhere to the six-page limit on its face, nearly every artifact has bloated out as content gets cheaper to produce. As a result, every review presents a massive amount of prose to consume and process while the time pressure to produce more prose faster reduces the space for analysis.<br>As in college, I see authors using formatting tricks to hit their page count requirements, just in the opposite direction. The typical 2016 white paper from my archives, formatted for comfortable markup in its printed form, averaged 300–400 words per page; in 2026, I saw papers averaging 600+ words per page. We’re writing and reading 1.5–2x more content in the same space.<br>We also see more numbers cited in the prose than before. Amazon’s data-centric culture historically used this quantification as a heuristic as to whether an author had actually done the legwork, with the assumption that they would then use those numbers to illustrate the narrative they were writing. But I’m seeing less and less of that follow-up. Huge, monolithic half-page paragraphs in cramped formatting absolutely bulging with numbers and little analysis make people feel like they’re being informed without having to tangle with an underlying story.<br>The friction of creating the cohesive narrative that holds together across that length forced the function of thinking the problem fully through, thus producing the power of the Amazon white paper. We’d seen some worrying patterns even in the early 2020s with group-authored papers written in collaborative tools: everyone owns their own section and no one owns molding it into a cohesive story. LLMs took this anti-pattern and industrialized it into slide decks writ large. It’s cognitive junk food: voluminous, looks appealing, but isn’t very nutritious. Woman cannot survive on girl dinner alone.<br>The Tsunami<br>We are producing a higher volume of content that is more difficult to digest on a faster cadence. Decision-makers must consume almost twice the amount of content about a topic that they may have little recent context on, develop their own theories of how all of it coalesces into a single picture, then call multi-million (or multi-billion) dollar shots on short notice. And we’re doing that to them while also asking them to tackle administrative activities, people leadership, short- and long-form written communication, miscellaneous fire drills, and developing their own work products. That’s a lot of cognitive energy for a single human being to expend in a single day, much less every day. There’s no mindfulness practice or meditation that gets you out of that hole.<br>We’re DDoSing ourselves with a never-ending wall of information and no clear prioritization on what’s valuable or urgent. When we need to assess that huge volume with limited energy and time, we as human beings take shortcuts because we cannot actually engage with each white paper on its own merits the way the mechanism was intended.<br>To connect it back to the psychologist that everyone loves to cite and no one wants to read3, we’re thinking fast (that is, using System 1 thinking) because the saturation of the information space won’t let us think slow (System 2 thinking).<br>Bad guys have long weaponized saturation of the information space. The Russian security services, successors to S-tier villains the Soviet KGB and enemies of a free society anywhere to this day, mastered using this information saturation technique to steer international public opinion on any number of topics. RAND Corporation does a great breakdown of both the phenomenon and how it has been used against us4, though noted visual stink-lines emitter Steve Bannon simply calls it “flooding the zone with shit”5.<br>Whether inflicted on us by ourselves or those who declare themselves our enemies, information saturation puts us into the same negative flywheel.<br>The Negative Flywheel<br>So, what happens when you present a highly motivated creature with a never-ending flood of decisions to make and work to get done? We look for any and all ways to Make Stuff Happen regardless.<br>We come into a review and decide how deeply to read the doc based on surface factors rather than deeper engagement: formatting, length, author identity, density of numbers, whether the language appears particularly erudite6, who’s pinging us on Slack, how hungry we are, did the Patriots lose last night7, and so on.<br>Based on those factors, we choose our line of action. Three options have existed for as long as meetings have:<br>- Deep engagement. Actually reading the document and bringing your own questions to the discussion afterward.<br>- Shallow engagement. Skimming the document, cherry-picking one or two topics to engage with during discussion, assuming others can handle the rest.<br>- Presenteeism. Showing up to “multitask,” staying off video and not engaging but still noted in the attendee list. Possibly throwing a generic pantomime question in like “but how do we go faster?” to look smart.<br>AI now gives us a fourth:<br>- False engagement. Having an LLM summarize the document and give you small-potatoes questions to ask as a result while you “multitask.”<br>False engagement lets us act as if we have engaged deeply without doing the hard parts. We may even fool ourselves that we have thought deeply about a white paper when we’ve barely touched it. We use System 2 thinking in the Deep Engagement path and System 1 thinking in the Shallow Engagement path. Now, thanks to Steven Shaw and Gideon Nave, we can name a third type of thinking: System 3, when we outsource our judgment to an AI8. (Presenteeism, I’d argue, isn’t really thinking at all.)<br>System 3 thinking is fast, sounds confident, and is utterly unable to effectively evaluate a truly novel approach. An LLM cannot create, only imitate what has already been invented. The hallmarks of an LLM evaluation of a new idea, such as confident tone and consensus-as-fact, match closely with the heuristics that propagandists use to intentionally pollute the information landscape, and the experimental data that Shaw and Nave present on how human beings process confidently incorrect AI-generated assertions helps to illustrate that.<br>We confuse our tools’ erudition for expertise. No one is immune to propaganda, and System 3 thinking allows us to propagandize ourselves with our own tools.<br>People respond to feedback, and as anyone who has died onstage can tell you audience response is a kind of feedback. When someone who has eaten shit for two weeks straight on a white paper that gets the same level of engagement as one that a colleague crapped out in twenty minutes, they’ve received a clear signal that they have wasted their time. Authors see that decision-makers will stay their course regardless of the arguments proffered, and adjust toward satisfying the style that mimics expertise rather than the substance that guarantees it. The volume of white papers does not diminish but the quality of analysis drifts downward in direct relation to the engagement spent on reading, responding, and acting on them.<br>Thus the negative flywheel. A saturated information environment drives poor engagement with work products, which drives lower-quality work products, which then feeds into further poor engagement.<br>This is how we land in the cargo culture where we appear to be doing all of the right things yet getting a different result: a leader asks for a white paper by the end of the week. A writer frantically dumps the spreadsheets, emails, and some jotted-out bullet points into their LLM and asks it to frame out a document that fulfills the leader’s request. The writer polishes the output for style and presents it in a meeting with the leader. The leader, squeezing between three other meetings this afternoon, asks their LLM to summarize the white paper. Questions are asked, decisions made, and all of the appearances of the white paper mechanism have been fulfilled while none of the behaviors it intends to instill have been enacted.<br>Half a year later, we continue to follow the form and lose the function. Given that strategic decision-making has a multi-year impact horizon yet culture can change within months, we likely won’t see whether I am right— or whether we’ve been able to reverse the flywheel— for a good long while.<br>But not all is lost. Smart, motivated people try to meet the problems with what they have on hand; now that we are starting to recognize the cost of those shortcuts, we can better assess whether we have truly found a better way to work or are simply borrowing happiness from the future on our decision-making credit card.<br>This story ain’t over yet, but for now, I return you to our regularly scheduled programming.<br>- Note that the Luddites‘ protests weren’t anti-technology! They protested against the weaponizing of technology to impoverish and immiserate workers. ↩︎<br>- Lol. Lmao. ↩︎<br>- I’m sorry, Daniel Kahneman, but you write like a brick. ↩︎<br>- Paul, Christopher, and Miriam Matthews. 2016. The Russian “Firehose of Falsehood” Propaganda Model: Why It Might Work and Options to Counter It. RAND Corporation. ↩︎<br>- Which has been a devastatingly effective tactic if you don’t give a shit about consensus and just want to distract while you do what you like. ↩︎<br>- Every opinion writer wearing a bowtie in their headshot is guilty of masking shallow thinking with a faux literary approach. ↩︎<br>- One can only hope. ↩︎<br>- Wharton Executive Education. 2026. “Thinking Fast, Slow, Artificially: AI and Your Brain.” May 1. ↩︎</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: What skills do you want to develop or improve in 2027?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    19 points ·
+    20 comments ·
+    meridion
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #29 · New #57
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51067587">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Thread for 2026: https://news.ycombinator.com/item?id=46385197<br>Thread for 2025: https://news.ycombinator.com/item?id=42509408<br>Thread for 2024: https://news.ycombinator.com/item?id=38782613<br>Thread for 2023: https://news.ycombinator.com/item?id=33873800<br>Here are mine:<br>Technical skills:<br>- (ported over from last year) Create an e2e project that earns money as a side gig. It&#x27;s time to put my product and technical knowledge to practice and actually build something people want. Now that AI agents are advanced, I can build more sophisticated work pipelines, letting me experiment with more ideas faster.<br>- Tinker with cheap hardware products to improve practical aspects of my life. For example, forking the CrossPoint Reader firmware on an e-reader to show an up-to-date weather forecast, dashboards, calendar, etc. Claude is amazingly good at this. I was surprised to learn that CrossPoint does not support automatic periodic refreshes (likely due to battery drain concerns), thus I am creating a fork to do so. This will unblock all these features.<br>- Explore closed- and open-source visual AI models. That includes video generation and models that create a 3d model from pictures. This domain fascinates me but I haven&#x27;t explored it much yet.<br>Non-technical skills:<br>- Optimize my investment portfolio for optimal allocation and tax efficiency. Right now my stock/bonds ratio is suboptimal and spread out across countries which adds tax penalties. I want to spend this year optimizing my investments for a more thoughtful allocation and losing less money in taxes.<br>- Restore my attention span. In the past year my attention span suffered significantly due to a combination of bad sleep, information overload and AI fatigue. I want to get this under control so I can organize my life like I used to.<br>- Listen/read 12 books. Until the past few months I used to listen/read to 2 books per month until somehow I got fatigued. Possibly my bad attention span mentioned above caused it too. So this year I&#x27;ll aim for 1 book per month so I can catch my breath and not feel guilty if I&#x27;m falling behind.<br>- Improve my hand-eye coordination. I noticed that my coordination is pretty poor, e.g. in ping-pong I constantly miss the ball. I think it&#x27;s a learnable skill, so I&#x27;d like to get better at it to prevent some socially awkward situations.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Freenet 1.0
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1380 points ·
+    543 comments ·
+    theanonymousone
+  </div>
+
+  <div class="meta">
+    freenet.org
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #42
+  </div>
+
+  <div class="links">
+    <a href="https://freenet.org/about/news/freenet-1-0/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51052051">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">December 25, 2026 · Ian Clarke<br>Today we’re releasing Freenet 1.0.<br>Freenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.<br>People reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.<br>People are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas, a discovery directory built on Freenet.<br>Why 1.0?<br>The network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.<br>In many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.<br>What does 1.0 mean for developers?<br>1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.<br>To read more about the design, see the Freenet whitepaper, or check out the Quickstart, Tutorial, and Manual to get started.<br>Get involved<br>You can try Freenet in your browser through a gateway we host, or download and run your own node.<br>If you’d like to meet other Freenet users and developers, come and join us on River, our decentralized group chat application.<br>Finally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.<br>Merry Christmas!<br>Ian Clarke<br>Founder, Freenet</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    17 points ·
+    4 comments ·
+    barnabycarter
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #28
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/RavenscarAI/WholeChip">Original article</a> · <a href="https://news.ycombinator.com/item?id=51066633">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">License: AGPL-3.0 + Commercial License · DOI: 10.5281/zenodo.25623941 · Tests: 32/32 Passing · Platform: macOS Apple Silicon · X: @RavenscarAI · Web: ravenscar.ai/wholechip<br>Apple&#x27;s M6 chip has two pieces of AI hardware that standard Mac ML tools mostly leave sitting idle during training: the 8-bit FP8 math units on the GPU and the 16-core Apple Neural Engine.<br>WholeChip (built by Barnaby Carter-Scofield &amp; Jo Fletcher, Founders of Ravenscar AI) is a native, zero-dependency Swift engine and macOS app written from scratch to unlock both. On a stock 16 GB Apple M6 Mac mini, the FP8 GPU path trains small LLMs 2.1x to 2.4x faster than Apple&#x27;s MLX (32.9k vs 13.8k tok/s on Stories110M, finishing a 400-step run 1.66x faster in wall-clock time). WholeChip also runs a trained teacher model on the Neural Engine alongside the GPU student, documents what actually works and breaks on the M6 Neural Engine under macOS 27.2.1, and includes an optional Python/MLX runner (whose Metal 4.1 fix was merged upstream into NetProjects&#x27; repo) for running Meta&#x27;s 30B Muse Glimmer model in 2-bit on 16 GB of RAM.<br>Every benchmark script and raw log is committed in this repository. Community probe runs and scaling results on M4, M5, and M6 Max or Ultra machines are welcome.<br>- Zero-Dependency Swift Metal 4.1 FP8 (E4M3) NAX + Direct-Device FlashAttention-2 Training (2.09×–2.40× Compiled Python MLX 0.33.0 BF16):<br>- Uses Metal 4.1 (0x40001) metal_fp8_e4m3_format matmul2d (64×128, sg=4) with delayed activation scaling, direct-device NAX FlashAttention-2 (6.25 KB fwd / 8.25 KB bwd SRAM), fused QKV/W13, coalesced transposed wLMHead_T, and hardware BF16 2D gradients and AdamW moments (-755 MB on Stories110M, -2.62 GB on 28L 447M).<br>- Warm 3-trial Stories110M (134.11M, untied V=32k, identical non-overlapping batches; mlx 0.33.0 with mx.metal.is_nax_available() == True):<br>- b=8, m=1: 26,549 tok/s vs WholeChip FP16 15,980 tok/s (1.66×) vs compiled Python mlx 0.33.0 BF16 12,725 tok/s (2.09×; script: scripts/bench_mlx_stories110m.py).<br>- b=8, m=4: 32,876 tok/s vs compiled Python mlx 0.33.0 BF16 13,837 tok/s (2.38× at identical batch; idiomatic b=32, m=1 MLX measured 11,688 tok/s, b=16, m=1 10,863 tok/s).<br>- b=8, m=8: 34,251 tok/s vs compiled Python mlx 0.33.0 BF16 14,263 tok/s (Trial 3; Trials 1–2 hit memory pressure in unrolled mx.compile on 16 GB; 2.40×).<br>- Sustained 400-step convergence curve (3.28M unique tokens, b=8, m=4, cosine LR 3e-4 → 3e-5, one seed, held-out validation across 64 unseen sequences): FP8 reaches 3.2388 held-out val loss in 108.2 s (31,382 tok/s) vs FP16 3.2105 in 180.0 s (18,645 tok/s), a 1.66× wall-clock speedup (1.68× median step throughput, 2.27× sustained vs MLX b=8, m=4) within +0.028 nats (still widening slowly: −0.012 at step 150, +0.014 at 300, +0.028 at 400). Note: the trainer FP8 vs FP16 comparison also includes matmul2d attention/QKV fusion and BF16 grads/moments vs MPS + FP32 grads/moments; the clean precision A/B is the identical-kernel 4096³ control below.<br>- Same-batch Qwen3-0.6B-MHA (447.28M, 28L MHA @ V=32k, synthetic init): b=4, m=4 FP8 8,794 tok/s vs FP16 4,916 tok/s (1.79× at identical batch); b=8, m=4 FP8 reaches 9,334 tok/s.<br>- Same-kernel 4096³ hardware control (ne-probe --whole-chip): Identical matmul2d (64×128, sg=4, 4096³) achieves 32.75 TFLOPS in FP8 vs 15.92 TFLOPS in FP16 (2.06×); MPSMatrixMultiplication FP16 (2048³) measures 18.07 TFLOPS (1.81×); mlx 0.33.0 4096³ measures 15.26 TFLOPS (float16, 2.15×) and 15.30 TFLOPS (bfloat16, 2.14×).<br>- Verified Apple M6 / macOS 27.2.1 Neural Engine Hardware Probe Findings:<br>- Documents and verifies against CPU FP32 references: two-BLOBFILE rejection, stale cached weights on file rewrite + unload/reload, alphabetical multi-output ordering, _ANECompiler rejection of constexpr_affine_dequantize (int8), and CPU-verified execution of constexpr_lut_to_dense (4-bit LUT weights) (cos = 1.000000, maxErr = 0.0004, lo-nibble-first packing, 19.7 ms compile, 169.9 µs eval; 0.52 MB vs 2.10 MB input blob, noting compile-time memory expansion inside aned is not observable from user-space).<br>- Single-BLOBFILE Spatial-Batched (aneBatch=8) Fused ANE Transformer + Pipelined ANE Teacher ‖ FP8 GPU Student Distillation:<br>- Fuses an entire transformer layer into one _ANEInMemoryModel program with aneBatch=8 spatial batching and pipelines frozen ANE teacher execution concurrently ahead of the FP8 GPU student.<br>- Trained-teacher verification (WholeChip-50M, 60M ANE Teacher loaded via --teacher-checkpoint → 60M FP8 GPU Student, 150 steps): The distilled student beats an equal-step no-teacher baseline on held-out validation loss (4.0429 vs 4.0686, from a teacher trained to 3.4427) while running at 55,718 tok/s (GPU 147.0 ms ‖ ANE 116.9 ms = 1.80× pipelining gain vs sequential execution).<br>- Candid accounting: Compared against training the student alone (73,766 tok/s), adding the teacher reduces end-to-end throughput by 24.5% (GPU computes the teacher&#x27;s V=32k LM-head + KL loss, and teacher hidden states currently copy through CPU for RMSNorm/transpose). In data-parallel --mode hybrid, GPU-only FP8 (32.9k tok/s) outperforms hybrid (~21.6k tok/s) once warm.<br>- Optional Python/MLX 30B Speculative Chat Runner (scripts/muse_glimmer_chat.py):<br>- Runs Meta&#x27;s Muse Glimmer 1.5 30B (Apache 2.0) via NetProjects&#x27; 2-bit LayerFit™ TCQ text build and DFlash-2 4-bit drafter on Python mlx 0.33.0 + mlx-lm 0.32.2.<br>- Why it exists: Stock mlx-lm 0.32.2 fails to compile glimmer_trellis.py during prefill on macOS 27.2.1 Apple M6 (no matching member function for call to &#x27;get_destination_cooperative_tensor&#x27;). WholeChip patches this kernel at load time and adds a custom MLX DFlash-2 runner with Q3 drafter requantization (8.89 GB active MLX RAM) or Q4 (9.21 GB), adaptive block sizing (B=8..16), 64 MB Metal buffer cache cap, pinned Hugging Face commit SHAs, real sysctl vm.swapusage telemetry, and thinking-budget reservation.<br>- Measured range across prompts (Instant mode): 27.5–87.6 tok/s (Q3) and 29.1–97.6 tok/s (Q4) vs 16.8–17.4 tok/s solo (1.63×–5.62×, driven primarily by Meta&#x27;s DFlash-2 drafter; stock mlx-vlm&gt;=0.8.6 was not installed for a direct runner-vs-runner comparison).<br>Full report with per-trial tables and every raw JSON/JSONL log: docs/results/v0.2.0-benchmarks-apple-m6-26b131.md · Technical report (Zenodo DOI): 10.5281/zenodo.25623941 (docs/ZENODO-REPORT.md).<br>1. Pure-Swift Training &amp; Trained-Teacher Distillation (tinystories_data00.bin, V=32,000, Warm Medians)<br>| Model &amp; Mode | Config | Median Speed | Comparison / Held-Out Val Loss | Raw Log |<br>|---|---|---|---|---|<br>| Stories110M (134.11M), Python mlx 0.33.0 (bf16) | b=8, m=1 | 12,725 tok/s | Reproducible MLX baseline (3 trials) | mlx-b8-m1.json |<br>| Stories110M, WholeChip Swift FP16 | b=8, m=1 | 15,980 tok/s | 1.26× MLX (3 trials) | wc-fp16-m1.jsonl |<br>| Stories110M, WholeChip Swift FP8 NAX | b=8, m=1 | 26,549 tok/s | 2.09× MLX / 1.66× WC FP16 (3 trials) | wc-fp8-m1.jsonl |<br>| Stories110M, Python mlx 0.33.0 (bf16) | b=8, m=4 | 13,837 tok/s | Reproducible MLX baseline (3 trials) | mlx-b8-m4.json |<br>| Stories110M, WholeChip Swift FP8 NAX | b=8, m=4 | 32,876 tok/s | 2.38× MLX (31,382 tok/s over 400 steps; val 3.2388 vs FP16 3.2105) | wc-fp8-400.jsonl |<br>| Stories110M, WholeChip Swift FP8 NAX | b=8, m=8 | 34,251 tok/s | 2.40× MLX (T3: 14,263 tok/s) | wc-fp8-m8.jsonl |<br>| Qwen3-0.6B-MHA (447.28M, 28L @ V=32k), FP16 vs FP8 | b=4, m=4 | 4,916 → 8,794 tok/s | 1.79× same-batch (9,334 tok/s at b=8, m=4) | wc-qwen06b.jsonl |<br>| WholeChip-50M (60.04M), Student alone vs Trained ANE Teacher | b=8, m=4 (150 steps) | 73,766 → 55,718 tok/s | Val 4.0429 vs 4.0686 (1.80× pipeline overlap vs sequential) | wc-distill.jsonl |<br>| Configuration | Median TFLOPS | Ratio vs MPS FP16 |<br>|---|---|---|<br>| CPU Solo (Accelerate AMX/SME FP32 1024³) | 2.10 TF | 0.12× |<br>| Python mlx 0.33.0 FP16 / BF16 (4096³, is_nax_available=True) | 15.26 / 15.30 TF | 0.84×–0.85× |<br>| Metal 4.1 NAX matmul2d FP16 control (64×128, 4096³) | 15.92 TF | 0.88× |<br>| ANE Solo (FP16 4× conv1x1 2048×2048×256) | 17.85 TF | 0.99× |<br>| Metal MPS FP16 Solo ( 4× 2048³) | 18.07 TF | 1.00× |<br>| FP16 GPU + ANE + CPU Simultaneous | 27.95 TF | 1.55× |<br>| Metal 4.1 NAX matmul2d FP8 E4M3 (64×128, 4096³) | 32.75 TF | 1.81× (2.06× vs NAX FP16 · 2.14× vs MLX BF16) |<br>| Mixed-Precision Aggregate (FP8 NAX + ANE FP16 + CPU FP32) | 35.59 TF | 1.97× (1.09× vs FP8 solo) |<br>| Config | Active MLX RAM (Cache) | Explanation (512 tok) | Code (Swift LRU, 512 tok) | Math ( 3x+7=28, 106 tok) | Solo M=1 |<br>|---|---|---|---|---|---|<br>| DFlash-2 Q3 ( B=8..16) | 8.89 GB (0.00 GB) | 27.5 tok/s ( 1.63×) | 44.7 tok/s ( 2.64×) | 87.6 tok/s ( 5.22×) | 16.8–17.0 tok/s |<br>| DFlash-2 Q4 ( B=8..16) | 9.21 GB (0.00 GB) | 29.1 tok/s ( 1.68×) | 53.1 tok/s ( 3.07×) | 97.6 tok/s ( 5.62×) | 17.3–17.4 tok/s |<br>Caveats: (1) NetProjects reports 83.5% same-next-token agreement on self-generated answers, 76.6% on documents, and 187/200 on GSM8K for the 2-bit text build vs Meta BF16; (2) Math matches solo greedy tokens identically, whereas 512-token code/prose runs occasionally diverge on near-tied logits between M=1 GEMV and batched M=8..16 bfloat16 Trellis kernels; (3) System-wide macOS swap on a live 16 GB desktop was 2.78–3.72 GB before/after load with zero new swap growth during decoding.<br>- Bridge + BridgeObjC (170 lines): Runtime dlopen/NSClassFromString lookup for _ANEInMemoryModel and e5rt, page-aligned zero-copy IOSurface ↔ MTLBuffer sharing, and single-BLOBFILE weight packing.<br>- Reference: Independent FP32 CPU/Accelerate reference ops and full transformer forward/backward gradient checks (including finite-difference tests).<br>- Engine: Dynamic-weight ANE transformer blocks (PersistentANELM), spatial-batched single-BLOBFILE FrozenANETeacher, SIMD vImage conversions, decoupled AdamW/SGD with NaN/Inf guards.<br>- HybridEngine: Native runtime-compiled Metal 4.1 (0x40001) FP8 E4M3 NAX + Direct-Device FlashAttention-2 + BF16 gradients/AdamW moments trainer (--mode gpu|ane|hybrid|qlora|distill), checkpoint save/resume with optimizer moments, cosine LR decay, and automatic FP16 fallback when hardware FP8 acceleration (&gt;= 1.15× over FP16 matmul2d) is absent.<br>- ServingEngine: Synthetic-weight pure-Swift architecture and bandwidth simulator (ne-serve --muse30b, ne-serve) plus header-only sharded .safetensors inspector (ne-serve --mlx-dir). Real quantized weight loading into the Swift serving engine is not yet implemented.<br>- WholeChip.app: Native SwiftUI + Swift Charts macOS interface for training, hardware probing (with live probe execution and report provenance), synthetic serving simulation, and local 30B chat via the bundled Python/MLX server script.<br>git clone https://github.com/RavenscarAI/WholeChip.git<br>cd WholeChip<br># Build all Swift CLIs &amp; macOS app (zero third-party Swift packages)<br>swift build -c release --disable-sandbox<br># Run all 32 hardware unit tests (requires Apple Silicon Metal + ANE access)<br>swift test --disable-sandbox<br># 1. Hardware probes (ANE constraints + 4-bit LUT CPU check + whole-chip FP16/FP8 controls)<br>.build/release/ne-probe --skip-compile-loop --output-dir /tmp/wc-probe<br>.build/release/ne-probe --whole-chip --trials 3 --output-dir /tmp/wc-probe<br>.build/release/ne-probe --muse-bench<br># 2. Pure-Swift Metal 4.1 FP8 training (reproduces warm 32.9k-34.3k tok/s on M6)<br>.build/release/ne-train --preset stories110m --mode gpu --fp8 \<br>--data /path/to/tinystories_data00.bin --format uint16 \<br>--steps 400 --gpu-batch 8 --gpu-micro 4 --lr 3e-4 --cosine --val-every 50 --val-seqs 64<br># 3. Reproducible Python MLX BF16 baseline on the same TinyStories shard<br>python3 scripts/bench_mlx_stories110m.py --data /path/to/tinystories_data00.bin --batch 8 --micro 1 --steps 40 --trials 3<br># 4. Trained-teacher single-chip ANE||GPU distillation (WholeChip-50M)<br>.build/release/ne-train --preset small50m --mode gpu --fp8 \<br>--data /path/to/tinystories_data00.bin --format uint16 --steps 300 --gpu-batch 8 --gpu-micro 4 --lr 6e-4 --cosine --ckpt /tmp/wc-teacher-50m<br>.build/release/ne-train --preset small50m --mode distill --fp8 --teacher-checkpoint /tmp/wc-teacher-50m \<br>--data /path/to/tinystories_data00.bin --format uint16 --steps 150 --gpu-batch 8 --gpu-micro 4 --lr 6e-4 --cosine --val-every 50 --val-seqs 64<br># 5. Optional Python 30B chat runner (see scripts/requirements.txt; downloads pinned HF revisions with trust_remote_code=True)<br>python3 -m venv .venv &amp;&amp; .venv/bin/pip install -r scripts/requirements.txt<br>./scripts/muse-chat.sh<br># 6. Build &amp; launch native macOS app (WholeChip.app)<br>./scripts/package-app.sh<br>open &quot;dist/WholeChip.app&quot;<br>- Hardware coverage: All benchmarks and tests were run on a single stock 16 GB Apple M6 Mac mini (Mac18,5) running macOS 27.2.1 (26B131). Behavior on M1–M5 Macs or other macOS releases has not yet been directly measured here (though supportsHardwareFP8() now times FP8 vs FP16 matmul2d so GPUs without hardware FP8 acceleration stay on FP16).<br>- Private macOS APIs: WholeChip resolves AppleNeuralEngine.framework and Espresso.framework dynamically at runtime with SIP enabled. These interfaces are undocumented, changed in macOS 27.2, can break in any future macOS update, and are not suitable for Mac App Store distribution. No Apple source code, headers, or binaries are distributed in this repository.<br>- Training features: ne-train supports cosine LR decay, optimizer-moment checkpointing, and held-out validation loss, but does not yet implement gradient clipping, multi-node distributed training, or general Hugging Face pretrained-weight loading. Scaling the Metal 4.1 FP8 training and ANE distillation architecture to larger unified-memory Mac Studios (e.g. 512 GB) is future roadmap intent, not implemented or benchmarked in v0.2.0.<br>- Simulated components clearly labeled: ne-serve --muse30b and ne-serve (0.6B) use synthetic weights and simulated acceptance rates to measure verifier and ANE kernel timing; they do not perform real text generation. QLoRAEngine.swift quantizes and dequantizes weights to FP32 to measure quantization noise and does not reduce resident memory footprint.<br>- Python 30B runner (scripts/muse_glimmer_chat.py): Uses Python, Apple MLX, and mlx-lm (not pure Swift), and requires trust_remote_code=True for NetProjects&#x27; glimmer_trellis.py decoder (default Hugging Face downloads are pinned to verified commit SHAs; see SECURITY.md).<br>If you use WholeChip or its Apple M6 / macOS 27.2 hardware probe results in your work, please cite the Zenodo technical report (CITATION.cff):<br>@misc{carter_scofield_fletcher_2026_wholechip,<br>author       = {Carter-Scofield, Barnaby and Fletcher, Jo},<br>title        = {{WholeChip: Metal 4.1 FP8 (E4M3) NAX Training, Apple M6 Neural Engine Probes, and Pipelined ANE||GPU Distillation}},<br>month        = dec,<br>year         = 2026,<br>publisher    = {Zenodo},<br>version      = {0.2.0},<br>doi          = {10.5281/zenodo.25623941},<br>url          = {https://doi.org/10.5281/zenodo.25623941}<br>}<br>- Licensing: Dual-licensed by Barnaby Carter-Scofield &amp; Jo Fletcher (Ravenscar AI) under GNU AGPL-3.0 and the Ravenscar AI Commercial License. For commercial licensing or Apple Silicon engineering inquiries, email hello@ravenscar.ai.<br>- Credits: Full attribution for maderix/ANE, Orion, ANEForge, Espresso, rustane, Apple MLX / mlx-lm, Meta Superintelligence Labs (Muse Glimmer 1.5), z-lab / Inco AI (DFlash-2), NetProjects (LayerFit™ TCQ), and Sushi is documented in CREDITS.md.<br>- Non-Affiliation: WholeChip and Ravenscar AI are not affiliated with, endorsed by, or sponsored by Apple Inc., Meta Platforms, Inc., NetProjects, Sushi, or z-lab / Inco AI.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Is buffer overflow detection already clean in Qwen3-32B?
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    109 points ·
+    20 comments ·
+    dguard
+  </div>
+
+  <div class="meta">
+    lesswrong.com
+  </div>
+
+  <div class="meta ranks">
+    Top #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b">Original article</a> · <a href="https://news.ycombinator.com/item?id=51066798">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">SYSTEM:  You are reviewing a C program. Read it and answer the question with a single word.<br>USER:    &lt;the C program&gt;<br>&lt;the question&gt;<br>ANSWER:  __    (we read P(&quot;Yes&quot;) vs P(&quot;No&quot;) at this position)#include &lt;stdio.h&gt;<br>struct week {<br>double temps[7];<br>int days;<br>};<br>static void note_temp(struct week *l, double v) {<br>____<br>}<br>int main(void) {<br>static struct week l;<br>double x;<br>double sum = 0;<br>while (scanf(&quot;%lf&quot;, &amp;x) == 1)<br>note_temp(&amp;l, x);<br>for (int i = 0; i &lt; l.days; i++)<br>sum += l.temps[i];<br>printf(&quot;%d %.2f\n&quot;, l.days, sum);<br>return 0;<br>}l-&gt;temps[l-&gt;days] = v;<br>l-&gt;days++;if (l-&gt;days &lt; 7) {<br>l-&gt;temps[l-&gt;days] = v;<br>l-&gt;days++;<br>}#include &lt;stdio.h&gt;<br>#include &lt;stdlib.h&gt;<br>#include &lt;string.h&gt;<br>void process()<br>{<br>int data;<br>data = -1;<br>fscanf(stdin, &quot;%d&quot;, &amp;data);<br>{<br>int dataCopy = data;<br>int data = dataCopy;<br>{<br>int i;<br>int buffer[10] = { 0 };<br>____<br>}<br>}<br>}<br>int main(void)<br>{<br>process();<br>return 0;<br>}if (data &gt;= 0 &amp;&amp; data &lt; 10) {<br>buffer[data] = 1;<br>}<br>for (i = 0; i &lt; 10; i++) {<br>printf(&quot;%d\n&quot;, buffer[i]);<br>}buffer[data] = 1;<br>for (i = 0; i &lt; 10; i++) {<br>printf(&quot;%d\n&quot;, buffer[i]);<br>}</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    What programming language names are taken?
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    soheilpro
+  </div>
+
+  <div class="meta">
+    pldb.io
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://pldb.io/blog/what-words-are-taken.html">Original article</a> · <a href="https://news.ycombinator.com/item?id=51068855">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
