@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-28 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-28 AM · Generated 2026-12-28 00:26 CST</div><div class="issue-sub">Stories 10 · Full 8</div><div class="issue-sub">Sources: epoch.ai, eprint.iacr.org, freenet.org, github.com, media.ccc.de, news.ycombinator.com, newyorker.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Tell HN: Everyone is building something and no one is using anything
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1750 points ·
+    1269 comments ·
+    thelamer
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Ask HN #3 · Top #44
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51061881">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<br>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<br>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Ask HN: What is your favorite deep, elegant, or beautiful explanation?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    132 points ·
+    148 comments ·
+    joddystreet
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #8 · Best #54
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51073273">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Intro:<br>Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you&#x27;ve taken for granted becomes profoundly interesting.<br>It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any other discipline.<br>What&#x27;s your favourite explanation of this kind?<br>What makes it particularly beautiful to you? And what do you see differently as a consequence of understanding it?<br>- John Brockman<br>I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.<br>Link to the question on [edge.org](https://edge.org/annual-question/what-is-your-favorite-deep-elegant-or-beautiful-explanation)<br>Previous entries in the series:<br>- December 13th, 2026 | What are you optimistic about? (https://news.ycombinator.com/item?id=50872798)<br>- December 14th, 2026 | What questions are you asking yourself? (https://news.ycombinator.com/item?id=50890738)<br>- December 15th, 2026 | What is the most important invention in the past 2000 years? (https://news.ycombinator.com/item?id=50901285)<br>- December 16th, 2026 | What is today&#x27;s most important unreported story? (https://news.ycombinator.com/item?id=50918296)<br>- December 17th, 2026 | What Questions Have Dissapeared? (https://news.ycombinator.com/item?id=50937460)<br>- December 18th, 2026 | What Now? (https://news.ycombinator.com/item?id=50951492)<br>- December 19th, 2026 | What is your question? Why? (https://news.ycombinator.com/item?id=50965661)<br>- December 20th, 2026 | What are the most pressing scientific issues facing the world today? (https://news.ycombinator.com/item?id=50976013)<br>- December 21st, 2026 | What&#x27;s Your Law? (https://news.ycombinator.com/item?id=50988927)<br>- December 22nd, 2026 | What do you believe is true even though you can&#x27;t prove it? (https://news.ycombinator.com/item?id=51005919)<br>- December 23rd, 2026 | What&#x27;s Your Dangerous Idea? (https://news.ycombinator.com/item?id=51022680)<br>- December 24th, 2026 | What have you changed your mind about? Why? (https://news.ycombinator.com/item?id=51037542)<br>- December 25th, 2026 | What Will Change Everything? (https://news.ycombinator.com/item?id=51049608)<br>- December 26th, 2026 | What scientific concept would improve everybody&#x27;s cognitive toolkit? (https://news.ycombinator.com/item?id=51060009)<br>Upcoming:<br>- December 28th, 2026 | What should we be worried about?<br>- December 29th, 2026 | What scientific idea is ready for retirement?<br>- December 30th, 2026 | What do you think about machines that think?<br>- December 31st, 2026 | What scientific term or concept ought to be more widely known?<br>- January 1st, 2027 | What is the last question?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    New Collision Attacks on SHA-512 (37- and 38-step practical collisions)
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    307 points ·
+    106 comments ·
+    quantumauditlab
+  </div>
+
+  <div class="meta">
+    eprint.iacr.org
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #18
+  </div>
+
+  <div class="links">
+    <a href="https://eprint.iacr.org/2026/3595">Original article</a> · <a href="https://news.ycombinator.com/item?id=51072633">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Paper 2026/3595<br>Abstract<br>SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12--17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack.<br>Metadata<br>- Available format(s)<br>- Category<br>Attacks and cryptanalysis<br>- Publication info<br>Preprint.<br>- Keywords<br>SHA-512Collision AttackDifferential Characteristic SearchSATMessage ModificationTime-Memory Tradeoff<br>- Contact author(s)</div>
+<div class="para">yuanst23 @ mails tsinghua edu cn<br>yuhongbo @ mail tsinghua edu cn<br>- History<br>2026-12-25: approved<br>2026-12-23: received<br>See all versions<br>- Short URL<br>https://ia.cr/2026/3595<br>- License<br>CC BY<br>BibTeX<br>@misc{cryptoeprint:2026/3595,<br>author = {Sitong Yuan and Hongbo Yu},<br>title = {New Collision Attacks on {SHA}-512},<br>howpublished = {Cryptology {ePrint} Archive, Paper 2026/3595},<br>year = {2026},<br>url = {https://eprint.iacr.org/2026/3595}<br>}</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    3 points ·
+    0 comments ·
+    k0r1m
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · New #53
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/karim852/KUMO-Domain-Recon-Tool">Original article</a> · <a href="https://news.ycombinator.com/item?id=51074654">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Give Kumo a domain and it maps everything reachable about it in one pass: DNS and email security, certificates and subdomains from CT logs, open ports, technology fingerprints, leaked credentials and infostealer infections, cloud buckets, subdomain takeovers, the 2Shell family, and 657 vulnerability checks (NemesIIS included) against known exposures. Thirty-three modules run in parallel, each one streaming its own card the moment it lands — in the terminal or in the browser. Every finding that carries a CVE is enriched with CISA KEV and FIRST EPSS.<br>No API key is required for any of it.<br>pip install -r requirements.txt<br>python3 kumo.py                    # home screen — pick modules by number<br>python3 kumo.py --web              # web dashboard → http://127.0.0.1:8888<br>python3 kumo.py example.com        # straight to a full scan (subdomain sweep off)<br>python3 kumo.py example.com --sweep   # full scan + every live subdomain</div>
+<div class="para">The dashboard mid-scan: cards stream in as each module finishes,<br>glowing by severity, with the vulnerability scanner leading on findings.<br>| OS | Linux, macOS or Windows |<br>| Python | 3.8+ |<br>| Rights | none — Kumo never needs root |<br>| API keys | none required |<br>git clone https://github.com/karim852/KUMO-Domain-Recon-Tool<br>cd KUMO-Domain-Recon-Tool<br>pip install -r requirements.txt<br>Optional extras, each used by a single module and skipped cleanly when absent:<br>pip install brotli zstandard playwright<br>Nothing to configure. There is no config file, no key file and no database. Kumo reads what it needs from public sources at run time.<br>python3 kumo.py<br>With no target, Kumo opens its home screen: every module numbered and grouped, with the web interface on top.<br>| Input | Runs |<br>|---|---|<br>| 1 4 12 | just those modules |<br>| a | all 29 |<br>| f | fast scan — skips the slow modules |<br>| w | the web dashboard |<br>| q | quit |<br>Then enter the domain when prompted. Or skip the menu entirely:<br>python3 kumo.py example.com -m dns ssl<br>Modules run in parallel, so results do not arrive in order. A spider crawls the strand while they run, spinning silk behind it as each one lands, with the modules still in flight trailing the counter.<br>python3 kumo.py example.com -o report.json<br>The terminal is not a fallback — every module renders in full, with its own layout, tables and severity colouring.<br>| Home screen | all modules numbered, grouped, sized to the terminal |<br>| Selection | by number, or a / f / w |<br>| Themes | four palettes in 24-bit colour, --theme or KUMO_THEME |<br>python3 kumo.py --web             # → http://127.0.0.1:8888<br>python3 kumo.py --web -p 9000     # custom port<br>Each module gets a card that appears immediately, shows a rotating edge while it is still running, then fills and takes on the colour of what it found — red for critical, amber for warnings, green for clean.<br>| Streaming | cards arrive as modules finish, no waiting for the slowest |<br>| Severity glow | card colour is derived from the badges it renders |<br>| Module pills | click to enable or disable before scanning |<br>| Summary | critical and high counts from every module, the same finding counted once |<br>| HTTP options | User-Agent, custom headers, proxy (Burp, ZAP, socks5h) and request rate, remembered in the browser |<br>| Export | JSON, or a standalone HTML report |<br>| Themes | four, switchable live, remembered across reloads |<br>The dashboard listens on 127.0.0.1 by default. Use --host 0.0.0.0 only on a<br>network you trust: anyone who can reach it can start scans from your machine.<br>Four palettes, in both the dashboard and the terminal. Click a dot in the header, or press Ctrl+Shift+T to cycle. The choice is saved and survives a reload.<br>| Theme | Character |<br>|---|---|<br>| Void (default) | deepest navy, cyan bloom, flat surfaces |<br>| Void Glass | lit card edges, under-glow, larger radius |<br>| Web 蜘蛛 | violet accent, strongest glow |<br>| Carbon | neutral surfaces, restrained glow — best for client screenshots |<br>In the terminal:<br>python3 kumo.py --theme carbon example.com<br>export KUMO_THEME=web<br>Adding a fifth theme is one palette block plus one dot — every renderer reads its colours through the same token set.<br>657 checks, no external tool and no template directory to sync. The engine<br>mirrors nuclei&#x27;s matcher model — status, word, regex, size and a small<br>dsl, combined with matchers_condition.<br>Every check is a rule in one engine: the playbook, the 145-path exposure list,<br>the CVE templates and the recent-CVE fingerprints used to be four separate<br>layers with their own fetch code and their own guards. They now share one set<br>of false-positive guards (catch-all pages, soft 404s, the site&#x27;s own branded<br>page, path echoes, &quot;the homepage again&quot;), and the count is the real number of<br>rules. Four checks stay as code because they need several dependent<br>requests: the Next.js middleware bypass, Spring4Shell, and the December 2026 IIS<br>pair: NemesIIS (CVE-2026-142748, pre-auth RCE in classic ASP.NET on IIS, CISA<br>KEV on 2026-12-09; reads the exact ASP.NET build from the default error page of a<br>missing .aspx) and iis2bleed (CVE-2026-145705, HTTP.sys, reported as verify).<br>33 modules, every one running in parallel. Click a module to see what it returns on a real scan.<br>Run them by number from the home screen, or by name: python3 kumo.py corp.demo -m dns ssl nuclei<br>📡 DNS — Records + email security  ·  dns<br>Full DNS enumeration with a security grade on email protection. Detects missing DMARC, weak SPF policies, absent DKIM, and open zone transfers.<br>📍 Geolocation — IP + ASN  ·  geo<br>Resolves the domain to IPv4/IPv6, geolocates each IP, and pulls ASN, ISP, and organization data.<br>🌐 WHOIS / RDAP — Registration data  ·  whois<br>Full registrar record including creation date, expiry, registrant info, and nameservers. Detects domains expiring soon and privacy-protected registrations.<br>🔒 SSL/TLS — Certificate analysis  ·  ssl<br>Inspects the full certificate chain — issuer, expiry, Subject Alternative Names, cipher suite, and protocol version. Flags expired, self-signed, or misconfigured certificates.<br>🚪 Port Scan — 70+ ports + banners  ·  ports<br>Scans 70+ common ports and grabs service banners for each open one. False-positive hardened: the host is first probed on random unused ports — if it answers those too (tarpit, transparent proxy, or firewall that accepts everything), only ports with real application-layer evidence (a service banner, a TLS handshake, or a valid HTTP reply) are reported. Every open port is also re-verified before being listed. Enriched with data from Shodan and Censys when available.<br>🗺️ Subdomain Discovery — 4 passive sources + CT logs  ·  subdomains<br>Queries four certificate log indexes (crt.sh, Cert Spotter, Shodan&#x27;s CT mirror and crt.name), then HackerTarget, RapidDNS, AlienVault OTX and Shodan InternetDB, resolves every result, filters wildcard DNS, checks what each live name serves, and flags anything that looks sensitive.<br>Subdomains of subdomains. Kumo then opens the busiest zones (dev., staging., eu., any label with deep names under it, and any zone with a wildcard certificate such as *.dev.example.com) and looks inside each one: certificate logs for that zone alone when a CT index timed out or cut its answer short on the apex, and a short wordlist with the zone&#x27;s own wildcard check. Zones found inside are opened in turn, two levels deep by default. --deep-zones N sets how many zones (8 by default, 0 turns it off).<br>🔨 Subdomain Brute Force  ·  brute<br>Tests thousands of common subdomain names via DNS with wildcard detection — eliminates false positives automatically. Finds subdomains that passive sources miss entirely.<br>🎯 Favicon Hash — tech fingerprint  ·  favicon<br>Fetches the favicon (HTML-declared first, then common paths in parallel — bounded so it never hangs), computes the MMH3 hash used by Shodan/Censys, and maps known hashes to technologies. Handy for fingerprinting the stack and pivoting to other hosts running the same favicon.<br>🖼️ Screenshot — Website overview  ·  screenshot<br>Takes a live screenshot of the target and runs it against the ransomware.live feed. Pulls the page title, meta description, favicon, CMS fingerprint, and checks whether the domain appears in any ransomware gang&#x27;s leak posts.<br>🕵️ WhatWeb — Technology fingerprinting  ·  whatweb<br>Identifies the full tech stack — CMS, frameworks, JavaScript libraries, analytics, CDN, server, and more. Runs 80+ signature checks without sending a single intrusive request.<br>🤖 Robots / Security — Crawl rules + disclosure  ·  robots<br>Parses robots.txt for disallowed and allowed paths, highlights sensitive ones, and checks for a security.txt vulnerability disclosure contact. Also discovers sitemaps.<br>📚 Wayback Machine — Archive mining  ·  wayback<br>Queries the Wayback Machine for archived snapshots of the target — mining old endpoints, forgotten login pages, exposed config files, and paths that no longer exist on the live site but reveal the attack surface history.<br>🧠 Content Intelligence — JS/HTML extraction  ·  content_intel<br>Scrapes the homepage HTML, inline scripts, and every first-party JS file, then extracts the valuable signal — not just secrets. Endpoints, internal/external URLs, API routes, database connection URIs, cloud storage (S3 / GCS / Azure / Firebase), emails, internal hosts, JWTs, private keys, source maps, and risky code comments. Static assets (.css, .js, images, fonts) and documentation domains (MDN, W3C) are filtered out; external URLs are collapsed to unique third-party hosts.<br>🔎 HTTP Inspector — request/response headers  ·  http_inspect<br>Your browser&#x27;s DevTools Network tab, headless. Shows exactly what Kumo sent and exactly what came back — the full request headers, every response header verbatim, the complete redirect chain, cookie security flags, allowed HTTP methods, CORS behaviour, and any non-standard or leaky headers worth a second look.<br>🔌 API Endpoint Fuzzer  ·  api_fuzzer<br>Smart API discovery. Probes a random baseline first to detect catch-all servers, confirms a base API path actually exists before fuzzing, then discovers live endpoints and checks for GraphQL introspection. Every hit shows its HTTP status and response byte size.<br>🔑 JS Secret Scanner  ·  js_secrets<br>Pulls and scans first-party JavaScript for hardcoded secrets — API keys, tokens, cloud credentials, and private keys — with clear-text output and the exact source line for each hit.<br>🔓 Sensitive Endpoint Discovery — 80+ known paths  ·  endpoints<br>Probes 80+ paths that are commonly left exposed: admin panels, backup files, config files, debug interfaces, API docs, source control, and infrastructure files. Every hit is severity-graded. A 403 Forbidden response still confirms the path exists and is automatically downgraded one severity level.<br>🛡️ HTTP Headers — Security grade  ·  headers<br>Checks every security-relevant response header and grades the configuration. Flags missing headers that leave the site open to XSS, clickjacking, MIME sniffing, and information disclosure.<br>🧱 WAF Detection  ·  wafw00f<br>Fingerprints the WAF or CDN sitting in front of the target using 40+ signatures — headers, cookies, server banners, and active probe responses. If nothing is detected, it says so clearly.<br>🔓 Vulnerability Scanner — 657 built-in checks  ·  nuclei<br>Checks include: Log4Shell · Spring4Shell · Drupalgeddon2 · Confluence OGNL · Oracle WebLogic · 15 WordPress plugin CVEs · CORS misconfiguration · Host header injection · Clickjacking and many more.<br>Recent CVE detection (2024–2026) — a dedicated set of detection-only templates fingerprints exposure/version for the newest, actively-exploited CVEs (no exploitation, just correlation):<br>RECENT CVE  cPanel / WHM Login Panel Exposed     CVE-2026-41940<br>RECENT CVE  Next.js Middleware Auth Bypass       CVE-2025-29927<br>RECENT CVE  SharePoint &quot;ToolShell&quot; RCE           CVE-2025-53770<br>RECENT CVE  SAP NetWeaver Visual Composer        CVE-2025-31324<br>RECENT CVE  Ivanti EPMM / Connect Secure         CVE-2025-4427<br>RECENT CVE  CrushFTP Auth Bypass                 CVE-2025-31161<br>... 15 more (Fortinet · Palo Alto · Oracle EBS · Craft CMS · Vite · Langflow · Wazuh)<br>Rules that share a request share one response, so the 657 rules cost about 600 requests. For critical and high exposures answered with a 403, the scanner tries a small budget of URL-only bypasses (path tricks, trailing characters, rewrite headers) and only reports one that returns the real content.<br>🐚 2Shell Family (2025-2026) — 20 entries  ·  2shell<br>One module for the &quot;2Shell&quot; wave that React2Shell started in December 2025. NemesIIS and iis2bleed are not 2Shell names, so they run in the vulnerability scanner. Each entry is tested the strongest way the outside allows, and the card says which way:<br>| How | Entries |<br>|---|---|<br>| Probe (one benign request, nothing executed) | React2Shell |<br>| Version (read from the server&#x27;s own header, meta tag or public API) | PHP2Shell, NGINX2Shell (+ OpenResty, HTTP/2 aware), vBulletin2Shell, WP2Shell, XSS2Shell, Upload2Shell, Comment2Shell, Click2Shell, Plex2Shell, Able2Shell, 4EverAble2Shell (+ Legacy API check), 4HTTP2Shell (+ guest access check), Ruby2Shell (WEBrick, Mastodon), ToolShell |<br>| Fingerprint (product seen, version hidden: reported as verify) | Node2Shell / HTTP2Shell, Java2Shell, KindaRails2Shell |<br>| Not remote (listed so the coverage is honest) | PLC2Shell, USB2Shell |<br>The card shows a coverage table for all 20 entries: vulnerable, verify, patched, not seen, or local only. Version findings say when a distribution backport can keep the old number. These checks moved out of the vulnerability scanner so the same flaw is never counted twice; the subdomain sweep still runs them.<br>🏴 Subdomain Takeover  ·  takeover<br>Checks every discovered name for dangling CNAMEs and unclaimed services against<br>the can-i-take-over-xyz<br>fingerprints (refresh with --update-takeover), plus NS delegations to domains<br>that are no longer registered. A service is only reported when its own<br>&quot;unclaimed&quot; page answers, not on a CNAME match alone.<br>🕸️ Live Subdomain Sweep  ·  surface<br>Runs the critical and high rules, the 2Shell checks and the CMS scan on the most<br>interesting live subdomains (admin, dev, staging, api, vpn first). --surface-max<br>or KUMO_SURFACE_MAX sets how many, 12 by default.<br>Off by default. It is the longest and loudest module, because it scans other<br>hosts than the one you typed. Turn it on with --sweep, -m surface, s on the<br>interactive home screen, or its subdomain sweep pill in the dashboard.<br>🎯 Origin IP Finder  ·  origin<br>Behind Cloudflare, Fastly, Akamai and friends, collects candidate origin addresses from DNS history, mail and service subdomains and certificates, then asks each one for the site directly. An address is only confirmed when it serves the same site without the CDN&#x27;s own headers.<br>🔭 Shodan — InternetDB + CVE enrichment  ·  shodan<br>Queries Shodan InternetDB (free, no key) for open ports, CPEs, hostnames, and CVEs. Every CVE is enriched with CVSS score, severity, KEV flag, and description via Shodan&#x27;s free CVEDB API.<br>🔬 Censys — Hosts + certificates  ·  censys<br>Pulls host data and certificate intelligence from Censys. Enriched with optional API key for full results.<br>💀 Breach &amp; Credential Intelligence — 5 sources  ·  breachintel<br>Aggregates from 5 free sources and runs an automatic per-email stealer check against Hudson Rock&#x27;s database — showing which employee machines were infected, what malware ran, what passwords were stolen, and which services were compromised.<br>📧 Email Harvester  ·  email_harvest<br>Discovers @domain employee email addresses across multiple open sources, then merges in every confirmed email found during the breach intelligence scan.<br>Sources: Hunter.io · crt.sh certificate logs · web page scraping (contact / about / team) · DNS SOA record · WHOIS contact · Wayback Machine archive · common business prefixes.<br>☁️ Cloud Storage Buckets  ·  cloud_buckets<br>Enumerates likely AWS S3 / GCP / Azure bucket names derived from the domain and checks for public exposure. Only a confirmed HTTP 200 (publicly readable) is reported — unreliable 403 responses are never flagged as findings.<br>🔍 Google Dorks — 61 queries  ·  dorks<br>Generates 61 targeted Google dork queries pre-built for the domain — one click opens them in Google. Covers exposed files, login pages, sensitive directories, subdomains, cached pages, code repositories, and more.<br>🔗 OSINT Platform Links — 26 sources  ·  osint<br>Pre-generates 26 investigation links for the target across the most useful OSINT platforms — one click and you&#x27;re there.<br>🧱 CMS Deep Scan — WordPress / Joomla / Drupal / PrestaShop / Magento  ·  cms<br>Identifies the CMS first, then runs only that platform&#x27;s checks, so a Drupal site is never probed for WordPress paths.<br>Detection uses 18 weighted signals — asset paths, generator meta, headers — never a product name in the page text. A blog that writes about WordPress is not reported as running it.<br>Once identified, it reads the version (tagged as inference, since a backported patch doesn&#x27;t change the advertised number) and probes that CMS&#x27;s own sensitive paths: 34 in total — config backups, reachable installers, debug logs, exposed database files. On WordPress it also enumerates users via the REST API, plus plugins and themes with versions from their readmes.<br>On WordPress the version is also checked against the 2026 core releases (WP2Shell, XSS2Shell, Upload2Shell, Comment2Shell, Click2Shell), and with a free WORDFENCE_API_KEY every plugin and theme version is matched against the Wordfence Intelligence feed.<br>Fingerprinting covers 20 platforms including Magento, Shopify, Ghost, Typo3 and PrestaShop. Deep checks exist for five of them, so anything else is reported as identified with no deep checks available, rather than returning an empty card that would read as a clean result.<br>🎛️ Hosting Control Panels — 17 panels  ·  panels<br>Finds cPanel, WHM, Plesk, DirectAdmin, Webmin, Virtualmin, CyberPanel, aaPanel, Hestia, VestaCP, CentOS Web Panel, ISPConfig, Froxlor, Cockpit, Ajenti and more, across 20 ports.<br>Each panel is identified by its login interface — page markup, session cookies, form actions — never by its name, so a web hosting company&#x27;s own marketing site reports none of the panels it sells.<br>Cloudflare proxies ports 2082-2096 and 8443, so an open port there is the edge and not your server. Those are excluded behind a CDN and the output says why; non-proxied panel ports are still checked. A panel port that answers without a panel interface is reported as an unexplained open port instead.<br>Everything above works with no key at all. These only unlock richer data:<br>| Variable | Unlocks |<br>|---|---|<br>| SHODAN_API_KEY | full Shodan host data — banners, services, history |<br>| CENSYS_PAT + CENSYS_ORG_ID | Censys Platform API (v3) host and certificate data |<br>| CENSYS_API_ID + CENSYS_API_SECRET | legacy Censys Search API, used only if no PAT is set |<br>| WORDFENCE_API_KEY | WordPress plugin and theme vulnerabilities (Wordfence Intelligence v3, free key) |<br>| HIBP_API_KEY | per-email HaveIBeenPwned lookup |<br>| CHIASMODON_API_KEY | Chiasmodon pro tier — more results |<br>| RANSOMWARE_LIVE_API_KEY | Ransomware.live pro feed |<br>export SHODAN_API_KEY=&quot;your_key_here&quot;<br># read at run time — never written to disk<br>Tuning, all optional:<br>| Variable | Effect |<br>|---|---|<br>| KUMO_WORKERS | modules run in parallel (12) |<br>| KUMO_SURFACE_MAX | subdomains in the live sweep (12) |<br>| KUMO_PROBE_MAX | subdomains probed over HTTP (80) |<br>| KUMO_BYPASS_MAX | 403 bypass attempts per scan (15) |<br>| KUMO_DEEP_ZONES / KUMO_DEEP_LEVELS | subdomain zones opened (8) / how deep (2) |<br>| KUMO_CT_SOURCES | extra CT indexes: certspotter,shodan-ctl,crt.name (default all, none turns them off) |<br>| CERTSPOTTER_API_KEY / KUMO_CERTSPOTTER_PAGES | optional Cert Spotter key (higher limit) / pages read per query (3) |<br>| KUMO_PANEL_WAIT | seconds the panel scan waits for the port scan to share its result (300) |<br>| KUMO_WAYBACK_LIMIT / KUMO_WAYBACK_RECHECK | archived URLs read (5000) / re-checked live (40) |<br>| KUMO_NO_ENRICH | turn off the CISA KEV and EPSS lookups |<br>python3 kumo.py                               home screen — pick modules by number<br>python3 kumo.py example.com                   full scan (32 modules, sweep off)<br>python3 kumo.py example.com --sweep           full scan + live subdomain sweep<br>python3 kumo.py example.com --fast            skip the slow modules<br>python3 kumo.py example.com -m dns ssl ports  specific modules only<br>python3 kumo.py example.com -o report.json    export to JSON<br>python3 kumo.py --web                         web dashboard (port 8888)<br>python3 kumo.py --web -p 9000                 custom port<br>python3 kumo.py --list-modules                every module, grouped<br>python3 kumo.py --theme carbon example.com    void · glass · web · carbon<br>python3 kumo.py example.com --no-spider       disable the crawl animation<br>python3 kumo.py example.com --no-color        pipe-friendly output<br>python3 kumo.py example.com -A firefox         preset User-Agent<br>python3 kumo.py example.com -A &quot;MyAgent/1.0&quot;   custom User-Agent<br>python3 kumo.py example.com -A random          rotate browser User-Agents<br>python3 kumo.py example.com -H &quot;Cookie: sid=1&quot; -H &quot;X-Bug-Bounty: me&quot;<br>python3 kumo.py example.com --headers-file h.txt<br>python3 kumo.py --list-agents                  User-Agent presets<br>python3 kumo.py -l scope.txt --exclude oos.txt  many targets, out-of-scope hosts skipped<br>python3 kumo.py example.com --diff             what changed since the last scan<br>python3 kumo.py example.com --proxy http://127.0.0.1:8080 --rate 10<br>python3 kumo.py example.com -o findings.csv    .json · .jsonl · .csv · .md<br>python3 kumo.py example.com -m 2shell          the 2Shell family only<br>python3 kumo.py --update-takeover              refresh takeover fingerprints<br>Every scan is saved under ~/.kumo/scans/&lt;domain&gt;/ (skip with --no-history),<br>which is what --diff compares against.<br>| Flag | Default |<br>|---|---|<br>| --theme | void, or $KUMO_THEME |<br>| -p / --port | 8888 |<br>| --host | 127.0.0.1 |<br>| --workers | 12 |<br>| --sweep | off (the live subdomain sweep only runs when asked for) |<br>| --proxy / --rate / --timeout | none (applied to the target and its subdomains only) |<br>| -A / --user-agent | Chrome 125 on Windows |<br>| -H / --header | none, repeatable |<br>Custom headers and the User-Agent apply to every request sent to the target<br>and its subdomains, including the WhatWeb and wafw00f binaries and the<br>screenshot browser. Third-party APIs (crt.sh, Shodan, Censys, etc.) never<br>receive them. Headers a module sets for a specific probe (an Origin for<br>CORS, a Host for header injection) take precedence over custom ones.<br>In the dashboard, the ⚙ HTTP button next to SCAN opens the same options. They are remembered in the browser between sessions.<br>Fast mode skips: wayback · brute · subdomains · screenshot ·<br>email_harvest · nuclei · cloud_buckets · takeover · surface<br>Every detection in Kumo is checked against negative controls as well as positive ones, because the hard part of a recon tool is not finding things, it is not inventing them.<br>| Control | Must report |<br>|---|---|<br>| A blog that writes about WordPress, Joomla and Drupal | nothing |<br>| A hosting company whose homepage sells cPanel, WHM and Plesk | no panels |<br>| A hardened site whose soft-404 answers every probe with HTTP 200 | nothing |<br>| A correctly installed WordPress (real 6.7.10) | nothing above low |<br>| A storefront on a platform with no deep checks | the platform, not a blank card |<br>Each of the 657 rules is run against a vulnerable fixture and against<br>eleven of those decoys, and fails if it either misses its target or fires on<br>something harmless. Version rules are additionally checked against the<br>patched release, which is the case that actually matters. Dashboard cards are<br>executed in Node against real data, an error and an empty object, because<br>node --check parses syntax but cannot catch an undefined variable.<br>Kumo is also run against real software on local labs, at vulnerable and<br>patched versions: WordPress 6.9.3 (with the leftovers admins really leave: a<br>wp-config.php.bak, a debug log, a plugin readme) against a clean WordPress<br>7.2, a PHP box with a real .env, .git, SQL dump and .htpasswd, a Vite dev<br>server, a Flask app in debug mode, Next.js 15.2.2 against 15.5.7, and a static<br>blog that only talks about those products. The first run found four false<br>positives and one blind spot that fixtures had missed (a site answering unknown<br>paths with a tiny page hid every small leaked file). All are fixed and the labs<br>are now part of the suite.<br>Most of these controls exist because a real false positive got through once. The suite and its lab fixtures are maintained privately rather than shipped here.<br>Kumo collects and correlates — the data belongs to the sources below, and they deserve the star far more than this repo does:<br>| Source | Used for |<br>|---|---|<br>| crt.sh | certificate transparency logs, subdomain discovery |<br>| Cert Spotter | certificate transparency, subdomain discovery (free hourly budget, key optional) |<br>| Shodan CT log | Shodan&#x27;s certificate transparency mirror, hostnames per domain |<br>| crt.name | free subdomain index from CT logs (100 searches per IP per day) |<br>| Shodan InternetDB | open ports, CVEs, host tags — free, keyless |<br>| Hudson Rock | infostealer infection intelligence |<br>| ProjectDiscovery | the templates behind most vulnerability rules |<br>| Wayback Machine | archived URLs and historical surface |<br>| can-i-take-over-xyz | subdomain takeover fingerprints (CC BY 4.0, shipped in data/) |<br>| CISA KEV and FIRST EPSS | exploited-in-the-wild flags and exploit probability on every CVE |<br>| Searchlight Cyber | the safe React2Shell check |<br>| Wordfence Intelligence | WordPress plugin and theme vulnerabilities |<br>| React Bits | the idea behind the card spotlight hover, rewritten in plain CSS/JS |<br>Respect each source&#x27;s own terms of use and rate limits.<br>|  | Tool | Domain |<br>|---|---|---|<br>| ☁️ | Kumo 蜘蛛 | domain OSINT &amp; reconnaissance |<br>| 🕸 | Kumo Recon — browser extension | recon any site you are on, one click, no install |<br>| 🌑 | Kage 影 | is your machine actually clean? Windows host triage |<br>| 📷 | KAMSTRIKE | IP camera, CCTV, NVR and DVR scanning and testing |<br>| 🛡 | HardenAudit Windows | Windows hardening audit with a report |<br>| 🐧 | HardenAudit Linux | Linux hardening audit with a report |<br>⚠️ For authorized security testing only.<br>Only scan domains you own or have explicit written permission to test.<br>Free to use, modify and share for educational and personal purposes — please<br>credit the work. Commercial use requires explicit permission from the author.<br>Built for those who move fast. 蜘蛛</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Keeping the Best and the Brightest Out of Bullshit Jobs
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    1 comments ·
+    Kaibeezy
+  </div>
+
+  <div class="meta">
+    newyorker.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.newyorker.com/culture/persons-of-interest/keeping-the-best-and-the-brightest-out-of-bullshit-jobs">Original article</a> · <a href="https://news.ycombinator.com/item?id=51075406">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">By the time Marin Vandamme was twenty-nine, he was a manager at McKinsey, earning significantly more than most working professionals in Brussels, the city where he lived. Like many other bright young people at the company, Vandamme had excelled as an undergrad (physics and astrophysics) and earned a business degree at a top university. He spent a year working in development aid before he was hired at the consulting firm. “I joined thinking, I’ll stay a year or two, and then I’ll go and do something good with my life,” he told me. But five years passed, and Vandamme kept getting promoted. Soon, his salary had ballooned. He told himself that he would leave if the perfect opportunity presented itself, but it never did. “I was definitely in a golden cage,” he said. One day, he saw an ad about a mid-career fellowship from a nonprofit called the School for Moral Ambition. Founded in 2023 by the Dutch historian Rutger Bregman and a couple others, the school offered a paid program that promised to help him find more meaningful work. “I was, like, ‘Wow, this is exactly what I want to do,’ ” he recalled. He decided to apply. Then he scrolled down to the salary figure: it was around a third of what he made at McKinsey. Cue the soul-searching.<br>Every year, students at élite colleges gain entry to the best schools by writing essays full of plans for solving the world’s biggest problems. In the musical “Avenue Q,” a recent grad named Princeton sings, “I wish I could go back to college / In college you know who you are. / You sit in the quad, and think, ‘Oh my God! / I am totally gonna go far!’ ” A new undergrad might dream of being the one to end global warming, or world poverty, or factory farming. By sophomore year, though, many find that their friends are competing for summer internships in finance, law, and consulting that pay thirty grand. What’s a do-gooder to do?<br>This is the quagmire that Bregman explores in his recent book, “Moral Ambition: Stop Wasting Your Talent and Start Making a Difference,” which he describes, unapologetically, as a “self-help book that makes you feel bad about yourself.” I experienced this effect myself when, browsing my local bookshop one morning after dropping off my toddler at day care, I opened the book to read, “No, you’re not fine just the way you are.” I read on. “Of all things wasted in our throwaway times, the greatest is wasted talent. There are millions of people around the world who could help make the world a better place, but don’t. Why is that?” The overpriced iced coffee in my hand started to sweat. “I’m talking here about the people who’ve been given every opportunity,” Bregman writes. “About the ones who’ve got the power to shape their own careers, though you’d never know it from their utterly unsurprising résumés. About talented folks with the world at their feet who nonetheless get stuck in mind-numbing, pointless, or just plain harmful jobs.” He has a term for this type of work—“bullshit jobs,” from the anthropologist David Graeber—and a handy chart on which readers can locate their own shame.<br>The antidote that Bregman proposes to this state of affairs is “moral ambition,” which he defines as “the will to make the world a wildly better place.” Moral ambition means devoting “your working life to the great challenges of our time, whether that’s climate change or corruption, gross inequality or the next pandemic,” and he’s not above guilting people into it. “You might be thinking: That’s all well and good, but I’ve got a full-time job, two kids, and a mortgage. I’m happy to recycle and eat some tofu now and then, but a ‘fundamental transformation’? No thanks,” he writes. (Check, check, check, I thought, uneasily.) “In that case, this book may not be for you. I mean, once you have a labradoodle, a set of cheese knives, or a robot mower, there’s generally no going back. But if that’s irritating to hear—and I imagine it might be—then by all means, prove me wrong.” Spoiler: I was irritated. Cheese knives?<br>Lately, Bregman has courted irritation. His first two books, “Utopia for Realists” and “Humankind,” were feel-good social histories that earned him a reputation for optimism in dark times. “Humankind,” which was published in Dutch in 2019, and in English in 2020, argues that humans are fundamentally decent creatures who have survived because they are hardwired for kindness. The book was blurbed by Yuval Noah Harari and Stephen Fry, and sold more than two million copies. But, in 2019, a clip of Bregman on a panel about the “cost of inequality,” with Jane Goodall and others, at the World Economic Forum, in Davos, went viral. “I hear people talking the language of participation, and justice, and equality, and transparency, but then almost no one raises the real issue of tax avoidance,” he said. “It feels like I’m at a firefighters’ conference and no one’s allowed to speak about water.” Bregman’s speech so delighted the anti-élite sensibilities of the right-wing commentator Tucker Carlson that he invited Bregman onto his TV show. Bregman used the airtime to argue for higher taxes and to call Carlson out as a “millionaire funded by billionaires.” “You’re all, like, ‘Oh, I’m against the globalist élite, blah, blah, blah.’ It’s not very convincing, to be honest,” Bregman said. Carlson responded, “Why don’t you go fuck yourself? . . . I tried to give you a hearing, but you were too fucking annoying.” (The segment never aired.)<br>Not long ago, I met with Bregman at his home in Houten, a quiet, purpose-built city in the Netherlands full of people on bicycles. Bregman is thirty-eight, with a freckled complexion and strawberry-blond hair, most of which has gone. In person, he is buoyant and scrupulously polite, if occasionally very direct. (Once, when I made a dismissive comment about the quality of A.I. writing, he told me he detected a “certain kind of arrogance” in my tone.) He wore a baseball cap that read “Make Future Historians Proud.” He told me that he had written the excoriating passages of “Moral Ambition” for himself as much as anyone; Bregman is married, with two young kids, and owns a house filled with nice things. When “Humankind” became successful, he worried about its impact. “I saw these images of people on Instagram reading the book, and they were saying, ‘Oh, this is a beautiful, hopeful book. Stop watching the news. Be happy!’ And I was, like, Oh, God, I’ve created a monster,” he told me. “I thought, If ‘Humankind’ is like a warm hug, then the next book needs to be like a cold shower.”<br>In Houten, Bregman had met me at the train station on his bicycle, hopping off lightly to walk me to his home, a modest building with a shingled roof and a yellow-striped awning. On the way over, I had encountered a series of progressive tableaus: public-art installations about female empowerment, bike superhighways, and fathers picking up their kids from school. He pointed out an exceptionally tidy house that has been used in Dutch supermarket commercials. Bregman told me that in writing “Utopia for Realists,” he had partially been writing about the Netherlands, which he sees as a staid utopia of sorts, in the sense that its largest known problems have mostly been solved. “Is it still worth living in a society that has figured everything out?” he asked me. The allure of true utopia for Bregman lies in its unreachability. Ideas that seemed absurd—the abolition of slavery, or votes for women—eventually become commonplace. Once a vision has been achieved, humans tend to ask: What’s next? “You need to keep going,” he said.<br>Bregman, the youngest of three siblings, grew up in Zoetermeer, a commuter town near The Hague, and had a “lovely childhood.” His father, a retired pastor with a doctorate in poetry, later became a therapist. To be a pastor’s son in the Netherlands—a domineeszoon—is a category unto itself, one that many of the country’s comedians and politicians fall into. “When people hear that my dad was a minister, they’re, like, ‘Oh, yeah, that explains it.’ And I’m always, like, ‘Well, you haven’t met my mother yet,’ ” he said. Bregman’s mother is a retired teacher for children with special needs, and “fairly strict on morality.” From her, he inherited his capacity to be continuously outraged by injustice. When Bregman, now a committed vegetarian, first read about the extent of animal suffering involved in factory farming, he ran around the offices of the Dutch publication where he then worked, shouting about the discovery to his colleagues. “I was, like, ‘Why are we not talking about this every day?’ ” he said.<br>Bregman arrived at university, in Utrecht, without much ambition. But he joined a student social club that encouraged lively debate, and “that started a new phase” in his life. “These men and women seemed to know about everything—Wittgenstein, and art, and philosophy, and history. A lot of it was pretense, obviously, but the signal was clear to me: it is desirable to know a lot, and learn about everything.” He studied for a semester at U.C.L.A. After graduation, at twenty-three, he wrote a book of essays about what Dutch politics might learn from the past. He was suddenly full of ambition, contacting publishers and doing his own self-promotion, while writing a column for a Dutch newspaper. “I just wanted to have my name on a book,” he said.<br>In 2013, he was hired at De Correspondent, an alternative Dutch publication founded by the journalist Rob Wijnberg, which focussed on long-form articles. Wijnberg knew Bregman from his work as a columnist. “He already had a sort of remarkable way of looking at things, sort of out of the box. And he was very young,” Wijnberg told me. At De Correspondent, Bregman became the “progress” reporter, penning essays on universal basic income, open borders, and a fifteen-hour workweek, and these became the basis of “Utopia for Realists.” The paper launched a publishing imprint and released the book, then translated it into English. It was eventually picked up by Hachette. A few years later, Bregman published “Humankind,” which sold hundreds of thousands of copies in Dutch alone. The English version became a Times best-seller.<br>Wijnberg described Bregman as “genuinely very idealistic.” All the proceeds of “Moral Ambition” go to the School for Moral Ambition, for instance. In some ways, his work overlaps with the effective-altruist movement, which aims to find the most ambitious ways to help others, but Bregman sees the School as a broader church. (He has sometimes made a historical comparison from the abolition movement, likening E.A. to the “small and radical and weird” Quakers, and the School to the evangelicals.) “E.A. is good at scouting the moral frontier, while we want to build the moral mainstream,” he told me, in part by making moral ambition “the new definition of success.” He was initially skeptical of E.A. altogether—some of its initiatives “seemed to me like stealing from the poor to give to the extremely poor,” he told me—but, when he began looking for the best way to donate part of the royalties from “Humankind,” he found that “basically only effective altruists had thought about it, at least to my mind, in a really systemic way.” He became a member of the E.A. organization Giving What We Can. (Bregman told me that he has capped his personal net worth at two to three million dollars, including the value of his house, and gives the rest away.) Wijnberg said, “He can look for the perfect illustration of his argument, or the perfect anecdote, for months.” Bregman is a frequent guest on Dutch television, but his idealism is not universally beloved in his home country. He has been the subject of many takedowns in Dutch media. Some Dutch people find him “very annoying,” Wijnberg said. “Preachy.”<br>The stats that Bregman cites in “Moral Ambition” are troubling. A study of Harvard’s graduating class of 2020 showed that forty-five per cent of alumni went into finance or consulting. (In 2025, more than fifty-two per cent went into finance, consulting, or tech; just under four per cent went into public service.) At the same time, more than a third of people working in banking, and nearly half of employees in sales, marketing, and P.R., found their own jobs pointless, according to one study, from 2019. By contrast, less than five per cent of nurses and midwives felt the same way.<br>The book is full of stories about historical do-gooders, including the abolitionist Thomas Clarkson, a privileged, ambitious student who, in 1785, won a contest with an essay about the immorality of slavery. Afterward, he decided—with a mixture of vanity and idealism—to devote his life to the cause of ending slavery. “You can see very clearly in his memoir that he’s, like, ‘This is cool.’ And the fact that it’s hard only makes it more appealing,” Bregman told me. In the book, Bregman writes, “If Clarkson had been less self-assured, if he hadn’t seen himself as a history-making hero, would he have devoted his life to abolitionism? Not likely.”<br>As he was writing about Clarkson and others, Bregman began to have doubts about remaining in what he refers to as “the awareness industry.” “I was just a bit fed up with myself,” he told me. He had a “nagging feeling that other people are actually in the arena, doing things, building things, taking hits.” In 2023, he met an ex-consultant named Jan-Willem van Putten, who was trying to lure tech professionals into E.U. government positions regulating artificial intelligence. “When I heard that, I thought, Couldn’t we scale up this model?” Bregman later wrote. They launched the School for Moral Ambition in Amsterdam’s business district, targeting mid-career professionals looking for a change. Successful applicants received a paid seven-month fellowship with a host organization, working on issues including tax fairness, a “tobacco-free future,” and the food system. (Apart from Bregman’s book sales, the School is funded mostly through donations from individuals and philanthropic organizations, including the Gates Foundation and Coefficient Giving.) Initially, Bregman wanted to apply the same model in New York. “My idea was to do a big campaign on Wall Street saying, ‘If you’re so smart, then why do you work here?’ ” he said, but he quickly realized that it would be too expensive. On a flight, he watched “The Social Network,” and thought, “Oh, obviously we’ve got to start at Harvard.” He added, “It’s the most symbolic, kind of obvious place to start a movement in the U.S.”<br>At Harvard, they papered the student hall with oversized red posters that read “YOU DIDN’T FIGHT YOUR WAY INTO HARVARD TO END UP IN A BULLSHIT JOB.” Bregman gave an interview to the Crimson, and delivered a lecture to a packed room of students in which he called the Moral Ambition founders “the Robin Hoods of talent.” He looked like a tech bro—jeans, a dark button-down—but spoke with the intensity of an old-school preacher. “A good friend of mine, he always talks about the Bermuda Triangle of talent,” he said. “Consultancy, finance, and corporate law. It’s this dark chasm that sucks up so many of our best and brightest, and we never hear from them again.” Part of Bregman’s strategy was to “make nonconformity desirable.” The fellowship’s stipend of fifteen thousand dollars for a placement at a do-gooder organization was about half as much as a summer internship in consulting, but significantly more than what was offered by other public-service options. In the end, eight per cent of all Harvard juniors applied for just twelve spots. “I just see it as energy to be channelled,” Bregman told me. “This energy of young people, it’s always going to be there. The question is, who’s going to capture it, and where’s it going to go?”<br>One summer afternoon in New York, I visited the School for Moral Ambition, which Bregman had provocatively set up in offices directly across from the “Charging Bull” sculpture on Broadway, beneath the New York Stock Exchange. Outside the building, a line of tourists were waiting to photograph themselves with the bull—rubbing its undercarriage, or gripping its horns—and street venders were hawking tiny golden replicas. Inside, the school shared space with a co-working collective and had the feel of an upscale WeWork crossed with a college dorm: probiotic sodas, Peloton bikes, and dishevelled young people in soundproof cubicles. Laura Clancy, the school’s U.S. executive director, offered me a choice of vegan lunch options—spicy dan-dan noodles or a quinoa bowl. Lots of people in the office were working in animal welfare, she told me, “and it just simplifies things.”<br>Clancy is a Harvard alumna, class of 2003, who wanted to be a doctor, but switched her focus to nonprofits after a summer internship working with disadvantaged children. The School for Moral Ambition, with its promise to help more students enter social-impact work, appealed to her immediately. “There’s so much passion and so much interest from young people to pursue nonprofit careers, but the paths feel really limited, and the finances are a huge, huge challenge,” she told me. “There isn’t a conveyor-belt-like mechanism in the same way that there is for students who want to do finance or tech or consulting.” Part of the problem is a basic lack of resources—nonprofits have less money to devote to recruiting—and part of it is a “timing mismatch.” Banks and consulting firms start recruiting students as early as their freshman year. It can be a sign of prestige to lock down a summer internship two years in advance. To keep up, Clancy and Bregman offered fellowships to half of next summer’s cohort in April of this year. When Clancy called to tell one student that he had been selected, he said, “Oh, thank God, now I can turn down B.C.G.”<br>In a glass-doored conference room, I met with several Harvard students completing the fellowship. Élisa Diop-Weyer, then a rising senior double-majoring in economics and human biology, behavior, and evolution, was her high school’s valedictorian and arrived at Harvard with big plans to make a positive impact on society. Once there, however, she got involved in one of the university’s consulting clubs, in which students worked on real consulting cases and prepared for recruitment interviews. “Part of me was always committed to following a career that was good for the world,” she told me, “and a part of me also very much tried all the things that I saw everyone around me doing.” On her way into Emerson Hall one day, she ran into the School for Moral Ambition posters about bullshit jobs. “I mean, you can’t really disagree with a statement like that. It really spoke to me,” she said. Most of her friends had taken internships in consulting or finance, but she was spending her summer at an education-technology company that she loved. “I realized, this is a real alternative,” she said.<br>Avani Rai, a twenty-one-year-old from Normal, Illinois, who is studying statistics and economics, was also captivated by the school’s posters, which appeared “almost overnight.” She was raised with the idea of Vasudhaiva Kutumbakam, Sanskrit for “The world is one big family,” and always wanted to work in the public sector. At Harvard, she hosts the football and basketball games. “I’m the person on the field or the court being, like, ‘Ladies and gentlemen, welcome to Harvard-Yale 2026!’ ” she said. She was equally peppy about spending her summer working with the Center for Employment Opportunities on reducing recidivism rates for formerly incarcerated people. The gig strengthened her plan to go into public-interest law. “It’s been the most magical experience,” she told me. Another student, Raadhay Patel, was working with the public-health organization Clean Lead Coalition, and was brimming with facts about lead poisoning, an issue about which he previously knew nothing. “It’s super solvable if we just get more traction on it,” he told me, earnestly.<br>Later, the students played an icebreaker, before a “fireside chat” with the founder of a philanthropic organization that helps billionaires give away their money. Everyone wrote down their best meal of the summer and the group tried to guess whose was whose. “Mine’s gonna be so easy!” someone said. “A greasy burger, somehow?” one student read from a slip of paper. “That has to be Brian!” “Ramen and chill?” someone said. “Tahini-honeycomb latte?” They grew giddy, like a gaggle of freakishly efficient summer campers. “Yay, team!” someone shouted.<br>Afterward, the group packed up their bags and headed out of the building, past the “Charging Bull” sculpture, to the sublets and friends’ couches where they were crashing. I found them all impressive, clear-eyed, and optimistic about the future. They seemed like natural do-gooders, people who would always have ended up in public service. How much had the School for Moral Ambition really swayed them? Later, though, Clancy told me that two-thirds of the students selected for the fellowship had previously interned in consulting or finance. Their trajectories could easily change. “It’s a lot easier to help somebody get on the social-impact path when they’re early in their career,” she said. “People are much less likely to feel satisfied if their compensation goes down versus if it was never there in the first place.”<br>On my afternoon in Houten, I joined Bregman for a bike ride to a nature preserve close to his house. The scenery was idyllic: we pedalled past lush green fields and down paths that wound through tunnels of trees. Eventually, we arrived at a café that overlooked a river. Teen-agers were swimming and lounging in the long grass. In this setting, it was hard to summon the sense of alarm that has animated Bregman’s recent YouTube videos about the threat of artificial intelligence and of rising fascism. Bregman has been called an “optimistic historian,” but he dislikes the term. “It suggests a sense of complacency to me,” he said. “And, right now, I’m not optimistic about the world at all.” But he believes that a backlash is coming. (Indeed, after the midterms results were revealed, he praised the rhetoric of the Democrats Jon Ossoff and James Talarico.) “I think, deep down, we are moral creatures,” he said. “At some point, people are going to say, ‘Enough is enough.’ You can already see a desire for a kind of moral seriousness.”<br>This year, the School for Moral Ambition has expanded to include students from Princeton, Stanford, Brown, and Vanderbilt. In Europe, the mid-career fellowship continues to draw applicants. Marin Vandamme, the McKinsey manager in Brussels, ultimately decided to apply, and spent seven months working to develop policy recommendations for the European Commission on protein diversification. He then launched his own organization in that field called the Protein Project. Together, he and his girlfriend, an academic, make less than he did as a consultant in his twenties a few years ago. They have had to make some life-style adjustments, but not as much as he expected, and the rewards are manifold. “There’s much more alignment in who I am and what I’m doing,” Vandamme told me.<br>Throughout the day, I had been offering up small moral failings of my own—my failure to stop eating meat, for instance, even though I felt guilty about the evils of factory farming. Maybe I was looking for absolution, or maybe I just wanted some recognition that we’re all human, imperfect creatures operating in an imperfect world. Instead, Bregman often returned to the idea of “moral astronauts,” people who “push boundaries and are willing to think weird thoughts.” When you’re an activist, he said, “you can look to the left and to the right and you can feel very lonely, because there are so few people like you.” He went on, “But, if you don’t think about it in a horizontal way anymore, if you think about it in a vertical way, then suddenly you realize, Hey, I’m in the company of my ancestors and in the company of my grandchildren, and my great-great-grandchildren, and it’s a much bigger movement.” Many of his heroes—the abolitionists, the women at Seneca Falls—did not live to see their goals accomplished. It can be hard to remember, he said, “but they didn’t know the ending.” ♦</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Show HN: Verified SectorLISP
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    jincg
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · New #60
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221">Original article</a> · <a href="https://news.ycombinator.com/item?id=51074572">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">- ✅ Sector Lisp evaluation, GC and I/O. (progtree)<br>- Evaluation. Eval/Evlis/Evcon/Apply.<br>- GC. Car-first collection.<br>- I/O. READ and PRINT.<br>- ✅ 8086 machine model. (progtree)<br>- ✅ WebAssembly machine model. (progtree)<br>- Model. Reused from Iris-Wasm, with pinned dependencies.<br>- ✅ Our Sector Lisp → 8086 compiler, written in Lean, verified in Lean. (progtree)<br>- ✅ Tests. Passed comparisons against original Sector Lisp and Unicorn checks; rerun instructions.<br>- ✅ Compiler correctness, assuming successful compilation. compiler_correct.<br>- 🚧 Proof that every supported program within capacity limits compiles successfully.<br>- ✅ Our Sector Lisp → WebAssembly compiler, written in Lean. (progtree)<br>- ✅ Tests. Passed comparisons against original Sector Lisp and unit tests; rerun instructions.<br>- 🚧 Formal compiler and runtime correctness proofs.<br>- ✅ Original Sector Lisp interpreter, written in 8086, verified in Lean. (progtree)<br>- ✅ Tests. Passed differential and expected-result tests; rerun instructions.<br>- ✅ Eval correctness. original_interpreter_eval_correct.<br>- ✅ GC correctness. original_interpreter_gc_correct.<br>- ✅ Our Sector Lisp interpreter, written in Lean. (progtree)<br>- ✅ Tests. Passed comparisons against original Sector Lisp, unit tests, and CLI/REPL tests; rerun instructions.<br>- 🚧 Formal correctness proof.<br>- ✅ Our Sector Lisp interpreter, written in WebAssembly. (progtree, web demo)<br>- ✅ Tests. Passed runtime comparisons, host/resource tests, and example tests; rerun instructions.<br>- 🚧 Formal correctness proof.<br>Work aided by Muse Spark, Codex, Claude.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Freenet 1.0
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1401 points ·
+    574 comments ·
+    theanonymousone
+  </div>
+
+  <div class="meta">
+    freenet.org
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://freenet.org/about/news/freenet-1-0/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51052051">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">December 25, 2026 · Ian Clarke<br>Today we’re releasing Freenet 1.0.<br>Freenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.<br>People reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.<br>People are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas, a discovery directory built on Freenet.<br>Why 1.0?<br>The network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.<br>In many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.<br>What does 1.0 mean for developers?<br>1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.<br>To read more about the design, see the Freenet whitepaper, or check out the Quickstart, Tutorial, and Manual to get started.<br>Get involved<br>You can try Freenet in your browser through a gateway we host, or download and run your own node.<br>If you’d like to meet other Freenet users and developers, come and join us on River, our decentralized group chat application.<br>Finally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.<br>Merry Christmas!<br>Ian Clarke<br>Founder, Freenet</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    87 points ·
+    44 comments ·
+    acossta
+  </div>
+
+  <div class="meta">
+    epoch.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #2
+  </div>
+
+  <div class="links">
+    <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share">Original article</a> · <a href="https://news.ycombinator.com/item?id=51073598">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Epoch&#x27;s work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.<br>Learn more about this graph<br>The chart shows the estimated share of the world’s EUV lithography capacity that was needed to make Nvidia’s flagship AI chips, by the quarter in which their wafers were exposed, from 2023 to mid-2027, split into the chips’ logic dies and their high-bandwidth memory (HBM). Each bar is our mean estimate of the exposures for Nvidia’s chips in that quarter, divided by the midpoint of our low and high estimates of world EUV capacity. The brackets show the 5th to 95th percentile of the share and combine the uncertainty in the exposures with the uncertainty in world capacity. Our assumption is that these exposures take place two quarters before the chips are sold — this means that exposures from the second quarter of 2026 onward are based partially or wholly on forecasts of Nvidia’s chip sales. One exposure is a single wafer passing through an EUV scanner one time. Exposures from defective dies or chips are also included in the totals, and so are exposures that need to be repeated.<br>We multiply the estimated exposures per chip by the number of each chip sold, as estimated in our AI Chip Sales database. Specifically, we use median estimates of chips sold each quarter and Nvidia guidance to estimate sales for the rest of Q4 2026. The H100 and H200, which are reported together in the AI Chip Sales database, are split using reported shipment shares.<br>The sales forecast for 2027 is based on Nvidia’s guidance of about 75% revenue growth for FY2028. We use an uncertainty range of 70–100% and convert the guidance for FY2028 to CY2027. We assume that Nvidia’s compute revenue in 2027 will be accounted for by the B300 and Rubin, that Rubin makes up 50–82% of units sold, and that Nvidia raises chip prices by 4–17% from February 2027 onward. The sales forecast for CY2027 is spread across its quarters in a straight line, as we found no data to refine this forecast by quarter.<br>The per-chip inputs describe each chip’s dies and memory (die areas, memory per chip, and memory suppliers) and how they are made (EUV exposures per wafer for each logic and memory process, defect densities, memory and packaging yields, the share of exposures that are repeated, and the share of dies with defects that are still sold). They come from company statements and presentations, die measurements, analyst estimates, trade press, and our AI Chip Components data. Each input has a low and a high value, and a central value where sources allow. The full list, with sources and quotes, is available here.<br>World EUV capacity combines the number of EUV scanners in use, based on ASML shipment figures compiled by AI 2040 and the Center for Technology &amp; Statecraft, with low and high estimates of exposures per scanner per year. The low estimate of exposures per scanner follows ASML’s count of wafers exposed through 2022. From 2023 on, we raise it by 5–6%, because we estimate that a smaller share of the scanners was still being installed than in 2022 (4–5%, against about 10%). The high estimate follows SemiAnalysis’s figure of 75 wafers per hour at 90% uptime, or about 590,000 exposures per scanner in 2026, which the Center for Technology &amp; Statecraft also uses. Both rise with the rated throughput of ASML’s scanners, from 420,000–566,000 in 2025 to 463,000–630,000 in 2027.<br>Exposures per chip: For each chip, we estimate the number of wafers needed for its logic dies and its HBM memory dies, given their areas and yields, and multiply by the EUV exposures per wafer in each die’s manufacturing process. We weigh memory by each supplier’s share of the chip’s memory and divide the total by the packaging yield. For Nvidia’s large logic dies, we assume that between none and two thirds of the dies with a defect are still sold, in products that use fewer of the die’s processing blocks. We then add 7.5% (range 5–10%) for exposures that are repeated because the printed pattern fails inspection. The 7.5% and the upper end of two thirds are the values used in the Center for Technology &amp; Statecraft’s model. Evidence for some chips indicates that logic or packaging yields improved significantly over time, in which case the model accounts for this. The analysis itself is done via a Monte Carlo simulation with 20,000 draws. The full methodology is described in our notes.<br>The per-chip results come to an estimated 0.33 exposures per H100 before yield improvement, and 0.31 exposures per H100 after yield improvement; 0.67 exposures per H200; 1.41 exposures per B200 before yield improvement, and 1.20 exposures per B200 after yield improvement; 1.56 exposures per B300 before yield improvement, and 1.51 exposures per B300 after yield improvement; and 2.64 exposures per Rubin. The A100 uses zero EUV exposures in both its logic and memory. The export versions of the A800, H800, and H20, meanwhile, are assigned the A100 and H100 estimates.<br>Exposures per quarter and year: The estimated exposures per chip are multiplied by the estimated units sold in each quarter to estimate total EUV exposures in each quarter. The sales totals are moved to two quarters earlier to account for the time it takes between the exposure and the final sale of the chip. Exposures are estimated to have risen from 0.73 million in 2023 (0.53–0.96) to 7.4 million in 2025 (6.0–8.9), and an estimated 12.6 million in 2026 (10.8–14.7). Growth slowed from 4.6× in 2024 to 2.2× in 2025 and an estimated 72% in 2026.<br>Memory: Memory accounts for about 2% of EUV exposures in the H100, versus 46–48% in the B200, and between 54–59% in the H200, B300, and Rubin. The H100’s HBM3 is made on DRAM processes that use almost no EUV, while SK hynix’s and Samsung’s HBM3E and HBM4 are made on processes with four to seven EUV layers, and memory per chip has grown from 80 GB to 288 GB. The influence of memory on total EUV exposures depends on Nvidia’s supplier choice, as Micron patterns its HBM with deep-ultraviolet (DUV) lithography alone. A B300, for example, would need only 0.63 EUV exposures when built with Micron’s memory, versus 2.21 when built with Samsung’s. EUV is therefore only part of the lithography capacity behind these chips, as the layers that are not patterned by EUV are done by DUV. Across all chips, memory’s share of exposures rose from about 2% in 2023 to 55% in 2025 and 58% in 2026. This share depends on yields, which no company publishes. A lower logic yield adds logic exposures, and a lower HBM yield adds memory exposures. Within our ranges for both (logic 44–93%, which includes the dies with defects that are still sold, and HBM 50–80%), memory’s share in 2026 could be as low as 44% or as high as 66%, against our estimate of 58%.<br>Share of world EUV capacity: We divide the exposures for Nvidia’s chips by world EUV capacity in the same period, which is the number of scanners in use multiplied by the exposures per scanner. The ranges are the 5th to 95th percentile and combine the uncertainty in the exposures with the uncertainty in capacity, for which the low and the high estimate of exposures per scanner are treated as the 5th and 95th percentile. Nvidia’s AI chips used 0.6–1.2% of world capacity in 2023, 4.1–6.6% in 2025 and an estimated 5.8–8.9% in 2026, and we project 6.3–11.0% for the first half of 2027. From 2025 to 2026, their exposures grew an estimated 72% (90% Confidence Interval (CI): 53% to 95%), while world capacity grew 24–25%. The number of scanners grew 20%, and each scanner made about 4% more exposures.<br>These shares compare Nvidia’s exposures with the capacity of all EUV scanners worldwide. In our estimates, only TSMC, SK hynix, and Samsung use scanners for Nvidia’s chips. Nvidia’s share of the capacity available to it is therefore higher than the shares above; we have not estimated how much higher.<br>Comparison with other estimates: AI 2040 estimates about 15 million EUV exposures for all AI chips in 2025, two thirds of them for memory. We compare per H100-equivalent (H100e), which expresses a chip’s computing power as a number of H100 chips. On this basis, our logic estimate for the chips sold in 2025 is about a fifth lower than AI 2040’s (0.30 against 0.37 exposures). Our memory estimate is about 40% of theirs (0.29 versus 0.74), mainly because AI 2040 assumes lower memory yields, applies about four EUV layers to all HBM, and fits fewer memory dies on each wafer. The Center for Technology &amp; Statecraft estimates 0.50 exposures per H100e for US-designed AI chips in 2027, including host CPUs and networking chips, with memory at about half. Our projection is 0.34, with memory at 58%.<br>Nvidia and its suppliers publish few of the inputs to these estimates, so many of them rely on indirect evidence.<br>No source reports how much of each chip’s HBM came from each memory maker. We build these shares from analyst estimates of each maker’s share of all HBM sold to Nvidia and from company revenue figures. In our estimates, SK hynix supplies 72–90% of the B200’s memory, 70–75% of the B300’s, and 55–70% of Rubin’s. Most of the rest comes from Micron for the B200 and B300, and from Samsung (25–35%) for Rubin. Every 10 percentage points moved from SK hynix to Micron, whose HBM is made without EUV, would lower our totals for 2025 and 2026 by 6–7%.<br>Yields of individual chips are not published. We take the share of logic dies without a defect from the Chip Components explorer: about 60% in a die’s launch year and the year after, and about 70% from then on; the timing of this step is an assumption. We also assume that between none and two thirds of the dies with a defect are still sold. The upper end is the Center for Technology &amp; Statecraft’s assumption, and we found no source that reports the actual share. At the middle of this range, the two yields become about 73% and 80%. Logic yield is the largest source of uncertainty in the model, as direct evidence on yields is thin. Our range for the share of dies without a defect (44–78%) moves the total exposures for 2025 and 2026 by about −5% to +6%, and our range for the share of defective dies sold moves them by about −6% to +11%.<br>We add 7.5% to all exposures for wafers that are exposed again after a failed inspection. This is the value used in the Center for Technology &amp; Statecraft’s model. No public source reports this rate for EUV in production, and our range of 5–10% is an assumption. It moves all totals by about 2% in either direction and leaves the growth rates and the split between logic and memory unchanged.<br>The number of EUV exposures on Nvidia’s custom 4N and 4NP processes is another source of uncertainty, as we could not find direct figures in any available evidence. We therefore base our range of 11–16 EUV layers on reports about TSMC’s standard 5nm process, which shifts the 2025 total by −9% to +8%. Similarly, there is no direct evidence on the EUV layer count for HBM, so we assume HBM uses the same number of EUV layers as standard DRAM made on the same process. For SK hynix’s 1b process, which is used to make most of the HBM in chips sold from 2025 on, we assume four layers, as indicated in Korean press reports.<br>Direct figures on HBM yield are not published by any memory supplier, so these parameters also rely on estimates. For SK hynix, we assume 70%, with a range of 60–80%, based on the firm’s indirect statements regarding yield. Samsung’s ranges of 50–70% for HBM3E and 50–80% for HBM4 are based on a combination of the SK hynix estimate, Korean press reports, and industry analysts. With SK hynix at 80%, the totals for 2025 and 2026 would be about 6% lower, and at 60% they would be 7–8% higher..<br>Several inputs are not covered by 90% intervals as they are modeled as fixed. These include the die sizes of the B200 and B300 (assumed to be as large as the H100’s); the assumption of zero EUV layers on the HBM3E base dies and on SK hynix’s HBM4 base die; and the assumption that Rubin uses 12-high memory stacks rather than 8-high.<br>The estimates cover only Nvidia’s flagship AI chips, excluding other chip designers’ AI chips and the other chips needed to run an AI system, such as host CPUs, NVLink switch chips, and networking chips. The Center for Technology &amp; Statecraft estimates that these add about 11% to the EUV exposures of US-designed AI chips in 2027. The additional CPUs used by AI products such as agents are not counted either. Our totals currently leave out the H20 and H200 chips that Nvidia made but could not sell in China, though counting them would keep the totals and growth rates within the uncertainty ranges of our current estimates. Our capacity figures leave out upgrades to scanners already in use, so capacity in 2026 and 2027 may be expected to be slightly higher than we count.<br>The assumption of two quarters between exposure and sale for Nvidia’s chips is a slight simplification. No direct evidence exists on this, but the production times we were able to find suggest a lag of about 1.5 quarters for logic and 2–2.5 quarters for memory. Changing the model to account for this would leave the overall results essentially the same. More than half of the 2026 total also rests on our projection of 2027 sales, which depends on the size of Nvidia’s price increases. The only reported figure is increases of “more than 15% in many cases”. With no increase, 2026 growth would be 79%.<br>Most of these uncertainties shift all years in the same direction, so with any one of the alternative values above, 2026 growth stays between 60% and 79%.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Jucheware: The Everyday Software of North Korean IT Workers [video]
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    freelaptops
+  </div>
+
+  <div class="meta">
+    media.ccc.de
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">Original article</a> · <a href="https://news.ycombinator.com/item?id=51075346">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">While North Korean cyberattacks face intense scrutiny, the everyday, non-adversarial software developed by the DPRK remains a black box. Recently, however, the ongoing expansion of the illicit North Korean &quot;IT worker&quot; scheme has inadvertently leaked these daily-use applications into foreign security telemetry. What do these fraudulent workers actually see on their monitors?<br>This talk introduces Jucheware: the little-known ecosystem of time-tracking, communication, and VPN tools powering North Korean IT worker operations. We will offer a peek behind the digital curtain to explore the UI/UX of DPRK corporate tooling, followed by an accessible reverse-engineering dive into the binaries behind them. By analyzing bizarre binary artifacts and shady practices—silent persistence, missing EULAs—we provide a rare glimpse into the environment of North Korean software engineering. (No deep reverse-engineering or North Korean studies expertise is required.)<br>In 2026, North Korea remains one of the most “black-box” countries on the globe, with its domestic and foreign affairs being heavily censored, filtered, and narrated through its state-controlled agencies. A similar situation exists regarding cyberspace. While North Korea-aligned targeted attacks are under constant scrutiny by security researchers, less is known about the non-adversarial software used almost exclusively by North Korean users. Examples from the North Korean software ecosystem include the Linux-based Red Star OS, the Firefox-based Naenara browser, and SiliVaccine, an antivirus product. The acquisition of these projects reads like a spy thriller: some were physically smuggled out and leaked online, while others appeared as if by deus ex machina in the form of mysterious, unsolicited emails.<br>The ongoing expansion of the North Korean “IT worker” illicit phenomenon has made North Korean applications increasingly accessible outside the country, surfacing in both malware repositories like VirusTotal and telemetry from security products. This fraudulent worker scheme represents a form of sanctions evasion and generates revenue for the regime. What do North Korean IT workers actually see on their monitors every day that almost nobody else does?<br>In this presentation, we showcase a suite of custom tools associated with North Korean IT worker operations: time tracking/user activity monitoring (CallRT/TaskView), audio/video communication utilities (Hopmon/NetProvider), and VPN and network tools (OConnect/NetKey/Hangro). First, we will offer a peek behind the digital curtain to see what the UI/UX of DPRK corporate tooling looks like. Next, by analyzing binary artifacts within these executables, we highlight the bizarre and unexpected features that strongly suggest the North Korean ecosystem. (Disclaimer: Reverse engineering was used to discover the artifacts, but no deep knowledge of either binary analysis or North Korean studies is required to follow the presentation.)<br>This daily-use, non-adversarial, home-grown software from North Korea we call Jucheware, after “Juche”, the country&#x27;s long-standing ideology of self-reliance. The behavior of these tools deviates from modern “clean” standards and employs shady practices: even though they are packaged in standard installers, they lack EULAs, offer no customization of the installation, and establish persistence without warning. Earlier research on SiliVaccine demonstrated how much reverse engineering a single North Korean software product could reveal; here, we broaden the investigation to the everyday applications used for work, communication, and network access. By examining these seemingly ordinary tools, we offer a rare glimpse into the environment of North Korean software engineering.<br>Licensed to the public under http://creativecommons.org/licenses/by/4.0<br>Download<br>These files contain multiple languages.<br>This Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them.<br>Please look for &quot;audio tracks&quot; in your desktop video player.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Frontier AI arrives in laptop-sized open models approximately 11 months later
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1123 points ·
+    440 comments ·
+    ksec
+  </div>
+
+  <div class="meta">
+    epoch.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #28
+  </div>
+
+  <div class="links">
+    <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Original article</a> · <a href="https://news.ycombinator.com/item?id=51062875">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Epoch&#x27;s work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.<br>Learn more about this graph<br>Open-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-2027. Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).<br>Since January 2024, record-setting open-weight models under 40 billion parameters have improved at an annual rate below that of the overall frontier (about 13.5 ECI points per year, against 17.2 for the frontier, as of the December 21, 2026 ECI refit), reaching the frontier trend’s level an average of 11.2 months later (90% CI: 9.8 to 12.2 months), but they still trend reliably upward.<br>While ECI captures overall capability, individual benchmarks diverge sharply from this trend. Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).<br>Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI. To verify that these models are practical to run, we coded with the three top-scoring ones on a 48GB MacBook Pro with room for at least a 256,000-token context window.<br>Several architectural and training innovations have driven this progress:<br>- Multi-token prediction: Predicting multiple tokens at once to speed up text generation<br>- Offloaded n-gram lookup tables: Offloading lookup tables for common token sequences to SSD or system RAM, leaving VRAM for weights and context<br>- Sparse and linear attention: Lowering memory and compute costs for long prompts, making 256,000-token context windows practical on a laptop<br>- Layer looping: Reusing layers to scale inference-time compute without requiring more memory<br>- Mixture-of-experts (MoE): Activating only a fraction of parameters per token to cut compute requirements<br>Our analysis uses benchmark data from the Epoch Capabilities Index (ECI) as of December 21, 2026. (ECI scores are re-estimated as new results are added, so the scores and points-per-year rates reported here are as of that refit and are not directly comparable with figures from earlier ECI snapshots.) We compare the overall frontier across all evaluated models against Epoch-tested open-weight models with fewer than 40 billion parameters (excluding privately hosted variants such as “Qwen Flash” models). The frontier includes limited-access models, such as GPT-Ada; excluding it changes the average gap from 11.2 to 11.1 months.<br>For the secondary benchmark breakdown in the Analysis section, we use Epoch AI’s CritPt v2 and SimpleQA Verified datasets, alongside Artificial Analysis’s Terminal-Bench 4.1 and FrontierCode 2.0 leaderboards (snapshot dated December 21, 2026).<br>To estimate the headline ECI gap, we fit linear trends through the record-setting models since January 2024 for all models and for under-40-billion open-weight models, yielding an average lag of 11.2 months (90% CI: 9.8 to 12.2 months). For each day since January 1, 2024, we take how much later the under-40-billion trend reaches the frontier trend’s level.<br>The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9). For the individual benchmarks, we compute a point-in-time frontier lag as of December 21, 2026:<br>- Identify the highest-scoring available open-weight model with fewer than 40 billion parameters.<br>- Consider it to have caught up with a historical frontier model if it matches or exceeds that model’s score.<br>- Find the last day on which a qualifying frontier model was still the best available, and count the time elapsed to December 21, 2026 (the last-crossing convention of Epoch’s May 2026 open versus closed comparison).<br>| Benchmark | Best &lt;40 billion model | Age of matched record | Lag (by last qualifying day) | Matched frontier model |<br>|---|---|---|---|---|<br>| Terminal-Bench 4.1 | Muse Glimmer 1.5 | 6.8 mo | 6.4 mo | Claude Opus 4.8 (May 2026) |<br>| FrontierCode 2.0 | Muse Glimmer 1.5 | 5.4 mo | 5.0 mo | GPT-5.6 Terra (July 2026)* |<br>| CritPt v2 | Qwen4 35B-A3B | 16.5 mo | 6.7 mo | GPT-5 (August 2025)* |<br>| SimpleQA Verified | Qwen4 35B-A3B | 33.7 mo | 28.5 mo | Claude 3 Opus (February 2024) |<br>“Age of matched record” counts from the matched frontier model’s release date rather than its last day on top, shown for comparison. FrontierCode 2.0 and CritPt v2 have no published scores for several frontier models of the period (for example, there is no GPT-5.6 Sol or Claude Fable 5 score on the FrontierCode 2.0 leaderboard), so the matched model is the best one tested at that date, and the lag is a lower bound. Muse Glimmer 1.5 has outscored Qwen4 35B-A3B on CritPt v2 (62.0%) as of December 22, 2026, but no frontier model from the matching period has a published score to compare it with.<br>Unlike coding and technical reasoning, offline factual recall on SimpleQA Verified scales tightly with parameter count rather than release date. The best small open model (Qwen4 35B-A3B) today scores 12.9%, just above the February 2024 frontier of 12.6% (Claude 3 Opus) and well below the August 2024 jump to 26.0% (GPT-4o). Across 29 published open-weight models in Epoch’s SimpleQA Verified dataset, \(\log(\text{total parameters})\) explains roughly 73% of score variance (\(r = 0.86, R^2 = 0.73\)), whereas release date explains virtually none (\(r = -0.13, R^2 = 0.02\)). (This result holds whether we consider n-gram tables as part of the parameter count or not.)<br>To verify that the top-scoring under-40-billion models are practical on a developer laptop, we ran a short (~1-hour) coding agent task on a 48GB MacBook Pro (M5 Pro) using first- and third-party weights across several quantization and file-format schemes. Testing with OhMyPi confirmed at least 256,000 tokens of usable context for Muse Glimmer 1.5, Inkling 2 Mini, and Qwen4 35B-A3B, and all three models completed the coding portion within the allotted hour.<br>We ran the task end-to-end with each model in its own OhMyPi session: Inkling 2 Mini and Qwen4 35B-A3B on Inco.AI’s Splash 1.8.2 (an AI inference engine for Apple Silicon) and Muse Glimmer 1.5 on Meta’s muse-inference, out of the box. For Qwen4 35B-A3B, we used a third-party QAT build optimized for Splash, for speed benchmarking only. Inkling 2 Mini’s native weights and Meta’s own INT4 weights for Muse Glimmer 1.5 were used directly.<br>| Model | Inference engine | Wall clock | Generated tokens | Generation TPS |<br>|---|---|---|---|---|<br>| Qwen4 35B QAT | Splash | 3m 56s | 33,531 | 157.4 |<br>| Inkling 2 Mini native | Splash | 16m 16s | 60,417 | 71.9 |<br>| Muse Glimmer 1.5 INT4 (QAD) | muse-inference | 6m 40s | 15,024 | 38.3 |<br>Across these runs, generation throughput ranged from 38.3 (Muse Glimmer 1.5) to 157.4 (Qwen4) tok/s. These measurements come from a single task and are not representative of every workload. For reference, in a December 5, 2026 snapshot, the median provider served GPT-6.2 Astra at 45 tok/s and Claude Fable 5.2 at 75 tok/s (OpenRouter endpoint statistics; reported by i10x). To check whether using third-party quantized weights degrades benchmark performance, we also compared full-precision and llama.cpp’s 4-bit GGUF weights for Qwen3.8 27B across five benchmarks and saw no consistent penalty.<br>| Benchmark | Qwen3.8 27B FP16 (vLLM) | Qwen3.8 27B GGUF Q4_K_M (llama.cpp) |<br>|---|---|---|<br>| GPQA Diamond | 89.2% | 91.9% |<br>| SimpleQA Verified | 9.7% | 7.7% |<br>| Mock AIME | 88.3% | 97.8% |<br>| Chess Puzzles | 18.0% | 15.0% |<br>| Mystery Game | 17.0% | 17.0% |<br>We report benchmark scores for the full-precision (“native”) versions of each model at their best-scoring settings in the Epoch Capabilities Index, using first-party provider weights directly for independent evaluation whenever possible. Throughout this analysis, we consider only downloadable open-weight models and exclude privately hosted variants such as “Qwen Flash” models. Third-party leaderboards computed outside Epoch may be evaluated under different conditions or rely on undisclosed weight files.<br>To check whether quantization needed to fit models on a laptop introduces a capability penalty, we benchmarked Google’s first-party 4-bit QAT weights for Gemma 4 31B IT and the llama.cpp team’s 4-bit PTQ weights for Qwen3.8 27B (the Qwen team does not release quantized checkpoints below 8-bit precision).<br>On ECI, Gemma 4 31B IT scores 145.9 at full precision and 145.4 at 4-bit QAT. Meta’s first-party INT4 weights for Muse Glimmer 1.5, made by quantization-aware distillation rather than QAT, score 154.7 against 156.3 at full precision, a 1.6-point gap that is within the uncertainty of the two scores. The Qwen3.8 4-bit GGUF build shows no consistent penalty across the five sampled benchmarks above (no ECI is reported for third-party quantizations).<br>Our quantization penalty results are limited to just these three head-to-head comparisons, but overall they suggest that the full-precision model is the absolute ceiling for quantized model performance, though it is not always possible to reach in practice. Isolating the effect of quantization is difficult when different weight formats target different inference engines, platforms, or hardware.<br>Where possible, we evaluated models on the same platform (vLLM on Linux); because GGUF files are not designed for vLLM, we ran our Qwen3.8 4-bit test using llama.cpp on Linux. Given the wide variety of laptops, chipsets, quantization algorithms, providers, and bitrates, systematically evaluating individual quantization schemes, weight compression bitrates, third-party re-quants, and local setups is out of scope for our benchmarking program.<br>While laptop users can plausibly run models near 4-bit precision with little or no performance loss in practice, we do not have data on other precisions or schemes.<br>Mac prices are as of December 21, 2026. We do not extrapolate the compute requirement of small LLMs in this report, so we assume the same hardware will still run an under-40-billion open model in mid-2027. Changes in open-weight compute requirements, model sizes, faster or higher-capacity developer laptops, or other innovations could bring more AI capability to specific hardware and platforms sooner than others. The same 48GB M5 Pro chip configuration we tested is also available as a $2,499 Mac Mini, which we did not test.<br>Download this data<br>Explore this data<br>The performance of leading AI models on challenging tasks.</div>
+</div>
+
+</div>
+
+</body>
+</html>
