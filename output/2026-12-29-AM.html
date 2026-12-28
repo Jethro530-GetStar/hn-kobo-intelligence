@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-29 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-29 AM · Generated 2026-12-29 04:13 CST</div><div class="issue-sub">Stories 10 · Full 7</div><div class="issue-sub">Sources: businessinsider.com, github.com, joshstrange.com, kerrick.blog, lava.security, news.ycombinator.com, philosoctopus.com, subcode.studio, twitter.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    I am still not convinced
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    110 points ·
+    65 comments ·
+    Whazzzup
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #4 · New #54
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51092820">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I still don&#x27;t think AI code output is that great. I don&#x27;t think that humans can reason about all the code LLMs output. And I don&#x27;t think that not knowing your codebase in any strong capacity is a sustainable solution for any business.<br>I think we are still at a point where a lot of businesses have a core of engineers that have been around before AI got better (I think the middle of this past year) who have the mental models to keep things going. I also think there are many angry and insecure men out there who seem really get off on thinking AI will take away software engineering jobs.<br>I still think the process matters, and this thinking we have now is the result of a decades long VC marketing campaign that made us believe the next Facebook is simply an idea away. Queue the oft linked &quot;No Silver Bullet&quot; essay.<br>My prediction is that development will go back to a cursor-esque balance where people can reason about things but have easy IDE access to spot bugs, typos, and ideate. But I think the firms, if any, that have kept a balance approach will win out.<br>I think that some things will go back to on-prem. I think if it comes out that these AI labs are training on private IP people will protect it. I think the smaller models have gotten good enough.<br>I think that AI mental load will be a real thing, where catching a whiff of an AI generated ouput or text will cause the reader to turn away immediately.<br>I have always felt that if AI were actually that great, the people who would be most afraid would be big tech. Microsoft, Amazon, Google, etc. They don&#x27;t seem too worried.<br>I also don&#x27;t think I have used anything new that was made by AI? I use the LLM&#x27;s themselves all the time - but I really cannot think of anything new I use that was made by AI.<br>Some positives: I think Replit and Loveable make sense though. Other than wordpress and substack there was no real solution to get a blog up quickly or any site. Even just a landing page. I think that integrations are no longer a thorn in everyone&#x27;s side. I think parsing through endless documentation on sites that didnt implement even intermediate search functionality was a huge chore. I am glad to not have to do that as much, or at least be way more easily pointed to the page I need to get to.<br>Just my thoughts - I think tooling for more human driven development will be hot in the coming years.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Anthropic engineer confirms putting a trojan in Claude Desktop
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2518 points ·
+    692 comments ·
+    stefan_
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #21
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/addyosmani/status/2137276318526148657">Original article</a> · <a href="https://news.ycombinator.com/item?id=51080837">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Claymation with Three.js
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    373 points ·
+    77 comments ·
+    _doctor_love
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #22
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/fournarin/claymation">Original article</a> · <a href="https://news.ycombinator.com/item?id=51090336">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A clay kit for three.js and your coding agent.<br>Draw something and it comes alive. Describe a scene and it becomes a film.<br>Draw your own in the browser<br>Nothing to install, nothing uploaded, and it works on a phone, so hand it to a child. Put your creature in a clay pond, on a floating island or beside your own words, and keep the film. Then show us what came out, the ugly ones too.<br>claymation is a clay kit for three.js, with a skill that teaches your coding agent to use it. Describe a scene, and the agent sculpts it, lights it, animates it twelve poses a second and renders the video. Every shape is made in code, with no downloaded models and no video AI.<br>Good for launch loops, page heroes, greetings, title letters and small games.<br>npx skills add fournarin/claymation<br>It works in Claude Code, Codex, Cursor and many others. You need Node 22.20 or newer, and ffmpeg for video. Then ask for something:<br>A clay cat asleep on a windowsill while rain runs down the glass, as a 6 second loop.<br>In our test runs a scene took an agent 3 to 21 minutes. Those runs are all published, misses included.<br>| &quot;A clay breakfast on a wooden table: fried egg on toast, strawberries, a mug of coffee with steam, jam and daisies.&quot; | &quot;A hot-air balloon bobbing beside a little floating clay island with a cottage and a tree, birds and clouds drifting by. Loops.&quot; |<br>| Play it: &quot;A frog crosses an endless pond by hopping onto drifting lily pads.&quot; | &quot;Rolled clay letters spelling HELLO hop one after another on a craft table, then the clay heart cut from a sheet beside them beats twice. Loops.&quot; |<br>We polished these by hand over many rounds. The films page also has the ones made from a single sentence, labelled with how long each took.<br>Edit a scene in the playground, or use the kit from npm:<br>npm install claymation three@0.162.0// bunny.js<br>export const meta = { seconds: 2, light: &#x27;studio&#x27;, set: { backdrop: 0xf3c871 }, lens: { vignette: 0, blur: 0 } };<br>export function build({ kit, scene, camera, aspect }) {<br>const { sd, op, piece, eye } = kit;<br>kit.frame(camera, aspect, { target: [0, 0.82, 0], dir: [0.12, 0.3, 1], width: 2.3, height: 2.3 });<br>// kit.sd has the shapes and kit.op joins them. A piece is a shape, the box it fits in (two corners) and a colour.<br>const ear = (side) =&gt; sd.capsule([side * 0.15, 0.75, 0], [side * 0.22, 1.22, 0], 0.1, 0.075);<br>const body = op.blend(0.08, sd.ellipsoid(0, 0.42, 0, 0.42, 0.42, 0.36), ear(-1), ear(1));<br>const bunny = piece(body, [-0.6, -0.1, -0.5, 0.6, 1.4, 0.5], 0xf58aa5, { material: { hand: 1 } });<br>scene.add(bunny);<br>for (const side of [-1, 1]) {<br>const e = eye(0.09); e.position.set(side * 0.13, 0.54, 0.33); e.rotation.x = -0.3; bunny.add(e);<br>}<br>const nose = piece(sd.sphere(0, 0, 0, 0.05), [-0.1, -0.1, -0.1, 0.1, 0.1, 0.1], 0xd8435f);<br>nose.position.set(0, 0.42, 0.37); bunny.add(nose);<br>// Called twelve times a second with the time in seconds.<br>return {<br>update(t) {<br>const h = kit.hop(t, 1, 0.35);          // one hop a second, 0.35 high<br>bunny.position.y = h.y; kit.squash(bunny, h.s);<br>bunny.rotation.z = 0.08 * Math.sin(Math.PI * t);<br>},<br>};<br>}npx claymation bunny.js --mp4      # or --webp, --gif, --still 0.5 --size 4k, --glb for Blender<br>The command line needs three.js 0.162. In a page of your own, newer releases work too.<br>npm 12 skips the install scripts of packages you haven&#x27;t approved, so gl is left unbuilt and the render stops with &quot;Could not locate the bindings file&quot;. Approve it once and build it:<br>npm install-scripts approve gl<br>npm rebuild gl<br>The same files play live. This puts the balloon island into a page (see one):<br>&lt;script type=&quot;importmap&quot;&gt;{ &quot;imports&quot;: {<br>&quot;three&quot;: &quot;https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.min.js&quot;,<br>&quot;three/addons/&quot;: &quot;https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/&quot;<br>} }&lt;/script&gt;<br>&lt;canvas id=&quot;hero&quot; style=&quot;display: block; background: #9fd3ea; width: 100%; aspect-ratio: 16 / 9&quot;&gt;&lt;/canvas&gt;<br>&lt;script type=&quot;module&quot;&gt;<br>const kit = &#x27;https://cdn.jsdelivr.net/npm/claymation@1.5.0/skills/claymation/assets/&#x27;;<br>const { mountStage } = await import(kit + &#x27;stage/stage.js&#x27;);<br>await mountStage({ scene: kit + &#x27;scenes/balloon-hill.js&#x27;, canvas: document.querySelector(&#x27;#hero&#x27;), clear: true });<br>&lt;/script&gt;<br>It downloads about 210 KB, three.js included, and sculpts the island in the browser. clear leaves the paper out, so the island floats on any colour of yours. The canvas keeps its size, plays while it is on screen, and holds still for people who ask for less motion.<br>With a bundler, npm install claymation three and import it. In React:<br>import { useEffect, useRef } from &#x27;react&#x27;;<br>import { mountStage } from &#x27;claymation/mount&#x27;;<br>import * as island from &#x27;claymation/scenes/balloon-hill.js&#x27;;<br>export function Clay({ scene = island }) {<br>const box = useRef(null);<br>useEffect(() =&gt; {<br>const canvas = box.current.appendChild(document.createElement(&#x27;canvas&#x27;));<br>canvas.style.cssText = &#x27;display: block; width: 100%; height: 100%&#x27;;<br>const stage = mountStage({ scene, canvas, clear: true });<br>return () =&gt; { canvas.remove(); stage.then((s) =&gt; s.dispose()); };<br>}, [scene]);<br>return &lt;div ref={box} style={{ aspectRatio: &#x27;16 / 9&#x27; }} /&gt;;<br>}<br>Using the kit in your own code covers Vue, clay letters and logos, drawings, and exporting.<br>Smooth shapes come first. Then they are pressed: lumps, thumb dents, joins that melt together. Then come the waxy surface with its finger marks, a warm lamp over a paper backdrop, and a macro lens that makes it all look a hand&#x27;s width tall. Poses change twelve times a second, and the surface shifts a little each time, as if somebody had touched it.<br>|  | claymation | AI video |<br>|---|---|---|<br>| Change one thing | Edit a line. The rest stays put. | Prompt again. |<br>| Loop | The first and last pose are the same. | Often jumps. |<br>| On a web page | Runs live and reacts. | A video file. |<br>A video model is still the better choice for a crowd, a real face or a camera flying through a city. This is for small sets and a few characters, seen close.<br>Your agent makes its films without a browser or a screen, and three.js 0.162 is the last release that can do that. In a page of your own, newer releases work too, up to 0.188 when we last looked. Detailed scenes take a few seconds to sculpt before the first frame. Hands and human faces are hard to do well.<br>| fournarin started it | flaviomartil Pad Hop&#x27;s sounds, the rainy light | Song-d-s Pad Hop&#x27;s best score |<br>| MalcolmChen97 no more black pictures | yuvvalhushcoder the page for wrong links | humoge7502 scenes that aren&#x27;t there |<br>| jay23606 Home and End in the playground | devkappiushon everything a creature can do | AbdulJAbbarMahar the island on a Vue page |<br>| VSK-18 Mute that stays muted | hansliu-dev one frame at a time | you? pick something small |<br>Get a pull request merged and you get a clay creature here too, with something from what you did.<br>Some of it needs no setup at all, like a translation. The rest is in CONTRIBUTING.md. Not sure about something, or have an idea? Ask here.<br>MIT licence.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Outfit – Portable Ruby for Computers and Smartphones
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    37 points ·
+    6 comments ·
+    Kerrick
+  </div>
+
+  <div class="meta">
+    kerrick.blog
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #19
+  </div>
+
+  <div class="links">
+    <a href="https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51055323">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Last updated on December 27, 2026<br>I love Ruby. But making software for people who can’t or won’t install Ruby has always been difficult, except for Web apps. Projects like mruby, DragonRuby, and Spinel try to solve that with compiled code. This requires giving you less of Ruby. So, for Christmas this year I’m giving back to Ruby. Today I’m announcing Outfit, MRI (CRuby) builds that let you ship any ruby app to any user. You can now write non-Web Ruby software for non-Rubyists.<br>An Outfitted ruby isn’t a subset of Ruby. You get the full power of the dynamic language, interpreted at runtime. You can use any gem that works with Ruby 4.1.0, even those with native extensions. You can eval, introspect, monkey-patch, and more. Go ahead: create DSLs, load plugins written in Ruby on your users’ computers, and mold others’ classes into what your app needs them to be.<br>Outfit’s rubies ship with your application. Because you’re distributing them, Outfit offers two builds of each ruby per platform. The default build includes all the notices required by its components’ copyright holders. The opt-in build includes code under licenses with additional burdens you must meet. The opt-in rubies have benefits, such as faster large integer math, in exchange for those burdens. If you distribute your software through some proprietary storefronts, you might not be able to use the opt-in rubies.<br>Outfit 1.0.0 launches with rubies for Ruby 4.1.0, as well as a daily build of Ruby’s latest master. These versions are built for computers running GNU/Linux and Windows on ARM64 and x86_64, and macOS on Apple Silicon. Outfit also ships rubies that work on iPhone, iPad, and Android devices.<br>Outfit’s rubies include a small number of focused patches. These AI-assisted patches are permissively licensed so the Ruby team may easily adopt them. Our patched rubies pass ruby/spec on every platform, skipping only those that the platform prevents outright. Only once they fully pass ruby/spec does Outfit’s build automation cut a release. Outfit is automated as much as possible, entirely on GitHub’s infrastructure. As long as our patches cleanly apply and the Outfitted rubies pass ruby/spec on every platform, new releases ship without a person involved.<br>The latest stable version of Ruby is available from outfit-rb/builds, while daily builds from Ruby’s master branch are at outfit-rb/builds-dev. Discuss the project on our (mailing-list mode) forum, and submit patches there using git send-email instead of GitHub PRs. Install an Outfitted ruby with mise, or download them from GitHub, or (soon) build your apps with… well, this is only the first day of Rubytide. I’m announcing twelve projects on the twelve days of Christmas, in honor of Matz’s tradition of an annual gift of Ruby. The other announcements come tomorrow through January 5, so please follow this blog.<br>🎶 On the first day of Rubytide, setdef open sourced:<br>A Ruby for your smartphone. 🎶<br>I use three words for how code or prose comes to exist. Code or prose I wrote, I typed by hand, with nothing generated. Code or prose I wrought, an AI agent generated while I iterated with it, and I reviewed every change before committing it, so I own every diff. Code or prose I requested, an agent built with little or no review from me, the way a dark factory runs without lights.<br>I wrote this blog post. I requested the videos embedded within it, as well as Outfit’s code.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    A shallow dive into revolving doors
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    asyeng
+  </div>
+
+  <div class="meta">
+    philosoctopus.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.philosoctopus.com/blog/revolving-doors/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51093433">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">In September, I started my first full-time job, and with it came a daily commute into the office. It’s in your typical office block and as such, I have been reminded daily of my (inconsequential) annoyance of: revolving doors. Mainly their social inefficiency. There’s the slow throughput due to the narrow one-person compartments. I’ve also noticed that people will often wait to enter the revolving door that already has people inside despite there being several others, unused. Perhaps it’s because these particular revolving doors have to be manually pushed and you’d technically need just a little more work to get the ball rolling yourself on another door. Then there’s also the opposite case when the momentum’s really got going, and I start thinking about that one deleted scene from the sixth Final Destination.<br>They also really break up a conversation if I’m with other people.<br>These are pretty sparse and petty gripes, so I wanted to take a look into the actual valid reasons for their existence—then maybe they wouldn’t irk me as much.<br>Is chivalry dead?<br>The revolving door as we know it today was invented by Theophilus van Kannel, patented in 18881.<br>A popularised fun fact is that the invention of the revolving door was motivated by Kannel’s hatred of opening doors for women. Another urban myth from one source2 claims that they were invented to prevent horses from entering buildings. However, there isn’t really any evidence to back up either of these claims.<br>The official reason on the patent application was a lot more practical.1 It enabled two-way traffic flow and mitigated the chimney effect3—when warm air rises in a tall structures and moves out via vents and openings, air will rush through the base to equalise the pressure differential; when the building is being cooled, air will be sucked in via the vents and pushed out through the base. This makes regular hinged doors difficult to open or close and wastes energy used for heating and/or cooling the building.<br>In regards to the limited throughput I mentioned, having larger compartments addresses this, though it can be desirable for the purposes of security and preventing tailgating. Many building codes require revolving doors to be collapsible or flanked with a regular hinged door, with the 1942 fire at the Cocoanut Grove club4 in Boston, Massachusetts giving rise to the first safety laws regarding revolving doors.<br>Revolving door sim (hot new simulator game)<br>Okay, so I really don’t know much about thermodynamics but I thought I’d try modelling the energy savings of using a revolving door compared to a swing door. There was this MIT study I came across which looked more into the effect of encouraging people to actually use revolving doors, where they recorded the energy savings observed for a particular building. I wanted to derive a more generalised model of energy savings, so consider this an initial attempt based on the heat transfer equation I recall from secondary school and accompanying approximations of volumetric air flow rates for swing vs. revolving doors.<br>The current derivation isn’t that scintillating, though there were some mildly interesting things I stumbled upon. I used the orifice flow equation to approximate volumetric air flow for swing doors and when deriving from first principles, it’s approximately proportional to the height of the door to the power of 3/2, so increasing doorway height can have a larger effect than expected as opposed to just the area. I would provide my full messy, hand-written derivation, but this margin is too narrow to contain it.<br>Interactive simulation requires JavaScript.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Tell HN: Read more &quot;noob&quot; stories and comments
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    9 points ·
+    3 comments ·
+    Purplestein
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · New #22 · Top #23
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51093184">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view them.<br>Stories from new accounts (&quot;noobs&quot;):<br>https://news.ycombinator.com/noobstories<br>Comments from new accounts:<br>https://news.ycombinator.com/noobcomments</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Major breach of Ansible&#x27;s official registry
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    254 points ·
+    60 comments ·
+    geerlingguy
+  </div>
+
+  <div class="meta">
+    lava.security
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #29
+  </div>
+
+  <div class="links">
+    <a href="https://lava.security/blog/ansible-galaxy-compromise">Original article</a> · <a href="https://news.ycombinator.com/item?id=51090466">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Key Facts<br>- On December 26, 2026, Lava discovered that an attacker had exploited a zero-day vulnerability to compromise Ansible Galaxy’s production infrastructure.<br>- The compromise raises the risk of malicious updates being distributed through trusted collections across the registry.<br>- Lava reported the compromise to Red Hat the same day. Galaxy has been offline since.<br>- Red Hat acknowledged our report. On December 28, the Ansible Community team publicly confirmed a security incident affecting Galaxy and said the site will remain offline during the investigation.<br>- The speed of the attacker’s activity raises the possibility that AI tools were used in the attack.<br>Organizations that downloaded collections from Ansible Galaxy since December 7, when the attack took place, directly or through a mirror or cache, should verify their integrity using the recommendations below.<br>While Galaxy remains offline, you can use Ansible Check, our free tool, to scan collections and roles directly from GitHub for risky code, misconfigurations and exposed secrets. This does not replace the integrity checks.<br>We are withholding technical details of the vulnerability while coordinating disclosure with Red Hat. This article will be updated as additional information becomes available.<br>What Are Ansible and Ansible Galaxy?<br>Ansible is an open-source automation tool widely used to manage IT infrastructure at scale. Teams use it to configure servers, manage networking equipment, deploy applications and automate infrastructure across on-premises and cloud environments.<br>Ansible Galaxy is the public registry where developers share automation code as collections and roles.<br>With thousands of collections and hundreds of millions of downloads, Ansible Galaxy plays a critical role in automating data center and cloud infrastructure worldwide, from bare-metal servers and network fabrics to GPU clusters and cloud storage.<br>Teams use Galaxy collections and roles to automate tasks across these environments:<br>- Server infrastructure (bare-metal provisioning, operating systems, firmware and out-of-band management)<br>- Networking (switches, routers, firewalls and network configuration)<br>- Storage (storage arrays, distributed file systems and storage networks)<br>- AI infrastructure (GPU servers, drivers and cluster configuration)<br>- Virtualization and orchestration (hypervisors, virtual machines and Kubernetes)<br>- Cloud infrastructure (compute, networking, storage and identity management)<br>For example, a single Ansible playbook can configure a server’s management interface, assign its switch ports to a VLAN and mount shared storage.<br>Why This Matters<br>Infrastructure automation operates with some of the highest privileges in an organization.<br>A single automation workflow can make changes across thousands of servers, network devices and storage systems. A compromised collection running within that workflow could inherit those same privileges.<br>Even organizations that pin their collection versions should review their exposure. Version pinning alone cannot guarantee that the code downloaded from a compromised registry matches the release originally reviewed and approved.<br>What Organizations Should Do Now<br>As a precaution, we recommend that organizations review their use of Ansible Galaxy, particularly in automated deployment pipelines and infrastructure management environments.<br>Identify collections downloaded from Ansible Galaxy since December 7, 2026, including those retrieved automatically by CI/CD pipelines, internal artifact repositories and third-party mirrors or proxies.<br>Preserve relevant build logs, downloaded archives and cached artifacts to support further investigation.<br>Verify the integrity of downloaded collections<br>Use the files saved with the original build, because a fresh download only shows what Galaxy serves today.<br>- If you saved the archive, compare its SHA-256 checksum with the one you recorded when you approved the release.<br>- If you kept only the installed files, compare them with a trusted copy from an approved build.<br>- If the collection is signed, verify its manifest with a signing key you trust.<br>If something differs, investigate before running it again. A different checksum does not always mean tampering, because repackaging the same files can change it as well, but treat it as suspicious until you can explain the difference. If you cannot explain it, treat the systems where the collection ran as potentially compromised and rotate the credentials your automation could access.<br>Responsible Disclosure<br>Lava reported its findings to Red Hat Product Security on December 26, 2026. Red Hat acknowledged the report and confirmed that it is actively investigating the incident.<br>Given the evidence of exploitation and the potential impact on downstream organizations, we are publishing this brief report in coordination with Red Hat to provide users with actionable guidance while the investigation continues.<br>We remain committed to coordinated disclosure and will publish our full technical research once it is appropriate to do so.<br>This article will be updated with additional findings, remediation information and the full technical analysis.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Subcode – an electronic music studio where code and grid are the same
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    3 points ·
+    1 comments ·
+    speedpower
+  </div>
+
+  <div class="meta">
+    subcode.studio
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · New #21
+  </div>
+
+  <div class="links">
+    <a href="https://www.subcode.studio/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51093199">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Electronic music studio in the browser<br>Write the pattern.<br>Play the grid.<br>Subcode is a studio for electronic music, from house to hard and melodic techno. Every pattern is code and a grid at the same time: change one and the other follows.<br>A small sketch of the idea. The studio has many more instruments and the full language.<br>How it works<br>One pattern, two views<br>The code is the pattern<br>A line like s(&quot;x ~ x ~&quot;) is the whole truth of a clip. Short, readable and quick to change while the music runs.<br>The grid writes code<br>Click a step, drag a note or draw a melody: the code is rewritten at once. Type in the code and the grid follows.<br>You see what sounds<br>While it plays, the part of the code that sounds lights up: the notes, the accents, the filter that moves.<br>The studio<br>From the first loop to a finished track<br>Build<br>Make tracks from synths, drums and samples. Group them, fold them away, and keep the sound of the selected track beside you.<br>Perform<br>Launch scenes and clips, switch tracks off and on in time, and ride macros and effects live.<br>Arrange<br>Turn scenes into a song on a timeline. Let a track come in or change later, so sections overlap.<br>Mix<br>A strip per track with EQ, compressor, filter, sends and meters, and Mixdown on the master for glue and warmth.<br>Hum, tap or draw<br>Hum a bass line, tap a rhythm or draw a melody, and get a pattern in the key of the song.<br>Ask for a pattern<br>Describe a groove, or a whole song with scenes and an arrangement, and get it as code you can change.<br>Rebuild a track<br>Load a wav or mp3. Subcode finds the tempo, key, sections, drums and bass line, and makes a project of it.<br>Sounds<br>Synthesized kicks, rumbles, hats, basses and leads, recorded 909 drums, your own samples, and a search of Freesound.<br>Record movement<br>Turn a filter while the music plays and the move is written into the clip, as code.<br>Ableton Move<br>Play pads, steps, scenes and knobs on the Move, with the track and the value you turn on its display.<br>More screens<br>Put Mix, Perform or one group of tracks on a second monitor. One window keeps the music.<br>Export<br>Render the song to WAV, sample-accurate, exactly as it plays.<br>The language<br>Small enough to learn in an evening<br>One line per clip: a head with a pattern in quotes, then methods joined with dots. Notes are degrees of the scale, so a line always stays in key.<br>- x ~<br>a hit and a rest<br>- [a b]<br>two steps in the time of one<br>- &lt;a b&gt;<br>a different one every bar<br>- x*4<br>four times as fast<br>- x(3,8)<br>three hits spread over eight steps<br>- x?<br>plays half of the time<br>s(&quot;x*4&quot;).punch(.7).drive(.3)s(&quot;[~ x]*4&quot;).vel(&quot;[1 .6 .8 .6]*4&quot;).swing(.2)n(&quot;0 ~ 0 3 ~ 0 &lt;5 7&gt; ~&quot;).oct(2).len(1.2)n(&quot;0*8&quot;).chord(&quot;7&quot;).arp(&quot;up&quot;).auto(&quot;cutoff&quot;, &quot;0 .5 1 .5&quot;, 4)<br>Status<br>Open, and still in the making<br>Sign in with your email address: we send you a link, no password. Your projects are kept with your account, so they are there on every computer you use.<br>The studio also works offline. Once you have opened a project, you can play it without a connection, on stage too; changes are saved when you are back online. Asking the AI and searching Freesound with your own keys come later.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Nvidia Reshuffles Chip-Testing Team as GPU Designs Get More Complex
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    kubawolski
+  </div>
+
+  <div class="meta">
+    businessinsider.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12">Original article</a> · <a href="https://news.ycombinator.com/item?id=51093428">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Nvidia is restructuring an engineering group responsible for testing chips, according to a person familiar with the changes.<br>The changes are taking place as the designs of Nvidia&#x27;s AI chips, known as graphics processing units (GPUs), become increasingly complex, the person said.<br>The reorganization, announced earlier this month, is occurring within Nvidia&#x27;s System Level Test organization, or SLT, which consists of engineers who test chips in conditions that mimic real-world use to identify issues before they&#x27;re shipped to customers.<br>While chip designs are initially tested using computer simulations, Nvidia has to test the actual products after they&#x27;re manufactured to ensure they work as intended.<br>That work is becoming increasingly important as Nvidia&#x27;s chips, which power many of the tech giants&#x27; AI systems, grow more sophisticated and its product lineup expands. The company announced in 2024 that it would release new generations of GPUs every year.<br>Liang Xue will now lead a product development engineering group within SLT. He was promoted to director this month, per his LinkedIn profile. Xue will now oversee teams that test GPUs and other Nvidia processors, and evaluate chip performance. The restructuring expands his responsibilities and aims to improve how SLT is managed, the person familiar with the changes said.<br>Xue previously managed teams responsible for developing chip-testing methods and evaluating performance in different operating conditions.<br>A spokesperson for Nvidia declined to comment.<br>A job listing for an SLT director posted earlier this year also sheds light on the team&#x27;s responsibilities. Engineers work to speed up testing processes of chips used in data centers and cars, as well as to improve manufacturing processes and prepare them for mass production.<br>The listing advertised a base salary of up to $425,500 in addition to stock.<br>The restructuring arrives at a turbulent time for Nvidia. CEO Jensen Huang briefly stepped down from the company last month in the wake of a scandal involving extramarital affairs — including one with a former executive at Megaspeed, which was suspected of smuggling chips to China.<br>The company has subsequently announced a raft of new security and compliance measures and accelerated employee compensation reviews to help retain talent.<br>Have a tip? Contact this reporter via email at gweiss@businessinsider.com or Signal at @geoffweiss.25. Use a personal email address and a non-work device; here&#x27;s our guide to sharing information securely.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Pulling up the ladder, locking down the future
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1626 points ·
+    674 comments ·
+    joshstrange
+  </div>
+
+  <div class="meta">
+    joshstrange.com
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #43
+  </div>
+
+  <div class="links">
+    <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51074546">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Technology, to me at least, has always been a sort of equalizer. I’ve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny Facebook clone back in high school just to see how it worked and I remember a friend asking me “how do you know how to do this?” and I told them “I don’t, but Facebook is doing it so it’s possible”. While larger companies have more resources, we all used about the same technology to create on. The CPUs their engineers were using and the CPUs I was using weren’t all that different, albeit with a massive difference in scale and size. Perhaps it was naive of me to think this allowed a path to competition, but that’s what I did and largely still do think.<br>I believe that AI (aka LLMs) is one of the most transformational technologies we have ever invented. Their ability to handle squishy human input, understand it, and complete long complicated tasks is nothing short of magical. Yes, I know models are a box of numbers, I understand they don’t understand anything really, I get all of that. But unless you’ve had your head buried in the ground, you’ve seen the amazing things that can be accomplished with agents. You’ve also seen some of the horrible things.<br>The Darios and Sams of the world have decided that they will be the arbiters of what is allowed, what you can use models for. Already we’ve seen models serving their companies’ interests over the user’s. Things like Anthropic blocking agent access to Amazon with zero explanation or even acknowledgment. Things like preventing a model from helping create an LLM or anything related to creating one. Or the infuriating “safeguards” that prevent you from finding or even fixing bugs in your own code.<br>With Anthropic’s and OpenAI’s newest announcements the writing is on the wall. They are pulling up the ladder behind them. Under the guise of safety they won’t let you use their models to create competition. I’m not trying to dismiss the safety argument out of hand, but I have very little trust in a handful of private companies or the government being the right people to decide what is acceptable. They want to treat knowledge as dangerous. In reality, knowledge is power and they want to keep it all for themselves. Today that means banning “pre-training”, tomorrow is it any agentic tool? That would be like Intel detecting when someone was doing chip design and shutting down the CPU. You might, if you were particularly stupid, be willing to forgive these labs for that.<br>But we don’t have to speculate on where this is headed, we have examples, cybersecurity being top of mind. Both Anthropic and OpenAI have special programs to access the non/less-safeguarded versions of the models us plebs have. And those are no comparison to what they have internally. Now, I’m sure some or all of this is driven by profit, meaning they want to lock certain abilities behind a larger paywall so that only “trusted” partners have access.<br>I fully expected this rug pull but honestly I thought it was going to be price related. In a way I guess it is, but the model training restriction galls even more. It’s incredibly anti-competitive and a functional government would stop it. Too bad it’s more likely our government will be complicit in regulatory capture instead.<br>All this means is that in the future there will be an even larger divide between the haves and the have-nots. This has almost always been the case. Large companies have always had more resources and abilities to do things individuals or smaller groups could not. LLMs felt so leveling, giving superpowers to people using them, but now we will lose some abilities and deal with ever-increasing restrictions on what we are allowed to do with them.<br>I can’t help wondering if the best models from the frontier are behind us. If future models will be so limited that they lose much of their effectiveness. Does reverse-engineering get trained out of the version available to us? For a brief moment there I had such optimism around using LLMs to wrestle back control of our devices and software but instead the labs seem to have run in waving their hands screaming “No! Not like that!”.<br>It doesn’t take much imagination to see the future where only the frontier labs or their friends with deep pockets (or the world’s largest military) are the ones with access to the strongest models. If they are able to pull this off in the name of “Safety” then their chances of banning open-weight models (or all but “approved”, read: limited, ones) grow quite a bit. If that happens I fear we will spiral even further into an authoritarian dystopian hell. Once governments, especially ours, have that lever, you can bet they will pull it. LLMs controlled by only a few give them a nice way to hide or distort an uncomfortable truth. At least when we had near-equal access to models there was hope of resisting but with access to LLMs restricted it will be trivial to train out dangerous ideas or detect enemies of the state. We all joke about how Chinese models won’t talk about Tiananmen Square apparently without seeing the US labs doing similar things. Anthropic removed criticism of the company from its training data, is it so hard to imagine them doing some other… selective editing?<br>Whoa, I thought this was about LLMs, why all this “dystopian” political talk? This all gets at a broader idea I’ve been mulling over for quite a while now. The Fritz chip wanted to control what you could copy, app stores control what you can run, LLMs can control what you’re able to learn or build. I see this as an existential threat to the future of computing as we know it.<br>A month or so ago I was at an event and I made an offhand comment about privacy and mentioned Flock. If you are somehow unaware, Flock is a nationwide network of cameras spying on your movements under the guise of “safety”, and cameras like these have been abused more than 200 times that we know of, including to stalk people. A family friend told a story relayed to him by a cop about how a horrible and violent crime that had no leads was solved only through Flock data. I told him that I believed that could be true, but it still didn’t change my opinion that Flock cameras were a net negative to society. The correct amount of crime in a society is not zero. You heard it here first, folks, I’m “soft on crime”. Here is the problem: you can’t only target violent crime any more than you can restrict a backdoor to “only the good guys”.<br>I strongly believe that a society with “no crime” is stagnant and headed for demise. How are we supposed to challenge unjust laws when trying to change them is, itself, considered subversive? How do you end slavery, end segregation, give women the right to vote, allow women the right to choose, or allow gays to marry without breaking the, at the time, law? It’s easy to look back on all of those things as obvious conclusions, inevitable, or even “that was a different time” all while ignoring present-day injustices that are still being fought today.<br>Do we want to make it illegal to oppose a law? To detect potential dissidents when they brush up against a restricted subject? To introduce the chilling effect to end all chilling effects? Your computer spying on your every move, reporting back on any undesirable elements of society? A whistleblower asking how to get documents to a reporter, and their AI turning them in? You do support safety, don’t you?<br>If the frontier labs continue down this path then open models are our only way out. But they are coming for the open models. I hope more than anything they fail. I know there are many that might say I’m very late to the party, but open models are the only option for true freedom.<br>— Oscar Wilde</div>
+</div>
+
+</div>
+
+</body>
+</html>
