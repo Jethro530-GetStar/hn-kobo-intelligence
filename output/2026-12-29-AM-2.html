@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-29 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-29 AM · Generated 2026-12-29 11:52 CST</div><div class="issue-sub">Stories 10 · Full 5</div><div class="issue-sub">Sources: comptroller.texas.gov, github.com, news.ycombinator.com, publicdomainreview.org, twitter.com, yacht-simulator.up.railway.app, zeldman.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Claymation with Three.js
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    692 points ·
+    115 comments ·
+    _doctor_love
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #11
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/fournarin/claymation">Original article</a> · <a href="https://news.ycombinator.com/item?id=51090336">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A clay kit for three.js and your coding agent.<br>Draw something and it comes alive. Describe a scene and it becomes a film.<br>Draw your own in the browser<br>Nothing to install, nothing uploaded, and it works on a phone, so hand it to a child. Stick on clay eyes, a hat or a moustache, put your creature in a clay pond, on a floating island or beside your own words, and keep the film or send it as a link. Then show us what came out, the ugly ones too.<br>| A pelican riding a bicycle by Matt Cruikshank | A programmer, late at night by Deepak Jois |<br>| Doughnut Meadows by Harshit Bisht, in the racing game Slop Drift | A red cat in five moods by maxproske |<br>See them all, or send yours.<br>claymation is a clay kit for three.js, with a skill that teaches your coding agent to use it. Describe a scene, and the agent sculpts it, lights it, animates it twelve poses a second and renders the video. Every shape is made in code, with no downloaded models and no video AI.<br>Good for launch loops, page heroes, greetings, title letters and small games.<br>npx skills add fournarin/claymation<br>It works in Claude Code, Codex, Cursor and many others. You need Node 22.20 or newer, and ffmpeg for video. Then ask for something:<br>A clay cat asleep on a windowsill while rain runs down the glass, as a 6 second loop.<br>The agent looks at stills of its own work and fixes what&#x27;s off. On an M1 Max each one takes about half a second. Installed the skill a while ago? npx skills update makes it that quick.<br>In our test runs a scene took an agent 3 to 21 minutes. Those runs are all published, misses included.<br>| &quot;A clay breakfast on a wooden table: fried egg on toast, strawberries, a mug of coffee with steam, jam and daisies.&quot; | &quot;A hot-air balloon bobbing beside a little floating clay island with a cottage and a tree, birds and clouds drifting by. Loops.&quot; |<br>| Play it: &quot;A frog crosses an endless pond by hopping onto drifting lily pads.&quot; | &quot;Rolled clay letters spelling HELLO hop one after another on a craft table, then the clay heart cut from a sheet beside them beats twice. Loops.&quot; |<br>We polished these by hand over many rounds. The films page also has the ones made from a single sentence, labelled with how long each took.<br>Edit a scene in the playground and step through it frame by frame, or use the kit from npm:<br>npm install claymation three@0.162.0// bunny.js<br>export const meta = { seconds: 2, light: &#x27;studio&#x27;, set: { backdrop: 0xf3c871 }, lens: { vignette: 0, blur: 0 } };<br>export function build({ kit, scene, camera, aspect }) {<br>const { sd, op, piece, eye } = kit;<br>kit.frame(camera, aspect, { target: [0, 0.82, 0], dir: [0.12, 0.3, 1], width: 2.3, height: 2.3 });<br>// kit.sd has the shapes and kit.op joins them. A piece is a shape, the box it fits in (two corners) and a colour.<br>const ear = (side) =&gt; sd.capsule([side * 0.15, 0.75, 0], [side * 0.22, 1.22, 0], 0.1, 0.075);<br>const body = op.blend(0.08, sd.ellipsoid(0, 0.42, 0, 0.42, 0.42, 0.36), ear(-1), ear(1));<br>const bunny = piece(body, [-0.6, -0.1, -0.5, 0.6, 1.4, 0.5], 0xf58aa5, { material: { hand: 1 } });<br>scene.add(bunny);<br>for (const side of [-1, 1]) {<br>const e = eye(0.09); e.position.set(side * 0.13, 0.54, 0.33); e.rotation.x = -0.3; bunny.add(e);<br>}<br>const nose = piece(sd.sphere(0, 0, 0, 0.05), [-0.1, -0.1, -0.1, 0.1, 0.1, 0.1], 0xd8435f);<br>nose.position.set(0, 0.42, 0.37); bunny.add(nose);<br>// Called twelve times a second with the time in seconds.<br>return {<br>update(t) {<br>const h = kit.hop(t, 1, 0.35);          // one hop a second, 0.35 high<br>bunny.position.y = h.y; kit.squash(bunny, h.s);<br>bunny.rotation.z = 0.08 * Math.sin(Math.PI * t);<br>},<br>};<br>}npx claymation bunny.js --mp4      # or --webp, --gif, --still 0.5 --size 4k, --glb for Blender<br>The command line needs three.js 0.162. In a page of your own, newer releases work too.<br>From a clone of this repo, --watch draws the still again every time you save. It comes to npm with the next release.<br>npm run setup      # once<br>node skills/claymation/scripts/render.mjs bunny.js --still 0.5 --watch<br>npm 12 skips the install scripts of packages you haven&#x27;t approved, so gl is left unbuilt and the render stops with &quot;Could not locate the bindings file&quot;. Approve it once and build it:<br>npm install-scripts approve gl<br>npm rebuild gl<br>The same files play live. This puts the balloon island into a page (see one):<br>&lt;script type=&quot;importmap&quot;&gt;{ &quot;imports&quot;: {<br>&quot;three&quot;: &quot;https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.min.js&quot;,<br>&quot;three/addons/&quot;: &quot;https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/&quot;<br>} }&lt;/script&gt;<br>&lt;canvas id=&quot;hero&quot; style=&quot;display: block; background: #9fd3ea; width: 100%; aspect-ratio: 16 / 9&quot;&gt;&lt;/canvas&gt;<br>&lt;script type=&quot;module&quot;&gt;<br>const kit = &#x27;https://cdn.jsdelivr.net/npm/claymation@1.5.0/skills/claymation/assets/&#x27;;<br>const { mountStage } = await import(kit + &#x27;stage/stage.js&#x27;);<br>await mountStage({ scene: kit + &#x27;scenes/balloon-hill.js&#x27;, canvas: document.querySelector(&#x27;#hero&#x27;), clear: true });<br>&lt;/script&gt;<br>It downloads about 210 KB, three.js included, and sculpts the island in the browser. clear leaves the paper out, so the island floats on any colour of yours. The canvas keeps its size, plays while it is on screen, and holds still for people who ask for less motion.<br>With a bundler, npm install claymation three and import it. In React:<br>import { useEffect, useRef } from &#x27;react&#x27;;<br>import { mountStage } from &#x27;claymation/mount&#x27;;<br>import * as island from &#x27;claymation/scenes/balloon-hill.js&#x27;;<br>export function Clay({ scene = island }) {<br>const box = useRef(null);<br>useEffect(() =&gt; {<br>const canvas = box.current.appendChild(document.createElement(&#x27;canvas&#x27;));<br>canvas.style.cssText = &#x27;display: block; width: 100%; height: 100%&#x27;;<br>const stage = mountStage({ scene, canvas, clear: true });<br>return () =&gt; { canvas.remove(); stage.then((s) =&gt; s.dispose()); };<br>}, [scene]);<br>return &lt;div ref={box} style={{ aspectRatio: &#x27;16 / 9&#x27; }} /&gt;;<br>}<br>Using the kit in your own code covers Vue, clay letters and logos, drawings and stickers, and exporting.<br>Smooth shapes come first. Then they are pressed: lumps, thumb dents, joins that melt together. Then come the waxy surface with its finger marks, a warm lamp over a paper backdrop, and a macro lens that makes it all look a hand&#x27;s width tall. Poses change twelve times a second, and the surface shifts a little each time, as if somebody had touched it.<br>|  | claymation | AI video |<br>|---|---|---|<br>| Change one thing | Edit a line. The rest stays put. | Prompt again. |<br>| Loop | The first and last pose are the same. | Often jumps. |<br>| On a web page | Runs live and reacts. | A video file. |<br>A video model is still the better choice for a crowd, a real face or a camera flying through a city. This is for small sets and a few characters, seen close.<br>Your agent makes its films without a browser or a screen, and three.js 0.162 is the last release that can do that on any machine. In a page of your own, newer releases work too, up to 0.188 when we last looked. The clay is sculpted on the spot, so a detailed scene can take a few seconds before its first frame. Hands and human faces are hard to do well.<br>Who is who, and what they did<br>fournarin: Started it<br>flaviomartil: The sounds in Pad Hop, and the rainy light #13 #14<br>Song-d-s: Pad Hop tells you your best score right #48<br>MalcolmChen97: A wrong light says so instead of a black picture #57<br>yuvvalhushcoder: The page you get for a wrong link #61<br>humoge7502: A missing scene file gets one clear line #69<br>jay23606: Home and End keys in the playground #71<br>devkappiushon: Wrote down everything a creature can do #73<br>AbdulJAbbarMahar: How to put the island on a Vue page #76<br>VSK-18: Mute stays muted, and a double click puts the playground divider back #78 #83<br>hansliu-dev: One frame back or forward in the playground #80<br>samccone: Clay is made many times faster #84<br>webdevsamran: Keys 1 to 8 pick the clay colour on the front page #92<br>imanhaikal: Pad Hop runs with storage blocked #65<br>Get a pull request merged and you&#x27;re in the photo too, as a clay creature with something from what you did. The grey lump is keeping your place, so pick something small.<br>Some of it needs no setup at all, like a translation. The rest is in CONTRIBUTING.md. Not sure about something, or have an idea? Ask here.<br>MIT licence.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Show HN: Stem Fission, a new music source separation model
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    78 points ·
+    24 comments ·
+    Reubend
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #18
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/facebookresearch/stem-fission">Original article</a> · <a href="https://news.ycombinator.com/item?id=51094636">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Stem Fission is a music source separation model. It takes a song and splits it into vocals, bass, drums, and other instruments. At the time of release, it&#x27;s state-of-the-art, providing extremely high quality results. Human listeners rate the quality of its outputs just as highly as ground truth stems (on average).<br>| Model | Input | Stems | Total Parameters | Storage Needed | vRAM Needed at bf16 |<br>|---|---|---|---|---|---|<br>| v1-Large (default) | Song | vocals, drums, bass, other | 1034M | 4.1 GB | 7 GB |<br>| v1-Small | Song | vocals, drums, bass, other | 444M | 1.8 GB | 4 GB |<br>| dereverb-v1-Large | Isolated vocals | vocals, reverb | 909M | 3.6 GB | 7 GB |<br>v1-Large is our highest quality model. v1-Small is our smaller model for on-device inference, and it runs around 40x faster than the large model. Use v1-Small when you need fast results, or when you need to run on consumer hardware.<br>This repository contains the reference inference code for the model. However, inference can be optimized much further using tuned kernels (which are not provided here, but are relatively easy to create given this implementation).<br>Stem Fission needs Python 3.11 or later. A GPU is strongly recommended.<br>Install the command-line tool with uv. This example uses Python 3.12.<br>uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission<br>If your shell can&#x27;t find stem-fission, run uv tool update-shell and restart your shell.<br>WAV files work out of the box. To read other formats, such as FLAC and MP3, please install the system libraries required for TorchCodec.<br>stem-fission song.wav<br>This writes separated/song/vocals.wav, drums.wav, bass.wav and other.wav as 32-bit float files with the length<br>and sample rate of the song. The weights are downloaded on first use.<br># Separate only the vocals of several songs, faster but at a lower quality<br>stem-fission one.flac two.mp3 --stems vocals --quality medium<br># Use the small model and choose the output directory<br>stem-fission song.wav --model v1-Small --output-dir stems<br># Remove the reverb from isolated vocals, such as the vocals stem of the other models<br>stem-fission vocals.wav --model dereverb-v1-Large<br>stem-fission --help lists all options.<br>To use Stem Fission in Python, run uv add in your project directory.<br>uv add git+https://github.com/facebookresearch/stem-fissionfrom stem_fission import StemSeparator, load_audio, save_wav<br>separator = StemSeparator.from_pretrained(&quot;v1-Large&quot;, stems=[&quot;vocals&quot;, &quot;other&quot;])<br>waveform, sample_rate = load_audio(&quot;song.wav&quot;)<br>stems = separator.separate(waveform, sample_rate)<br>save_wav(&quot;vocals.wav&quot;, stems[&quot;vocals&quot;], sample_rate)<br>waveform is a float tensor [channels, samples] with one or two channels at any sample rate. The result maps the name<br>of each stem to a stereo tensor [2, samples] at the same sample rate. The other stem of v1-Large and the reverb<br>stem of dereverb-v1-Large are the residuals after subtracting the other stems, rather than a model output specifically for other instruments.<br>As noted above, this reference implementation is not optimized for speed, so tuned kernels can be used to speed up separation significantly. However, we do provide various quality settings here in order to control the tradeoff of quality vs speed.<br>Songs are separated in overlapping chunks of 8 seconds, and v1-Large can refine its estimates in several passes. The<br>quality setting (--quality, or quality in Python) sets both the overlap amounts, as well as how many passes are performed:<br>| Quality | Passes ( v1-Large only) | Chunks per sample | Time for v1-Large | Time for v1-Small |<br>|---|---|---|---|---|<br>| medium | 1 | 2 | 1× | 1× |<br>| high | 3 | 2 | 3× | 1× |<br>| highest | 3 | 4 | 6× | 2× |<br>v1-Small defaults to medium, while the others default to highest.<br>v1-Large runs one network per stem, so separating only the vocals (or bass, or drums) takes one third of the time. v1-Small separates everything jointly, so that doesn&#x27;t apply for it.<br>Stem Fission downloads the weights it needs from Hugging Face<br>on first use. PyTorch caches them in ~/.cache/torch/hub/checkpoints by default. Use --weights-dir<br>(weights_dir in Python) to choose another directory. Any missing files are downloaded automatically.<br>Alternatively, you can download the files ahead of time with the optional hf CLI. For example, to use<br>v1-Small with manually downloaded weights, you can run this:<br>hf download facebook/stem-fission --include &quot;stem-fission-v1-Small-*.pt&quot; --local-dir weights<br>stem-fission song.wav --model v1-Small --weights-dir weights<br>See CONTRIBUTING.md and the code of conduct.<br>The code and the weights are released under the MIT license. The weights of the audio encoders<br>(stem-fission-*-encoder-*.pt) are derived from PupuM2D and are also covered by<br>its MIT license.<br>If you use Stem Fission in your research, please cite the paper:<br>@misc{dunn2026stemfissionsourceseparation,<br>title={Stem Fission: Source Separation Using Pre-learned Embeddings},<br>author={Reuben Dunn and Labinot Polisi and Zhentian Qian and Jiahui Cheng and Gene-Ping Yang},<br>year={2026},<br>eprint={2612.27694},<br>archivePrefix={arXiv},<br>primaryClass={cs.LG},<br>url={https://arxiv.org/abs/2612.27694},<br>}</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Tell HN: Read more &quot;noob&quot; stories and comments
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    76 points ·
+    26 comments ·
+    Purplestein
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #38
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51093184">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Sometimes submissions from new accounts are more interesting than from old accounts. There&#x27;s a trick to view them.<br>Stories from new accounts (&quot;noobs&quot;):<br>https://news.ycombinator.com/noobstories<br>Comments from new accounts:<br>https://news.ycombinator.com/noobcomments</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Anthropic engineer confirms putting a trojan in Claude Desktop
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2961 points ·
+    777 comments ·
+    stefan_
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/addyosmani/status/2137276318526148657">Original article</a> · <a href="https://news.ycombinator.com/item?id=51080837">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Gratitude in the Time of Private Equity
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    zdw
+  </div>
+
+  <div class="meta">
+    zeldman.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51098599">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The private equity company that bought the old medical practice that bought the still older medical practice where I have been treated for years just dumped all their doctors without notifying patients. Those doctors now operate out of NYU Langone. The doctors did not reach out to their patients before or after the move. The vibe I get is that the whole thing was rushed. Cue the premature Mission Accomplished banner.<br>A doctor I should see every three months hasn’t checked with me in at least six, and I need her to refill a lifesaving medication. The old practice says that my doctor is on maternity leave but she isn’t. It says another doctor has taken over her practice, but that is also untrue.<br>The web portals that we pay extra for, which are supposed to enable us to schedule appointments and refills, aren’t working, and the pharmacy has an outdated refill number, since the private equity company didn’t bother notifying them of the migration or the new contact number. The private equity company owns the practice, the big chain pharmacy, and the insurance company, and it didn’t occur to even one employee of those overlapping circles to inform their pharmacy and insurance businesses about the changes to their medical practice business. As a monopoly, I guess they don’t need to worry about little things like that.<br>The private equity company told the drugstore a new doctor was in charge of my prescription, but that too was false. Not maliciously false. Just wrong. Having no basis in fact.<br>So the pharmacy was leaving text messages at an outdated number to send my refill request to a doctor I don’t know and have never seen. That doctor apparently ignored their calls rather than, I don’t know, reach out to her staff for support, or phone the doctor whose practice she was supposedly taking over. Possibly because she wasn’t. Hell, she might not even be real. After ten years inside this timeline, nothing would surprise me.<br>In the end I had to make four phone calls and navigate two automated phone systems to finally find a nice human being at NYU Langone and ask him to ask my actual doctor to refill my prescription. He promised to do so.<br>My problem was solved but I wasn’t done. There was something I needed to do before terminating the call.<br>I thought about this man working on the week between Christmas and New Year’s, taking call after call from confused patients who’ve been misinformed and cannot get their medications. Some may be irate. Others, especially older patients, may be confused or afraid.<br>It’s a cold lousy rainy windy shitty day in New York. You’re out for half an hour and come home drenched.<br>This man who answered my call; this man who is surely poorly paid, sits in a cubicle trying to help angry, confused, neglected patients get the medication that private equity mismanagement has been denying them. The week between Christmas and New Years smells like a particularly lousy time to be stuck fixing the problems incompetent capitalists have inflicted on the ill and infirm and left him to sort out on his own. Yet he was patient and pleasant with me. A hero. A quiet one.<br>Before ending the call, I took time to thank the man for his service. I spoke carefully and sincerely, and it felt like my gratitude had momentarily brightened his day. I hope it had! For his patience had surely brightened mine.<br>In the end, the whole clustercuss left me (a phone hater who avoids calls) grateful that I could talk to a human being today instead of rolling the dice on my disease management. I am fortunate. I will be able to get my medication. Healthcare in America, land of the free.™</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    I&#x27;m Exhausted
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    2019 points ·
+    843 comments ·
+    eayurt
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Ask HN #10
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51083345">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.<br>It&#x27;s not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion.<br>But all of this is very tiring, because it isn&#x27;t natural.<br>I&#x27;ll have a post on 2026 next week. I don&#x27;t want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off.<br>As if the loneliness of remote work wasn&#x27;t enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it&#x27;s done in seconds. That&#x27;s perfect, but it isn&#x27;t natural. It ends relationships. At least I think so.<br>On top of all this, because of the dopamine we release in this speed, we&#x27;ve started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can&#x27;t close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea.<br>Ugh!<br>I&#x27;m very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I&#x27;m tired. And the absurd part is that this isn&#x27;t a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It&#x27;s not like that. It&#x27;s plain exhaustion. Really strange. All I can say is that I&#x27;m tired. I pointed to AI as the cause, but I don&#x27;t think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I&#x27;m very tired.<br>How are you?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    What will enter the public domain in 2027?
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    338 points ·
+    109 comments ·
+    ChrisArchitect
+  </div>
+
+  <div class="meta">
+    publicdomainreview.org
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #30
+  </div>
+
+  <div class="links">
+    <a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51092981">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">What Will Enter the Public Domain in 2027?A Festive Countdown<br>At the start of each year, on January 1st, a new crop of works enter the public domain and become free to enjoy, share, and reuse for any purpose. Due to differing copyright laws around the world, there is no one single public domain — but there are three main rules for when copyright expires which between them cover most of the world, and it’s these we focus on here. Newly entering the public domain in 2027 will be:<br>- films and books (incl. artworks featured) published in 1931 for the United States.<br>- works by people who died in 1956, for countries with a copyright term of “life plus 70 years” (e.g., UK, Australia, Russia, most of EU and South America);<br>- works by people who died in 1976, for countries with a term of “life plus 50 years” (e.g., most of Africa and Asia, including China);<br>Here’s our highlights of what lies in store for 2027 — thirty-one creators and works, one for each day of December as we count down to January 1st.<br>PD “life plus 70 years”<br>PD “life plus 50 years”<br>PD in United States<br>Films<br>Songs<br>Books<br>Each pick has a day of December assigned in our calendar below. For full countdown effect, and in true advent fashion, each window can only be opened once its day arrives, revealing more info on the new public domain entrant, including links to where you can read, watch, or listen to the works where available (most only from January 1st, when they’re free). We’ll also share each day’s pick across our social channels, so you can follow along there. By Public Domain Day on January 1st, all thirty-one will be open, and we’ll mark the day with a special blog post. (And, of course, if you want to dive straight in and explore the vast swathe of new entrants beyond our picks, just follow the links to the full Wikipedia lists at the top of the page.)<br>- Check out John Mark Ockerbloom’s own “Public Domain Day Countdown” on Mastodon, and summarised in his blogpost.<br>- Read more about what makes the public domain so important in Communia’s Public Domain Manifesto.<br>- Wondering if “bad things happen to works when they enter the public domain”? Wonder no more.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    61 points ·
+    11 comments ·
+    Tomasmillar
+  </div>
+
+  <div class="meta">
+    yacht-simulator.up.railway.app
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #31
+  </div>
+
+  <div class="links">
+    <a href="https://yacht-simulator.up.railway.app">Original article</a> · <a href="https://news.ycombinator.com/item?id=51093827">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Texas Asks Israel to Buy Its Bonds Back
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    Georgelemental
+  </div>
+
+  <div class="meta">
+    comptroller.texas.gov
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://comptroller.texas.gov/about/media-center/news/20261228-texas-comptroller-huffines-asks-israel-to-buy-its-bonds-back-1798489019203">Original article</a> · <a href="https://news.ycombinator.com/item?id=51098591">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Texas Comptroller of Public Accounts<br>FOR IMMEDIATE RELEASE<br>December 28, 2026<br>(AUSTIN) — In a Nov. 30 letter, Texas Comptroller Don Huffines put Texas first, asking the Israeli government to buy back Texas&#x27; entire Israel bond portfolio, currently approximately $215 million, and return those funds to the Texas Treasury Safekeeping Trust Company, where the Comptroller serves as chairman and sole shareholder.<br>Huffines has also directed the Texas Treasury Safekeeping Trust Company to cease purchasing Israel bonds.<br>Israel bonds are loans to the Israeli government, repaid with interest. Huffines sent the letter because Texas is locked in. The bonds cannot be sold or transferred without the Israeli government&#x27;s consent, and their own prospectus says there is no secondary market for these bonds. Those restrictions are not heavily utilized in the government bond market, where bonds are bought and sold every day. U.S. Treasury bonds, by contrast, can be sold any business day.<br>Liquidity is fundamental to sound investing. It is one of the Treasury Pool&#x27;s three core objectives, along with safety and yield. By that measure, these bonds are a poor fit for public money.<br>&quot;As Comptroller, I did not authorize these purchases, and would not have,&quot; Huffines wrote (PDF). He said he believes the decision to buy the bonds &quot;was driven primarily by political considerations rather than investment-related factors.&quot;<br>Huffines&#x27; Nov. 30 letter asks Israel to pay Texas the full-face value of the bonds plus the interest owed to date. Israel&#x27;s Ministry of Finance has not yet responded with a decision.<br>If Israel does not agree to repurchase the bonds early or consent to their sale, Texas will be forced to hold its current bonds until they mature.<br>&quot;If Texas is going to buy bonds, why not Texas bonds?&quot; Huffines said. &quot;Why finance a foreign government before our own schools, communities, and employers?&quot;<br>Huffines wants the Trust Company to explore investments that put Texas first and are already allowed under Texas law, including:<br>In his letter, Huffines wrote that the buyback would have &quot;the added benefit of supporting the Texas economy, local businesses, and local governments alike.&quot; That means putting Texas taxpayers, schools, and communities first.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Anthropic is stealing researchers&#x27; work and banning their accounts?
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1890 points ·
+    551 comments ·
+    helsinkiandrew
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #3 · Top #24
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/centendwiz/status/2137249654743941211">Original article</a> · <a href="https://news.ycombinator.com/item?id=51086611">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
