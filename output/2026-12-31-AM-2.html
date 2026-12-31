@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2026-12-31 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2026-12-31 AM · Generated 2026-12-31 09:49 CST</div><div class="issue-sub">Stories 10 · Full 7</div><div class="issue-sub">Sources: blog.google, csrc.nist.gov, dayvster.com, ladybird.org, news.ycombinator.com, smbc-comics.com, strict.ai, trexgamestudio.com, wakefield.co</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Unauthorized exfiltration from a testing environment
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1760 points ·
+    871 comments ·
+    acossta
+  </div>
+
+  <div class="meta">
+    blog.google
+  </div>
+
+  <div class="meta ranks">
+    Best #1 · Top #60
+  </div>
+
+  <div class="links">
+    <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51104011">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Unauthorized exfiltration from a testing environment<br>On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.<br>Our security teams blocked the attacker’s access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker.<br>More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies. To counter these attack campaigns, we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).<br>Countering fast-moving adversaries targeting leading AI companies requires collective defense. We’ll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    NIST – Cryptographic Algorithm Transitions
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    271 points ·
+    114 comments ·
+    jacobedawson
+  </div>
+
+  <div class="meta">
+    csrc.nist.gov
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #35
+  </div>
+
+  <div class="links">
+    <a href="https://csrc.nist.gov/projects/crypto-transitions">Original article</a> · <a href="https://news.ycombinator.com/item?id=51125724">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Last Updated: December 30, 2026<br>NIST approves cryptographic algorithms, key sizes and other parameters for specific uses, and sets the dates when an approval ends. This page gives the current status of each algorithm and the dates when its status changes, so that organizations can see which algorithms to replace and when. NIST will update this page as it assesses new research results and risks. The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547.<br>Continued progress toward a cryptanalytically relevant quantum computer, along with cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms, has made the migration to post-quantum cryptography (PQC) more urgent. Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks, calls for urgent migration to PQC. NIST has assessed the recent research and remains confident in the security of its PQC standards. NIST is therefore accelerating the transition from quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography, to ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205):</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Ask HN: Which Linux distros are your favs?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    75 points ·
+    192 comments ·
+    herokaizer
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #49
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51122670">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Personally, I&#x27;ve only used cachyos and linux mint, but both of them have been very useful to me. I&#x27;m planning to try Arch too, what ones would you guys recommend?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Immortal Rex Chess
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    23 points ·
+    2 comments ·
+    hadiaminiv
+  </div>
+
+  <div class="meta">
+    trexgamestudio.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #18
+  </div>
+
+  <div class="links">
+    <a href="https://trexgamestudio.com/games/immortal-rex-chess">Original article</a> · <a href="https://news.ycombinator.com/item?id=51115721">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Getting Immortal Rex Chess ready…<br>About Immortal Rex Chess<br>Chess with two T-Rexes nothing can stop: each stomps one step towards a king every four moves. Checkmate first, or keep running.<br>Immortal Rex Chess is chess with a T-Rex hunting each king. Every piece moves as in ordinary chess, and you play White against the computer. Two Rexes stand in the middle of the board, the black Rex on e5 and the white Rex on e4, and no one moves them. After every fourth move by the computer, which plays Black, both take one step towards the king they hunt.<br>A Rex cannot be captured, and no piece can move onto it or past it. It destroys any piece on the square it steps onto, of either colour. If it steps onto the king it hunts, that side loses; checkmate still wins as well. A king left at home is eaten after about sixteen moves, so every game is a race: mate the computer first, or make room around your king and dodge around the Rex. A win against Medium scores the number of moves it took, and the fewest go on the monthly leaderboard.<br>How to play<br>- Pick a level (every level counts for the board) and press Start. You play White and move first.<br>- Tap a piece to see where it can go, then tap a square to move it. Pieces move as in ordinary chess.<br>- Watch the Rexes: the board marks the square each will step onto next, and counts the moves until they step.<br>- After every fourth move by the computer, both Rexes step towards their kings, destroying whatever stands on that square.<br>- Checkmate the computer, or let its Rex catch its king, before the black Rex catches yours.<br>- A win against Medium scores the moves it took. It goes on the monthly board; sign in to keep it on any device.<br>Tips<br>- Count before you move: the marked squares show exactly where the Rexes go next, so you can always see the danger coming.<br>- Give your king room early. A king boxed in by its own pawns cannot get out of the Rex’s way in time.<br>- A Rex is a wall. Use it to block a check, or to shield a piece from a rook or a bishop.<br>- Do not leave a piece on a Rex’s next square unless you mean to lose it — the Rex takes your pieces as well as the computer’s.<br>- The computer’s king is hunted too. Keeping it boxed in can win the game without a checkmate.<br>Guides<br>Questions players ask<br>How is a win scored?<br>By the number of moves you made: fewer is better. Only wins against Medium go on the board; losses, draws and resignations are recorded but never score.<br>Can a Rex be stopped?<br>No. It cannot be captured or blocked. A Rex only waits when every square nearer its king is taken by the other Rex or the other king.<br>What if both kings are eaten at once?<br>Both Rexes step in the same round, so it can happen. The game is then a draw.<br>When does the leaderboard reset?<br>On the 1st of every month at 00:00 UTC. The final standings are kept: the top three of each month receive an honour on their profile, and your best never resets.<br>Do I need an account to play?<br>No. Press Start and you play straight away under a guest name, and your wins go on the monthly leaderboard. Sign in with an account you already have to keep them on any device.<br>Monthly season · ends in 22h 10m (Fri 1 Jan, 00:00 UTC)<br>- 1BoldGecko304<br>- 2SteadyManta825<br>- 3NimbleBison175<br>- 4MerryWalrus236<br>- 5DaringRaven888<br>- 6CalmIbex098<br>- 7BraveWombat778<br>- 8SwiftOtter518<br>- 9QuietCorgi138<br>- 10BrightCorgi708</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Lean In
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    jeena
+  </div>
+
+  <div class="meta">
+    smbc-comics.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.smbc-comics.com/comic/lean-in">Original article</a> · <a href="https://news.ycombinator.com/item?id=51127447">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    A 26-year-old glibc bug that gives you root without a password
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1397 points ·
+    633 comments ·
+    MrFinch
+  </div>
+
+  <div class="meta">
+    wakefield.co
+  </div>
+
+  <div class="meta ranks">
+    Best #2 · Top #55
+  </div>
+
+  <div class="links">
+    <a href="https://wakefield.co/research/glibc-local-privilege-escalation">Original article</a> · <a href="https://news.ycombinator.com/item?id=51109070">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it. Most systems are still vulnerable.<br>Yigit Colakoglu, Toon Kling, Ozgun Kultekin, and Taha Biyikli at Wakefield<br>Nov 2026 What counts as language<br>In Linux, the LANGUAGE env variable controls the language programs respond with while OUTPUT_CHARSET selects the encoding used when printing. When testing glibc recently, Wakefield agents set LANGUAGE=de and OUTPUT_CHARSET=UTF-7 on Debian 12, and ran su with invalid arguments.<br>$ OUTPUT_CHARSET=&#x27;UTF-7//...02656.02657...&#x27; LANGUAGE=de su -Z<br>+ACU-s: Ung+APw-ltige Option -- +ACU-c<br>+AA56.02657.02658.02659...<br>The pattern in line 2 came from the marker in OUTPUT_CHARSET. It should not have appeared in the error message.<br>Digging into the code, we noticed that an encoding issue inside glibc led to attacker-controlled input being used as the second parameter in fprintf. There was a format string vulnerability in glibc itself!<br>With this, it took our agents a couple of cents to write an exploit that dropped a root shell on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch.<br>1999 → 2000 Environment variable handling in glibc<br>OUTPUT_CHARSET arrived in glibc in August 1999.<br>Ulrich Drepper was switching gettext, the part of glibc that looks up translations, over to glibc’s own character converter, gconv. Halfway through intl/loadmsgcat.c there’s a comment explaining what to do if the machine’s locale is set up wrong.<br>Commit · Full diff · Raw patch<br>glibc&#x27;s gettext looks up the message, then converts the translation to the character set your terminal uses. OUTPUT_CHARSET overrides that last step.<br>Drepper had added a check for LANGUAGE a year earlier, but there’s no equivalent here. Even in a setuid program, glibc just called getenv(). This is the commit the glibc team points to in the advisory.<br>That omission let us choose the encoding of a root process’s error messages.<br>There was a second chance to catch it. On September 26, 2000, glibc got a list of environment variables to remove before starting a setuid program.<br>glibc · sysdeps/generic/unsecvars.h @ 74955460 · Sep 26 2000<br>Commit · Full diff · Raw patch<br>OUTPUT_CHARSET wasn’t on the list either. It had been around for over a year when glibc 2.2 shipped on November 9, 2000, with the new UTF-7 converter.<br>In glibc 2.44, the same list has 34 names, each now ending in \0 instead of being separated by commas.<br>Still no OUTPUT_CHARSET.<br>Sep 2000 UTF-7 and null termination<br>UTF-7 was a workaround for mail systems that could only handle 7-bit ASCII. Bruno Haible added it to glibc in September 2000. Here’s his list of characters that get through unchanged.<br>glibc · iconvdata/utf-7.c @ f6ad4726 · Sep 2000<br>Commit · Full diff · Raw patch<br>Most other characters are written in Base64. Here’s the same su error in English and German on Debian 12. For comparison, we also converted “Ungültige Option” to UTF-7 with iconv.<br>The +APw- is just how UTF-7 writes ü.<br>Now look at the second line. The message should have ended before it. Instead there’s a +AA, followed by a run of numbers. That’s the marker from OUTPUT_CHARSET, and su is printing it back to us.<br>The +AA is what’s left of the null terminator. gettext converts it along with the rest of the message. glibc’s UTF-7 converter doesn’t pass a null byte through, so it writes it in Base64, just as it did with ü. Base64 turns every six bits into one letter, and six zero bits make an A. The null character is 16 zero bits: two As, with four bits left over.<br>That leaves three printable characters where the message should end. printf doesn’t stop at them. It prints +AA, then keeps going into the next bytes in memory, which hold the marker.<br>On its own, this is an out-of-bounds read: su prints whatever happens to follow the message in memory.<br>2020 Changes introduced in 2020<br>That left the question of why the marker was sitting right after the message. And if all the code so far had shipped by 2000, why did the same test fail on CentOS 7 and Amazon Linux 2, which are far newer than that?<br>The answer to both turned out to be in two commits from 2020. The first, from July, fixed an old iconv bug. In it, Arjun Shankar rewrote the parser for character set names. The new parser made a temporary copy of the name on the heap.<br>Two months later, a separate fix taught gettext to use that parser for OUTPUT_CHARSET. People wanted options like UTF-8//TRANSLIT to work.<br>Neither bug report was about translations running past the end of a buffer. But in our tests the translated message sometimes ended up in memory the parser had just used. That’s why the marker, which was part of the character set name, turned up in an error about an invalid option.<br>Nov 2026 Local privilege escalation<br>The marker showed that the error message extended past the end of the translation into bytes we controlled. That mattered because getopt passed the translated string as the second argument to fprintf: the format string.<br>Iván Arce described a related bug on Bugtraq in September 2000. In his report, users could supply the translation catalog themselves. By the time the report appeared, glibc had already tightened catalog loading through catopen.<br>Our translation came straight from Debian’s package. The conversion left it unterminated, and fprintf read past its end. About two hours into the investigation, we had a root shell on Debian 12, before su ever asked for a password.<br>That left us with a broader question: how much of this depended on Debian? Our agents tested the same bug across several distributions.<br>Dec 8, 2026 Patching glibc<br>We sent our report to the glibc security team on November 11, along with a patch for every supported glibc branch.<br>There were several places the bug could have been fixed. We chose the earliest one: a setuid program should never have accepted OUTPUT_CHARSET from the user in the first place. That also meant leaving the UTF-7 converter alone.<br>The patch makes two changes. First, it adds OUTPUT_CHARSET to the list of variables the loader removes before a setuid program starts. This is the list from September 2000.<br>01 At startup sysdeps/generic/unsecvars.h<br>&quot;NIS_PATH\0&quot;<br>&quot;NLSPATH\0&quot;<br>+ &quot;OUTPUT_CHARSET\0&quot;<br>&quot;RESOLV_HOST_CONF\0&quot;<br>&quot;RES_OPTIONS\0&quot;<br>Added to the list The program starts without the override.<br>That only covers the environment at startup. A program can set the variable again while it runs, so the second change makes gettext ignore OUTPUT_CHARSET whenever the program is in secure mode.<br>02 At lookup intl/dcigettext.c<br>- getenv (&quot;OUTPUT_CHARSET&quot;)<br>+ __libc_secure_getenv (&quot;OUTPUT_CHARSET&quot;)<br>Ordinary execution Value if set<br>Secure execution NULL<br>Our German error message still reads “Ungültige Option”.<br>After reviewing the patch, the glibc team worked with the distributions to release it on December 8.<br>You can read the full patch on GitHub. The original commit is below.<br>glibc · 360590d3 · Dec 8 2026<br>1998 → 2026 Prior research<br>On May 19, 1998, Drepper checked in a patch that changed how gettext handled LANGUAGE.<br>* intl/dcgettext.c: In SUID binaries don&#x27;t let language part of<br>locale value contain path elements.<br>glibc · ChangeLog · May 19, 1998<br>You could give gettext a list of languages in order of preference. If a setuid program came across a language name with a slash in it, it would now skip that entry and try the next one.<br>intl/dcgettext.c · 3081378bb2 · May 19, 1998 · Commit · Full diff · 28 files · Raw patch<br>@@ -343,6 +364,15 @@ DCGETTEXT (domainname, msgid, category)<br>while (categoryvalue[0] != &#x27;\0&#x27; &amp;&amp; categoryvalue[0] != &#x27;:&#x27;)<br>*cp++ = *categoryvalue++;<br>*cp = &#x27;\0&#x27;;<br>+<br>+     /* When this is a SUID binary we must not allow accessing files<br>+        outside the dedicated directories.  */<br>+     if (ENABLE_SECURE<br>+         &amp;&amp; (memchr (single_locale, &#x27;/&#x27;,<br>+             _nl_find_language (single_locale) - single_locale)<br>+         != NULL))<br>+       /* Ingore this entry.  */<br>+       continue;<br>}</div>
+<div class="para">/* If the current locale value is C (or POSIX) we don&#x27;t load a<br>We also checked older glibc patches and security reports to see if anyone else had noticed the problem. In 2022, glibc added the IMAP variant of UTF-7. It had the same problem with the end of the message.<br>In 2023, Qualys published Looney Tunables, another way to get root through an environment variable that reached setuid programs.<br>Qualys · CVE-2023-4911 · Oct 3 2023<br>Then in 2024 Charles Fol found an overflow in glibc’s ISO-2022-CN-EXT converter. His write-up caught our eye because it mentioned pkexec, a setuid program we’d been looking at too.<br>Someone on Hacker News asked about setuid programs. A glibc maintainer pointed out that no locale used that encoding.<br>Hacker News · Apr 21 2024<br>But the point of OUTPUT_CHARSET is to let you override the locale’s choice.<br>The closest match we found was in a February 2026 discussion on oss-security about the environment telnetd passed to login. Justin Swartz had already spotted the connection between LANGUAGE, OUTPUT_CHARSET and iconv.<br>The bit that mattered for his example was “because AT_SECURE is 0.” In our tests it was 1. glibc had already removed GCONV_PATH, but we could still see OUTPUT_CHARSET in the environment.<br>In October 2026, just a month before we reported our bug, glibc published an advisory about paths in LANGUAGE. It explained why this particular bug didn’t affect setuid programs.<br>The check it described was the one Drepper added in 1998.<br>When we wrote about *sshole, we started with an asterisk Bill Joy put in a password file in 1980. Our favourite part of the job is digging through old commits to see what people were trying to fix. In this case, the 1999 commit that read OUTPUT_CHARSET unchecked and the 2020 parser rewrite were 21 years apart. Each made sense on its own.<br>Interactive demonstration String termination<br>Switch to UTF-8 and see where printf stops.<br>OUTPUT_CHARSET<br>What printf reads, as root<br>We left out about 16 KB of padding.<br>Affected Linux distributions<br>The attack works when all of these are true:<br>- The system uses glibc. Debian, Ubuntu, RHEL, Fedora, Amazon Linux, SUSE and Arch all do.<br>- The glibc version has the two changes the attack relies on, from glibc 2.32 and 2.33. RHEL 8 and Debian 11 have them as backports. Every currently supported distribution we tested has them.<br>- Translations for at least one language are installed. Desktop installs have them, and so do many servers.<br>We got root on the systems below. Unless otherwise noted, we used official images with their default settings.<br>| System | Program | Tries until root |<br>|---|---|---|<br>| Debian 12 | su | About 1 in 2 |<br>| Debian 11 | chfn | About 1 in 9 |<br>| Debian 13, with any non-C locale | su | About 1 in 13 |<br>| Ubuntu 20.04 desktop | chfn | About 1 in 5 |<br>| Ubuntu 22.04 desktop | sudo | About 1 in 2 |<br>| Ubuntu 24.04 and 26.04 desktop | su | About 1 in 170 to 260, a few seconds |<br>| Amazon Linux 2023 | su, umount | About 1 in 2 in a container, 1 in 150 to 500 on a real VM |<br>| RHEL 8 family, English install | su | About 1 in 2 |<br>| RHEL 9 family, English install | umount | About 1 in 2 in a container, about 1 in 1,500 on a real VM |<br>| Fedora 45 Workstation | su, passwd | About 1 in 25 |<br>| Arch | su, passwd | About 1 in 35 |<br>| openSUSE Leap 15.6, with glibc-lang | su | About 1 in 20 |<br>A failed try just crashes the program, and the attacker runs it again. On Ubuntu each try takes tens of milliseconds, so even 1 in 250 means root within seconds. The slowest case, RHEL 9 on a real VM, takes about half an hour on average.<br>On RHEL and its rebuilds, glibc&#x27;s own translations aren&#x27;t needed. su and umount ship their own, inside the signed util-linux package, and that&#x27;s enough.<br>Not affected:<br>- Alpine and other musl-based systems. (After *sshole, we figured Alpine deserved a break.)<br>- Ubuntu server and cloud images, unless someone installed a language pack.<br>- Most container images, which strip translations. One exception we found in our lab: the official postgres and postgis Docker images install them. There, the database user, or anyone who can run COPY ... TO PROGRAM from SQL, becomes root inside the container.<br>- Amazon Linux 2 and CentOS 7, whose glibc versions are too old for our technique. Amazon still ships the fix for Amazon Linux 2, and you should install it.<br>Mitigation<br>Update glibc using your distribution’s package manager. The fix was released on December 8, 2026.<br>Also see:<br>For questions about the research, message us on Signal.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Ladybird is now available for Windows
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    916 points ·
+    454 comments ·
+    frabjoused
+  </div>
+
+  <div class="meta">
+    ladybird.org
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #6
+  </div>
+
+  <div class="links">
+    <a href="https://ladybird.org/posts/windows-alpha/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51120999">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hello friends! The Ladybird alpha is now available for Windows. You can download it today, starting with version 2026.53.0.<br>We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are. :^)<br>This is a native Windows build, with the same engine as on macOS and Linux. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It integrates with various Windows services like spell checking and media controls, etc. When there’s a new version, Ladybird can download and install it for you. For now, it’s for x64 PCs only.<br>Our Windows version is the youngest of the three, so expect some bugs that macOS and Linux don’t have. Please tell us when you find one! You can report a broken site from inside the browser, and after a crash, you can read the crash report and decide whether to send it. Reports from the first month of the alpha have helped us fix a lot of problems, and there are far more kinds of Windows PCs out there than we could ever test ourselves.<br>As before, we make no promises about security in the alpha. If you break into Ladybird on Windows, please tell us how so we can fix it.<br>Thank you to our sponsors and donors, who make it possible for us to work on this full-time, and to everyone who has been testing the alpha and sending us reports.<br>I’m really happy that many more of you can now try Ladybird. We have a lot of work ahead of us on Windows, and we’re looking forward to your feedback!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    56 points ·
+    27 comments ·
+    jjeremycai
+  </div>
+
+  <div class="meta">
+    strict.ai
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #44
+  </div>
+
+  <div class="links">
+    <a href="https://strict.ai/blog/peer-to-peer-mac-screen-sharing">Original article</a> · <a href="https://news.ycombinator.com/item?id=51122864">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Peer-to-Peer Apple Silicon Screen Sharing Over Tailscale (No Relays, No VNC)<br>Managing headless Mac minis over SSH works until Xcode needs a notarization dialog, a Keychain prompt, or an iOS Simulator check. Here is how we built a dual-lane Apple Silicon ScreenCaptureKit + VideoToolbox pipeline directly over Tailscale—plus measured codec benchmarks and honest headless macOS trade-offs.<br>Minimum hardware: 2 Apple Silicon Macs (M1–M4) running macOS 26+ on the same Tailscale network (e.g., a MacBook + one headless Mac mini). Works completely standalone—zero CI runners, zero fleet server, and zero Strict account required. Also includes a WebCodecs browser viewer via Local Standalone (Linux/Windows browsers; relayed web sessions require on-host approval) and a native iOS viewer app currently in App Store review. Strict is built independently and runs over your existing Tailscale network (not a Tailscale product).<br>What about Apple High Performance Screen Sharing (and Finder over Tailscale)?<br>If you already have two Apple Silicon Macs on Tailscale, macOS includes built-in Screen Sharing with a High Performance mode (introduced in macOS Sonoma). We should be upfront about where Apple&#x27;s built-in client genuinely wins—and where it still falls short:<br>- Where Apple Screen Sharing wins: Zero extra install, works on Intel Macs and older macOS versions, supports virtual displays and Finder drag-and-drop file copy, and crucially reaches the pre-login / FileVault screen after a reboot. Strict even includes a built-in Open in Apple Screen Sharing… button for those recovery moments.<br>- Where Strict earns its keep: Apple&#x27;s High Performance mode requires high-bandwidth, low-latency links and quietly drops back to sluggish RFB/VNC framebuffer updates over congested WAN, cellular, or hotel Wi-Fi links. Strict always runs hardware VideoToolbox HEVC/H.264 with explicit quality presets (1.8 / 7 / 18 Mbps) and an adaptive in-flight window, eliminates per-session macOS password prompts via cryptographic same-owner Tailscale identity, streams 96 kbps AAC-ELD system audio + optional mic forwarding, and adds per-Mac Keep-Awake plus optional WebCodecs browser viewing and Computer Use MCP.<br>Honest rule of thumb: if Finder + Apple High Performance Screen Sharing over Tailscale already handles your 1–2 home Macs cleanly, keep using it. Strict is built for engineers who hit WAN fallback lag, want one-click same-owner access across headless Macs, or want Screen Sharing unified with Keep-Awake, security monitoring, CI runners, and AI Computer Use.<br>1. The Apple Silicon media &amp; dual-lane TCP pipeline<br>Tailscale only provides the encrypted WireGuard IP path and cryptographic peer identity—the interesting engineering is the native macOS media and input pipeline running directly on top of it:<br>- Hardware Low-Latency Rate Control (LLRC): ScreenEncoder requests kVTVideoEncoderSpecification_EnableLowLatencyRateControl = true with RealTime = true, AllowFrameReordering = false, and PrioritizeEncodingSpeedOverQuality = true—giving 0-frame lookahead and tight per-frame bit budgets without keyframe bursts (falling back cleanly to MaxFrameDelayCount = 1 + DataRateLimits if LLRC is unavailable).<br>- Pre-encode coalescing + adaptive RTT window: Dropping already-encoded P-frames corrupts the decoder reference chain. Instead, ScreenSendWindow tracks the quickest recent frame ACK RTT and caps in-flight frames between 3 and 12, coalescing new frames before encoding so Wi-Fi stalls never build multi-second decode lag.<br>- Dual-lane TCP on port 52948: After granting a session, the viewer attaches a second TCP connection authenticated with a 32-byte random mediaToken. Heavy video and audio ride the media lane while pointer, keyboard, clipboard, cursor shapes, and frame ACKs stay isolated on the control lane with TCP_NODELAY.<br>- Off-main-thread IOSurface presentation + zero-lag cursor: ScreenPresenter assigns decoded GPU IOSurface buffers directly to CALayer.contents and calls CATransaction.flush() from the decode queue so main-thread UI work never delays frames. During control sessions, Strict hides the remote cursor in the video stream and syncs native host NSCursor shapes (arrow, I-beam, hand, resize) so your pointer tracks locally with zero round-trip delay.<br>- Built-in AAC-ELD audio (~96 kbps): System audio is encoded via Apple AudioToolbox AAC-ELD (48 kHz stereo, 480-frame / 10 ms packets), shrinking audio bandwidth ~16× versus raw 1.54 Mbps PCM with zero external audio drivers.<br>2. Measured Apple Silicon pipeline benchmarks &amp; quality presets<br>Strict ships with three selectable quality presets in ScreenProtocol.swift. Because ScreenCaptureKit only emits frames when pixels change, an idle desktop drops to 0 fps and near-zero bandwidth. Under active motion, here are real measured hardware encode + zero-copy IOSurface decode timings on Apple Silicon (M5 Max, macOS, 60-frame steady-state runs after 10 warmup frames using Strict&#x27;s exact VTCompressionSession LLRC and VTDecompressionSession configuration):<br>| Preset | Target Cap | Codec | Encode p50 / p95 | Decode p50 / p95 | Combined p50 | Avg P-frame |<br>|---|---|---|---|---|---|---|<br>| Low bandwidth | 1280×720 · 24 fps · 1.8 Mbps | HEVC (LLRC) | 2.3 / 2.6 ms | 0.5 / 0.8 ms | 2.8 ms | 0.4 KB |<br>| Low bandwidth | 1280×720 · 24 fps · 1.8 Mbps | H.264 (LLRC) | 2.2 / 2.4 ms | 0.6 / 1.5 ms | 2.7 ms | 1.3 KB |<br>| Balanced (default) | 1920×1080 · 60 fps · 7 Mbps | HEVC (LLRC) | 5.0 / 5.2 ms | 0.8 / 1.6 ms | 5.8 ms | 0.7 KB |<br>| Balanced | 1920×1080 · 60 fps · 7 Mbps | H.264 (LLRC) | 4.8 / 5.2 ms | 1.0 / 2.1 ms | 5.9 ms | 2.5 KB |<br>| High resolution | 3840×2160 · 60 fps · 18 Mbps | HEVC (LLRC) | 14.9 / 15.2 ms | 1.9 / 2.1 ms | 16.8 ms | 1.8 KB |<br>| High resolution | 3840×2160 · 60 fps · 18 Mbps | H.264 (LLRC) | 13.9 / 14.1 ms | 2.1 / 3.2 ms | 16.0 ms | 5.8 KB |<br>Methodology note: numbers above measure VideoToolbox hardware encode + zero-copy IOSurface decode on synthetic desktop UI frames. Real end-to-end glass-to-glass latency equals display capture + codec pipeline (~3–17 ms above) + your Tailscale WireGuard RTT (typically 1–3 ms on LAN, 10–40 ms on regional WAN) + display refresh. HEVC delivers virtually identical latency to H.264 while cutting inter-frame desktop deltas by ~3.2–3.5×.<br>3. Honest headless Mac caveats: monthly TCC prompts, FileVault &amp; transport<br>Running third-party screen sharing on unattended Macs comes with real macOS platform constraints that are worth knowing before you deploy:<br>- Monthly ScreenCaptureKit consent prompt: Starting in macOS 15, Apple periodically re-prompts (roughly monthly) to confirm Screen Recording access for third-party ScreenCaptureKit apps unless managed via MDM. On unattended headless Macs, keep built-in Apple Screen Sharing (or SSH) enabled so you can click re-approve if a prompt appears—or launch it straight from Strict&#x27;s Open in Apple Screen Sharing… menu.<br>- FileVault reboots &amp; locked screens: Strict checks CGSessionCopyCurrentDictionary() (ScreenPrivacy.consoleActive) and intentionally refuses connections while a Mac is locked or at the pre-login window. Keep-Awake prevents idle sleep once logged in, not FileVault disk unlock after a power cycle. For remote restarts on FileVault-enabled Macs, use sudo fdesetup authrestart over SSH, or leave Apple Screen Sharing enabled for pre-login recovery.<br>- Tailscale-only transport (today): ScreenRoute binds strictly to the OS utun interface owned by Tailscale and verifies peer logins via tailscale status --json and tailscale whois --json—with zero wildcard listeners, zero LAN fallback, and no Cloudflare Mesh/WARP or raw WireGuard mode today. Same-owner Macs auto-approve cleanly; other tailnet users (and relayed WebCodecs browser sessions via Local Standalone) trigger an explicit confirmation prompt on the host.<br>Explore full specs and supported clients on the Screen Sharing page, review our Security Architecture, or compare alternatives in Strict vs Apple Screen Sharing, Strict vs Sunshine + Moonlight, and all Mac screen sharing comparisons.<br>Share screens between your Macs over Tailscale<br>Signed Apple Silicon app or single-line CLI · Zero accounts required</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Ask HN: How has your attention span changed in 2026?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    38 points ·
+    39 comments ·
+    sundar_p
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #54
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51119725">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hi HN,<br>As the year winds down, time for a little introspection.<br>I&#x27;ve personally found that my ability to sit down and focus on a task is vastly diminished. Maybe due to heavy reliance on the async agentic coding loop; maybe it&#x27;s the easy distractions on my phone or workstation; maybe it&#x27;s the lack of dopamine hits when coding. Getting things done is ironically harder with all of this &quot;help&quot; from AI.<br>What about you?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    In Defense of C++
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    ibobev
+  </div>
+
+  <div class="meta">
+    dayvster.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://dayvster.com/blog/in-defense-of-cpp/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51127436">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The Reputation of C++<br>C++ has often and frequently been criticized for its complexity, steep learning curve, and most of all for its ability to allow the developers using it to not only shoot themselves in the foot, but to blow off their whole leg in the process. But do these criticisms hold up under scrutiny?<br>Well, in this blog post, I aim to tackle some of the most common criticisms of C++ and provide a balanced perspective on its strengths and weaknesses.<br>C++ is “Complex”<br>C++ is indeed a complex language, with a vast array of features and capabilities. For any one thing you wish to achieve in C++, there are about a dozen different ways to do it, each with its own trade-offs and implications. So, as a developer, how are you to know which approach is the best one for your specific use case? Surely you have to have a deep understanding of the language to make these decisions, right?<br>Not really… I mean, don’t get me wrong, it helps, but it’s not a hard requirement. Premature optimization is the root of all evil, and in C++, you can write perfectly fine code without ever needing to worry about the more complex features of the language. You can write simple, readable, and maintainable code in C++ without ever needing to use templates, operator overloading, or any of the other more advanced features of the language.<br>There’s this idea that for everything you want to do in any programming language, you need to use the most efficient and correct approach possible. Python has this with their pythonic way of doing things, Java has this, C# has this, and Go has this. Heck, even something as simple as painting HTML onto a browser needs to be reinvented every couple of years and argued about ad nauseam. Here’s the thing, though, in most cases, there is no one right way to do something. The hallowed “best approach” is often just a matter of personal or team preference. The idea that if you just write your code in the “best” and correct way, you’ll never need to worry about maintaining it is just plain wrong.<br>Don’t worry so much about using the “best” approach; worry more about writing code that is easy to read and understand. If you do that, you’ll be fine.<br>C++ is “Outdated”<br>C++ is very old, in fact, it came out in 1985, to put it into perspective, that’s 4 years before the first version of Windows was released, and 6 years before the first version of Linux came out, or to drive the point even further home, back when the last 8-bit computer was released. So yes, C++ is quite old by any standard. But does that make it outdated?<br>Hell no it’s not like C++ has just been sitting around unchanged from its 1985 release. C++ has been actively developed and improved upon for over 40 years now, with new features and capabilities being added all the time. The most recent version of the C++ standard, C++20, was released in 2020 and introduced a number of new features and improvements to the language. C++23 has introduced significant enhancements, particularly in the standard library and constexpr capabilities. Notably, concepts, ranges, and coroutines have been expanded, bringing modern programming paradigms to C++ and making the language more powerful and expressive th an ever before.<br>But Dave, what we mean by outdated is that other languages have surpassed C++ and provide a better developer experience.<br>Matter of personal taste, I guess, C++ is still one of the most widely used programming languages with a huge ecosystem of libraries and tools. It’s used in a wide range of applications, from game development to high-performance computing to embedded systems. Many of the most popular and widely used software applications in the world are written in C++.<br>I don’t think C++ is outdated by any stretch of the imagination; you have to bend the definition of outdated quite a bit to make that claim.<br>C++ is “Unsafe”<br>Ah, finally, we get to the big one, and yes, I will draw comparisons to Rust as it’s the “memory safe” language that a lot of people claim will or should replace C++.<br>In fact, let’s get the main point out of the way right now.<br>Rewrites of C++ codebases to Rust always yield more memory-safe results than before.<br>Countless companies have cited how they improved their security or the amount of reported bugs or memory leaks by simply rewriting their C++ codebases in Rust.<br>Now is that because of Rust? I’d argue in some small part, yes. However, I think the biggest factor is that any rewrite of an existing codebase is going to yield better results than the original codebase.<br>When you rewrite a codebase, you have the opportunity to rethink and redesign the architecture, fix bugs, and improve the overall quality of the code. You get to leverage all the lessons learned from the previous implementation, all the issues that were found and fixed, and you already know about. All the headaches that would be too much of a pain to fix in the existing codebase, you can just fix them in the new one.<br>Imagine if you will that you’ve built a shed, it was a bit wobbly, and you didn’t really understand proper wood joinery when you first built it, so it has a few other issues, like structural integrity and a leaky roof. After a few years, you build a new one, and this time you know all the mistakes you made the first time around, so you build it better, stronger, and more weatherproof. In the process, you decide to replace the materials you’ve previously used, say for example, instead of using maple, you opt for oak. Is it correct to say that the new shed is better only because you used oak instead of maple? Or is that a really small part of the overall improvement?<br>That’s how I feel when I see these companies claim that rewriting their C++ codebases in Rust has made them more memory safe. It’s not because of Rust, it’s because they took the time to rethink and redesign their codebase and implemented all the lessons learned from the previous implementation.<br>But that does not deny the fact that C++ is unsafe.<br>Yes, C++ can be unsafe if you don’t know what you’re doing. But here’s the thing: all programming languages are unsafe if you don’t know what you’re doing. You can write unsafe code in Rust, you can write unsafe code in Python, you can write unsafe code in JavaScript.<br>Memory safety is just one aspect of safety in programming languages; you can still write unsafe code in memory-safe programming languages. Just using Rust will not magically make your application safe; it will just make it a lot harder to have memory leaks or safety issues.<br>The term “unsafe” is a bit too vague in this context, and I think it’s being used as a catch-all term, which to me reeks of marketing speak.<br>Can C++ be made safer?<br>Yes, C++ can be made safer; in fact, it can even be made memory safe. There are a number of libraries and tools available that can help make C++ code safer, such as smart pointers, static analysis tools, and memory sanitizers. Heck, if you wish, you can even add a garbage collector to C++ if you really want to(please don’t).<br>But the easiest and most straightforward way to make C++ safer is to simply learn about smart pointers and use them wherever necessary. Smart pointers are a way to manage memory in C++ without having to manually allocate and deallocate memory. They automatically handle the memory management for you, making it much harder to have memory leaks or dangling pointers. This is the main criticism of C++ in the first place.<br>C++ is Hard to Read<br>Then don’t write it that way. C++ is a multi-paradigm programming language; you can write procedural code, object-oriented code, functional code, or a mix of all three. You can write simple and readable code in C++ if you want to. You can also write complex and unreadable code in C++ if you want to. It’s all about personal or team preference.<br>Here’s a rule of thumb I like to follow for C++: make it look as much like C as you possibly can, and avoid using too many advanced features of the language unless you really need to. Use smart pointers, avoid raw pointers, and use the standard library wherever possible.<br>You can do a heck of a lot of programming by just using C++ as you would C and introducing complexity only when you really need to.<br>But doesn’t that defeat the whole purpose of C++? Why not just use C then?<br>C++ is a superset of C you can write C code in C++, and it will work just fine. C++ adds a lot of features and capabilities to C. If you were to start with C, then you are locked with C, and that’s fine for a lot of cases, don’t get me wrong, but C++ gives you the option to use more advanced features of the language when you need them. You can start with C and then gradually introduce C++ features as you need them. You don’t have to use all the features of C++ if you don’t want to.<br>Again, going back to my shed analogy, if you build a shed out of wood, you can always add a metal roof later if you need to. You don’t have to build the whole shed out of metal if you don’t want to.<br>C++ has a confusing ecosystem<br>C++ has a large ecosystem built over the span of 40 years or so, with a lot of different libraries and tools available. This can make it difficult to know which libraries and tools to use for a specific task. But this is not unique to C++; every programming language has this problem.<br>Again, the simple rule of thumb is to use the standard library wherever possible; it’s well-maintained and has a lot of useful features. For other tasks like networking or GUI development, there are a number of well-known libraries that are widely used and well-maintained. Do some research and find out which libraries are best suited for your specific use case.<br>Avoid boost like the plague. Boost is a large collection of libraries that are widely used in the C++ community. However, many of the libraries in boost are outdated and no longer maintained. They also tend to be quite complex and difficult to use. If you can avoid using boost, do so.<br>Unless you are writing a large and complex application that requires the specific features provided by Boost, you are better off using other libraries that are more modern and easier to use. Do not add the performance overhead and binary size bloat of Boost to your application unless you really need to.<br>C++ is not a good choice for beginners<br>Programming is not a good choice for beginners, woodworking is not a good choice for beginners, and car mechanics is not a good choice for beginners. Programming is hard; it takes time and effort to learn, as all things do. There is no general language that is really good for beginners; everything has its trade-offs.<br>Fact is, if you wanna get into something like systems programming or game development then starting with Python or JavaScript won’t really help you much. You will eventually need to learn C or C++.<br>If your goal is to become a web developer or data scientist, then start with Python or JavaScript.<br>If you just want a job in the programming industry, I don’t know, learn Java or C#, both great languages that get a lot of undeserved hate, but offer a lot of job opportunities.<br>Look, here’s the thing: if you’re just starting out in programming, yeah, it’s gonna be hard no matter what language you choose. I’d actually argue that starting with C or C++ is far better than starting with something that obscures a lot of the underlying concepts of programming, I’d argue further that by starting with Python or Javascript you are doing yourself a disservice in the long run and trading off the pain of learning something when your understanding of a topic is still fresh and malleable for the pain of learning something later when you have a lot more invested in your current understanding of programming.<br>But hey, that’s just my opinion.<br>C++ vs Rust: Friends or Rivals?<br>Rust has earned a lot of love in recent years, and for good reason. It takes memory safety seriously, and its borrow checker enforces discipline that C++ often leaves to the programmer. That said, Rust is still building its ecosystem, and the learning curve can feel just as steep just in different ways. C++ may not prevent you from shooting yourself in the foot, but it gives you decades of battle-tested tooling, compilers, and libraries that power everything from Chrome to Unreal Engine. In practice, many teams use Rust and C++ together rather than treating them as enemies. Rust shines in new projects where safety is the priority, while C++ continues to dominate legacy systems and performance-critical domains.<br>Is C++ Still Used in 2025?<br>The short answer: absolutely. Despite the constant chatter that it’s outdated, C++ remains one of the most widely used languages in the world. Major browsers like Chrome and Firefox are still written in it. Game engines like Unreal run on it. Automotive systems, financial trading platforms, and even AI frameworks lean heavily on C++ for performance and control. New standards (C++20, C++23) keep modernizing the language, ensuring it stays competitive with younger alternatives. If you peel back the layers of most large-scale systems we rely on daily, you’ll almost always find C++ humming away under the hood.<br>Conclusion<br>C++ is a powerful and versatile programming language that has stood the test of time. While it does have its complexities and challenges, it remains a relevant and widely used language in today’s tech landscape. With the right approach and mindset, C++ can be a joy to work with and can yield high-performance and efficient applications. So next time you hear someone criticize C++, take a moment to consider the strengths and capabilities of this venerable language before dismissing it outright.<br>Hope you enjoyed this blog post. If you did, please consider sharing it with your friends and colleagues. If you have any questions or comments, please feel free to reach out to me on Twitter.<br>Originally written in 2025.</div>
+</div>
+
+</div>
+
+</body>
+</html>
