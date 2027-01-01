@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2027-01-01 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2027-01-01 AM · Generated 2027-01-01 09:58 CST</div><div class="issue-sub">Stories 10 · Full 4</div><div class="issue-sub">Sources: github.com, news.ycombinator.com, off-by-some.github.io, river.ai, rose-hulman.edu, twitter.com, youtube.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Tattle HN: Opus 5.5 is aggressivly checking licenses
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    262 points ·
+    168 comments ·
+    matt3210
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #1 · Top #6 · Best #34
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51139671">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<br>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.<br>I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<br>Pretty much untrustable now... Maybe I&#x27;ll switch to codex.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    River-1-Base: 2.66T-parameter open-weight model
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    581 points ·
+    142 comments ·
+    jasondavies
+  </div>
+
+  <div class="meta">
+    river.ai
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Best #13
+  </div>
+
+  <div class="links">
+    <a href="https://river.ai/river-1-base">Original article</a> · <a href="https://news.ycombinator.com/item?id=51136885">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Training a 50×-Sparse Model at 57% MFU<br>Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining:<br>Learning more per token<br>Dense and moderately sparse models usually need 30+ trillion tokens to reach frontier coding and reasoning quality. Scaling total parameter capacity up while keeping active compute fixed lets the model learn much faster per token.<br>MFU × goodput at high sparsity<br>Public open-weight MoEs sit between 10× and 35× sparsity. Pushing sparsity higher shrinks per-expert matrix multiplies and increases all-to-all dispatch traffic, which normally drags GPU utilization down to 20%–35% MFU.<br>With River-1-Base, we set out to maximize both efficiencies at once. Every transformer layer routes across 1,536 fine-grained experts with only 16 active per token, paired with Engram conditional memory, reaching 2.66T total parameters at 52.8B active per token (50.4× sparsity), the highest sparsity of any public autoregressive foundation model.<br>Even at 50× sparsity, our Rust and CUDA pretraining stack sustained 57% MFU and 97.7% rolling 24-hour goodput across 2,304 NVIDIA GB300 GPUs, more than double the MFU of prior open MoE runs on Blackwell racks. Trained on 15.42 trillion tokens (half the compute of 33T-token DeepSeek-V4-Pro-Base and an estimated 7×–13× less than Kimi K3.1 Pro), River-1-Base reaches the lowest held-out code and scientific loss of any open model we tested.<br>Extreme cost efficiency. Combining 50× sample efficiency with 57% MFU and high goodput makes frontier pretraining dramatically more affordable: the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed). Cost efficiency is paramount for us because we want River AI to be a profitable company that can power the broad diffusion of user-owned AI models.<br>A 4-person team at River built the entire project in roughly 60 days: running dozens of architecture ablations, writing our Rust and CUDA training engine and collective library from scratch, calibrating zero-shot μP scaling rules, curating the training curriculum, and executing the full GB300 run.<br>Sparsity Across Public Autoregressive Open-Weight MoE Models<br>Primary-source specifications from released config.json files and technical reports.<br>| Model | Total / Active | Total : Active | Routed Experts / Layer | Dense Layers | Published MFU |<br>|---|---|---|---|---|---|<br>| River-1-Base | 2.66T / 52.8B | 50.4× | 1,536 (top-16 · 96:1) | 0 / 62 | 57.3% (GB300) |<br>| DeepSeek-V4.1 Flash | 749B / 16B | 46.8× (34.5× neural) | 384 (top-6 · 64:1) | 0 / 40 | — |<br>| Inkling-2-Small | 594B / 17B | 34.9× | 384 (top-8 · 48:1) | 0 / 48 | — |<br>| DeepSeek-V4 Pro | 1.60T / 49B | 32.7× | 384 (top-6 · 64:1) | 0 / 61 | — |<br>| Kimi K3.1 Pro | 2.78T / 104B | 26.9× | 896 (top-16 · 56:1) | 1 / 93 | — |<br>| Qwen3.8-Max (2.4T-A95B) | 2.40T / 95B | 25.3× | 512 (top-10 · 51:1) | 0 / 92 | — |<br>| Marin Mochi 535B-A23B | 535B / 22.8B | 23.5× | 384 (top-8 · 48:1) | 0 / 48 | 21%–24% (GB200) |<br>| Muse Spark Open | 816B / 42B | 19.4× | 256 (top-8 · 32:1) | 0 / 62 | — |<br>| Qwen4-35B-A3B | 55.5B / 3B | 18.5× (11.7× neural) | 256 (top-8 · 32:1) | 0 / 40 | — |<br>| DeepSeek-V3 | 671B / 37B | 18.1× | 256 (top-8 · 32:1) | 3 / 61 | ~35% est. (H800) |<br>| Nemotron 3 Ultra | 550B / 55B | 10.0× | 512 (top-22 · 23:1) | 0 / 48 MoE | — |<br>We are releasing the complete open weights of River-1-Base on Hugging Face under a permissive license requiring only that downstream models keep “River” in their name. Teams ready to specialize open weights on their own data, tools, and domain rewards can collaborate with us on post-training using the River API.<br>Model Architecture: 2.66T Capacity at 52.8B Active Compute<br>River-1-Base separates model capacity from per-token compute and KV-cache size. All 62 layers use the same sparse Latent MoE block over a 4-stream residual highway, pairing a 3:1 mix of local and global attention with 235B parameters of Engram conditional memory.<br>River-1-Base Architectural Specification<br>Verified tensor dimensions and parameter accounting across the 4.96 TiB (254-shard) checkpoint export.<br>| Component | Configuration | Total Params | Active / Token |<br>|---|---|---|---|<br>| Complete Checkpoint | 62 Latent MoE layers · H = 8,192 · native 1,048,576 context | 2,661.50B | 52.80B52.80B is the standard non-embedding matmul scaling count (6 × 52.80B = 316.8 GFLOP/token). Including gated norms, gates, and short convolutions yields 53.10B non-embedding active parameters, or 54.15B including the untied 128,256-vocab LM head. |<br>| Routed Latent MoE | All 62 layers · 8,192 → 4,096 bottleneck · 1,536 SwiGLU experts (dff = 2,048), top-16 | 2,401.53B | 29.91B |<br>| Shared Experts | 2 full-width SwiGLU experts per layer (dff = 4,096 across all 62 layers) | 12.48B | 12.48B |<br>| Local Attention (46×) | Sliding-window GQA (W = 2,048) · 64 Q / 16 KV heads (dh = 128) · half-RoPE + XSA | 7.72B | 7.72B |<br>| Global Attention (16×) | Projected MLA (dc = 512, 32 logical KV heads) · NoPE + Clipped 10th-root SSMax + XSA | 2.28B | 2.28B |<br>| Engram Memory (L1, L30) | 2-, 3-, and 4-gram prime-hash tables (2 × 733.3M rows × 160 dims) + wkv projections · smooth gate | 234.98B | 0.31B |<br>| Residual, Norms &amp; Vocab | 4-stream DS-mHC (20-step Sinkhorn) · rank-128 Gated RMSNorm · k = 4 short convs · V = 128,256 | 2.50B | 0.40B + head |<br>All-Layer Latent MoE with Loss-Free Routing<br>All 62 layers use the same sparse Latent MoE block with zero dense layers, keeping the architecture uniform from input to output. The router reads the full 8,192-dim state to pick the top 16 of 1,536 SwiGLU experts, while a separate projection compresses the token into a 4,096-dim latent space for expert execution before projecting back and adding two shared experts. Running experts in half-width latent space cuts NVLink dispatch traffic in half.<br>Auxiliary load-balancing losses degrade language-modeling quality when expert counts pass a thousand. River-1-Base trains with zero auxiliary loss, updating expert selection biases after each step from a global FP32 load histogram while keeping Layer 0’s router in full FP32 to prevent BF16 tie-breaking skew.<br>3:1 Hybrid Attention and Native 1M Context<br>River-1-Base alternates three local sliding-window GQA layers (W = 2,048) with one global full-context layer every fourth block plus the final layer (16 global layers total). Local layers bound long-context compute and KV memory, while global layers carry full trajectory state.<br>Every global layer uses Projected Multi-Head Latent Attention (MLA)[1] over a shared 512-dim latent vector. In FP8 serving, each global layer caches just 576 bytes per token (512 B latent + 64 B FP16 norm scales), a 14.2× reduction vs. 32-KV-head FP8 or 16-KV-head BF16 GQA. To reach 1M tokens without YaRN frequency warping, global layers drop rotary embeddings (NoPE) and scale query logits smoothly with length via Clipped Scalable Softmax (SSMax):<br>s(p) = max(1, ((1 + (p + 1) / 2048) / 3)0.1), staying at 1.0 through 4,096 tokens and scaling smoothly across 262K and 1M contexts.<br>Every attention layer also applies Exclusive Self-Attention (XSA) to project out each head’s own value vector so heads focus on cross-token retrieval rather than copying the current token, paired with gated norms and short causal convolutions.<br>Multi-Stream Residuals and Engram Memory<br>Single-stream residuals force deep MoE layers to overwrite shared features, while unconstrained multi-stream connections can diverge at scale. River-1-Base maintains 4 parallel residual streams stabilized by Doubly-Stochastic Hyper-Connections (DS-mHC)[2], using 20 Sinkhorn-Knopp steps in FP32 to keep stream-mixing weights norm-preserving across depth.<br>To improve lexical and API recall without adding active FLOPs, Layers 1 and 30 prepend Engram conditional memory[3]: two lookup tables totaling 235B parameters, indexed by hashed canonical 2-, 3-, and 4-grams and gated against the layer’s hidden state. Engram tables sit in Grace host memory and stream over NVLink-C2C with negligible compute overhead.<br>Zero-Shot Hyperparameter Transfer and Scaling<br>At 2.66 trillion parameters, there is no budget for full-scale hyperparameter sweeps. Every learning rate, norm radius, and schedule rule was tuned on small proxies and transferred zero-shot to full scale.<br>Zero-shot width transfer<br>Pairing constant-radius Frobenius sphere optimizers (MuonH and AdamH)[4] with μP[5] keeps hidden-layer step sizes width-invariant while bounding readout and router logits without softcaps. Across proxy sweeps from width 512 to 3,072, the optimal learning rate stayed nearly flat (drift exponent −0.0035), transferring directly to width 8,192.<br>Per-head orthogonalization<br>Attention projections orthogonalize updates independently per head using 6-step Polar Express polynomials[6] instead of standard 5-step quintic iterations. Enabling it live during the run cut SwiGLU neuron dormancy rates by 40× to 70× and improved validation loss across nearly every domain.<br>269.6B parameters across four waves<br>Under sphere-constrained updates, quiet SwiGLU units gradually shrink toward zero norm, reaching 18.0% of FFN capacity early in the run. Across four checkpoint interventions, we split high-utilization neurons into dormant slots via exact function-preserving splits, reviving 269.6B parameters across the four waves and cutting final dormancy to 8.8% with zero loss jump.<br>16K → 262K → 1M native context<br>River-1-Base trained on 14.05T tokens at 16K context (masking repeated boilerplate in git history while keeping it in context), extended to 262K across 1.19T long code, STEM, and book tokens, and finished with a 178B-token linear cooldown at native 1M context.<br>57% MFU and 97.7% Goodput on 2,304 GB300s<br>Training a 2.66T model with 1,536 experts per layer efficiently requires solving kernel launch overhead, collective contention, memory pressure, and frequent restarts. We co-designed our distributed training engine (Cork) and collective library (RuCCL) in Rust and CUDA specifically for NVIDIA GB300 NVL72 racks.<br>Pretraining Systems Efficiency on 2,304 NVIDIA GB300s<br>Sustained BF16-equivalent MFU (2.5 PFLOP/s dense peak per GB300) compared against published large-scale training runs and internal MoE baselines.<br>River-1-Base sustained 57.3% BF16-equivalent MFU (~4,000 tokens/GPU/s) across 2,304 GB300 GPUs at 16K context and peaked at 57.7% document-masked MFU at 262K context. Steady-state training maintained 97.7% median rolling 24-hour goodput (99.7% peak, and 89.7% across all active stages including live kernel upgrades and neuron revivals).<br>Five Engineering Pillars Behind the Stack<br>Ahead-of-time Rust compiler and CUDA graph replay (Cork)<br>Cork compiles the 62-layer forward, backward, optimizer, and collective schedule into a static per-GPU CUDA graph backed by a single pre-allocated memory arena, with zero Python in the training loop.<br>Budgeted RuCCL collectives<br>Standard NCCL collectives claim dozens of SMs and contend with concurrent matrix multiplies. RuCCL caps communication to 1–16 thread blocks, runs device-side All-to-All inside CUDA graphs with zero host sync, and pipelines reductions across NVLink and 4 RDMA rails per node, achieving 1.30× faster cross-rack AllReduce and 1.92× lower latency than NCCL 2.29.<br>Persistent MoE megakernel and dynamic expert replication<br>A single persistent Blackwell MoE megakernel overlaps Tensor Core accumulation, peer returns, and fused SwiGLU quantization. Every step, dynamic replication lends hot experts’ trailing tokens to lighter GPUs in the same NVLink domain, cutting expert load skew from 1.38× to 1.08×.<br>NVFP4 / MXFP8 precision and Grace C2C offload<br>Layers 0–50 execute dense and routed gate/up projections in per-row NVFP4 with stochastic rounding, transitioning to MXFP8 in layers 51–61 and down/gradient projections over FP32 master weights. Fused Activation Gradient Clipping runs in 51 ms/step (down from 1.55 s unfused), and Grace-Blackwell C2C host offload ran the 1M-context stage on 1,728 GPUs with zero recomputation.<br>Buddy-rack memory snapshots and bit-flip isolation<br>A post-reduction gradient check caught two hardware BF16 bit-flips across 544,577 steps and verified clean numerics via automatic step replay. Every few steps, ranks also mirror an in-memory snapshot to a buddy rack: reloading 22.3 TB takes ~500 ms (vs. over 3 minutes from object storage), while async storage checkpoints cost under 300 ms per step.<br>Zero-Contamination Pretraining Evaluations<br>Fair base-model evaluation requires ruling out pretraining leakage, including renamed files, vendored code, and older commits merged after a cutoff date. Our Private Eval Set (Dec 2026) comprises 2,000 newly authored open-source code files and arXiv papers published after every evaluated model’s cutoff, filtered against pre-December git history and n-gram overlap and scored in UTF-8 bits per byte (BPB).<br>Zero-Contamination Generalization (Private Eval Set, Dec 2026)<br>UTF-8 bits per byte on post-cutoff open-source repositories and arXiv papers. Lower is better.<br>At 4K, River-1-Base had the lowest loss in all 12 programming languages in both comparisons. On arXiv, it led in all four disciplines against the released checkpoints and in three after recovery. Recovered Kimi narrowly led in mathematics (0.3758 vs. 0.3762 BPB). We also scored the same 43 multi-file code bundles, 28 large source files, and 60 long arXiv papers at 4K, 16K, and 64K maximum window sizes (with stride set to half the window). River-1-Base had the lowest aggregate BPB in each of the nine comparisons. Most of the gain came from 4K to 16K, as the longest input in the comparison was 41,095 River-1 tokens.<br>Multi-Model Pretraining NLL Suite (UTF-8 Bits per Byte ↓)<br>We report NLL / (ln 2 · utf8_bytes) in bits per byte. Lower is better. Negative Δ means River-1-Base leads.<br>| Benchmark / Split | River-1-Base | Kimi K3.1* | Inkling-2* | DSv4 Base | Δ vs. Kimi* | Δ vs. DSv4 |<br>|---|---|---|---|---|---|---|<br>| Private Eval Set (Dec 2026 · Post-Cutoff Open-Source Code &amp; arXiv) |  |  |  |  |  |  |<br>| OSS NewFiles (≥ Dec 23, 4K, n=444) | 0.1856 | 0.2071 | 0.2208 | 0.2413 | −0.0215 | −0.0557 |<br>| OSS NewFiles (12 Langs, ≥ Dec 5, 4K, n=814) | 0.1850 | 0.2077 | 0.2227 | 0.2463 | −0.0227 | −0.0613 |<br>| OSS Multi-File Repos (n=43) 4K · 16K · 64K | 4K0.1601 16K0.1433 64K0.1407 | 0.1773 0.1566 0.1538 | 0.1943 0.1684 0.1635 | 0.2117 0.1833 0.1791 | −0.0171 −0.0133 −0.0130 | −0.0515 −0.0400 −0.0384 |<br>| OSS Large Files ≥48 KiB (n=28) 4K · 16K · 64K | 4K0.1664 16K0.1400 64K0.1380 | 0.1946 0.1623 0.1598 | 0.2099 0.1707 0.1648 | 0.2369 0.1949 0.1908 | −0.0282 −0.0223 −0.0218 | −0.0705 −0.0549 −0.0528 |<br>| arXiv LaTeX 2612.*v1 (≥ Dec 23, 4K, n=500) | 0.3924 | 0.4037 | 0.4319 | 0.4439 | −0.0114 | −0.0515 |<br>| arXiv Papers ≥48 KiB (n=60) 4K · 16K · 64K | 4K0.3848 16K0.3528 64K0.3513 | 0.3934 0.3579 0.3563 | 0.4213 0.3817 0.3774 | 0.4294 0.3896 0.3878 | −0.0086 −0.0051 −0.0050 | −0.0446 −0.0368 −0.0365 |<br>| UncheatableEval-2026-10 · Code (2,000 GitHub files) |  |  |  |  |  |  |<br>| Track A · Content (4K/2K) | 0.2028 | 0.2271 | 0.2336 | 0.2849 | −0.0242 | −0.0820 |<br>| Track B · Full files (16K/8K) | 0.1684 | 0.1859 | 0.2006 | 0.2288 | −0.0174 | −0.0603 |<br>| July-Uncheatable &amp; Length-Stratified Paloma100 |  |  |  |  |  |  |<br>| July-Uncheatable Python (4K, n=500) | 0.2029 | 0.2197 | 0.2120 | 0.2862 | −0.0168 | −0.0833 |<br>| July-Uncheatable C++ (4K, n=500) | 0.1751 | 0.1757 | 0.1935 | 0.2086 | −0.0006 | −0.0335 |<br>| July-Uncheatable arXiv CS (4K, n=500) | 0.3779 | 0.4379 | 0.4331 | 0.4775 | −0.0600 | −0.0996 |<br>| Paloma100 Micro (100 languages, 8,123 docs) | 0.2256 | 0.2070 | 0.2963 | 0.2237 | +0.0186 | +0.0019 |<br>| Paloma100len &gt;64 KB (n=42) | 0.2618 | 0.2631 | 0.3215 | 0.2705 | −0.0013 | −0.0087 |<br>Scaling from River-0-Base to River-1-Base<br>The frontier line in the opening chart connects two runs from the same architecture lineage. Our earlier River-0-Base run (23.4B active, 6.5T tokens) already matched 33T-token DeepSeek-V4-Pro-Base across all four Private Eval Set splits and on SWE-bench Verified Func using 10.6× less compute. Scaling compute 5.4× to River-1-Base (still half of DeepSeek-V4-Pro-Base’s budget) drove large downstream gains: +16.0 pp on SWE-bench Verified Func, +20.4 pp on Aider Polyglot, +8.6 pp on GPQA Diamond, and +6.6 pp on MATH.<br>Downstream Capabilities: Reasoning, Software Engineering, and Long Context<br>To test how lower pretraining loss translates into downstream problem solving before instruction tuning or RL, we evaluated River-1-Base head-to-head against DeepSeek-V4-Pro-Base (33T tokens) and River-0-Base (6.5T tokens) across coding, math, graduate science, and long-context comprehension (evaluated at 256K on LongBench-v2 to match DeepSeek-V4-Pro-Base).<br>Base-to-Base Capability Benchmarks<br>Greedy decoding (temperature = 0) under identical harnesses. Δ shows percentage-point gain over DSv4 Pro Base (on the first metric where two are listed).<br>| Benchmark | River-1-Base (15.42T) | DSv4 Pro Base (33T) | River-0-Base (6.50T) | Δ vs. DSv4 Pro Base |<br>|---|---|---|---|---|<br>| Software Engineering &amp; Code Execution |  |  |  |  |<br>| SWE-bench Verified Func (execution, n=232) | 59.91% | 44.40% | 43.97% | +15.52 pp |<br>| SWE-bench Verified Func (non-memorized, n=210) | 57.14% | 42.86% | 42.38% | +14.29 pp |<br>| Aider Polyglot (6 languages, n=225) | 50.22% | 48.44% | 29.78% | +1.78 pp |<br>| LiveCodeBench Base (raw / Python prefill, n=454) | 43.17% / 46.04% | 39.43% / — | 37.44% / — | +3.74 pp |<br>| SciCode v3 (subproblems / full, n=288 / 65) | 30.90% / 10.77%30.90% / 10.77% with prefix-cache radix batching enabled; 34.72% / 12.31% in single-stream evaluation without batching jitter (2.0× DSv4 Pro Base full-problem solve rate). | 30.21% / 6.15% | 26.04% / 10.77% | +0.69 / +4.62 pp |<br>| CRUXEval-I (2-shot input prediction, n=800) | 66.25% | 60.88% | 64.38% | +5.38 pp |<br>| HumanEval+ (raw / 1-shot + &lt;BOS&gt;, n=164) | 64.63% / 78.66% | 58.54% / — | 67.07% / — | +6.09 pp |<br>| MBPP+ (raw / 3-shot + &lt;BOS&gt;, n=378) | 65.08% / 77.51% | 59.26% / — | 62.43% / — | +5.82 pp |<br>| BigCodeBench Hard (raw / 2-shot + &lt;BOS&gt;, n=148) | 34.46% / 40.54% | 31.08% / — | 35.14% / — | +3.38 pp |<br>| Mathematics, Graduate Science &amp; General Reasoning |  |  |  |  |<br>| MATH 4-shot (Math-Verify, n=5,000) | 82.18% | 71.24% | 75.58% | +10.94 pp |<br>| GPQA Diamond Base (n=198) | 57.07% | 51.52% | 48.48% | +5.56 pp |<br>| MMLU-Pro 5-shot (n=12,032) | 74.34% | 71.98% | 73.19% | +2.36 pp |<br>| SuperGPQA CoT Hard (n=706) | 30.17% | 24.93% | — | +5.24 pp |<br>| GSM-Symbolic P2 (hardest compositional, n=2,500) | 52.28% | 49.40% | — | +2.88 pp |<br>| GSM8K 8-shot (&lt;BOS&gt; Wei / boxed 4-shot, n=1,319) | 86.13% / 91.05% | 80.29% / 74.75% | — / — | +5.84 / +16.30 pp |<br>| Long-Context Comprehension (LongBench-v2, Evaluated at 256K) |  |  |  |  |<br>| LongBench-v2 Base 1-shot 256K (all, n=503) | 50.50% | 47.71% | — | +2.78 pp |<br>| LongBench-v2 256K (ultra-long &gt;256K docs, n=96) | 58.33% | 45.83% | — | +12.50 pp |<br>Limitations and Trade-offs<br>River-1-Base is a pure base model focused on code, math, scientific reasoning, and long context. Two trade-offs remain open for post-training and our next run:<br>Early-layer dormant capacity<br>Live neuron revival cut overall dormant FFN capacity from 18.0% to 8.8% and kept layers 20–61 below 2.2%, but 25.5% of SwiGLU units in the first twenty layers remained dormant.<br>Trivia recall and multilingual web<br>Focusing our 15.4T-token budget on code, STEM, and long documents trades off closed-book trivia and broad non-English web recall (trailing 33T DeepSeek-V4-Pro-Base on SimpleQA and TriviaQA while leading on hard compositional reasoning).<br>Open Weights, Permissive Licensing, and Post-Training on the River API<br>We are releasing River-1-Base on Hugging Face (opens in a new tab) under the permissive River Open Model License: unrestricted commercial use, research, fine-tuning, RL, distillation, and redistribution for organizations of any size, requiring only that any distributed derivative or downstream model clearly carry “River” in its name.<br>A strong base model is only the starting point. On the River API, engineering teams can specialize open-weight models on their own codebases, schemas, tools, and domain rewards directly from Python using SFT, asynchronous RL (AsyncTrainer), on-policy distillation, and custom loss functions:<br>import os<br>import river_client as river<br>from river_client import rl<br>from river_client.renderers import get_renderer<br>BASE_MODEL = &quot;riverai-org/river-1-base&quot;<br>renderer = get_renderer(BASE_MODEL)<br>client = river.Client(api_key=os.environ[&quot;RIVER_API_KEY&quot;])<br>with client.session(experiment=&quot;domain-specialist&quot;) as session:<br>model = session.create_model(<br>base_model=BASE_MODEL,<br>tokenizer=renderer.tokenizer,<br>lora=river.LoraConfig(rank=32, seed=0),<br>)<br># DomainEnv subclasses rl.Env with your tools, sandboxes, and reward()<br>engine = rl.RolloutEngine(<br>model,<br>env=DomainEnv,<br>renderer=renderer,<br>budget=rl.Budget(max_turns=8, max_generated_tokens=16384, max_context_tokens=65536),<br>schedule=rl.Schedule(concurrency=64),<br>)<br>trainer = rl.AsyncTrainer(<br>engine=engine,<br>optimizer=rl.Adam(lr=1e-5),<br>advantage=rl.GroupCentered(),<br>completion=rl.GroupCompletion(mode=&quot;wait&quot;),<br>normalize=&quot;token&quot;,<br>loss=&quot;cispo&quot;,<br>groups_per_step=16,<br>group_size=8,<br>max_staleness=4,<br>)<br>rl.run(trainer, task_rows, steps=200)<br>checkpoint = model.save_weights(&quot;specialist-v1&quot;, mode=&quot;inference&quot;)<br>deployment = client.create_deployment(<br>checkpoint=checkpoint.path,<br>unified_replicas=1,<br>idempotency_key=&quot;specialist-v1&quot;,<br>wait=True,<br>)<br>Whether you run on River Cloud (usage-based per-token training and dedicated OpenAI-compatible deployments, with full freedom to export and download your trained weights) or on River Cluster (the same API, workflows, and River Console deployed inside your own GPU cluster so weights and data never leave your environment), you keep sovereign ownership of every model you build.<br>Finally, we want to thank the open Marin project (opens in a new tab)[7] for their transparent pretraining write-ups and open research community. By releasing River-1-Base and sharing our scaling, optimization, and GB300 systems work, we hope to contribute to an open and collaborative AI ecosystem.<br>Build Your Custom LLM with River AI<br>Want to post-train River-1-Base or another open-weight model on your proprietary codebase, enterprise workflows, or RL environments? Our research and engineering team partners directly with companies to design custom SFT, distillation, and RL recipes on the River API.<br>References<br>- DeepSeek-AI. DeepSeek-V3 Technical Report (Multi-Head Latent Attention and auxiliary-loss-free load balancing).<br>- Defa Zhu et al. Hyper-Connections, extended with Doubly-Stochastic Birkhoff / Sinkhorn-Knopp projection (DS-mHC).<br>- Xin Cheng et al. (DeepSeek-AI). Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models (Engram). 2026.<br>- Keller Jordan et al. Muon: An optimizer for hidden layers in neural networks, extended with constant-radius Frobenius Hyperball projection (MuonH / AdamH).<br>- Greg Yang, Edward J. Hu, Igor Babuschkin, et al. Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer (μP). 2022.<br>- Noah Amsel et al. The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm. 2025.<br>- The Marin Project (Open Athena, Stanford CRFM, and contributors). Marin: An Open Lab for Building Foundation Models (marin-community/marin, Apache-2.0).</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    off-by-some
+  </div>
+
+  <div class="meta">
+    off-by-some.github.io
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · New #3
+  </div>
+
+  <div class="links">
+    <a href="https://off-by-some.github.io/VectorRabbit/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51141609">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Pixels in.<br>Vectors out.<br>Turn any PNG, JPG or WebP into a clean SVG you can edit. It’s free, there’s no account, and your picture never leaves your device.<br>or drop or paste one anywhere<br>Nothing handy? Try one<br>Start with a picture<br>Use any PNG, JPG or WebP. To see how it works, pick one of these rabbits and follow it down the page.<br>Any size you like<br>VectorRabbit traces your picture into smooth shapes, so it stays sharp at any size, from a sticker to the side of a van.<br>Group what goes together<br>Organize your shapes into named groups that are easy to find in Figma or in code. VectorRabbit automatically combines shapes of the same color within a group into a single shape.<br>Give it some color<br>VectorRabbit lets you recolor any shape in your picture. Try changing a color below, or give your rabbit a whole new palette.<br>Give it some depth<br>VectorRabbit turns smooth shading into gradients you can edit. Try adjusting the colors, moving the handles on your rabbit, or adding a gradient to another shape.<br>This rabbit’s<br>yours.<br>Take it with you as an SVG. Then see what your own picture turns into.<br>- Down the rabbit hole A few good questions, answered on the way down.<br>- Can I convert both PNG and JPG to SVG? Yes, and WebP too. Choose a picture and it’s traced for you. Save it as an SVG, or as a PNG, JPG or WebP at any size.<br>- Which pictures work best? Logos, icons, lettering and drawings come out cleanest. Photos work too, but they need many more shapes, so the file is bigger.<br>- Is it a real SVG, or a picture inside one? Real shapes. Recolor, group or remove them here, or open the SVG in Illustrator, Figma or Inkscape and change anything you like.<br>- Is it really free? Yes. There’s no account, no watermark and no limit on how many you make. The code is open source under the MIT license.<br>- Can I come back to a picture later? Yes. Your work is saved in this browser as you go, and you can back it up to a file.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1426 points ·
+    606 comments ·
+    fireflysentinel
+  </div>
+
+  <div class="meta">
+    twitter.com
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Original article</a> · <a href="https://news.ycombinator.com/item?id=51114459">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    Remember the Illegal Cable Box? This Is How It Ended [video]
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    peter_d_sherman
+  </div>
+
+  <div class="meta">
+    youtube.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=RDQ47ujYMxQ">Original article</a> · <a href="https://news.ycombinator.com/item?id=51141638">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: Good Alternatives to Claude?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    133 points ·
+    85 comments ·
+    Michelangelo11
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #12
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51139409">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">OK, after recent events, I guess I&#x27;m going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it&#x27;s now borderline unusable; it makes too many weird changes on its own, for &quot;safety&quot; or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that&#x27;s without getting into the recent privacy breaches.<br>Astra is currently ... OK, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    The $25B Eigenvector [pdf]
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    35 points ·
+    11 comments ·
+    jxmorris12
+  </div>
+
+  <div class="meta">
+    rose-hulman.edu
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · New #45
+  </div>
+
+  <div class="links">
+    <a href="https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf">Original article</a> · <a href="https://news.ycombinator.com/item?id=51140829">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Show HN: Creating lean proofs for more minor theories with public agents
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    2 points ·
+    0 comments ·
+    AnotherGoodName
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · New #11
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/rubberduckmaths/octonary-cubic">Original article</a> · <a href="https://news.ycombinator.com/item?id=51141439">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A Lean 4 formalisation of the Hasse principle for nonsingular cubic forms in eight variables over ℚ. It follows C. Hooley, On octonary cubic forms, Proc. London Math. Soc. (3) 109 (2014), 241–281, doi:10.1112/plms/pdt066, where the theorem is proved assuming Hypothesis HW; the gln repository supplies HW (see below).<br>-- OctonaryCubic/Statement.lean<br>def Octonary : Prop :=<br>∀ F : MvPolynomial (Fin 8) ℤ, F.IsHomogeneous 3 → Nonsingular F → LocallySoluble F →<br>∃ x : Fin 8 → ℤ, x ≠ 0 ∧ MvPolynomial.eval x F = 0<br>- Nonsingular F: the partial derivatives of F have no common zero in ℂ⁸ \ {0}.<br>- LocallySoluble F: F has a nonzero zero over ℚ_p for every prime p. No real condition<br>is needed, since the degree is odd.<br>The main result is in OctonaryCubic/FinalV.lean:<br>theorem octonary_of_minimal (hH : HooleyInputs) : Octonary<br>HooleyInputs (OctonaryCubic/Minimal.lean) is exactly what the proof uses, and nothing more.<br>It has three fields:<br>| field | content | status |<br>|---|---|---|<br>| weil | every smooth hypersurface V(G) ⊂ ℙ^M_ℚ (G an integral form) has Weil data: Frobenius polynomials at good primes, of the right degree, pure of the right weight, satisfying Poincaré duality and the Lefschetz trace formula, and matching the ℓ-adic cohomology | known: Grothendieck, Deligne (Weil I) |<br>| proj | the same for projective space ℙ^M_ℚ | known |<br>| hw | Hooley&#x27;s Hypothesis HW for every smooth cubic fivefold V ⊂ ℙ^6_ℚ: the L-function of H⁵(V) has Euler factors at every prime, analytic continuation with a functional equation Λ(s) = ±Λ(6 − s), poles only at s = 7/2, 5/2, zeros of Λ only on Re s = 3, a bounded gamma factor, and conductor at most ` | N |<br>Compared with Hooley&#x27;s statement in §12 of his paper, hw leaves the gamma factor and the<br>conductor bounded rather than prescribed. It assumes polynomial growth in vertical strips rather<br>than finite order, which is equivalent by Phragmén–Lindelöf. It is assumed for every smooth cubic<br>fivefold over ℚ, not only the hyperplane sections of one F. Since every smooth G is the<br>section x₇ = 0 of the nonsingular G + x₇³, this is the same family of hypotheses as &quot;HW for<br>every F&quot;. The module docstring of Minimal.lean gives the full comparison.<br>The definitions behind weil and proj (schemes, ℓ-adic cohomology, good reduction, Frobenius<br>polynomials, completed L-functions) come from the gln repository. As a corollary,<br>theorem octonary_of_gln (hHW : Variety.HasseWeilSerre) (hHT : Hodge.HodgeTate) : Octonary<br>derives HooleyInputs from gln&#x27;s much broader statements HasseWeilSerre and HodgeTate<br>(OctonaryCubic/MinimalProj.lean). There HodgeTate serves only to bound the gamma shifts of<br>the middle L-function; the rest of hw comes from HasseWeilSerre.<br>#print axioms reports only [propext, Classical.choice, Quot.sound]. A kernel replay<br>(scripts/replay.sh) re-checks every constant of this project and of gln that the theorem<br>depends on.<br>Hooley proved this theorem conditionally on his Hypothesis HW. By other methods the unconditional records over ℚ are 10 variables for all cubic forms (Heath-Brown 1983) and 9 variables for nonsingular ones (Hooley 1988).<br>The hypotheses here are stated through the definitions of the gln repository<br>(https://github.com/constantterm/gln, commit 9924a353). gln proves, in Lean,<br>MainClauses.ArithmeticGeometry.Variety.HasseWeilSerre and<br>MainClauses.ArithmeticGeometry.Hodge.HodgeTate. These imply HooleyInputs, hence Hooley&#x27;s<br>Hypothesis HW, and this repository proves, with a kernel check:<br>theorem octonary_of_gln (hHW : Variety.HasseWeilSerre) (hHT : Hodge.HodgeTate) : Octonary<br>Together with gln&#x27;s proofs this gives the octonary Hasse principle unconditionally.<br>Everything between the hypotheses and Octonary is proved in Lean with no sorry:<br>- the delta-method circle method with Hooley&#x27;s weights, the main term and the singular series;<br>- the error terms over the three ranges, with the exponential-sum bounds:<br>- Deligne-type bounds at square-free moduli;<br>- a bound at primes dividing the dual form, proved without Bertini&#x27;s theorem;<br>- the cube and cube-full averages;<br>- Hooley&#x27;s dichotomy (his Lemma 1): a nonsingular zero of the dual form gives a rational zero;<br>- Hooley&#x27;s Lemma 21 (the singular-region average), including the point count on the singular locus of the dual form, via a p-adic determinant method for plane curves;<br>- the Betti-number, uniformity and Artin-conductor bounds.<br>Requires elan. The toolchain (leanprover/lean4:v4.34.1) and Mathlib (d13f23b7, through gln)<br>are pinned.<br>lake exe cache get   # Mathlib cache<br>lake build<br>The first build compiles the needed part of gln: about 2,150 modules, several hours on 8 cores.<br>Scripts (bash; on Windows, Git Bash):<br>- scripts/check.sh FILE compiles one module against the built gln oleans.<br>- scripts/rebuild_all.sh recompiles every module of this project in dependency order.<br>- scripts/replay.sh re-checks OctonaryCubic.FinalV and every constant it depends on in<br>Lean&#x27;s kernel (as lean4checker does) and prints the axioms of the final theorems.<br>They take gln from .lake/packages/gln (set GLN to use another built checkout) and lean<br>from elan (or set LEAN).<br>The Lean code was written with AI coding agents under human direction. The<br>statement in OctonaryCubic/Statement.lean and the hypotheses in OctonaryCubic/Minimal.lean<br>were checked against Hooley&#x27;s paper in a separate AI review; they have not yet been reviewed by a<br>number theorist, and such a review is welcome. Everything between them is checked by Lean&#x27;s kernel.<br>- The mathematics is Hooley&#x27;s (2014), with Heath-Brown&#x27;s delta method and determinant method.<br>- Some files contain code copied or adapted from gln (Apache-2.0). Each one says so in its header<br>and names the source file:<br>AnalyticAux/GammaShift.lean, AnalyticAux/Perron.lean, Hypersurface.lean, LefschetzAux/Ample.lean, LefschetzAux/Frobenius.lean, Leaves/ArtinAux/InField.lean.<br>- Built on Mathlib (Apache-2.0).<br>- [Hooley 2014] C. Hooley, On octonary cubic forms, Proc. LMS (3) 109 (2014), 241–281.<br>- [Hooley 1991] C. Hooley, On nonary cubic forms II, J. reine angew. Math. 415 (1991).<br>- [BV] T. D. Browning, P. Vishe, Rational points on cubic hypersurfaces over 𝔽_q(t), GAFA 25 (2015); arXiv:1502.00772.<br>- [BHB09] T. D. Browning, D. R. Heath-Brown, Rational points on quartic hypersurfaces, J. reine angew. Math. 629 (2009); arXiv:math/0701348.<br>- [HB83] D. R. Heath-Brown, Cubic forms in ten variables, Proc. LMS (3) 47 (1983).<br>- [HB96] D. R. Heath-Brown, A new form of the circle method, and its application to quadratic forms, J. reine angew. Math. 481 (1996).<br>- [HB02] D. R. Heath-Brown, The density of rational points on curves and surfaces, Ann. of Math. 155 (2002).<br>- [BBGW] Bonolis, Browning, Glas, Wang, arXiv:2610.08226.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Claude Sift Beacon Evidence
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1343 points ·
+    2 comments ·
+    jacquesm
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Original article</a> · <a href="https://news.ycombinator.com/item?id=51130170">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.<br>Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon.<br>I chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift.<br>| File | Size | SHA-256 | What It Contains |<br>|---|---|---|---|<br>| 198745b96454e578_0 | 6,437 B | ccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c | Raw HTTP/1.1 200 beacon response (2026-09-11 20:46:34 GMT) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude, /chat/&lt;uuid&gt;, account/session IDs (ui, uu, S), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc. DigiCert TLS certificate chain. |<br>| 2fc9766c30157916_0 | 25,301 B | 6c5d32245caddeb4190a95ea18685689c6baebcce3290d45fe22eb02c75ebd5f | Raw cached https://s-cdn.anthropic.com/s.js (2026-11-24, gzip-compressed Sift script bundling fingerprintjs2 + hexagon-analytics.com) with embedded Sift Science, Inc. TLS cert chain. |<br>| SHA256SUMS.txt | 170 B | — | Checksums for both raw files. |<br># 1. Verify hashes<br>shasum -a 256 -c SHA256SUMS.txt<br># 2. Inspect outbound URL, HTTP 200 response, and Sift Science TLS cert in the raw beacon<br>strings 198745b96454e578_0 | grep -E &#x27;s-cdn\.anthropic\.com|HTTP/1\.1|Sift Science|hexagon-cdn&#x27;<br># 3. Decompress and inspect the cached s-cdn.anthropic.com/s.js header (FingerprintJS2 + Sift)<br>python3 -c &#x27;import zlib; d=open(&quot;2fc9766c30157916_0&quot;,&quot;rb&quot;).read(); print(zlib.decompressobj(16+zlib.MAX_WBITS).decompress(d[d.find(b&quot;\x1f\x8b\x08&quot;):]).decode()[:600])&#x27;<br>Anyone who has used Claude Desktop on macOS can independently check their own local cache:<br>grep -a -r -l &#x27;s-cdn.anthropic.com/images/&#x27; ~/Library/&quot;Application Support&quot;/Claude/Cache/Cache_Data | head -n 1 | xargs -I {} strings &quot;{}&quot; | grep -E &#x27;s-cdn\.anthropic\.com/images/|HTTP/1\.1|Sift Science|hexagon-cdn&#x27;<br>Note: If you share your own terminal output publicly, scrub S=, ui=, and uu= first (append | sed -E &#x27;s/([?&amp;](S|ui|uu)=)[^&amp;]*/\1&lt;REDACTED&gt;/g&#x27;).</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    Audiobook Ecological Informatics
+  </div>
+
+  <div class="badge reference">
+    REFERENCE
+  </div>
+
+  <div class="meta">
+    1 points ·
+    1 comments ·
+    TiagoEckhardt
+  </div>
+
+  <div class="meta">
+    youtube.com
+  </div>
+
+  <div class="meta ranks">
+    New #2
+  </div>
+
+  <div class="links">
+    <a href="https://www.youtube.com/watch?v=PeXgm1Ztn80">Original article</a> · <a href="https://news.ycombinator.com/item?id=51141627">HN discussion</a>
+  </div>
+
+  
+<div class="reference-note">
+Full article text was not extracted.
+Use the links above to open the original article
+or Hacker News discussion.
+</div>
+
+</div>
+
+</body>
+</html>
