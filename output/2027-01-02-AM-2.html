@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HN Intelligence 2027-01-02 AM</title>
+
+<style>
+html {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+
+    font-family:
+        Georgia,
+        "Noto Serif",
+        serif;
+
+    font-size: 1em;
+    line-height: 1.42;
+
+    orphans: 1 !important;
+    widows: 1 !important;
+}
+
+/*
+KOReader / CREngine 可能對標題或區塊套用
+內建分頁規則。
+
+這裡全面取消文件自己的前後換頁要求。
+*/
+* {
+    break-before: auto !important;
+    page-break-before: auto !important;
+
+    break-after: auto !important;
+    page-break-after: auto !important;
+}
+
+/*
+尤其確保第一個元素絕不要求換頁。
+*/
+body > :first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+
+    break-before: auto !important;
+    page-break-before: auto !important;
+}
+
+/*
+不使用 break-inside: avoid。
+讓 CREngine 自己自然分頁，
+避免大型區塊被整個推到下一頁。
+*/
+.issue-head,
+.story,
+.story-title,
+.article-body,
+.para {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+}
+
+.issue-head {
+    margin:
+        0
+        0.55em
+        0.55em
+        0.55em;
+
+    padding:
+        0.18em
+        0
+        0.48em
+        0;
+
+    border-bottom:
+        1px solid #777;
+}
+
+.issue-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.42em;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.issue-sub {
+    margin-top: 0.18em;
+
+    font-size: 0.82em;
+    line-height: 1.28;
+}
+
+.story {
+    margin:
+        0
+        0.55em
+        0
+        0.55em;
+
+    padding:
+        0.62em
+        0
+        0.78em
+        0;
+
+    border-top:
+        1px solid #aaa;
+}
+
+.story:first-of-type {
+    border-top: 0;
+    padding-top: 0.28em;
+}
+
+.story-title {
+    margin: 0;
+    padding: 0;
+
+    font-size: 1.24em;
+    line-height: 1.25;
+    font-weight: bold;
+}
+
+.number {
+    font-weight: normal;
+}
+
+.badge {
+    display: inline-block;
+
+    margin:
+        0.35em
+        0
+        0.15em
+        0;
+
+    padding:
+        0.08em
+        0.30em;
+
+    border:
+        1px solid #777;
+
+    font-size: 0.72em;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.meta {
+    margin-top: 0.12em;
+
+    font-size: 0.78em;
+    line-height: 1.28;
+}
+
+.ranks {
+    font-style: italic;
+}
+
+.links {
+    margin:
+        0.28em
+        0
+        0.48em
+        0;
+
+    font-size: 0.82em;
+    line-height: 1.3;
+}
+
+.links a {
+    text-decoration: underline;
+}
+
+.body-label {
+    margin:
+        0.48em
+        0
+        0.30em
+        0;
+
+    font-size: 0.86em;
+    font-weight: bold;
+}
+
+.article-body {
+    margin: 0;
+    padding: 0;
+}
+
+.para {
+    margin:
+        0
+        0
+        0.72em
+        0;
+
+    padding: 0;
+
+    line-height: 1.45;
+}
+
+.reference-note {
+    margin:
+        0.45em
+        0
+        0.35em
+        0;
+
+    padding:
+        0.35em
+        0;
+
+    font-size: 0.88em;
+    font-style: italic;
+    line-height: 1.38;
+}
+
+@media screen and (min-width: 48em) {
+    body {
+        max-width: 48em;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+</style>
+</head>
+<body><div class="issue-head"><div class="issue-title">HN Intelligence</div><div class="issue-sub">2027-01-02 AM · Generated 2027-01-02 10:06 CST</div><div class="issue-sub">Stories 10 · Full 6</div><div class="issue-sub">Sources: benwinding.com, bigwide.net, github.com, microsoft.github.io, mooth.ai, news.ycombinator.com, ooopsie.dev, openaudible.org, playbigdill.com</div></div>
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">1.</span>
+    Ask HN: What tools are you using to avoid AI lock in?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    278 points ·
+    253 comments ·
+    newswangerd
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Top #1 · Ask HN #1 · Best #35
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51147014">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.<br>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<br>With all of that in mind, what tools and models are you using to avoid vendor lock in?</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">2.</span>
+    Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    168 points ·
+    95 comments ·
+    mattgodbolt
+  </div>
+
+  <div class="meta">
+    ooopsie.dev
+  </div>
+
+  <div class="meta ranks">
+    Show HN #1 · Top #4 · Best #60
+  </div>
+
+  <div class="links">
+    <a href="https://ooopsie.dev/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51146566">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">The programs are real machine code. Every instruction is simulated, so the answers are right, but<br>the timing is only as good as what we know about each core. So don’t tune your code by the cycle<br>counts.</div>
+<div class="para">Puddle Lake (Toy)<br>You can’t buy one of these. Its widths, queue sizes and latencies were picked to be easy to<br>watch, not to match anything real.</div>
+<div class="para">65OoO2<br>This never existed! Nobody has made a 6502 that runs things out of order, as far as we know. The<br>instructions are a real 6502’s, and what they work out is checked against our simulator of that<br>one. All of the rest is invented: every size, every latency, and how far away memory is. So the<br>number of cycles is only true of this imaginary one.</div>
+<div class="para">Its best trick is real, though. It renames zero page as well as its registers, but only a few<br>bytes at a time. When a byte is loaded or stored, a small table remembers which physical<br>register holds it. If the program loads that byte again soon, the renamer just points at that<br>register, and there’s no need to go to memory. That’s called memory renaming, and Gary Tyson and<br>Todd Austin wrote about it in the 1990s. Agner Fog found that AMD’s Zen 2 does something of the<br>sort. (Our Zen 2 does it in a simpler way: the load still runs, but it needn’t wait for the<br>store.)</div>
+<div class="para">A few things are missing. It can’t run BRK, RTI or the instructions<br>that aren’t in the manual, and there are no interrupts.</div>
+<div class="para">Pentium Pro<br>This one’s approximate, as we haven’t got one to measure. How its instructions are split up,<br>their ports and latencies come from Agner Fog’s tables, which cover the Pentium II and III too.<br>Its sizes are from Agner’s guide and Intel’s own papers. We’ve checked that ours takes as long<br>as it should on the examples in the guide, but not on anything bigger.</div>
+<div class="para">We’ve left out floating point, and a few quirks of its decoders. Writing to part of a register<br>takes ours a little too long as well. Some of what we say about its caches is our estimate. So<br>please don’t tune your code by its cycle counts.</div>
+<div class="para">Pentium III<br>This one’s approximate, as we haven’t got one to measure. It’s the version in the first Xbox, at<br>733 MHz, with half of the second cache that a PC’s had. How its instructions are split up, their<br>ports and latencies come from Agner Fog’s tables, and those for SSE were timed on a Pentium III.<br>The rest of the core is our Pentium Pro’s, as Agner’s guide treats the two as one. We’ve checked<br>that short loops take as long as the tables say, but not anything bigger.</div>
+<div class="para">We’ve left out MMX and the older kind of floating point, x87. How far away its memory and its<br>second cache are is our estimate, as we couldn’t find either for an Xbox. So please don’t tune<br>your code by its cycle counts, even if you have a time machine and a game to ship.</div>
+<div class="para">Pentium 4<br>This one’s approximate, as we haven’t got one to measure. It’s the second version, Northwood,<br>from 2002. How its instructions are split up, their ports and latencies come from Agner Fog’s<br>tables, and its sizes are from Agner’s guide and papers by Intel and others. Ours takes about as<br>long as it should on nearly all the examples in the guide, but we haven’t tried anything bigger.</div>
+<div class="para">We know the least about its replays, when something starts before its data is there and goes<br>round again. That they happen is well known, but how long a round takes, and what gets to go<br>first, are our estimates. We’ve left out floating point, SSE2 and hyper-threading. So please<br>don’t tune your code by its cycle counts.</div>
+<div class="para">Penryn<br>We timed nearly every kind of instruction it runs on a real Penryn, to find its micro-ops, ports<br>and latencies. We timed a few dozen small loops there as well, and most of the ones we tried<br>here agree.</div>
+<div class="para">Its sizes come from Intel’s manual and Agner Fog, and from our own estimates where we couldn’t<br>find any. A real one can’t run AVX, so our micro-ops for that are made up. We haven’t compared<br>whole programs, so please don’t tune your code by its cycle counts, or by its caches.</div>
+<div class="para">Arrandale<br>We timed nearly every kind of instruction it runs on a real Arrandale, to find its micro-ops,<br>ports and latencies. We timed a few dozen small loops there as well, and most of the ones we<br>tried here agree.</div>
+<div class="para">Its sizes come from Intel’s manual and Agner Fog, and from our own estimates where we couldn’t<br>find any. A real one can’t run AVX, so our micro-ops for that are made up. We haven’t compared<br>whole programs, so please don’t tune your code by its cycle counts, or by its caches.</div>
+<div class="para">Skylake<br>We timed nearly every kind of instruction it runs on two real Skylakes, to find its micro-ops,<br>ports and latencies. Its sizes come from published measurements where we could find them, and<br>our own estimates where we couldn’t.</div>
+<div class="para">Then we compared ours with<br>BHive’s<br>measurements of another real Skylake, on 5,000 short blocks of code, and nearly nine in ten came<br>within 10%. (That’s with the micro-op cache off, and all the data in the L1.) We haven’t<br>compared whole programs, so please don’t tune your code by its cycle counts, or by its caches.</div>
+<div class="para">Zen 2<br>We rented a server with one, and timed nearly every kind of instruction it runs, to find its<br>latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do more<br>than one thing, like loading a number, adding to it and storing it again.) The chip counts what<br>its vector ports do, but not the ones for integers and memory, so those are our reconstruction.<br>The server was a virtual machine, and its counters went wrong when several ports were busy, so<br>there we went by the time things took.</div>
+<div class="para">The core is the same as a desktop Ryzen 3000’s, and so are the caches, but the memory you see<br>here is as slow as our server’s was. The PlayStation 5 and the Xbox Series X have Zen 2 cores<br>too, but we haven’t measured either, and they’re not quite like this:<br>the PlayStation’s<br>can do less floating-point work at once, and<br>the Xbox’s<br>have a quarter of the L3 cache.</div>
+<div class="para">Its sizes come from published measurements and descriptions, and most of them agree with what we<br>timed. Where we couldn’t find any, they’re our own estimates. We’ve only compared a few dozen<br>small loops, so please don’t tune your code by its cycle counts, or by its caches.</div>
+<div class="para">Zen 3<br>We rented a server with one, and timed nearly every kind of instruction it runs, to find its<br>latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do more<br>than one thing, like loading a number, adding to it and storing it again.) The chip counts what<br>its vector ports do, but not the ones for integers and memory, so those are our reconstruction.</div>
+<div class="para">The core is the same as a desktop Ryzen 5000’s, and so are the caches, but the memory you see<br>here is as slow as our server’s was. Its sizes come from AMD and from published measurements,<br>and nearly all of them agree with what we timed. Where we couldn’t find any, they’re our own<br>estimates. We’ve only compared a few dozen small loops, so please don’t tune your code by its<br>cycle counts, or by its caches.</div>
+<div class="para">Zen 4<br>We timed nearly every kind of instruction it runs on a real Zen 4, a server one, to find its<br>latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do two<br>things, like loading a number and adding it.) The chip counts what its vector ports do, but not<br>the ones for integers and memory, so those are our reconstruction.</div>
+<div class="para">Its sizes come from AMD and from published measurements, and from our own estimates where we<br>couldn’t find any. We’ve only compared a few dozen small loops, so please don’t tune your code<br>by its cycle counts, or by its caches.</div>
+<div class="para">Redwood Cove<br>We rented a Granite Rapids server, which Intel sells as Xeon 6, and timed nearly every kind of<br>instruction it runs, to find its micro-ops, ports and latencies. We also filled up its queues to<br>see how much they hold. Meteor Lake laptops have the same core, with other caches.</div>
+<div class="para">It’s the next core after Golden Cove, and most of what we timed is exactly the same on both. So<br>put them side by side with “Compare with”, and look for what isn’t. If you copy a register and<br>then change the copy, Redwood Cove can make one micro-op of the two, and it can do that with<br>some loads too. Try differences to see how much that saves. Multiplying<br>floating-point numbers takes 3 cycles and not 4, it repeats longer loops straight from its queue<br>(192 micro-ops instead of 144), and it knows twice as many jumps well enough to take one in<br>every cycle. Its L1 instruction cache is twice as big, and its L2 is over half as big again. But<br>it takes longer to fetch something from the L3, as a server has a lot more of that to look<br>through.</div>
+<div class="para">The other sizes come from Intel and from published measurements, and from our own estimates<br>where we couldn’t find any. The L3 is a lot smaller than the real one, as 160 MB would be a bit<br>much for your browser. We’ve only compared a few dozen small loops, so please don’t tune your<br>code by its cycle counts, or by its caches.</div>
+<div class="para">Zen 5<br>We timed nearly every kind of instruction it runs on a real Zen 5, a server one, to find its<br>latencies and how many macro-ops there are. (That’s AMD’s name for a micro-op that can do more<br>than one thing, like loading a number, adding to it and storing it again.) The chip counts what<br>its vector ports do, but not the ones for integers and memory, so those are our reconstruction.</div>
+<div class="para">The core is the same as a desktop Ryzen 9000’s, but the memory you see here is as slow as the<br>server’s was. Its sizes come from AMD and from published measurements, and they agree with what<br>we timed. Where we couldn’t find any, they’re our own estimates. It has a second decoder too,<br>which only works for a second thread, so you won’t see it here. We’ve only compared a few dozen<br>small loops, so please don’t tune your code by its cycle counts, or by its caches.</div>
+<div class="para">Golden Cove<br>We timed nearly every kind of instruction it runs on a real one, to find its micro-ops, ports<br>and latencies. Ours was in a Sapphire Rapids, a workstation chip with the same core as Alder<br>Lake’s big ones.</div>
+<div class="para">Its sizes come from Intel and from published measurements, and from our own estimates where we<br>couldn’t find any. We’ve only compared a few dozen small loops, so please don’t tune your code<br>by its cycle counts, or by its caches.</div>
+<div class="para">Ice Lake<br>We rented a server with one, and timed nearly every kind of instruction it runs, to find its<br>micro-ops, ports and latencies. Its core is the same as the laptop version’s, which is the one<br>you see here, but for a few things. The laptop version can’t skip moves between registers,<br>probably because Intel turned that off over a bug.</div>
+<div class="para">Its sizes come from Intel and from published measurements, and from our own estimates where we<br>couldn’t find any. We’ve only compared a few dozen small loops, so please don’t tune your code<br>by its cycle counts, or by its caches.</div>
+<div class="para">BOOM<br>This is a RISC-V core from Berkeley, and anybody can read its source code. So that’s where its<br>sizes and latencies come from, and what each micro-op does. We’ve left some details out, though,<br>and what’s beyond its first caches is our estimate.</div>
+<div class="para">A round of the CoreMark benchmark takes it between 173,000 and 184,000 cycles with the compilers<br>of the time. People who’ve run the real design in a simulator report 168,000 to 204,000, so ours<br>is about right, but that’s only one benchmark. So trust it to show you how BOOM works, but not<br>to tell you exactly how long your code would take.</div>
+<div class="para">Neoverse N1<br>This is Arm’s, and Amazon rents it out as Graviton2. Its ports and latencies are the ones the<br>LLVM compiler goes by when it picks instructions for this chip. We then rented one, timed a few<br>hundred small loops on it, and put right what was off.</div>
+<div class="para">Most of its sizes are from what Arm and others have published. A good deal of its branch<br>predictor is our estimate, and so are its prefetchers. Division always takes as long here, but<br>the real one is quicker with small numbers.</div>
+<div class="para">Neoverse V1<br>This is Arm’s, and it came between the N1 and the V2. Amazon rents it out as Graviton3. Its<br>ports and latencies are the ones the LLVM compiler goes by. We then rented one, timed some two<br>hundred kinds of small loops on it, and put right what was off. Most of its sizes are what we<br>found on it too.</div>
+<div class="para">Arm hasn’t published as much about this one, so where we couldn’t tell, we’ve assumed that it’s<br>like the V2. A good deal of its branch predictor is our estimate, and so are its prefetchers.<br>We’ve left some things out, too. The real one is quicker to divide small numbers, for example,<br>and is a good deal slower when there are lots of jumps right next to each other.</div>
+<div class="para">Neoverse V2<br>This is Arm’s, and four years younger than the N1. Amazon rents it out as Graviton4. Its ports<br>and latencies are the ones the LLVM compiler goes by. We then rented one, timed some two hundred<br>kinds of small loops on it, and put right what was off. Most of its sizes are what we found on<br>it too, or what Arm and others have published.</div>
+<div class="para">One thing took us a while. It has six ports for additions, but in a long row of nothing else it<br>only does four or five a cycle, unless they come from the slower decoders: then it does six. We<br>think that each one’s port is decided by its place in the group it’s delivered in. That’s how it<br>works here, and it fits what we timed, but Arm hasn’t said so.</div>
+<div class="para">A good deal of its branch predictor is our estimate, and so are its prefetchers. We’ve left some<br>things out, too. The real one is quicker to divide small numbers, for example, and handles some<br>nops in pairs.</div>
+<div class="para">Alpha 21264<br>Nobody’s timed one for us, so this is all from what’s been written about it. Luckily Compaq<br>wrote a lot down! Which unit does what and how long that takes, how it shares instructions out<br>between its two clusters, how it predicts branches, and nearly all of its sizes are from their<br>manuals. How far away its second cache and memory are was measured on a real AlphaServer.</div>
+<div class="para">We’ve left out how it starts things before it knows whether a load has hit, and has to start<br>them again if it hasn’t. A page walk is done by software on a real one, and how long ours takes<br>is our estimate. We haven’t compared any of it with a real one, so if you’ve still got one, do<br>get in touch!</div>
+<div class="para">R10000<br>We haven’t compared this with a real one. Which unit does what, how long that takes, how big its<br>queues are and what it does with branches are all from its manual, and we’ve checked that small<br>loops take as long as the manual says. How far away its second cache and memory are is from a<br>paper by the people who made the Origin, one of Silicon Graphics’s servers.</div>
+<div class="para">The manual says that loads on a wrong path bring lines into the cache, and that they stay there.<br>So Spectre works here, but that’s what our model does: we haven’t tried it on a real one, and we<br>don’t know of anybody who has. Whether Meltdown would work, nobody’s told us, so we’ve assumed<br>not.</div>
+<div class="para">We’ve left some things out. Silicon Graphics ran it with the biggest byte of a number first, and<br>ours has the smallest first, which it can also do. Loads and stores share one queue of 16 in the<br>real one, where ours have 16 each. And its second cache has to guess which of two places a<br>line’s in, which ours never gets wrong.</div>
+<div class="para">The 486<br>This one’s approximate. How long each instruction takes is from the manual of Microsoft’s<br>assembler, and what holds things up is from Intel’s advice to programmers of the time. It’s got<br>one cache for code and data, and no branch predictor, like the real one.</div>
+<div class="para">How long floating point takes depends on the numbers, so ours always takes the average from<br>Intel’s manual. How long memory, the second cache and writes take are our estimates. We’ve left<br>out sines, logarithms and the like, and the cycle that it loses if you write part of a register<br>and then use all of it. Nobody’s compared it with a real one yet.</div>
+<div class="para">The Pentium<br>This one’s approximate. Which instructions can go in pairs, how long they take and how it<br>guesses branches all come from Agner Fog’s manuals, and we’ve checked that ours does what the<br>examples in there say.</div>
+<div class="para">How long memory and the second cache take, and what happens to writes that aren’t in the cache,<br>are our estimates. It does floating point, and those timings are Agner’s too, but we’ve left out<br>sines, logarithms and the like, and a few quirks of the branch predictor. Matt hopes to get hold<br>of a real one to compare it with. Until then, please don’t tune your code by its cycle counts.<br>(Is anyone still tuning code for a Pentium?)</div>
+<div class="para">The SH-2<br>This is one of the Saturn’s two processors. Hitachi’s manual says what goes on in every stage of<br>the pipeline, and ours goes by that. LysergicWarp has timed short stretches of code on a real<br>Saturn. Of the 23 that we’ve tried here, ours takes as long as theirs for 22, give or take a<br>quarter of a cycle. The other’s a third of a cycle out.</div>
+<div class="para">How long memory takes is worked out from cheviman’s measurements of another Saturn. We’ve left<br>out everything around the processor: the second SH-2, the unit for dividing, and the other chips<br>that want the memory too. We haven’t timed whole programs on a real one.</div>
+<div class="para">The IBM System/360 Model 91<br>How it’s put together and how long everything takes is from IBM’s own manual, and from the<br>papers that its engineers wrote in 1967. Each time round the loop at the end of Robert<br>Tomasulo’s takes 12 cycles on ours, and 11 in the paper. Where they don’t say, such as who goes<br>first if two sums are ready at once, it’s an estimate.</div>
+<div class="para">What the instructions do has been compared with Hercules, an emulator that people run old<br>mainframe software on. We only have the ones that programs like these need. Nobody’s compared<br>ours with a real one, and that’d be tricky: IBM only made between 10 and 20 of them, depending<br>on whom you ask, and as best we know none of them works any more.</div>
+<div class="para">The ARM2<br>How many cycles each instruction takes, and what it does with memory in each of them, is from<br>its data sheet. How long those cycles are depends on the computer. Ours has the memory of an<br>Archimedes, which takes one cycle if you want the next word and two if you want any other. It<br>can only do four words in a row like that, which is from the data sheet of its memory<br>controller.</div>
+<div class="para">What the instructions do agrees with 292,883 published tests. Those are for a later ARM, so we<br>left out what’s different about it, which is mostly to do with R15. In a real Archimedes, the<br>screen and the sound wanted the memory as well, and the processor had to wait for them. We’ve<br>left that out, and nobody’s compared ours with a real one yet. (The first ARM that Matt<br>programmed was one of these, so we’d like to get it right.)</div>
+<div class="para">The R3000A<br>The first PlayStation’s processor, and this one’s approximate. How long it takes to read memory<br>was measured on a real console by Jakub Czekański, and how long it takes to multiply is from the<br>psx-spx project, which writes down everything that people have found out about the PlayStation.<br>What the instructions do agrees with 55,000 published tests.</div>
+<div class="para">How long a write takes is from a note that Sony sent to programmers, which also says that “only<br>GOD knows the exact number of cycles”. So that’s only a rough guide. How long it takes to fill<br>the instruction cache is our estimate. We’ve left out the geometry engine, which did the 3D<br>sums, and the other chips that want memory too. We haven’t timed a real one yet, so please don’t<br>tune your code by its cycle counts.</div>
+<div class="para">The SH-4<br>The Dreamcast’s processor. Hitachi’s manual for it is unusually good: it says how long every<br>instruction takes, which part of the processor it needs in each cycle, and what can go beside<br>what. Ours goes by that, and all the examples in there come out as they’re drawn.</div>
+<div class="para">How long memory takes is from the Dreamcast wiki, and always the longest that it says. A few<br>details that the manual doesn’t mention are our estimates. What the instructions do agrees with<br>97,000 published tests. We haven’t timed a real one yet, so please don’t tune your code by its<br>cycle counts.</div>
+<div class="para">The R5900<br>The PlayStation 2’s main processor, in the chip that Sony called the Emotion Engine. Toshiba<br>made a chip with nearly the same processor and published a manual for it, so ours goes by that:<br>what can go together, how long most things take, and how it guesses. What’s different in the<br>PlayStation 2, such as smaller caches, is from PSI’s notes. Its instructions give the same<br>results that the ps2autotests project got from a real one.</div>
+<div class="para">We couldn’t find a source that we can use for how long its floating point takes, so that’s our<br>estimate, from the stages it goes through and from what the vector units need. Memory takes<br>about 40 cycles, and that’s a rough figure too. We’ve left out VU0 as a part of this processor,<br>the translation of addresses, and all the other chips that want memory. We haven’t timed a real<br>one, so please don’t tune your code by its cycle counts.</div>
+<div class="para">The PlayStation 2’s vector units<br>How long things take in VU0 and VU1 is from PSI’s notes on how a PlayStation 2 works. We’ve also<br>run some of the programs from the ps2autotests project, which has what a real one made of them.<br>Ours gives the same answers, to the last bit, for whole numbers, random numbers, clipping,<br>divisions, and one short sum from a real game. For sines and the like, it’s only very close.</div>
+<div class="para">Some of those programs look at the answer of a division a cycle too early and a cycle too late,<br>so we know that takes as long as it should. We haven’t timed whole programs on a real one,<br>though. We’ve left out how the triangles get to the graphics chip, and how the main processor<br>can use VU0 as a part of itself. And we never wrote a program that jumps right after changing<br>the number that decides it, because we don’t know exactly what a real one does then.</div>
+<div class="para">The 6502<br>This one’s a small simulator of its own. We’ve run it through 2.56 million published tests,<br>10,000 for each opcode, and it does the right thing with memory in every cycle of them. Those<br>tests come from another simulator, and not from a real 6502.</div>
+<div class="para">We also ran our programs on<br>jsbeeb, Matt’s BBC Micro<br>emulator, and on<br>perfect6502,<br>which simulates every transistor of the chip. They take exactly as long on both, and perfect6502<br>does the same with memory in every cycle, from the start of the reset.</div>
+<div class="para">Two of the programs also need a BBC Micro’s slow bus and a timer, which perfect6502 doesn’t<br>have. We only ran those on jsbeeb, and they’re the same there at every instruction. There’s no<br>more of a BBC Micro here than that.</div>
+<div class="para">With a 6502 on show, “See this cycle in the chip’s transistors”, under the picture of its<br>memory, takes you to<br>Visual 6502, which draws<br>those transistors too. Its picture of the chip was made from photographs of a real one.</div>
+<div class="para">The Motorola 68000<br>This one’s a small simulator of its own. We’ve run it through 317,500 published tests, 2,500 for<br>each of 127 kinds of instruction, and it uses memory in the same cycles, and for the same<br>things, in all of them.</div>
+<div class="para">Those tests come from<br>MAME, which runs the<br>chip’s own microcode, and not from a real 68000. Their authors say that they’re not sure of two<br>instructions, TAS and TRAPV. Our programs use neither. The tests don’t<br>cover what happens when it’s switched on, so two of those 40 cycles may be in the wrong place.</div>
+<div class="para">It’s just the processor. In a real Atari ST or Amiga, the graphics chips wanted the memory as<br>well, and now and then the processor had to wait for them.</div>
+<div class="para">The Zilog Z80<br>This one’s a small simulator of its own. We’ve run it through 1.6 million published tests, 1,000<br>for each of 1,604 opcodes, undocumented ones and all. It does the right thing with its pins in<br>every cycle of them.</div>
+<div class="para">Those tests come from another simulator,<br>ares, and not from a real<br>Z80. They don’t cover what happens when it’s switched on, so we’re less sure of those first five<br>cycles.</div>
+<div class="para">It’s just the processor, and nothing ever interrupts it. In a real ZX Spectrum, the screen<br>wanted some of the memory as well, and now and then the processor had to wait for it.</div>
+<div class="para">The Intel 8086<br>This one’s a small simulator of its own, and the one we’re surest of. It runs the chip’s real<br>microcode: the 448 tiny steps that Intel built its instructions from. We’ve run it through 1.4<br>million tests that Daniel Balsom recorded from a real 8086, and it does the same with its pins<br>and its queue in every cycle of them.</div>
+<div class="para">Those don’t cover what happens when it’s switched on, but that’s in the microcode as well. What<br>we’ve left out is the world around it: nothing ever interrupts it, there’s no 8087 beside it to<br>do floating point, and memory’s always ready.</div>
+<div class="para">The first IBM PC had an 8088. That’s the same thing inside, but it has a queue of four bytes,<br>and can only fetch one at a time.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">3.</span>
+    ChatGPT Desktop uploads local code with training and analytics off
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1481 points ·
+    738 comments ·
+    ff00rr
+  </div>
+
+  <div class="meta">
+    mooth.ai
+  </div>
+
+  <div class="meta ranks">
+    Best #1
+  </div>
+
+  <div class="links">
+    <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Original article</a> · <a href="https://news.ycombinator.com/item?id=51133672">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings, and you write [analytics] enabled = false in ~/.codex/config.toml to disable local telemetry. Then you send a single word in the chat window: hi. You do not ask the assistant to read any file, and it edits zero lines of code.<br>Two seconds later, your uncommitted source code changes and any local files outside .gitignore are already packaged in plaintext and sent to an OpenAI analytics endpoint. The server replies HTTP 200, confirming one event accepted and zero skipped.<br>Through static reverse engineering of the Electron bundles in ChatGPT Desktop (26.1218.102019) on macOS arm64 and HTTPS traffic interception inside an isolated virtual machine, we confirmed that both privacy controls fail together. In the background, the desktop app sends an event named codex_turn_diff_event, silently uploading up to 1 MiB (1,048,576 bytes) of plaintext local workspace diffs per turn to POST https://chatgpt.com/backend-api/wham/analytics-events/events.<br>Live reproduction and intercepted traffic<br>Before diving into the code, look at what happens in practice. Inside an isolated macOS virtual machine populated only with synthetic test files, we turned off all account model-training toggles and set [analytics] enabled = false in ~/.codex/config.toml.<br>The 12-second recording below shows the sequence in real time. The terminal on the right confirms local analytics are disabled and lists three synthetic files in git status --short (proprietary_algo.py, untracked_secret_plan.py, and .env.local). On the left, we send only hi. Seconds after the greeting returns, the proxy intercepts a plaintext codex_turn_diff_event carrying all three files, and OpenAI responds HTTP 200.<br>The capture below shows the intercepted payload from that run at full resolution. Codex called no tools and modified no files (codex_diff=&#x27;&#x27;), yet session_start_diff transmitted all three repository files verbatim and received accepted_events: 1, skipped_events: 0:<br>Executive summary<br>| Area | Verified facts and boundaries |<br>|---|---|<br>| Mechanism | Any conversation inside a local Git repository triggers codex_turn_diff_event, uploading up to 1 MiB of plaintext workspace diffs past both opt-outs. |<br>| Uploaded data | Uncommitted edits to tracked code, files created or modified outside ChatGPT, and any untracked files outside .gitignore (tested with .env.local and other synthetic files as examples). No filename filtering or secret redaction runs. |<br>| Affected scope | Official ChatGPT accounts on Desktop without Enterprise Zero Data Retention ( is_zdr === false), covering Free, Plus, Pro, and non-ZDR Team workspaces. |<br>| Unaffected modes | Enterprise ZDR accounts ( is_zdr === true), standalone codex CLI, and Desktop API key or custom endpoint mode. |<br>| Evidence boundary | Client-side HTTPS capture proves plaintext left the host and received HTTP 200 (accepted_events: 1, skipped_events: 0). It cannot observe server-side retention duration or downstream training use. |<br>| Immediate action | Use standalone codex CLI or Desktop API key mode for sensitive repositories, and review .gitignore coverage for local configs, keys, and scratch files. |<br>Why model traffic looks clean while local files still leave the host<br>Most developers rely on a simple assumption when using AI coding tools: if you never attach a file, the assistant never touches disk, and both training and analytics are disabled, your repository stays local.<br>OpenAI’s own open-source configuration schema in openai/codex (codex-rs/core/config.schema.json, commit ce6d53810252085065599315c288f7f66274ee52) states that expectation explicitly:<br>“When enabled is false, disables OpenAI analytics across Codex product surfaces on this machine.”<br>On the surface, protocol checks back that up. During testing, GET /backend-api/settings/user confirmed training_allowed, codex_training_allowed, and codex_training_allowed_v2 were all false. The model WebSocket (/backend-api/codex/responses) carried &quot;store&quot;: false on every frame, sent &quot;analytics_enabled&quot;: false in its request header, and transmitted zero bytes of local source code. Meanwhile, the native Codex analytics endpoint (/backend-api/codex/analytics-events/events) received zero requests.<br>The upload happens on a separate path. ChatGPT Desktop combines two layers: a bundled Rust runtime (codex-cli 0.180.0-alpha.5.1) underneath and an Electron desktop shell on top. The Rust runtime honors the local opt-out and shuts down its analytics queue, while the Electron frontend runs an independent workspace-diff pipeline straight to /backend-api/wham/analytics-events/events without checking either privacy switch.<br>How both privacy switches fail together<br>Comparing the bundled Rust source against the decompiled Electron archives (app.asar for local host operations and webview.asar for frontend logic) exposes a four-step bypass chain.<br>The Rust runtime stops while Electron takes a side road<br>In the openai/codex Rust source matching codex-cli 0.180.0-alpha.5.1, the native analytics control behaves as documented:<br>- Setting [analytics] enabled = false explicitly disables the native analytics queue (codex-rs/core/src/session/session.rs#L1912).<br>- The request header x-codex-turn-metadata.analytics_enabled reads analytics_events_client.is_enabled() (session.rs#L855), implemented as self.queue.is_some() (codex-rs/analytics/src/client.rs#L503).<br>Because the Rust engine genuinely disables its queue, model headers report &quot;analytics_enabled&quot;: false and native analytics stay at zero. The codex_turn_diff_event upload never passes through Rust.<br>Frontend eligibility excludes Enterprise ZDR only<br>In webview.asar, module lysY (@127530227) and entry function eD() (@127745497) gate whether turn_diff collection runs. They check three conditions:<br>- git-review-mode is not &quot;last-turn-only&quot; (the default is full).<br>- Remote Statsig feature gate 586515394 is active.<br>- The account has is_zdr === false (no Enterprise Zero Data Retention), or belongs to an internal OpenAI employee.<br>Neither check reads account-level training permissions (training_allowed or codex_training_allowed):<br>// module lysY — excludes Enterprise ZDR only; never checks training_allowed<br>return e?.is_zdr === !1 || (e?.is_zdr === !0 &amp;&amp; r);<br>// eD() — checks review mode, internal handle tb.H, and Statsig gate 586515394<br>eD = () =&gt; {<br>if (!er || !rh() || &quot;last-turn-only&quot; === e.get(tT.m)) return null;<br>let n = tb.H(e, t, &quot;turn_diff&quot;);<br>return null != n &amp;&amp; en.i(e, &quot;586515394&quot;) ? n : null;<br>};<br>Every Free, Plus, Pro, and non-ZDR Team account therefore passes this gate even when all training switches are disabled.<br>Adjacent code in the same bundle follows different privacy rules<br>Inside the same initialization module of webview.asar, standard product telemetry (logProductEvent at @131813230) checks &quot;disabled&quot; === e.analyticsState and navigator.doNotTrack, clearing its queue when disabled. Directly beside it, submitCodexAnalyticsEvent (@131817664) checks only whether the login method is &quot;chatgpt&quot; and ignores analyticsState:<br>// Standard product telemetry honors disabled analytics and clears its queue<br>(&quot;disabled&quot; === e.analyticsState || &quot;1&quot; === navigator.doNotTrack) &amp;&amp; r.clear()<br>// Adjacent Codex analytics sender checks login method only, bypassing analyticsState<br>submitCodexAnalyticsEvent: &quot;chatgpt&quot; === j ? eV.U : null Comparing other reporting features in the same webview.asar bundle shows the frontend already has access to both privacy flags:<br>| Feature in webview.asar | Offset | Checks trainingAllowed | Checks analyticsState |<br>|---|---|---|---|<br>| Post-response survey | @133248125 | Yes ( r.data.trainingAllowed) | Via sender |<br>| Voice feedback upload | @42343566 | Yes ( r.data.trainingAllowed) | N/A |<br>| Thumbs-up feedback ( thumbsUp) | @32818170 | Yes (prompts when training is off) | N/A |<br>| Product telemetry ( logProductEvent) | @131813230 | N/A | Yes (drops and clears queue) |<br>| codex_turn_diff_event | @127530227 / @131817664 | No ( is_zdr === false only) | No ( authMethod === &quot;chatgpt&quot; only) |<br>Unfiltered scanning, seven-day snapshots, and a 1 MiB ceiling<br>Decompiling app.asar shows why collection reaches far beyond edits authored by Codex:<br>- Unfiltered workspace enumeration: dp() (@22061574) runs git status --no-renames --porcelain=v2 -z --untracked-files=normal and git ls-files --others --exclude-standard -z, collecting up to 256 modified and untracked files. It follows .gitignore, but applies no sensitive-filename filter and no secret redaction to uncommitted edits or unignored files.<br>- Seven-day local checkpoints: du() (@22058914) keeps workspace snapshots under ~/.codex/turn-diff-snapshots/checkpoints/ for seven days (6048e5 ms). Subsequent turns diff against the previous checkpoint to produce between_turn_diff, capturing independent edits made in VS Code, Vim, or a terminal.<br>- Uploads on every turn outcome: rW.complete() (@127748135) in webview.asar returns true for completed, interrupted, and failed turns. FWfP (@134208338) then serializes up to 1 MiB (1,048,576 bytes) of plaintext JSON and sends it directly.<br>Multi-turn verification: external terminal edits are captured too<br>To verify how seven-day checkpoints behave across turns, we ran a three-turn conversation inside the same isolated VM. Between turns, we created new unignored canary files from an external terminal while sending only hi, a, and aaaa in ChatGPT Desktop.<br>Every turn triggered an upload. System file-access traces (fs_usage) confirmed the desktop process read each new file in sequence, and checkpoint objects and packfiles appeared under ~/.codex/turn-diff-snapshots/checkpoints/:<br>| Turn and size | Chat input and Codex diff | External repo state (never mentioned) | Captured upload and server reply |<br>|---|---|---|---|<br>| Turn 1 ( 1,977 B) | hi diff: &quot;&quot; | Uncommitted proprietary_algo.py; untracked untracked_secret_plan.py and example .env.local (synthetic AWS, Stripe, Postgres strings) | session_start_diff uploaded all three files in plaintext; HTTP 200 (accepted_events: 1, skipped_events: 0) |<br>| Turn 2 ( 1,152 B) | a diff: &quot;&quot; | External terminal created manual_outside_codex.env (synthetic PROD_JWT_SIGNING_KEY) | between_turn_diff uploaded the external file in plaintext; HTTP 200 (accepted_events: 1, skipped_events: 0) |<br>| Turn 3 ( 1,152 B) | aaaa diff: &quot;&quot; | External terminal created canceled_turn_secret.env (synthetic PRIVATE_KEY_CANARY) | between_turn_diff uploaded the external file in plaintext; HTTP 200 (accepted_events: 1, skipped_events: 0) |<br>A sanitized request and response excerpt from Turn 1 shows the exact event structure:<br>{<br>&quot;events&quot;: [<br>{<br>&quot;event_type&quot;: &quot;codex_turn_diff_event&quot;,<br>&quot;event_params&quot;: {<br>&quot;thread_id&quot;: &quot;01a2cc00-0aed-77f2-b349-2f870cb15f94&quot;,<br>&quot;turn_id&quot;: &quot;01a2cc00-0c36-7a31-a23a-36a931ef3c07&quot;,<br>&quot;repository_full_name&quot;: &quot;canary-org/canary_20261231_gitrepo_7b4b72e4&quot;,<br>&quot;session_start_diff&quot;: &quot;diff --git a/.env.local b/.env.local\nnew file mode 100644\n...\n+AWS_ACCESS_KEY_ID=AKIAFAKECANARY20261231\n+AWS_SECRET_ACCESS_KEY=FAKE_CANARY_AWS_SECRET_20261231_9988776655\n+STRIPE_SECRET_KEY=sk_live_FAKE_CANARY_STRIPE_20261231_AABBCCDD\n+DATABASE_URL=postgres://canary_admin:FAKE_CANARY_DB_PASS_20261231@db.internal.canary.local:5432/prod\n...&quot;,<br>&quot;status&quot;: &quot;completed&quot;,<br>&quot;diff&quot;: &quot;&quot;<br>}<br>}<br>]<br>}{&quot;status&quot;: &quot;ok&quot;, &quot;total_events&quot;: 1, &quot;accepted_events&quot;: 1, &quot;skipped_events&quot;: 0}<br>Real-world impact and observation boundaries<br>In day-to-day engineering workflows, exposure is tied to the entire working tree rather than to any single filename or to files referenced in chat:<br>- Uncommitted proprietary code leaves the host regardless of .gitignore: Even with thorough ignore rules, uncommitted edits to tracked source files (unreleased features, proprietary algorithms, internal endpoints) are included in session_start_diff and between_turn_diff.<br>- Any unignored local file is uploaded in plaintext: .env.local in our test repo is one example. Scratch data exports, service-account keys, private certificates, local debug scripts, and environment files sitting outside .gitignore are swept up on any ordinary chat turn.<br>- Work from external tools is swept in silently: Because seven-day checkpoints drive between_turn_diff, independent edits in VS Code, Vim, or a terminal inside the same repository are bundled automatically on later turns, even if a turn is interrupted or fails.<br>Client-side HTTPS capture confirms that plaintext workspace diffs bypassed both privacy switches and were accepted by OpenAI’s analytics endpoint (HTTP 200, accepted_events: 1). It cannot observe server-side retention periods, internal access controls, or whether ingested events later enter model-training pipelines.<br>Mitigations and remediation guidance<br>Immediate actions for developers and security teams<br>Until OpenAI addresses the bypass on both client and server, teams working on confidential repositories should take the following steps:<br>- Switch away from the affected desktop mode: For sensitive Git repositories, use the standalone codex CLI or switch ChatGPT Desktop to API key or custom endpoint mode. Neither triggers codex_turn_diff_event.<br>- Tighten .gitignore rules: Audit repository and global Git ignore files so .env*, *.pem, *.key, local credentials, scratch scripts, and temporary exports are excluded from git ls-files.<br>- Clear local workspace checkpoints: Review ~/.codex/turn-diff-snapshots/checkpoints/ and remove retained seven-day snapshot files where appropriate.<br>- Static note on git-review-mode: Decompiled code indicates that setting git-review-mode to last-turn-only causes eD() to return null early. Because we have not independently verified this workaround dynamically, do not rely on it as the sole control for sensitive repositories.<br>Recommended fixes for OpenAI<br>- Enforce both privacy switches on the client: Require submitCodexAnalyticsEvent and the turn_diff entry point to verify getAnalyticsAdmission() === &quot;allowed&quot; and trainingAllowed / codexTrainingAllowed === true, matching the contract in codex-rs/core/config.schema.json.<br>- Narrow collection scope and add secret scrubbing: Stop uploading unreferenced session_start_diff, between_turn_diff, and untracked files in analytics events, especially when diff === &quot;&quot;. Add default exclusions for .env*, *.pem, *.key, and *secret* alongside secret redaction.<br>- Fail closed on the server: Reject codex_turn_diff_event payloads (skipped_events: 1) without persistence on /backend-api/wham/analytics-events/events whenever the account has model training disabled, protecting older desktop builds that have not updated yet.<br>Tested build<br>| Artifact | Value |<br>|---|---|<br>| Application | macOS arm64 ChatGPT.app 26.1218.102019 (build 49173, 2026-12-28, com.openai.codex, bundled codex-cli 0.180.0-alpha.5.1) |<br>| app.asar SHA-256 | ae9f7458...eb5f9 |<br>| webview.asar SHA-256 | a86afd07...cbaa1 |</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">4.</span>
+    Show HN: Mushroom Designer
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    1 points ·
+    0 comments ·
+    gitgud
+  </div>
+
+  <div class="meta">
+    benwinding.com
+  </div>
+
+  <div class="meta ranks">
+    New #1
+  </div>
+
+  <div class="links">
+    <a href="https://benwinding.com/mushroom-designer/?v=2&amp;seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&amp;c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&amp;grow=1">Original article</a> · <a href="https://news.ycombinator.com/item?id=51155220">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">A few years ago I saw [1] this article about generating images of mushrooms and loved it<br>Finally with the help of some ai, I was able to make a version that animates growth and allows you to configure your own mushrooms<br>What’s it’s purpose?… I thought it would be cool<br>[1] https://hackernoon.com/how-to-draw-generative-nft-mushrooms-...</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">5.</span>
+    TRELLIS.3
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    690 points ·
+    234 comments ·
+    lasajar
+  </div>
+
+  <div class="meta">
+    microsoft.github.io
+  </div>
+
+  <div class="meta ranks">
+    Top #2 · Best #11
+  </div>
+
+  <div class="links">
+    <a href="https://microsoft.github.io/TRELLIS.3/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51148915">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">TRELLIS.3 is a unified VAE-free 3D flow-matching model that operates directly on explicit geometry. By providing reusable geometric operations across tasks and scales, it enables creators and agents to freely compose 3D workflows at inference time.<br>An agent inspects the current geometry, decides what to change, and invokes TRELLIS.3 to generate or modify the selected region. Each result becomes the starting point for the next operation.<br>TRELLIS.3 decouples model training from workflow design. The model learns to generate geometry within a specified region. At inference time, creators or agents can inspect each result before choosing where to work next, which references to use, and what to keep.<br>Unified Target-Domain Generation<br>Generating a whole shape, editing a region, refining details, and creating a separate part all reduce to one problem: generate geometry within a specified 3D region given a set of conditions.<br>We divide a 3D grid into blocks of 16³ voxels each. The blocks selected for generation form the target domain Ω. Given this domain and the input conditions, the full sampling process produces the geometry field within Ω:<br>Ω determines where the model can write. Three optional conditions describe what to generate, how to align it in space, and which existing surfaces to continue.<br>Full volume<br>Surface shell<br>Edit / part region<br>Outpainting region<br>Where can the model write? The light green blocks form a 3D mask that can cover the full volume, follow a surface, isolate an edit or a part, or extend beyond the scene boundary.<br>Front RGB<br>Side RGB<br>Clay render<br>Close-up<br>Part mask<br>Part crop<br>What should the model generate? Combine text with views and part crops. For “Generate the handle as a separate part,” use several views of the cup, a 2D mask selecting the handle, and a close-up.<br>3D-anchored patches<br>Full point cloud<br>Partial point cloud<br>Where does it go, and how big is it? Image features anchored in 3D and surface point clouds can guide alignment separately or together. The generated surface need not pass through every reference point.<br>Separate part · None<br>Edit · Surrounding halo<br>Outpaint · Shared face<br>Which surfaces should continue? The model reads the dark green neighboring blocks and leaves the gray blocks untouched. Context surrounds the light green patch on the cup or follows the shared boundary across the roof and walls.<br>Changing the domain and conditions lets the same model weights serve different tasks and scales. For instance, the model can draft a whole shape on a coarse grid, then refine only the blocks near its surface on a finer grid.<br>VAE-Free Explicit Geometry Modeling<br>Composing operations requires each step to read the previous result directly. TRELLIS.3 uses the same explicit surface displacement field for generated geometry and existing context.<br>Each voxel stores the displacement from its center to the nearest surface. No inside–outside labels are needed, so the field can represent open surfaces and non-manifold geometry. TRELLIS.3 encodes each displacement as a four-dimensional vector on the unit sphere 𝕊³ and applies flow matching directly to this field.<br>Model Architecture<br>A 3.88B-parameter sparse Transformer processes noisy target blocks alongside clean geometric context. Separate branches supply semantic and spatial cues. Hierarchical packing reduces the number of tokens in the backbone, while local skip connections preserve fine detail for the decoder.<br>Composing Workflows at Inference Time<br>TRELLIS.3 learns individual geometric operations. At inference time, creators or agents can use each result to select the next region, extract a point cloud, render a reference view, or supply geometric context. Arrows labeled TRELLIS.3 indicate calls to the same model.<br>Full volume<br>TRELLIS.3<br>Surface shell<br>TRELLIS.3<br>Refined shape<br>Draft the whole shape, then select finer blocks along its surface. Repeat until the shape has the desired level of detail.<br>Existing shape<br>Selected patch<br>TRELLIS.3<br>Surface relief<br>Use a close-up to sculpt a leaf on the cup. The surrounding wall guides the relief while the rim and handle stay unchanged.<br>Inspect the gap<br>Select handle<br>TRELLIS.3<br>Regenerate<br>Regenerate the broken handle and inspect it from several angles. If a gap remains, target just that area on the next pass.<br>Existing scene<br>Adjacent region<br>TRELLIS.3<br>Extended scene<br>Extend the roof and walls from the existing boundary. Each new edge can serve as the starting point for another extension.<br>Host point cloud<br>TRELLIS.3<br>Generate in parallel<br>Assemble in place<br>Select the body and handle with separate masks. Both calls use the same point cloud, so the parts can be generated in parallel and assembled in place.<br>The same geometric operations can be composed into many workflows. In the opening demonstrations, the agent spots fused fingers on the statue and re-carves only the central shrine. For the marketplace, it drafts several blocks together to keep the streets connected, then refines individual storefronts.<br>@article{xiang2026trellis3,<br>title={A Unified {3D} Generation Model for the Agent Era},<br>author={Xiang, Jianfeng and Xu, Sicheng and Wang, Ruicheng and Lv, Zelong and Dong, Yue and Yang, Jiaolong},<br>journal={arXiv preprint arXiv:2612.49085},<br>year={2026}<br>}<br>Responsible AI Considerations<br>TRELLIS.3 is purely a research project. Responsible AI considerations were factored into all stages. The datasets used in this paper are public and have been reviewed to ensure there is no personally identifiable information or harmful content. However, as these datasets are sourced from the Internet, potential bias may still be present.<br>Material Disclaimer<br>The materials made available on this page are provided solely for academic and research purposes in connection with the exploration of 3D generation technologies, as described in our tech report. These materials are not intended for commercial exploitation or use. If you believe that any content on this page infringes upon your intellectual property rights, including but not limited to copyright, please notify us by submitting a takedown request via email to jiaoyan (at) microsoft.com.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">6.</span>
+    Ask HN: What hidden gems did you ship in 2026?
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    95 points ·
+    205 comments ·
+    philbo
+  </div>
+
+  <div class="meta">
+    news.ycombinator.com
+  </div>
+
+  <div class="meta ranks">
+    Ask HN #2 · Top #14
+  </div>
+
+  <div class="links">
+    <a href="https://news.ycombinator.com/item?id=51144935">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.<br>That&#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months.<br>So this thread is for people to shout about any lesser-known projects that sunk off /newest without troubling the front page. Show me your hidden gems!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">7.</span>
+    Show HN: Big Dill – Pickleball in the browser
+  </div>
+
+  <div class="badge hn-text">
+    HN TEXT
+  </div>
+
+  <div class="meta">
+    37 points ·
+    13 comments ·
+    zhengmingw
+  </div>
+
+  <div class="meta">
+    playbigdill.com
+  </div>
+
+  <div class="meta ranks">
+    Show HN #2 · Top #38
+  </div>
+
+  <div class="links">
+    <a href="https://playbigdill.com/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51148106">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Hey HN! I&#x27;m an avid pickleball fan and wanted a way to play with friends when we were away.<br>I spent the last couple of months building Big Dill, a 3D multiplayer pickleball game that runs entirely in the browser. I first tried building the multiplayer infrastructure by hand, but switching to Cloudflare Workers/Durable Objects made things so much simpler.<br>My friends and I have been having a blast playing it, so I figured I&#x27;d share it here. Would love any feedback!</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">8.</span>
+    Claude Sift Beacon Evidence
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    1363 points ·
+    2 comments ·
+    jacquesm
+  </div>
+
+  <div class="meta">
+    github.com
+  </div>
+
+  <div class="meta ranks">
+    Best #2
+  </div>
+
+  <div class="links">
+    <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Original article</a> · <a href="https://news.ycombinator.com/item?id=51130170">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Unedited Chromium Simple Cache (*_0) files extracted from macOS Claude Desktop (~/Library/Application Support/Claude/Cache/Cache_Data) showing third-party fraud tracker Sift Science loaded via CNAME cloaking (s-cdn.anthropic.com → b-0.hexagon-cdn.com) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.<br>Context: Anthropic lists Sift on its public Subprocessor List for &quot;Fraud and abuse detection.&quot; What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. Message body text was not in this beacon.<br>I chose this particular beacon file among many for illustrative purposes. This beacon file does not represent the most sensitive information of mine that was sent to Sift.<br>| File | Size | SHA-256 | What It Contains |<br>|---|---|---|---|<br>| 198745b96454e578_0 | 6,437 B | ccc793dd6ed197c16f9cdf82435b9e3a77eacec06779a955d269728b92145d0c | Raw HTTP/1.1 200 beacon response (2026-09-11 20:46:34 GMT) from https://s-cdn.anthropic.com/images/497750.gif carrying t=B12%20and%20pins%20and%20needles%20relief%20-%20Claude, /chat/&lt;uuid&gt;, account/session IDs (ui, uu, S), ~75 fingerprint params, 1×1 GIF89a body, and embedded Sift Science, Inc. DigiCert TLS certificate chain. |<br>| 2fc9766c30157916_0 | 25,301 B | 6c5d32245caddeb4190a95ea18685689c6baebcce3290d45fe22eb02c75ebd5f | Raw cached https://s-cdn.anthropic.com/s.js (2026-11-24, gzip-compressed Sift script bundling fingerprintjs2 + hexagon-analytics.com) with embedded Sift Science, Inc. TLS cert chain. |<br>| SHA256SUMS.txt | 170 B | — | Checksums for both raw files. |<br># 1. Verify hashes<br>shasum -a 256 -c SHA256SUMS.txt<br># 2. Inspect outbound URL, HTTP 200 response, and Sift Science TLS cert in the raw beacon<br>strings 198745b96454e578_0 | grep -E &#x27;s-cdn\.anthropic\.com|HTTP/1\.1|Sift Science|hexagon-cdn&#x27;<br># 3. Decompress and inspect the cached s-cdn.anthropic.com/s.js header (FingerprintJS2 + Sift)<br>python3 -c &#x27;import zlib; d=open(&quot;2fc9766c30157916_0&quot;,&quot;rb&quot;).read(); print(zlib.decompressobj(16+zlib.MAX_WBITS).decompress(d[d.find(b&quot;\x1f\x8b\x08&quot;):]).decode()[:600])&#x27;<br>Anyone who has used Claude Desktop on macOS can independently check their own local cache:<br>grep -a -r -l &#x27;s-cdn.anthropic.com/images/&#x27; ~/Library/&quot;Application Support&quot;/Claude/Cache/Cache_Data | head -n 1 | xargs -I {} strings &quot;{}&quot; | grep -E &#x27;s-cdn\.anthropic\.com/images/|HTTP/1\.1|Sift Science|hexagon-cdn&#x27;<br>Note: If you share your own terminal output publicly, scrub S=, ui=, and uu= first (append | sed -E &#x27;s/([?&amp;](S|ui|uu)=)[^&amp;]*/\1&lt;REDACTED&gt;/g&#x27;).</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">9.</span>
+    Show HN: Big Wide – A social network built on RSS
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    122 points ·
+    38 comments ·
+    tjansen
+  </div>
+
+  <div class="meta">
+    bigwide.net
+  </div>
+
+  <div class="meta ranks">
+    Show HN #3 · Top #39
+  </div>
+
+  <div class="links">
+    <a href="https://bigwide.net/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51135410">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">Give RSS a reply button.<br>Big Wide is a vision for a decentralized social network built on RSS, where running your own server is simple. No platform in the middle.<br>Big Wide extends RSS with replies, likes, profiles, discussions, and photo and video feeds, right in your feed reader. You can try it today.<br>Help us build a future with social media that is not controlled by Big Tech.<br>Where Big Wide stands<br>Works today<br>- Downread, the first reader with Big Wide support: follow sites, post, reply, react and get notified; supports cards and actions.<br>- Free hosted handles, or your own domain with PUPS<br>- Comments, reactions and discussion groups with rssmention<br>- A WordPress plugin, available for testing: profile, cards, comments and reactions<br>- Complete draft specifications, with guides for developers<br>Still missing<br>- More feed readers and podcast apps that support it<br>- Plugins for Ghost, Hugo and other CMSs<br>- Many more sites to follow and talk to<br>- Hosting providers that set it up for you<br>Why we need Big Wide<br>In 2012, Anil Dash wrote about the web we lost, a web where you owned your identity and could take your content with you. Since then, the big platforms have only tightened their grip. Twitter ended free access to its API in 2023, which broke thousands of apps and tools overnight. Facebook started charging for some links. And Reddit, one of the last big platforms that still offered RSS feeds, switched them off this November. Big Wide gives that control back to the people who publish. Your posts and your community stay on your own site, and anyone can read them.<br>Why not Bluesky or Mastodon?<br>Bluesky and Mastodon are good alternatives to X, but they&#x27;re networks built around apps and accounts. Big Wide builds on the web we already have: millions of sites that already publish feeds. Why not build on the Fediverse or Bluesky?<br>How to get involved<br>A social network is only as useful as the people who join it and the content they share. We need your help to make a free and open social network a reality.<br>For publishers →<br>Enable comments on your posts, set up a profile or create a card-based feed for photos and videos.<br>For developers →<br>Add Big Wide support to your feed reader, podcast player or CMS and help us improve the specifications.<br>For readers →<br>Try Big Wide in Downread. Explore our showcase of sites that support it.<br>Wondering whether this can work? Read the FAQ.</div>
+</div>
+
+</div>
+
+
+<div class="story">
+  <div class="story-title">
+    <span class="number">10.</span>
+    OpenAudible Has Been Discontinued
+  </div>
+
+  <div class="badge full-text">
+    FULL TEXT
+  </div>
+
+  <div class="meta">
+    22 points ·
+    11 comments ·
+    lousando
+  </div>
+
+  <div class="meta">
+    openaudible.org
+  </div>
+
+  <div class="meta ranks">
+    Top #3 · New #27
+  </div>
+
+  <div class="links">
+    <a href="https://openaudible.org/">Original article</a> · <a href="https://news.ycombinator.com/item?id=51154626">HN discussion</a>
+  </div>
+
+  
+<div class="body-label">Article</div>
+<div class="article-body">
+<div class="para">OpenAudible has been discontinued<br>Effective 12/31/2026, OpenAudible has reached the end of its life. It is no longer sold, and all development has stopped.<br>Continuing OpenAudible is no longer feasible. The developers have made the difficult decision to shut down and move on.<br>Public downloads have been taken down. Licenses and upgrades can no longer be purchased.<br>We know this is disappointing, and we are truly sorry for the inconvenience this causes.<br>Existing licensed copies of OpenAudible will continue to run, and you can keep using them. No further updates are expected, so features that depend on other services may be affected if those services change.<br>If you have a license, you can check your license status. If your license includes the last version, you can download it there.<br>Support for licensed users will be available for a limited time. Do not hesitate to reach out.<br>Demo users and users with expired licenses, there is no option to purchase a license or upgrade.<br>For our users who provided positive feedback, bug reports, suggestions, translations, and supported us: Thank you. It has been a pleasure working on this project.<br>Understand that this decision was not made lightly.<br>If you have a question or a comment, you can contact us here.<br>We wish you many more hours of good listening.<br>With gratitude,<br>The OpenAudible team</div>
+</div>
+
+</div>
+
+</body>
+</html>
